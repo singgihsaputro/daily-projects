@@ -6,14 +6,16 @@ name: Nightly ERP feature
 # merge. The rotating mini projects (nightly.yml) are paused in favour of this.
 
 on:
-  schedule:
-    # GitHub's scheduler is best-effort and runs this repository hours late, so
-    # there are two backups. Each fire works out the same "night" (below) and
-    # stops if that night already has its feature, so extra fires are no-ops —
-    # and a night whose first attempt failed gets retried.
-    - cron: '0 16 * * *'  # 23:00 Asia/Jakarta — the intended one
-    - cron: '5 18 * * *'  # 01:05 — backup
-    - cron: '5 21 * * *'  # 04:05 — last resort
+  # Paused: the ERP stopped at F029 (Cashier shifts) on 2026-11-29. Uncomment the
+  # schedule to resume; manual runs still work from the Actions tab.
+  #   schedule:
+  #     # GitHub's scheduler is best-effort and runs this repository hours late, so
+  #     # there are two backups. Each fire works out the same "night" (below) and
+  #     # stops if that night already has its feature, so extra fires are no-ops —
+  #     # and a night whose first attempt failed gets retried.
+  #     - cron: '0 16 * * *'  # 23:00 Asia/Jakarta — the intended one
+  #     - cron: '5 18 * * *'  # 01:05 — backup
+  #     - cron: '5 21 * * *'  # 04:05 — last resort
   workflow_dispatch:
     inputs:
       extra:

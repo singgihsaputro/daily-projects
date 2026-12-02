@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting">Halo, %1$s!</string>
+    <plurals name="orders"><item quantity="other">%d pesanan</item></plurals>
+</resources>

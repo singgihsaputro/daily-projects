@@ -1,0 +1,45 @@
+Subject: Input dispatching timed out (com.tokomaju.pos/.ui.MainActivity, Waiting to send non-key event because the touched window has not finished processing certain input events that were delivered to it over 5000.0ms ago.)
+
+----- pid 18342 at 2026-11-30 21:14:07.512 -----
+Cmd line: com.tokomaju.pos
+Build fingerprint: 'google/panther/panther:14/AP2A.240805.005/12025142:user/release-keys'
+ABI: 'arm64'
+
+DALVIK THREADS (42):
+"main" prio=5 tid=1 Blocked
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x72ba6f78 self=0xb400007a3c5b8c00
+  | sysTid=18342 nice=-10 cgrp=top-app sched=0/0 handle=0x7b6d1314f8
+  | state=S schedstat=( 1987654321 123456789 2101 ) utm=171 stm=27 core=4 HZ=100
+  | stack=0x7fd1a8f000-0x7fd1a91000 stackSize=8188KB
+  | held mutexes=
+  at com.tokomaju.pos.data.CartRepository.items(CartRepository.kt:41)
+  - waiting to lock <0x0d9b2f1a> (a java.lang.Object) held by thread 23
+  at com.tokomaju.pos.ui.cart.CartViewModel.refresh(CartViewModel.kt:57)
+  at com.tokomaju.pos.ui.MainActivity.onResume(MainActivity.kt:88)
+  at android.app.Instrumentation.callActivityOnResume(Instrumentation.java:1531)
+  at android.app.Activity.performResume(Activity.java:8422)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+  at android.os.Looper.loopOnce(Looper.java:205)
+  at android.os.Looper.loop(Looper.java:294)
+  at android.app.ActivityThread.main(ActivityThread.java:8177)
+  at java.lang.reflect.Method.invoke(Native method)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+"DefaultDispatcher-worker-3" daemon prio=5 tid=23 Native
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x13a40118 self=0xb400007a3c6f2000
+  | sysTid=18401 nice=0 cgrp=top-app sched=0/0 handle=0x7a1c8ffcb0
+  | state=D schedstat=( 912345678 45678901 812 ) utm=88 stm=3 core=6 HZ=100
+  native: #00 pc 000000000009e6a8  /apex/com.android.runtime/lib64/bionic/libc.so (fsync+8)
+  at libcore.io.Linux.fsync(Native method)
+  at libcore.io.ForwardingOs.fsync(ForwardingOs.java:128)
+  at java.io.FileDescriptor.sync(FileDescriptor.java:111)
+  at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:798)
+  at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+  at com.tokomaju.pos.data.CartRepository.persist(CartRepository.kt:73)
+  - locked <0x0d9b2f1a> (a java.lang.Object)
+  at com.tokomaju.pos.data.CartRepository$add$1.invokeSuspend(CartRepository.kt:60)
+  at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+
+"RenderThread" daemon prio=7 tid=17 Native
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x13a40220 self=0xb400007a3c701000
+  native: #00 pc 00000000000a33b8  /apex/com.android.runtime/lib64/bionic/libc.so (__epoll_pwait+8)

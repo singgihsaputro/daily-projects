@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Toko Maju</string>
+    <string name="greeting">Halo, %1$s!</string>
+    <string name="cart_total">Total: %1$d untuk %2$s barang</string>
+    <string name="welcome_back">Selamat datang kembali, %1$s</string>
+    <string name="discount">Diskon 100% hari ini saja</string>
+    <string name="order_status">Pesanan <xliff:g id="order_id">%1$s</xliff:g> sedang dikirim</string>
+    <string name="cant_connect">Tidak dapat terhubung. Periksa internet Anda.</string>
+    <string name="raw_percent" formatted="false">Hemat 20% dengan %code</string>
+    <string name="settings">Pengaturan</string>
+    <string name="promo_banner">Promo spesial</string>
+    <plurals name="items_in_cart">
+        <item quantity="other">%d barang di keranjang</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="zero">Hari terakhir</item>
+        <item quantity="one">Tinggal satu hari</item>
+        <item quantity="other">Tinggal %d hari</item>
+    </plurals>
+    <string-array name="payment_methods">
+        <item>Tunai</item>
+        <item>Transfer bank</item>
+    </string-array>
+</resources>

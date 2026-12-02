@@ -1,0 +1,21 @@
+----- pid 9021 at 2026-11-28 08:02:11.004 -----
+Cmd line: id.kasir.app
+
+"main" prio=5 tid=1 Blocked
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x72ba6f78 self=0xb400007a3c5b8c00
+  at id.kasir.app.sync.Ledger.post(Ledger.kt:22)
+  - waiting to lock <0x0aa1> (a id.kasir.app.sync.Ledger) held by thread 15
+  at id.kasir.app.sync.StockBook.adjust(StockBook.kt:31)
+  - locked <0x0bb2> (a id.kasir.app.sync.StockBook)
+  at id.kasir.app.ui.SaleActivity.onPay(SaleActivity.kt:140)
+  at android.view.View.performClick(View.java:7659)
+  at android.os.Looper.loop(Looper.java:294)
+
+"sync-worker" prio=5 tid=15 Blocked
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x13c0 self=0xb400
+  at id.kasir.app.sync.StockBook.snapshot(StockBook.kt:55)
+  - waiting to lock <0x0bb2> (a id.kasir.app.sync.StockBook) held by thread 1
+  at id.kasir.app.sync.Ledger.reconcile(Ledger.kt:48)
+  - locked <0x0aa1> (a id.kasir.app.sync.Ledger)
+  at id.kasir.app.sync.SyncJob.run(SyncJob.kt:19)
+  at java.lang.Thread.run(Thread.java:1012)

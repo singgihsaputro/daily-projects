@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting">Привет, %s!</string>
+    <string name="cart_total">Итого: %1$s за %2$d товаров</string>
+    <string name="welcome_back">С возвращением, <b>%1$s</b></string>
+    <string name="settings">Настройки</string>
+    <string name="logout">Выйти</string>
+    <plurals name="items_in_cart">
+        <item quantity="one">%d товар в корзине</item>
+        <item quantity="other">%d товаров в корзине</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="one">Остался один день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+        <item quantity="other">Осталось %d дня</item>
+    </plurals>
+</resources>

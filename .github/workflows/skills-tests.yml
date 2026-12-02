@@ -1,0 +1,34 @@
+name: Agent skills tests
+
+# Runs every nightly skill's tests (skills-nightly/<date>/<skill>/tests) on the
+# oldest and newest Python the skills promise to support.
+
+on:
+  push:
+    paths: ['skills-nightly/**', '.github/workflows/skills-tests.yml']
+  pull_request:
+    paths: ['skills-nightly/**']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    strategy:
+      matrix:
+        python: ["3.8", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run each skill's tests
+        run: |
+          set -e
+          for t in skills-nightly/*/*/tests; do
+            skill=$(dirname "$t")
+            echo "::group::$skill"
+            (cd "$skill" && python -m unittest discover -s tests -v)
+            echo "::endgroup::"
+          done

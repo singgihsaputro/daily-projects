@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name" translatable="false">Toko Maju</string>
+    <string name="greeting">Hello, %1$s!</string>
+    <string name="cart_total">Total: %1$s for %2$d items</string>
+    <string name="welcome_back">Welcome back, <b>%1$s</b></string>
+    <string name="discount">100% off today only</string>
+    <string name="order_status">Order <xliff:g id="order_id">%1$s</xliff:g> is on its way</string>
+    <string name="cant_connect">Can\'t connect. Check your internet.</string>
+    <string name="raw_percent" formatted="false">Save 20% with %code</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Log out</string>
+    <plurals name="items_in_cart">
+        <item quantity="one">%d item in your cart</item>
+        <item quantity="other">%d items in your cart</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="one">One day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>Bank transfer</item>
+        <item>E-wallet</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting">Bonjour, %1$s !</string>
+    <string name="cant_connect">Impossible de se connecter. Vérifiez l'accès à Internet.</string>
+    <string name="welcome_back">"Content de te revoir, l'ami <b>%1$s</b>"</string>
+    <string name="settings">Paramètres</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="cart_total">Total : %2$d articles pour %1$s</string>
+    <plurals name="items_in_cart">
+        <item quantity="one">%d article</item>
+        <item quantity="many">%d d\'articles</item>
+        <item quantity="other">%d articles</item>
+    </plurals>
+</resources>

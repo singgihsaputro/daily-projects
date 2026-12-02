@@ -1,0 +1,15 @@
+Reason: Broadcast of Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000010 cmp=com.example.notes/.BootReceiver }
+----- pid 4410 at 2026-11-30 07:00:01.230 -----
+Cmd line: com.example.notes
+
+"main" prio=5 tid=1 Native
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x72ba6f78 self=0xb400007a3c5b8c00
+  native: #00 pc 000000000009e6a8  /apex/com.android.runtime/lib64/bionic/libc.so (fsync+8)
+  at libcore.io.Linux.fsync(Native method)
+  at java.io.FileDescriptor.sync(FileDescriptor.java:111)
+  at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:798)
+  at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+  at com.example.notes.settings.Settings.markBooted(Settings.kt:30)
+  at com.example.notes.BootReceiver.onReceive(BootReceiver.kt:12)
+  at android.app.ActivityThread.handleReceiver(ActivityThread.java:4766)
+  at android.os.Looper.loop(Looper.java:294)

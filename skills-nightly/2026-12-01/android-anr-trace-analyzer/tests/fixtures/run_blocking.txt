@@ -1,0 +1,20 @@
+----- pid 7781 at 2026-11-29 12:30:44.019 -----
+Cmd line: com.example.shop
+
+"main" prio=5 tid=1 Waiting
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x72ba6f78 self=0xb400007a3c5b8c00
+  at jdk.internal.misc.Unsafe.park(Native method)
+  - waiting on an unknown object
+  at java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:376)
+  at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:122)
+  at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:82)
+  at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+  at com.example.shop.auth.TokenStore.currentToken(TokenStore.kt:18)
+  at com.example.shop.net.AuthInterceptor.intercept(AuthInterceptor.kt:25)
+  at com.example.shop.ui.HomeFragment.onViewCreated(HomeFragment.kt:64)
+  at android.os.Looper.loop(Looper.java:294)
+
+"OkHttp Dispatcher" prio=5 tid=31 Runnable
+  | group="main" sCount=0 ucsCount=0 flags=0 obj=0x13d0 self=0xb500
+  at com.example.shop.auth.TokenRefresher.refresh(TokenRefresher.kt:40)
+  at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)

@@ -1,8 +1,26 @@
 # daily-projects
 
-A scheduled cloud agent that builds software every night at 23:00 WIB.
+A scheduled cloud agent that builds software every night.
 
-**Now: one ERP, one feature a night.** The agent is building an ERP for
+**Now: three Agent Skills a night.** A Claude Code scheduled task starts a fresh
+cloud session at 02:23 WIB that researches what people need on Agensi, builds
+three tested Agent Skills (a `SKILL.md` plus a standard-library Python script and
+its tests), publishes each on Agensi at $1 automatically, and saves the source here
+under `skills-nightly/<date>/`.
+
+- **What the session follows:** [`skills-nightly/PLAYBOOK.md`](skills-nightly/PLAYBOOK.md)
+- **Every night's skills, and the ideas it rejected:** [`skills-nightly/INDEX.md`](skills-nightly/INDEX.md)
+- **Tests:** [`.github/workflows/skills-tests.yml`](.github/workflows/skills-tests.yml)
+  runs every skill's tests on Python 3.8 and 3.13.
+
+To use a skill, copy its folder into `~/.claude/skills/` (every project) or
+`.claude/skills/` (one project).
+
+**Paused: one ERP, one feature a night** (stopped at F029 Cashier shifts on
+2026-11-29). The rest of this README describes that workflow; uncomment its
+schedule in `erp-nightly.yml` to resume it.
+
+**The ERP (paused).** The agent was building an ERP for
 Indonesian retail and distribution SMEs in its own repository,
 [`singgihsaputro/erp`](https://github.com/singgihsaputro/erp). Each night it
 takes the next line of that repository's `ROADMAP.md` and works it the way a

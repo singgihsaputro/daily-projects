@@ -1,0 +1,17 @@
+Subject: executing service com.example.music/.PlaybackService
+----- pid 5120 at 2026-11-30 22:41:09.777 -----
+Cmd line: com.example.music
+
+"main" prio=5 tid=1 Native
+  | group="main" sCount=1 ucsCount=0 flags=1 obj=0x72ba6f78 self=0xb400007a3c5b8c00
+  native: #00 pc 00000000000a33b8  /apex/com.android.runtime/lib64/bionic/libc.so (__epoll_pwait+8)
+  at android.os.MessageQueue.nativePollOnce(Native method)
+  at android.os.MessageQueue.next(MessageQueue.java:335)
+  at android.os.Looper.loopOnce(Looper.java:162)
+  at android.os.Looper.loop(Looper.java:294)
+  at android.app.ActivityThread.main(ActivityThread.java:8177)
+
+"decoder" prio=5 tid=19 Runnable
+  | group="main" sCount=0 ucsCount=0 flags=0 obj=0x13e0 self=0xb600
+  at com.example.music.audio.Resampler.process(Resampler.kt:211)
+  at com.example.music.audio.Decoder.run(Decoder.kt:90)

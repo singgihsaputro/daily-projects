@@ -1,0 +1,81 @@
+2026-12-01 22:40:51
+Full thread dump OpenJDK 64-Bit Server VM (17.0.9+9 mixed mode, sharing):
+
+"Reference Handler" #20 daemon prio=5 os_prio=0 cpu=32.50ms elapsed=3612.40s tid=0x00007f3a00014000 nid=0x2f00 runnable  [0x00007f3900028000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@17.0.9/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@17.0.9/Reference.java:253)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@17.0.9/Reference.java:215)
+
+   Locked ownable synchronizers:
+	- None
+
+"pool-2-thread-1" #31 daemon prio=5 os_prio=0 cpu=43.50ms elapsed=3612.40s tid=0x00007f3a0001f000 nid=0x2f0b waiting for monitor entry  [0x00007f390003e000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.tokomaju.order.stock.StockLedger.post(StockLedger.java:77)
+	- waiting to lock <0x000000071a2b3c40> (a com.tokomaju.order.stock.StockLedger)
+	at com.tokomaju.order.stock.ReservationService.confirm(ReservationService.java:64)
+	- locked <0x000000071a2b6000> (a com.tokomaju.order.stock.Reservation)
+	at com.tokomaju.order.stock.ReservationService.lambda$confirmAll$0(ReservationService.java:40)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@17.0.9/ThreadPoolExecutor.java:1136)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- <0x000000071a2b5d88> (a java.util.concurrent.locks.ReentrantLock$NonfairSync)
+
+"pool-2-thread-2" #32 daemon prio=5 os_prio=0 cpu=44.50ms elapsed=3612.40s tid=0x00007f3a00020000 nid=0x2f0c waiting on condition  [0x00007f3900040000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x000000071a2b5d88> (a java.util.concurrent.locks.ReentrantLock$NonfairSync)
+	at java.util.concurrent.locks.LockSupport.park(java.base@17.0.9/LockSupport.java:211)
+	at java.util.concurrent.locks.ReentrantLock.lock(java.base@17.0.9/ReentrantLock.java:322)
+	at com.tokomaju.order.stock.ReservationService.release(ReservationService.java:88)
+	at com.tokomaju.order.stock.StockLedger.rebalance(StockLedger.java:120)
+	- locked <0x000000071a2b3c40> (a com.tokomaju.order.stock.StockLedger)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@17.0.9/ThreadPoolExecutor.java:1136)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-1" #33 daemon prio=5 os_prio=0 cpu=45.50ms elapsed=3612.40s tid=0x00007f3a00021000 nid=0x2f0d waiting on condition  [0x00007f3900042000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x00000007105a0001> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@17.0.9/LockSupport.java:341)
+	at java.util.concurrent.LinkedBlockingQueue.take(java.base@17.0.9/LinkedBlockingQueue.java:435)
+	at org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:146)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1114)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1176)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"VM Thread" os_prio=0 cpu=812.33ms elapsed=3612.41s tid=0x00007f3a1c0a1000 nid=0x2e0c runnable  
+
+"GC Thread#0" os_prio=0 cpu=301.10ms elapsed=3612.42s tid=0x00007f3a1c02a000 nid=0x2e02 runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=1410.75ms elapsed=3612.30s tid=0x00007f3a1c1c2000 nid=0x2e15 waiting on condition  
+
+JNI global refs: 24, weak refs: 0
+
+Found one Java-level deadlock:
+=============================
+"pool-2-thread-1":
+  waiting to lock monitor 0x00007f39f0004e80 (object 0x000000071a2b3c40, a com.tokomaju.order.stock.StockLedger),
+  which is held by "pool-2-thread-2"
+
+"pool-2-thread-2":
+  waiting for ownable synchronizer 0x000000071a2b5d88, (a java.util.concurrent.locks.ReentrantLock$NonfairSync),
+  which is held by "pool-2-thread-1"
+
+Java stack information for the threads listed above:
+===================================================
+"pool-2-thread-1":
+	at com.tokomaju.order.stock.StockLedger.post(StockLedger.java:77)
+	- waiting to lock <0x000000071a2b3c40> (a com.tokomaju.order.stock.StockLedger)
+"pool-2-thread-2":
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+
+Found 1 deadlock.

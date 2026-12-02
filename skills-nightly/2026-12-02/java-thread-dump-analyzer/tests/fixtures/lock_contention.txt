@@ -1,0 +1,124 @@
+2026-12-01 20:02:13
+Full thread dump OpenJDK 64-Bit Server VM (17.0.9+9 mixed mode, sharing):
+
+"Reference Handler" #20 daemon prio=5 os_prio=0 cpu=32.50ms elapsed=3612.40s tid=0x00007f3a00014000 nid=0x2f00 runnable  [0x00007f3900028000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@17.0.9/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@17.0.9/Reference.java:253)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@17.0.9/Reference.java:215)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-Poller" #21 daemon prio=5 os_prio=0 cpu=33.50ms elapsed=3612.40s tid=0x00007f3a00015000 nid=0x2f01 runnable  [0x00007f390002a000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPoll.wait(java.base@17.0.9/Native Method)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(java.base@17.0.9/EPollSelectorImpl.java:118)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(java.base@17.0.9/SelectorImpl.java:129)
+	at sun.nio.ch.SelectorImpl.select(java.base@17.0.9/SelectorImpl.java:141)
+	at org.apache.tomcat.util.net.NioEndpoint$Poller.run(NioEndpoint.java:805)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-2" #34 daemon prio=5 os_prio=0 cpu=46.50ms elapsed=3612.40s tid=0x00007f3a00022000 nid=0x2f0e runnable  [0x00007f3900044000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.Net.poll(java.base@17.0.9/Native Method)
+	at sun.nio.ch.NioSocketImpl.park(java.base@17.0.9/NioSocketImpl.java:186)
+	at sun.nio.ch.NioSocketImpl.read(java.base@17.0.9/NioSocketImpl.java:314)
+	at java.net.Socket$SocketInputStream.read(java.base@17.0.9/Socket.java:976)
+	at okio.InputStreamSource.read(JvmOkio.kt:94)
+	at okhttp3.internal.http1.Http1ExchangeCodec.readResponseHeaders(Http1ExchangeCodec.kt:180)
+	at okhttp3.internal.connection.RealCall.execute(RealCall.kt:154)
+	at com.tokomaju.order.pricing.SupplierPriceClient.fetchAll(SupplierPriceClient.java:29)
+	at com.tokomaju.order.pricing.PriceCache.refresh(PriceCache.java:37)
+	- locked <0x00000007130f0c40> (a com.tokomaju.order.pricing.PriceCache)
+	at com.tokomaju.order.pricing.PriceCache.get(PriceCache.java:22)
+	at com.tokomaju.order.web.CartController.total(CartController.java:47)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-3" #35 daemon prio=5 os_prio=0 cpu=47.50ms elapsed=3612.40s tid=0x00007f3a00023000 nid=0x2f0f waiting for monitor entry  [0x00007f3900046000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.tokomaju.order.pricing.PriceCache.get(PriceCache.java:20)
+	- waiting to lock <0x00000007130f0c40> (a com.tokomaju.order.pricing.PriceCache)
+	at com.tokomaju.order.web.CartController.total(CartController.java:47)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-4" #36 daemon prio=5 os_prio=0 cpu=48.50ms elapsed=3612.40s tid=0x00007f3a00024000 nid=0x2f10 waiting for monitor entry  [0x00007f3900048000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.tokomaju.order.pricing.PriceCache.get(PriceCache.java:20)
+	- waiting to lock <0x00000007130f0c40> (a com.tokomaju.order.pricing.PriceCache)
+	at com.tokomaju.order.web.CartController.total(CartController.java:47)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-5" #37 daemon prio=5 os_prio=0 cpu=49.50ms elapsed=3612.40s tid=0x00007f3a00025000 nid=0x2f11 waiting for monitor entry  [0x00007f390004a000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.tokomaju.order.pricing.PriceCache.get(PriceCache.java:20)
+	- waiting to lock <0x00000007130f0c40> (a com.tokomaju.order.pricing.PriceCache)
+	at com.tokomaju.order.web.CartController.total(CartController.java:47)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-6" #38 daemon prio=5 os_prio=0 cpu=50.50ms elapsed=3612.40s tid=0x00007f3a00026000 nid=0x2f12 waiting for monitor entry  [0x00007f390004c000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.tokomaju.order.pricing.PriceCache.get(PriceCache.java:20)
+	- waiting to lock <0x00000007130f0c40> (a com.tokomaju.order.pricing.PriceCache)
+	at com.tokomaju.order.web.CartController.total(CartController.java:47)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-1" #39 daemon prio=5 os_prio=0 cpu=51.50ms elapsed=3612.40s tid=0x00007f3a00027000 nid=0x2f13 waiting on condition  [0x00007f390004e000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x00000007105a0001> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@17.0.9/LockSupport.java:341)
+	at java.util.concurrent.LinkedBlockingQueue.take(java.base@17.0.9/LinkedBlockingQueue.java:435)
+	at org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:146)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1114)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1176)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"VM Thread" os_prio=0 cpu=812.33ms elapsed=3612.41s tid=0x00007f3a1c0a1000 nid=0x2e0c runnable  
+
+"GC Thread#0" os_prio=0 cpu=301.10ms elapsed=3612.42s tid=0x00007f3a1c02a000 nid=0x2e02 runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=1410.75ms elapsed=3612.30s tid=0x00007f3a1c1c2000 nid=0x2e15 waiting on condition  
+
+JNI global refs: 24, weak refs: 0

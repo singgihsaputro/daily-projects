@@ -4,6 +4,20 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-02
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [qris-payload-tool](2026-12-02/qris-payload-tool/) | Decodes and validates QRIS payment-code text (fields, NMID, CRC-16, fee tags, length limits) and turns a static QRIS into a dynamic one with a fixed Rupiah amount | QRIS Decoder and Static-to-Dynamic Converter ($1, pending review) |
+| [har-performance-analyzer](2026-12-02/har-performance-analyzer/) | Why a page loads slowly, from a HAR: slow TTFB, failed requests, redirects, missing compression and caching, large images and bundles, duplicate API calls, HTTP/1.1 queueing, third parties | HAR File Analyzer: Find Why Your Page Loads Slowly ($1, pending review) |
+| [java-thread-dump-analyzer](2026-12-02/java-thread-dump-analyzer/) | Why a JVM service hangs, from jstack/jcmd dumps: deadlocks, exhausted HikariCP or HttpClient pools and who holds them, lock contention, slow SQL/HTTP calls, regex backtracking, threads stuck across dumps | Java Thread Dump Analyzer: Find Hangs, Deadlocks, Pools ($1, pending review) |
+
+Rejected ideas: Postgres EXPLAIN plan analyzer (5+ listings), Postgres migration lock
+checker (5+), nginx config checker (3), bank statement reconciliation (5+), GitHub
+Actions security audit (5+), Terraform plan review (5), R8 stack trace decoder
+(exists), iOS crash symbolication (exists), TLA+ model-checking helper (the one open
+request; too broad for a deterministic script in one night).
+
 ## 2026-12-01
 
 | Skill | Catches | Agensi |

@@ -1,0 +1,72 @@
+2026-12-01 03:00:00
+Full thread dump OpenJDK 64-Bit Server VM (17.0.9+9 mixed mode, sharing):
+
+"Reference Handler" #20 daemon prio=5 os_prio=0 cpu=32.50ms elapsed=3612.40s tid=0x00007f3a00014000 nid=0x2f00 runnable  [0x00007f3900028000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@17.0.9/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@17.0.9/Reference.java:253)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@17.0.9/Reference.java:215)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-Poller" #21 daemon prio=5 os_prio=0 cpu=33.50ms elapsed=3612.40s tid=0x00007f3a00015000 nid=0x2f01 runnable  [0x00007f390002a000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPoll.wait(java.base@17.0.9/Native Method)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(java.base@17.0.9/EPollSelectorImpl.java:118)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(java.base@17.0.9/SelectorImpl.java:129)
+	at sun.nio.ch.SelectorImpl.select(java.base@17.0.9/SelectorImpl.java:141)
+	at org.apache.tomcat.util.net.NioEndpoint$Poller.run(NioEndpoint.java:805)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"HikariPool-1 housekeeper" #22 daemon prio=5 os_prio=0 cpu=34.50ms elapsed=3612.40s tid=0x00007f3a00016000 nid=0x2f02 waiting on condition  [0x00007f390002c000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x0000000710e0aa10> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.9/LockSupport.java:252)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@17.0.9/ScheduledThreadPoolExecutor.java:1182)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@17.0.9/ThreadPoolExecutor.java:1062)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@17.0.9/ThreadPoolExecutor.java:1122)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-1" #20 daemon prio=5 os_prio=0 cpu=32.50ms elapsed=3612.40s tid=0x00007f3a00014000 nid=0x2f18 waiting on condition  [0x00007f3900028000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x00000007105a0001> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@17.0.9/LockSupport.java:341)
+	at java.util.concurrent.LinkedBlockingQueue.take(java.base@17.0.9/LinkedBlockingQueue.java:435)
+	at org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:146)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1114)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1176)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"http-nio-8080-exec-2" #21 daemon prio=5 os_prio=0 cpu=33.50ms elapsed=3612.40s tid=0x00007f3a00015000 nid=0x2f19 waiting on condition  [0x00007f390002a000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.9/Native Method)
+	- parking to wait for  <0x00000007105a0002> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.park(java.base@17.0.9/LockSupport.java:341)
+	at java.util.concurrent.LinkedBlockingQueue.take(java.base@17.0.9/LinkedBlockingQueue.java:435)
+	at org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:146)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1114)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1176)
+	at java.lang.Thread.run(java.base@17.0.9/Thread.java:840)
+
+   Locked ownable synchronizers:
+	- None
+
+"VM Thread" os_prio=0 cpu=812.33ms elapsed=3612.41s tid=0x00007f3a1c0a1000 nid=0x2e0c runnable  
+
+"GC Thread#0" os_prio=0 cpu=301.10ms elapsed=3612.42s tid=0x00007f3a1c02a000 nid=0x2e02 runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=1410.75ms elapsed=3612.30s tid=0x00007f3a1c1c2000 nid=0x2e15 waiting on condition  
+
+JNI global refs: 24, weak refs: 0

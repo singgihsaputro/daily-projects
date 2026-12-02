@@ -1,0 +1,57 @@
+Name:             notify-55d6e7f8a-crs01
+Namespace:        tokomaju
+Priority:         0
+Service Account:  default
+Node:             pool-1-node-b/10.0.1.12
+Start Time:       Wed, 02 Dec 2026 21:03:11 +0700
+Labels:           app=notify
+                  pod-template-hash=7d9c8b6f5
+Annotations:      <none>
+Status:           Running
+IP:               10.4.2.17
+IPs:
+  IP:           10.4.2.17
+Controlled By:  ReplicaSet/notify-7d9c8b6f5
+Containers:
+  notify:
+    Container ID:   containerd://3f1c9a7e
+    Image:          registry.tokomaju.example/notify:0.9.1
+    Image ID:       registry.tokomaju.example/notify:0.9.1@sha256:9b1d
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+    Ready:          False
+    Restart Count:  9
+    Limits:
+      cpu:     200m
+      memory:  256Mi
+    Requests:
+      cpu:        50m
+      memory:     128Mi
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-abcde (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-abcde:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Warning  BackOff    30s (x40 over 9m)    kubelet            Back-off restarting failed container notify in pod notify-55d6e7f8a-crs01_tokomaju(1a2b)

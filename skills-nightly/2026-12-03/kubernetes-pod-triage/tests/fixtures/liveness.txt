@@ -1,0 +1,63 @@
+Name:             order-77c8d9e0f-prb01
+Namespace:        tokomaju
+Priority:         0
+Service Account:  default
+Node:             pool-1-node-b/10.0.1.12
+Start Time:       Wed, 02 Dec 2026 21:03:11 +0700
+Labels:           app=order
+                  pod-template-hash=7d9c8b6f5
+Annotations:      <none>
+Status:           Running
+IP:               10.4.2.17
+IPs:
+  IP:           10.4.2.17
+Controlled By:  ReplicaSet/order-7d9c8b6f5
+Containers:
+  order:
+    Container ID:   containerd://3f1c9a7e
+    Image:          registry.tokomaju.example/order:4.0.3
+    Image ID:       registry.tokomaju.example/order:4.0.3@sha256:9b1d
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Wed, 02 Dec 2026 21:40:02 +0700
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    137
+      Started:      Wed, 02 Dec 2026 21:38:31 +0700
+      Finished:     Wed, 02 Dec 2026 21:40:01 +0700
+    Ready:          False
+    Restart Count:  6
+    Limits:
+      cpu:     250m
+      memory:  768Mi
+    Requests:
+      cpu:        250m
+      memory:     768Mi
+    Liveness:     http-get http://:8080/actuator/health/liveness delay=10s timeout=1s period=10s #success=1 #failure=3
+    Readiness:    http-get http://:8080/actuator/health/readiness delay=0s timeout=1s period=5s #success=1 #failure=3
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-abcde (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-abcde:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Warning  Unhealthy  3m (x18 over 14m)    kubelet            Liveness probe failed: Get "http://10.4.2.31:8080/actuator/health/liveness": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+  Warning  Unhealthy  3m (x25 over 14m)    kubelet            Readiness probe failed: Get "http://10.4.2.31:8080/actuator/health/readiness": dial tcp 10.4.2.31:8080: connect: connection refused
+  Normal   Killing    3m (x6 over 13m)     kubelet            Container order failed liveness probe, will be restarted

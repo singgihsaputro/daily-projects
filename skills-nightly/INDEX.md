@@ -4,6 +4,20 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-03
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [indonesian-terbilang](2026-12-03/indonesian-terbilang/) | Writes Rupiah amounts in Indonesian words for kwitansi and invoices (KBBI spelling, title case, # fences, English), reads them back, and checks CSV exports for words that don't match the figure | Indonesian Terbilang: Amount in Words for Kwitansi ($1, pending review) |
+| [android-manifest-audit](2026-12-03/android-manifest-audit/) | AndroidManifest release blockers: missing android:exported, exported components and providers, debuggable builds, backups, cleartext and user CAs, Android 14 foreground-service permissions, POST_NOTIFICATIONS, Play-restricted permissions, target API | AndroidManifest Audit: Security, Android 14 and Play Policy ($1, pending review) |
+| [kubernetes-pod-triage](2026-12-03/kubernetes-pod-triage/) | Why pods crash, stay Pending or never get Ready, from saved kubectl describe output and logs: OOMKilled, exit codes, image pulls, missing Secrets, scheduling, volumes, probes, evictions | Kubernetes Pod Triage: CrashLoopBackOff, OOMKilled, Pending ($1, pending review) |
+
+Rejected ideas: inventory reorder point planner (5+ listings), MySQL slow query log
+digest (exists), Linux OOM / server incident triage (exists), nginx access log
+report (4), docker-compose doctor (5+), iOS privacy manifest checker (2), locale-safe
+CSV import (exists), Flutter dependency conflicts (no evidence of demand), TLA+ helper
+(the one open request; too broad for a deterministic script in one night).
+
 ## 2026-12-02
 
 | Skill | Catches | Agensi |

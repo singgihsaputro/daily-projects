@@ -1,0 +1,56 @@
+Name:             payment-8a7b6c5d4-cfg01
+Namespace:        tokomaju
+Priority:         0
+Service Account:  default
+Node:             pool-1-node-b/10.0.1.12
+Start Time:       Wed, 02 Dec 2026 21:03:11 +0700
+Labels:           app=payment
+                  pod-template-hash=7d9c8b6f5
+Annotations:      <none>
+Status:           Pending
+IP:               10.4.2.17
+IPs:
+  IP:           10.4.2.17
+Controlled By:  ReplicaSet/payment-7d9c8b6f5
+Containers:
+  payment:
+    Container ID:   containerd://3f1c9a7e
+    Image:          registry.tokomaju.example/payment:1.2.0
+    Image ID:       registry.tokomaju.example/payment:1.2.0@sha256:9b1d
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  512Mi
+    Requests:
+      cpu:        100m
+      memory:     256Mi
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-abcde (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-abcde:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  2m                   default-scheduler  Successfully assigned tokomaju/payment-8a7b6c5d4-cfg01 to pool-1-node-c
+  Normal   Pulled     10s (x11 over 2m)    kubelet            Container image "registry.tokomaju.example/payment:1.2.0" already present on machine
+  Warning  Failed     10s (x11 over 2m)    kubelet            Error: secret "payment-gateway-keys" not found

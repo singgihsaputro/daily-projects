@@ -1,0 +1,5 @@
+2026-12-02 21:21:02.114  INFO 1 --- [main] c.t.api.ApiApplication : Started ApiApplication in 18.2 seconds
+2026-12-02 21:21:29.871 ERROR 1 --- [nio-8080-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet] : Servlet.service() threw exception
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3537)
+	at com.tokomaju.api.report.SalesExport.toCsv(SalesExport.java:88)

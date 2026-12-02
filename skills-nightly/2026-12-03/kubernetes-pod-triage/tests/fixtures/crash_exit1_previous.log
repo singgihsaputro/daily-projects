@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/app/notify/db.py", line 14, in connect
+    return psycopg2.connect(dsn)
+psycopg2.OperationalError: could not translate host name "postgres" to address: Name or service not known

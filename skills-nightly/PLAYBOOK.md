@@ -111,6 +111,10 @@ For each skill, call `submit_skill` with:
 
 Read the draft preview it returns, fix anything it flags, then call
 `submit_skill({ draft_id, confirm: true })` straight away: do not wait for anyone.
+Agensi auto-writes `description`, `features`, `audiences` and `technical_details`
+from SKILL.md when you leave them out. Read them in the preview: they tend to
+overclaim ("fixes every error", an upload step that doesn't exist). Pass corrected
+fields next to `draft_id`, in the same call that confirms.
 Review takes 24–48 hours, so the status is "pending" tonight. If a submission is
 refused, fix what the refusal names and try once more; if it fails again, record
 the reason and carry on with the next skill.

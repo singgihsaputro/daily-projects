@@ -1,0 +1,117 @@
+Name:             worker-5c6d7f8b9-qwert
+Namespace:        tokomaju
+Priority:         0
+Service Account:  default
+Node:             pool-1-node-a/10.0.1.11
+Start Time:       Wed, 02 Dec 2026 21:03:11 +0700
+Labels:           app=worker
+                  pod-template-hash=7d9c8b6f5
+Annotations:      <none>
+Status:           Pending
+IP:               10.4.2.17
+IPs:
+  IP:           10.4.2.17
+Controlled By:  ReplicaSet/worker-7d9c8b6f5
+Containers:
+  worker:
+    Container ID:   containerd://3f1c9a7e
+    Image:          registry.tokomaju.example/worker:1.8.0
+    Image ID:       registry.tokomaju.example/worker:1.8.0@sha256:9b1d
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ImagePullBackOff
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  512Mi
+    Requests:
+      cpu:        100m
+      memory:     256Mi
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-abcde (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-abcde:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  4m                   default-scheduler  Successfully assigned tokomaju/worker-5c6d7f8b9-qwert to pool-1-node-a
+  Normal   Pulling    2m (x4 over 4m)      kubelet            Pulling image "registry.tokomaju.example/worker:1.8.0"
+  Warning  Failed     2m (x4 over 4m)      kubelet            Failed to pull image "registry.tokomaju.example/worker:1.8.0": rpc error: code = NotFound desc = failed to pull and unpack image "registry.tokomaju.example/worker:1.8.0": no match for platform in manifest: not found
+  Warning  Failed     2m (x4 over 4m)      kubelet            Error: ErrImagePull
+  Normal   BackOff    90s (x6 over 4m)     kubelet            Back-off pulling image "registry.tokomaju.example/worker:1.8.0"
+  Warning  Failed     90s (x6 over 4m)     kubelet            Error: ImagePullBackOff
+
+
+Name:             admin-6f7d8c9b5-zxcvb
+Namespace:        tokomaju
+Priority:         0
+Service Account:  default
+Node:             pool-1-node-b/10.0.1.12
+Start Time:       Wed, 02 Dec 2026 21:03:11 +0700
+Labels:           app=admin
+                  pod-template-hash=7d9c8b6f5
+Annotations:      <none>
+Status:           Pending
+IP:               10.4.2.17
+IPs:
+  IP:           10.4.2.17
+Controlled By:  ReplicaSet/admin-7d9c8b6f5
+Containers:
+  admin:
+    Container ID:   containerd://3f1c9a7e
+    Image:          registry.tokomaju.example/admin:3.0.2
+    Image ID:       registry.tokomaju.example/admin:3.0.2@sha256:9b1d
+    Port:           8080/TCP
+    Host Port:      0/TCP
+    State:          Waiting
+      Reason:       ImagePullBackOff
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  512Mi
+    Requests:
+      cpu:        100m
+      memory:     256Mi
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-abcde (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True
+  Initialized                 True
+  Ready                       False
+  ContainersReady             False
+  PodScheduled                True
+Volumes:
+  kube-api-access-abcde:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Pulling    3m (x3 over 5m)      kubelet            Pulling image "registry.tokomaju.example/admin:3.0.2"
+  Warning  Failed     3m (x3 over 5m)      kubelet            Failed to pull image "registry.tokomaju.example/admin:3.0.2": failed to authorize: failed to fetch anonymous token: unexpected status: 401 Unauthorized
+  Warning  Failed     3m (x3 over 5m)      kubelet            Error: ErrImagePull

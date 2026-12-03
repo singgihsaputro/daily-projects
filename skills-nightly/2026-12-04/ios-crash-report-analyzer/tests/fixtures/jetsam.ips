@@ -1,0 +1,38 @@
+{"bug_type": "298", "timestamp": "2026-12-03 21:00:00.00 +0700", "os_version": "iPhone OS 17.5.1 (21F90)", "incident_id": "z"}
+{
+  "crashReporterKey": "x",
+  "kernel": "Darwin Kernel Version 23.5.0",
+  "product": "iPhone14,5",
+  "incident": "x",
+  "date": "2026-12-03 21:00:00.00 +0700",
+  "build": "iPhone OS 17.5.1 (21F90)",
+  "timeDelta": 5,
+  "memoryStatus": {
+    "pageSize": 16384
+  },
+  "largestProcess": "TokoMajuKasir",
+  "genCounter": 3,
+  "processes": [
+    {
+      "uuid": "x",
+      "states": [
+        "frontmost"
+      ],
+      "lifetimeMax": 120000,
+      "purgeable": 0,
+      "rpages": 118500,
+      "reason": "per-process-limit",
+      "name": "TokoMajuKasir",
+      "pid": 4321
+    },
+    {
+      "uuid": "y",
+      "states": [
+        "daemon"
+      ],
+      "rpages": 900,
+      "name": "backboardd",
+      "pid": 60
+    }
+  ]
+}

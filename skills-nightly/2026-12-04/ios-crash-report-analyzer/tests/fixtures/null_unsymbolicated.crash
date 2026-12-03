@@ -1,0 +1,22 @@
+Incident Identifier: 7A3C8D2E-0000-4000-8000-0000000000BB
+Hardware Model:      iPhone12,1
+Process:             TokoMajuKasir [3012]
+Identifier:          com.tokomaju.kasir
+Version:             2.3.0 (42)
+Date/Time:           2026-12-02 08:15:09.0071 +0700
+OS Version:          iPhone OS 17.4 (21E219)
+
+Exception Type:  EXC_BAD_ACCESS (SIGSEGV)
+Exception Subtype: KERN_INVALID_ADDRESS at 0x0000000000000010
+Exception Codes: 0x0000000000000001, 0x0000000000000010
+Termination Reason: SIGNAL 11 Segmentation fault: 11
+Triggered by Thread:  4
+
+Thread 4 name:  Dispatch queue: com.tokomaju.barcode
+Thread 4 Crashed:
+0   TokoMajuKasir                 	0x0000000102a5b3c8 0x102a40000 + 111560
+1   TokoMajuKasir                 	0x0000000102a5a114 0x102a40000 + 106772
+2   libdispatch.dylib             	0x00000001a5b6c7d8 _dispatch_call_block_and_release + 32
+
+Binary Images:
+0x102a40000 - 0x102c3ffff TokoMajuKasir arm64  <1a2b3c4d00004000800000000000000b> /private/var/containers/Bundle/Application/5B1C2D3E-0000-4000-8000-ABCDEF012345/TokoMajuKasir.app/TokoMajuKasir

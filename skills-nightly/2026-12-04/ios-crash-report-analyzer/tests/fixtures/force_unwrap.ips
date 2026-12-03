@@ -1,0 +1,164 @@
+{"app_name": "TokoMajuKasir", "timestamp": "2026-12-03 20:41:12.00 +0700", "app_version": "2.3.0", "slice_uuid": "1a2b3c4d-0000-4000-8000-000000000001", "build_version": "42", "platform": 2, "bundleID": "com.tokomaju.kasir", "share_with_app_devs": 1, "is_first_party": 0, "bug_type": "309", "os_version": "iPhone OS 17.5.1 (21F90)", "roots_installed": 0, "name": "TokoMajuKasir", "incident_id": "00000000-1111-2222-3333-444444444444"}
+{
+  "uptime": 86000,
+  "procRole": "Foreground",
+  "version": 2,
+  "userID": 501,
+  "deployVersion": 210,
+  "modelCode": "iPhone14,5",
+  "osVersion": {
+    "isEmbedded": true,
+    "train": "iPhone OS 17.5.1",
+    "releaseType": "User",
+    "build": "21F90"
+  },
+  "captureTime": "2026-12-03 20:41:12.4210 +0700",
+  "bug_type": "309",
+  "pid": 4321,
+  "procName": "TokoMajuKasir",
+  "procPath": "/private/var/containers/Bundle/Application/5B1C2D3E-0000-4000-8000-ABCDEF012345/TokoMajuKasir.app/TokoMajuKasir",
+  "bundleInfo": {
+    "CFBundleShortVersionString": "2.3.0",
+    "CFBundleVersion": "42",
+    "CFBundleIdentifier": "com.tokomaju.kasir"
+  },
+  "parentProc": "launchd",
+  "parentPid": 1,
+  "isCorpse": 1,
+  "exception": {
+    "codes": "0x0000000000000001, 0x00000001a2b3c4d8",
+    "rawCodes": [
+      1,
+      7035000024
+    ],
+    "type": "EXC_BREAKPOINT",
+    "signal": "SIGTRAP"
+  },
+  "termination": {
+    "flags": 0,
+    "code": 5,
+    "namespace": "SIGNAL",
+    "indicator": "Trace/BPT trap: 5",
+    "byProc": "exc handler",
+    "byPid": 4321
+  },
+  "threads": [
+    {
+      "triggered": true,
+      "id": 101,
+      "queue": "com.apple.main-thread",
+      "frames": [
+        {
+          "imageOffset": 245800,
+          "imageIndex": 1,
+          "symbol": "_assertionFailure(_:_:file:line:flags:)",
+          "symbolLocation": 244
+        },
+        {
+          "imageOffset": 46024,
+          "imageIndex": 0,
+          "symbol": "CartViewModel.total.getter",
+          "symbolLocation": 88,
+          "sourceFile": "CartViewModel.swift",
+          "sourceLine": 88
+        },
+        {
+          "imageOffset": 51210,
+          "imageIndex": 0,
+          "symbol": "CheckoutViewController.viewWillAppear(_:)",
+          "symbolLocation": 156,
+          "sourceFile": "CheckoutViewController.swift",
+          "sourceLine": 41
+        },
+        {
+          "imageOffset": 1203456,
+          "imageIndex": 2,
+          "symbol": "-[UIViewController _setViewAppearState:isAnimating:]",
+          "symbolLocation": 712
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "frames": [
+        {
+          "imageOffset": 4012,
+          "imageIndex": 5,
+          "symbol": "__workq_kernreturn",
+          "symbolLocation": 8
+        }
+      ]
+    }
+  ],
+  "usedImages": [
+    {
+      "source": "P",
+      "arch": "arm64",
+      "base": 4339138560,
+      "size": 2097152,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000001",
+      "path": "/private/var/containers/Bundle/Application/5B1C2D3E-0000-4000-8000-ABCDEF012345/TokoMajuKasir.app/TokoMajuKasir",
+      "name": "TokoMajuKasir"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7000000000,
+      "size": 4194304,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000002",
+      "path": "/usr/lib/swift/libswiftCore.dylib",
+      "name": "libswiftCore.dylib"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7100000000,
+      "size": 9437184,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000003",
+      "path": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore",
+      "name": "UIKitCore"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7200000000,
+      "size": 4194304,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000004",
+      "path": "/System/Library/Frameworks/Foundation.framework/Foundation",
+      "name": "Foundation"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7300000000,
+      "size": 1048576,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000005",
+      "path": "/usr/lib/libobjc.A.dylib",
+      "name": "libobjc.A.dylib"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7400000000,
+      "size": 1048576,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000006",
+      "path": "/usr/lib/system/libsystem_kernel.dylib",
+      "name": "libsystem_kernel.dylib"
+    },
+    {
+      "source": "P",
+      "arch": "arm64e",
+      "base": 7500000000,
+      "size": 1048576,
+      "uuid": "1a2b3c4d-0000-4000-8000-000000000007",
+      "path": "/usr/lib/system/libdispatch.dylib",
+      "name": "libdispatch.dylib"
+    }
+  ],
+  "asi": {
+    "libswiftCore.dylib": [
+      "TokoMajuKasir/CartViewModel.swift:88: Fatal error: Unexpectedly found nil while unwrapping an Optional value"
+    ]
+  },
+  "faultingThread": 0
+}

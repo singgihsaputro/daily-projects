@@ -4,6 +4,20 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-04
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [npm-peer-conflict-fixer](2026-12-04/npm-peer-conflict-fixer/) | npm ERESOLVE, pnpm unmet-peer and yarn YN0060 peer conflicts, grouped per package, with known replacements, upgrade checks, scoped overrides and the cost of --legacy-peer-deps | npm ERESOLVE Peer Dependency Conflict Fixer ($1, pending review) |
+| [ios-crash-report-analyzer](2026-12-04/ios-crash-report-analyzer/) | iOS .ips and .crash reports: Swift traps, uncaught Objective-C exceptions, EXC_BAD_ACCESS nil vs freed object, watchdog 0x8badf00d, 0xdead10cc, jetsam, and whether symbolication is needed | iOS Crash Report Analyzer: .ips and .crash Explained ($1, pending review) |
+| [indonesian-kpr-loan-simulator](2026-12-04/indonesian-kpr-loan-simulator/) | KPR installment jump after the fixed rate, stress case, fees in the effective cost, prepayment penalties, flat vs effective rates, offers ranked by how long the loan is kept | Indonesian KPR Simulator: Fixed-to-Floating, Flat vs Effective ($1, pending review) |
+
+Rejected ideas: webhook signature debugger (5+ listings), JWT decoder (5), pip
+resolver conflicts (overlaps a dependency-hygiene skill, and tonight already has a
+resolver skill), Lighthouse report fixer (2+), TLS certificate checks (5), generic
+mortgage calculators (exist; KPR-specific angle taken instead), TLA+ helper (the one
+open request; too broad for a deterministic script in one night).
+
 ## 2026-12-03
 
 | Skill | Catches | Agensi |

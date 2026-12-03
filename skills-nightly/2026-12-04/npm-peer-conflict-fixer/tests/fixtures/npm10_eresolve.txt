@@ -1,0 +1,21 @@
+$ npm install
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: kasir-web@0.1.0
+npm error Found: react@18.3.1
+npm error node_modules/react
+npm error   react@"^18.3.1" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer react@"^16.8.5 || ^17.0.0" from react-beautiful-dnd@13.1.1
+npm error node_modules/react-beautiful-dnd
+npm error   react-beautiful-dnd@"^13.1.1" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/dev/.npm/_logs/2026-12-03T10_11_12_345Z-eresolve-report.txt

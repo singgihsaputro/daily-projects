@@ -1,0 +1,38 @@
+Incident Identifier: 6F2B9C1D-0000-4000-8000-0000000000AA
+Hardware Model:      iPhone13,2
+Process:             TokoMajuKasir [2211]
+Path:                /private/var/containers/Bundle/Application/5B1C2D3E-0000-4000-8000-ABCDEF012345/TokoMajuKasir.app/TokoMajuKasir
+Identifier:          com.tokomaju.kasir
+Version:             2.2.1 (39)
+Code Type:           ARM-64 (Native)
+Date/Time:           2026-11-28 19:02:44.1820 +0700
+OS Version:          iPhone OS 16.7.8 (20H343)
+
+Exception Type:  EXC_CRASH (SIGABRT)
+Exception Codes: 0x0000000000000000, 0x0000000000000000
+Triggered by Thread:  0
+
+Application Specific Information:
+*** Terminating app due to uncaught exception 'NSInternalInconsistencyException', reason: 'Invalid update: invalid number of rows in section 0. The number of rows contained in an existing section after the update (4) must be equal to the number of rows contained in that section before the update (5), plus or minus the number of rows inserted or deleted from that section (0 inserted, 0 deleted).'
+
+Last Exception Backtrace:
+0   CoreFoundation                	0x1a1b2c3d4 __exceptionPreprocess + 164
+1   libobjc.A.dylib               	0x1a2b3c4d5 objc_exception_throw + 60
+2   Foundation                    	0x1a3b4c5d6 -[NSAssertionHandler handleFailureInMethod:object:file:lineNumber:description:] + 172
+3   UIKitCore                     	0x1a4b5c6d7 -[UITableView _endCellAnimationsWithContext:] + 7084
+4   TokoMajuKasir                 	0x102a4f1c0 OrderListViewController.remove(order:) + 220 (OrderListViewController.swift:131)
+5   TokoMajuKasir                 	0x102a4e8a4 closure #1 in OrderListViewController.subscribe() + 84 (OrderListViewController.swift:62)
+6   libdispatch.dylib             	0x1a5b6c7d8 _dispatch_call_block_and_release + 32
+
+Thread 0 name:  Dispatch queue: com.apple.main-thread
+Thread 0 Crashed:
+0   libsystem_kernel.dylib        	0x1e1f2a3b4 __pthread_kill + 8
+1   libsystem_pthread.dylib       	0x1e2f3a4b5 pthread_kill + 268
+2   libsystem_c.dylib             	0x1e3f4a5b6 abort + 180
+3   libc++abi.dylib               	0x1e4f5a6b7 abort_message + 132
+
+Thread 1:
+0   libsystem_kernel.dylib        	0x1e1f2a3c0 __workq_kernreturn + 8
+
+Binary Images:
+0x102a40000 - 0x102c3ffff TokoMajuKasir arm64  <1a2b3c4d00004000800000000000000a> /private/var/containers/Bundle/Application/5B1C2D3E-0000-4000-8000-ABCDEF012345/TokoMajuKasir.app/TokoMajuKasir

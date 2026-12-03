@@ -1,0 +1,24 @@
+npm ERR! code ERESOLVE
+npm ERR! ERESOLVE could not resolve
+npm ERR!
+npm ERR! While resolving: @testing-library/react-hooks@8.0.1
+npm ERR! Found: @types/react@18.3.3
+npm ERR! node_modules/@types/react
+npm ERR!   dev @types/react@"^18.3.3" from the root project
+npm ERR!   peerOptional @types/react@"^16.9.0 || ^17.0.0" from @testing-library/react-hooks@8.0.1
+npm ERR!   node_modules/@testing-library/react-hooks
+npm ERR!     dev @testing-library/react-hooks@"^8.0.1" from the root project
+npm ERR!
+npm ERR! Could not resolve dependency:
+npm ERR! peerOptional @types/react@"^16.9.0 || ^17.0.0" from @testing-library/react-hooks@8.0.1
+npm ERR! node_modules/@testing-library/react-hooks
+npm ERR!   dev @testing-library/react-hooks@"^8.0.1" from the root project
+npm ERR!
+npm ERR! Conflicting peer dependency: @types/react@17.0.83
+npm ERR! node_modules/@types/react
+npm ERR!   peerOptional @types/react@"^16.9.0 || ^17.0.0" from @testing-library/react-hooks@8.0.1
+npm ERR!   node_modules/@testing-library/react-hooks
+npm ERR!     dev @testing-library/react-hooks@"^8.0.1" from the root project
+npm ERR!
+npm ERR! Fix the upstream dependency conflict, or retry
+npm ERR! this command with --force or --legacy-peer-deps

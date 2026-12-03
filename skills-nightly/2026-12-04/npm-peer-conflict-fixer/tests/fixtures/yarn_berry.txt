@@ -1,0 +1,3 @@
+➤ YN0000: ┌ Resolution step
+➤ YN0060: │ react is listed by your project with version 18.3.1, which doesn't satisfy what react-beautiful-dnd requests (^16.8.5 || ^17.0.0).
+➤ YN0000: └ Completed

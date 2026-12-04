@@ -1,0 +1,27 @@
+2026-12-02 10:15:30.977 WIB [48190] LOG:  checkpoint complete: wrote 1203 buffers (7.3%); 0 WAL file(s) added, 0 removed, 1 recycled
+2026-12-02 10:15:31.402 WIB [48211] kasir@tokomaju ERROR:  deadlock detected
+2026-12-02 10:15:31.402 WIB [48211] kasir@tokomaju DETAIL:  Process 48211 waits for ShareLock on transaction 9120433; blocked by process 48207.
+	Process 48207 waits for ShareLock on transaction 9120436; blocked by process 48211.
+	Process 48211: UPDATE stock_levels SET qty_milli = qty_milli - 1000 WHERE product_id = 1001 AND warehouse_id = 1
+	Process 48207: UPDATE stock_levels SET qty_milli = qty_milli - 3000 WHERE product_id = 1002 AND warehouse_id = 1
+2026-12-02 10:15:31.402 WIB [48211] kasir@tokomaju HINT:  See server log for query details.
+2026-12-02 10:15:31.402 WIB [48211] kasir@tokomaju CONTEXT:  while updating tuple (12,7) in relation "stock_levels"
+2026-12-02 10:15:31.402 WIB [48211] kasir@tokomaju STATEMENT:  UPDATE stock_levels SET qty_milli = qty_milli - 1000 WHERE product_id = 1001 AND warehouse_id = 1
+2026-12-02 10:48:02.310 WIB [48254] kasir@tokomaju ERROR:  deadlock detected
+2026-12-02 10:48:02.310 WIB [48254] kasir@tokomaju DETAIL:  Process 48254 waits for ShareLock on transaction 9121002; blocked by process 48251.
+	Process 48251 waits for ShareLock on transaction 9121005; blocked by process 48254.
+	Process 48254: UPDATE stock_levels SET qty_milli = qty_milli - 500 WHERE product_id = 1007 AND warehouse_id = 2
+	Process 48251: UPDATE stock_levels SET qty_milli = qty_milli - 2000 WHERE product_id = 1003 AND warehouse_id = 2
+2026-12-02 10:48:02.310 WIB [48254] kasir@tokomaju HINT:  See server log for query details.
+2026-12-02 10:48:02.310 WIB [48254] kasir@tokomaju CONTEXT:  while updating tuple (40,2) in relation "stock_levels"
+2026-12-02 10:48:02.310 WIB [48254] kasir@tokomaju STATEMENT:  UPDATE stock_levels SET qty_milli = qty_milli - 500 WHERE product_id = 1007 AND warehouse_id = 2
+2026-12-02 11:02:07.118 WIB [48390] kasir@tokomaju ERROR:  deadlock detected
+2026-12-02 11:02:07.118 WIB [48390] kasir@tokomaju DETAIL:  Process 48390 waits for ShareLock on transaction 9121877; blocked by process 48388.
+	Process 48388 waits for ShareLock on transaction 9121879; blocked by process 48390.
+	Process 48390: INSERT INTO sale_items (sale_id, product_id, qty_milli, price) VALUES (5522, 1001, 1000, 18500)
+	Process 48388: SELECT id, total FROM sales WHERE id = 5521 FOR UPDATE
+2026-12-02 11:02:07.118 WIB [48390] kasir@tokomaju HINT:  See server log for query details.
+2026-12-02 11:02:07.118 WIB [48390] kasir@tokomaju CONTEXT:  while locking tuple (3,89) in relation "sales"
+	SQL statement "SELECT 1 FROM ONLY "public"."sales" x WHERE "id" OPERATOR(pg_catalog.=) $1 FOR KEY SHARE OF x"
+2026-12-02 11:02:07.118 WIB [48390] kasir@tokomaju STATEMENT:  INSERT INTO sale_items (sale_id, product_id, qty_milli, price) VALUES (5522, 1001, 1000, 18500)
+2026-12-02 11:05:44.020 WIB [48190] LOG:  automatic vacuum of table "tokomaju.public.stock_levels": index scans: 1

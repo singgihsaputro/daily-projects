@@ -1,0 +1,257 @@
+[2026-12-01T09:00:00.012+0700][0.012s][info][gc,init] Version: 17.0.13+11 (release)
+[2026-12-01T09:00:00.013+0700][0.013s][info][gc] Using G1
+[2026-12-01T09:00:00.014+0700][0.014s][info][gc,init] Heap Region Size: 2M
+[2026-12-01T09:00:00.014+0700][0.014s][info][gc,init] Heap Max Capacity: 4G
+[2026-12-01T09:00:05.000+0700][5.000s][info][gc] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 15.000ms
+[2026-12-01T09:00:05.000+0700][5.000s][info][gc,cpu] GC(0) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:10.000+0700][10.000s][info][gc] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 17.500ms
+[2026-12-01T09:00:10.000+0700][10.000s][info][gc,cpu] GC(1) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:15.000+0700][15.000s][info][gc] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 20.000ms
+[2026-12-01T09:00:15.000+0700][15.000s][info][gc,cpu] GC(2) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:20.000+0700][20.000s][info][gc] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 22.500ms
+[2026-12-01T09:00:20.000+0700][20.000s][info][gc,cpu] GC(3) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:25.000+0700][25.000s][info][gc] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 25.000ms
+[2026-12-01T09:00:25.000+0700][25.000s][info][gc,cpu] GC(4) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:30.000+0700][30.000s][info][gc] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 15.000ms
+[2026-12-01T09:00:30.000+0700][30.000s][info][gc,cpu] GC(5) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:35.000+0700][35.000s][info][gc] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 17.500ms
+[2026-12-01T09:00:35.000+0700][35.000s][info][gc,cpu] GC(6) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:40.000+0700][40.000s][info][gc] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 20.000ms
+[2026-12-01T09:00:40.000+0700][40.000s][info][gc,cpu] GC(7) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:45.000+0700][45.000s][info][gc] GC(8) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 22.500ms
+[2026-12-01T09:00:45.000+0700][45.000s][info][gc,cpu] GC(8) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:00:50.000+0700][50.000s][info][gc] GC(9) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:00:50.000+0700][50.000s][info][gc,heap] GC(9) Humongous regions: 120->30
+[2026-12-01T09:00:50.400+0700][50.400s][info][gc] GC(9) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:00:55.000+0700][55.000s][info][gc] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 15.000ms
+[2026-12-01T09:00:55.000+0700][55.000s][info][gc,cpu] GC(10) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:00.000+0700][60.000s][info][gc] GC(11) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 17.500ms
+[2026-12-01T09:01:00.000+0700][60.000s][info][gc,cpu] GC(11) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:05.000+0700][65.000s][info][gc] GC(12) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 20.000ms
+[2026-12-01T09:01:05.000+0700][65.000s][info][gc,cpu] GC(12) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:10.000+0700][70.000s][info][gc] GC(13) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 22.500ms
+[2026-12-01T09:01:10.000+0700][70.000s][info][gc,cpu] GC(13) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:15.000+0700][75.000s][info][gc] GC(14) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 25.000ms
+[2026-12-01T09:01:15.000+0700][75.000s][info][gc,cpu] GC(14) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:20.000+0700][80.000s][info][gc] GC(15) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 15.000ms
+[2026-12-01T09:01:20.000+0700][80.000s][info][gc,cpu] GC(15) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:25.000+0700][85.000s][info][gc] GC(16) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 17.500ms
+[2026-12-01T09:01:25.000+0700][85.000s][info][gc,cpu] GC(16) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:30.000+0700][90.000s][info][gc] GC(17) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 20.000ms
+[2026-12-01T09:01:30.000+0700][90.000s][info][gc,cpu] GC(17) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:35.000+0700][95.000s][info][gc] GC(18) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 22.500ms
+[2026-12-01T09:01:35.000+0700][95.000s][info][gc,cpu] GC(18) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:40.000+0700][100.000s][info][gc] GC(19) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:01:40.000+0700][100.000s][info][gc,heap] GC(19) Humongous regions: 120->30
+[2026-12-01T09:01:40.400+0700][100.400s][info][gc] GC(19) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:01:45.000+0700][105.000s][info][gc] GC(20) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 15.000ms
+[2026-12-01T09:01:45.000+0700][105.000s][info][gc,cpu] GC(20) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:50.000+0700][110.000s][info][gc] GC(21) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 17.500ms
+[2026-12-01T09:01:50.000+0700][110.000s][info][gc,cpu] GC(21) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:01:55.000+0700][115.000s][info][gc] GC(22) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 20.000ms
+[2026-12-01T09:01:55.000+0700][115.000s][info][gc,cpu] GC(22) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:00.000+0700][120.000s][info][gc] GC(23) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 22.500ms
+[2026-12-01T09:02:00.000+0700][120.000s][info][gc,cpu] GC(23) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:05.000+0700][125.000s][info][gc] GC(24) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 25.000ms
+[2026-12-01T09:02:05.000+0700][125.000s][info][gc,cpu] GC(24) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:10.000+0700][130.000s][info][gc] GC(25) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 15.000ms
+[2026-12-01T09:02:10.000+0700][130.000s][info][gc,cpu] GC(25) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:15.000+0700][135.000s][info][gc] GC(26) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 17.500ms
+[2026-12-01T09:02:15.000+0700][135.000s][info][gc,cpu] GC(26) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:20.000+0700][140.000s][info][gc] GC(27) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 20.000ms
+[2026-12-01T09:02:20.000+0700][140.000s][info][gc,cpu] GC(27) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:25.000+0700][145.000s][info][gc] GC(28) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 22.500ms
+[2026-12-01T09:02:25.000+0700][145.000s][info][gc,cpu] GC(28) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:30.000+0700][150.000s][info][gc] GC(29) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:02:30.000+0700][150.000s][info][gc,heap] GC(29) Humongous regions: 120->30
+[2026-12-01T09:02:30.400+0700][150.400s][info][gc] GC(29) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:02:35.000+0700][155.000s][info][gc] GC(30) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 15.000ms
+[2026-12-01T09:02:35.000+0700][155.000s][info][gc,cpu] GC(30) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:40.000+0700][160.000s][info][gc] GC(31) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 17.500ms
+[2026-12-01T09:02:40.000+0700][160.000s][info][gc,cpu] GC(31) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:45.000+0700][165.000s][info][gc] GC(32) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 20.000ms
+[2026-12-01T09:02:45.000+0700][165.000s][info][gc,cpu] GC(32) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:50.000+0700][170.000s][info][gc] GC(33) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 22.500ms
+[2026-12-01T09:02:50.000+0700][170.000s][info][gc,cpu] GC(33) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:02:55.000+0700][175.000s][info][gc] GC(34) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 25.000ms
+[2026-12-01T09:02:55.000+0700][175.000s][info][gc,cpu] GC(34) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:00.000+0700][180.000s][info][gc] GC(35) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 15.000ms
+[2026-12-01T09:03:00.000+0700][180.000s][info][gc,cpu] GC(35) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:05.000+0700][185.000s][info][gc] GC(36) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 17.500ms
+[2026-12-01T09:03:05.000+0700][185.000s][info][gc,cpu] GC(36) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:10.000+0700][190.000s][info][gc] GC(37) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 20.000ms
+[2026-12-01T09:03:10.000+0700][190.000s][info][gc,cpu] GC(37) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:15.000+0700][195.000s][info][gc] GC(38) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 22.500ms
+[2026-12-01T09:03:15.000+0700][195.000s][info][gc,cpu] GC(38) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:20.000+0700][200.000s][info][gc] GC(39) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:03:20.000+0700][200.000s][info][gc,heap] GC(39) Humongous regions: 120->30
+[2026-12-01T09:03:20.400+0700][200.400s][info][gc] GC(39) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:03:25.000+0700][205.000s][info][gc] GC(40) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 15.000ms
+[2026-12-01T09:03:25.000+0700][205.000s][info][gc,cpu] GC(40) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:30.000+0700][210.000s][info][gc] GC(41) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 17.500ms
+[2026-12-01T09:03:30.000+0700][210.000s][info][gc,cpu] GC(41) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:35.000+0700][215.000s][info][gc] GC(42) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 20.000ms
+[2026-12-01T09:03:35.000+0700][215.000s][info][gc,cpu] GC(42) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:40.000+0700][220.000s][info][gc] GC(43) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 22.500ms
+[2026-12-01T09:03:40.000+0700][220.000s][info][gc,cpu] GC(43) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:45.000+0700][225.000s][info][gc] GC(44) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 25.000ms
+[2026-12-01T09:03:45.000+0700][225.000s][info][gc,cpu] GC(44) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:50.000+0700][230.000s][info][gc] GC(45) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 15.000ms
+[2026-12-01T09:03:50.000+0700][230.000s][info][gc,cpu] GC(45) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:03:55.000+0700][235.000s][info][gc] GC(46) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 17.500ms
+[2026-12-01T09:03:55.000+0700][235.000s][info][gc,cpu] GC(46) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:00.000+0700][240.000s][info][gc] GC(47) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 20.000ms
+[2026-12-01T09:04:00.000+0700][240.000s][info][gc,cpu] GC(47) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:05.000+0700][245.000s][info][gc] GC(48) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 22.500ms
+[2026-12-01T09:04:05.000+0700][245.000s][info][gc,cpu] GC(48) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:10.000+0700][250.000s][info][gc] GC(49) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:04:10.000+0700][250.000s][info][gc,heap] GC(49) Humongous regions: 120->30
+[2026-12-01T09:04:10.400+0700][250.400s][info][gc] GC(49) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:04:15.000+0700][255.000s][info][gc] GC(50) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 15.000ms
+[2026-12-01T09:04:15.000+0700][255.000s][info][gc,cpu] GC(50) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:20.000+0700][260.000s][info][gc] GC(51) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 17.500ms
+[2026-12-01T09:04:20.000+0700][260.000s][info][gc,cpu] GC(51) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:25.000+0700][265.000s][info][gc] GC(52) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 20.000ms
+[2026-12-01T09:04:25.000+0700][265.000s][info][gc,cpu] GC(52) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:30.000+0700][270.000s][info][gc] GC(53) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 22.500ms
+[2026-12-01T09:04:30.000+0700][270.000s][info][gc,cpu] GC(53) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:35.000+0700][275.000s][info][gc] GC(54) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 25.000ms
+[2026-12-01T09:04:35.000+0700][275.000s][info][gc,cpu] GC(54) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:40.000+0700][280.000s][info][gc] GC(55) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 15.000ms
+[2026-12-01T09:04:40.000+0700][280.000s][info][gc,cpu] GC(55) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:45.000+0700][285.000s][info][gc] GC(56) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 17.500ms
+[2026-12-01T09:04:45.000+0700][285.000s][info][gc,cpu] GC(56) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:50.000+0700][290.000s][info][gc] GC(57) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 20.000ms
+[2026-12-01T09:04:50.000+0700][290.000s][info][gc,cpu] GC(57) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:04:55.000+0700][295.000s][info][gc] GC(58) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 22.500ms
+[2026-12-01T09:04:55.000+0700][295.000s][info][gc,cpu] GC(58) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:00.000+0700][300.000s][info][gc] GC(59) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:05:00.000+0700][300.000s][info][gc,heap] GC(59) Humongous regions: 120->30
+[2026-12-01T09:05:00.400+0700][300.400s][info][gc] GC(59) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:05:05.000+0700][305.000s][info][gc] GC(60) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 15.000ms
+[2026-12-01T09:05:05.000+0700][305.000s][info][gc,cpu] GC(60) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:10.000+0700][310.000s][info][gc] GC(61) To-space exhausted
+[2026-12-01T09:05:10.000+0700][310.000s][info][gc] GC(61) Pause Young (Normal) (G1 Evacuation Pause) 4060M->4080M(4096M) 851.300ms
+[2026-12-01T09:05:10.000+0700][310.000s][info][gc,cpu] GC(61) User=3.10s Sys=0.05s Real=0.85s
+[2026-12-01T09:05:10.900+0700][310.900s][info][gc] GC(62) Pause Full (G1 Compaction Pause) 4080M->1180M(4096M) 3120.456ms
+[2026-12-01T09:05:10.900+0700][310.900s][info][gc,cpu] GC(62) User=11.80s Sys=0.10s Real=3.12s
+[2026-12-01T09:05:15.900+0700][315.900s][info][gc] GC(63) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 22.500ms
+[2026-12-01T09:05:15.900+0700][315.900s][info][gc,cpu] GC(63) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:20.900+0700][320.900s][info][gc] GC(64) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 25.000ms
+[2026-12-01T09:05:20.900+0700][320.900s][info][gc,cpu] GC(64) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:25.900+0700][325.900s][info][gc] GC(65) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 15.000ms
+[2026-12-01T09:05:25.900+0700][325.900s][info][gc,cpu] GC(65) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:30.900+0700][330.900s][info][gc] GC(66) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 17.500ms
+[2026-12-01T09:05:30.900+0700][330.900s][info][gc,cpu] GC(66) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:35.900+0700][335.900s][info][gc] GC(67) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 20.000ms
+[2026-12-01T09:05:35.900+0700][335.900s][info][gc,cpu] GC(67) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:40.900+0700][340.900s][info][gc] GC(68) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 22.500ms
+[2026-12-01T09:05:40.900+0700][340.900s][info][gc,cpu] GC(68) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:45.900+0700][345.900s][info][gc] GC(69) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:05:45.900+0700][345.900s][info][gc,heap] GC(69) Humongous regions: 120->30
+[2026-12-01T09:05:46.300+0700][346.300s][info][gc] GC(69) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:05:50.900+0700][350.900s][info][gc] GC(70) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 15.000ms
+[2026-12-01T09:05:50.900+0700][350.900s][info][gc,cpu] GC(70) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:05:55.900+0700][355.900s][info][gc] GC(71) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 17.500ms
+[2026-12-01T09:05:55.900+0700][355.900s][info][gc,cpu] GC(71) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:00.900+0700][360.900s][info][gc] GC(72) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 20.000ms
+[2026-12-01T09:06:00.900+0700][360.900s][info][gc,cpu] GC(72) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:05.900+0700][365.900s][info][gc] GC(73) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 22.500ms
+[2026-12-01T09:06:05.900+0700][365.900s][info][gc,cpu] GC(73) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:10.900+0700][370.900s][info][gc] GC(74) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 25.000ms
+[2026-12-01T09:06:10.900+0700][370.900s][info][gc,cpu] GC(74) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:15.900+0700][375.900s][info][gc] GC(75) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 15.000ms
+[2026-12-01T09:06:15.900+0700][375.900s][info][gc,cpu] GC(75) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:20.900+0700][380.900s][info][gc] GC(76) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 17.500ms
+[2026-12-01T09:06:20.900+0700][380.900s][info][gc,cpu] GC(76) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:25.900+0700][385.900s][info][gc] GC(77) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 20.000ms
+[2026-12-01T09:06:25.900+0700][385.900s][info][gc,cpu] GC(77) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:30.900+0700][390.900s][info][gc] GC(78) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 22.500ms
+[2026-12-01T09:06:30.900+0700][390.900s][info][gc,cpu] GC(78) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:35.900+0700][395.900s][info][gc] GC(79) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:06:35.900+0700][395.900s][info][gc,heap] GC(79) Humongous regions: 120->30
+[2026-12-01T09:06:36.300+0700][396.300s][info][gc] GC(79) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:06:40.900+0700][400.900s][info][gc] GC(80) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 15.000ms
+[2026-12-01T09:06:40.900+0700][400.900s][info][gc,cpu] GC(80) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:45.900+0700][405.900s][info][gc] GC(81) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 17.500ms
+[2026-12-01T09:06:45.900+0700][405.900s][info][gc,cpu] GC(81) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:50.900+0700][410.900s][info][gc] GC(82) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 20.000ms
+[2026-12-01T09:06:50.900+0700][410.900s][info][gc,cpu] GC(82) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:06:55.900+0700][415.900s][info][gc] GC(83) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 22.500ms
+[2026-12-01T09:06:55.900+0700][415.900s][info][gc,cpu] GC(83) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:00.900+0700][420.900s][info][gc] GC(84) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 25.000ms
+[2026-12-01T09:07:00.900+0700][420.900s][info][gc,cpu] GC(84) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:05.900+0700][425.900s][info][gc] GC(85) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 15.000ms
+[2026-12-01T09:07:05.900+0700][425.900s][info][gc,cpu] GC(85) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:10.900+0700][430.900s][info][gc] GC(86) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 17.500ms
+[2026-12-01T09:07:10.900+0700][430.900s][info][gc,cpu] GC(86) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:15.900+0700][435.900s][info][gc] GC(87) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 20.000ms
+[2026-12-01T09:07:15.900+0700][435.900s][info][gc,cpu] GC(87) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:20.900+0700][440.900s][info][gc] GC(88) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 22.500ms
+[2026-12-01T09:07:20.900+0700][440.900s][info][gc,cpu] GC(88) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:25.900+0700][445.900s][info][gc] GC(89) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:07:25.900+0700][445.900s][info][gc,heap] GC(89) Humongous regions: 120->30
+[2026-12-01T09:07:26.300+0700][446.300s][info][gc] GC(89) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:07:30.900+0700][450.900s][info][gc] GC(90) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 15.000ms
+[2026-12-01T09:07:30.900+0700][450.900s][info][gc,cpu] GC(90) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:35.900+0700][455.900s][info][gc] GC(91) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 17.500ms
+[2026-12-01T09:07:35.900+0700][455.900s][info][gc,cpu] GC(91) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:40.900+0700][460.900s][info][gc] GC(92) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 20.000ms
+[2026-12-01T09:07:40.900+0700][460.900s][info][gc,cpu] GC(92) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:45.900+0700][465.900s][info][gc] GC(93) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 22.500ms
+[2026-12-01T09:07:45.900+0700][465.900s][info][gc,cpu] GC(93) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:50.900+0700][470.900s][info][gc] GC(94) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 25.000ms
+[2026-12-01T09:07:50.900+0700][470.900s][info][gc,cpu] GC(94) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:07:55.900+0700][475.900s][info][gc] GC(95) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 15.000ms
+[2026-12-01T09:07:55.900+0700][475.900s][info][gc,cpu] GC(95) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:00.900+0700][480.900s][info][gc] GC(96) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 17.500ms
+[2026-12-01T09:08:00.900+0700][480.900s][info][gc,cpu] GC(96) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:05.900+0700][485.900s][info][gc] GC(97) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 20.000ms
+[2026-12-01T09:08:05.900+0700][485.900s][info][gc,cpu] GC(97) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:10.900+0700][490.900s][info][gc] GC(98) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 22.500ms
+[2026-12-01T09:08:10.900+0700][490.900s][info][gc,cpu] GC(98) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:15.900+0700][495.900s][info][gc] GC(99) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:08:15.900+0700][495.900s][info][gc,heap] GC(99) Humongous regions: 120->30
+[2026-12-01T09:08:16.300+0700][496.300s][info][gc] GC(99) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:08:20.900+0700][500.900s][info][gc] GC(100) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 15.000ms
+[2026-12-01T09:08:20.900+0700][500.900s][info][gc,cpu] GC(100) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:25.900+0700][505.900s][info][gc] GC(101) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 17.500ms
+[2026-12-01T09:08:25.900+0700][505.900s][info][gc,cpu] GC(101) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:30.900+0700][510.900s][info][gc] GC(102) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 20.000ms
+[2026-12-01T09:08:30.900+0700][510.900s][info][gc,cpu] GC(102) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:35.900+0700][515.900s][info][gc] GC(103) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 22.500ms
+[2026-12-01T09:08:35.900+0700][515.900s][info][gc,cpu] GC(103) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:40.900+0700][520.900s][info][gc] GC(104) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 25.000ms
+[2026-12-01T09:08:40.900+0700][520.900s][info][gc,cpu] GC(104) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:45.900+0700][525.900s][info][gc] GC(105) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 15.000ms
+[2026-12-01T09:08:45.900+0700][525.900s][info][gc,cpu] GC(105) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:50.900+0700][530.900s][info][gc] GC(106) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 17.500ms
+[2026-12-01T09:08:50.900+0700][530.900s][info][gc,cpu] GC(106) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:08:55.900+0700][535.900s][info][gc] GC(107) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 20.000ms
+[2026-12-01T09:08:55.900+0700][535.900s][info][gc,cpu] GC(107) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:00.900+0700][540.900s][info][gc] GC(108) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 22.500ms
+[2026-12-01T09:09:00.900+0700][540.900s][info][gc,cpu] GC(108) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:05.900+0700][545.900s][info][gc] GC(109) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:09:05.900+0700][545.900s][info][gc,heap] GC(109) Humongous regions: 120->30
+[2026-12-01T09:09:06.300+0700][546.300s][info][gc] GC(109) Concurrent Mark Cycle 402.118ms
+[2026-12-01T09:09:10.900+0700][550.900s][info][gc] GC(110) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 15.000ms
+[2026-12-01T09:09:10.900+0700][550.900s][info][gc,cpu] GC(110) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:15.900+0700][555.900s][info][gc] GC(111) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 17.500ms
+[2026-12-01T09:09:15.900+0700][555.900s][info][gc,cpu] GC(111) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:20.900+0700][560.900s][info][gc] GC(112) Pause Young (Normal) (G1 Evacuation Pause) 2400M->900M(4096M) 20.000ms
+[2026-12-01T09:09:20.900+0700][560.900s][info][gc,cpu] GC(112) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:25.900+0700][565.900s][info][gc] GC(113) Pause Young (Normal) (G1 Evacuation Pause) 2400M->910M(4096M) 22.500ms
+[2026-12-01T09:09:25.900+0700][565.900s][info][gc,cpu] GC(113) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:30.900+0700][570.900s][info][gc] GC(114) Pause Young (Normal) (G1 Evacuation Pause) 2400M->920M(4096M) 25.000ms
+[2026-12-01T09:09:30.900+0700][570.900s][info][gc,cpu] GC(114) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:35.900+0700][575.900s][info][gc] GC(115) Pause Young (Normal) (G1 Evacuation Pause) 2400M->930M(4096M) 15.000ms
+[2026-12-01T09:09:35.900+0700][575.900s][info][gc,cpu] GC(115) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:40.900+0700][580.900s][info][gc] GC(116) Pause Young (Normal) (G1 Evacuation Pause) 2400M->940M(4096M) 17.500ms
+[2026-12-01T09:09:40.900+0700][580.900s][info][gc,cpu] GC(116) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:45.900+0700][585.900s][info][gc] GC(117) Pause Young (Normal) (G1 Evacuation Pause) 2400M->950M(4096M) 20.000ms
+[2026-12-01T09:09:45.900+0700][585.900s][info][gc,cpu] GC(117) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:50.900+0700][590.900s][info][gc] GC(118) Pause Young (Normal) (G1 Evacuation Pause) 2400M->960M(4096M) 22.500ms
+[2026-12-01T09:09:50.900+0700][590.900s][info][gc,cpu] GC(118) User=0.06s Sys=0.00s Real=0.02s
+[2026-12-01T09:09:55.900+0700][595.900s][info][gc] GC(119) Pause Young (Concurrent Start) (G1 Humongous Allocation) 2610M->1010M(4096M) 24.871ms
+[2026-12-01T09:09:55.900+0700][595.900s][info][gc,heap] GC(119) Humongous regions: 120->30
+[2026-12-01T09:09:56.300+0700][596.300s][info][gc] GC(119) Concurrent Mark Cycle 402.118ms

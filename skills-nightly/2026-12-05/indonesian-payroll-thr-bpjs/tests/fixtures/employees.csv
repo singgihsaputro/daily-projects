@@ -1,0 +1,8 @@
+nama;tanggal_masuk;tanggal_keluar;gaji_pokok;tunjangan_tetap;tunjangan_tidak_tetap;status_ptkp;jenis;rata_rata_upah;kontrak;anggota_tambahan;thr;bonus;pph21_dipotong
+Budi Santoso;2019-03-01;;7.500.000;1.000.000;500.000;K/1;bulanan;;PKWTT;0;8.500.000;5.000.000;2.450.000
+Sari Wulandari;2026-06-15;;5.200.000;300.000;0;TK/0;bulanan;;PKWT;0;2.750.000;0;0
+Agus Prasetyo;2025-01-10;;15.000.000;2.500.000;1.000.000;K/3;bulanan;;PKWTT;1;17.500.000;20.000.000;14.300.000
+Dewi Lestari;2026-11-02;;4.800.000;0;0;TK/0;bulanan;;PKWT;0;0;0;0
+Joko Susilo;2024-05-01;;0;0;0;K/2;harian;3.900.000;PKWT;0;0;0;0
+Rina Marlina;2020-02-01;2026-12-01;6.000.000;500.000;0;TK/1;bulanan;;PKWTT;0;0;0;0
+Hendra Gunawan;2021-07-01;2026-10-31;6.000.000;0;0;K/0;bulanan;;PKWT;0;0;0;0

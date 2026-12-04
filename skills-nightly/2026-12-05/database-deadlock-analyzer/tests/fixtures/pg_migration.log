@@ -1,0 +1,7 @@
+2026-12-03 01:30:12.551 WIB [50112] deploy@tokomaju ERROR:  deadlock detected
+2026-12-03 01:30:12.551 WIB [50112] deploy@tokomaju DETAIL:  Process 50112 waits for AccessExclusiveLock on relation 16521 of database 16384; blocked by process 50087.
+	Process 50087 waits for RowExclusiveLock on relation 16498 of database 16384; blocked by process 50112.
+	Process 50112: ALTER TABLE sale_items ADD COLUMN discount bigint NOT NULL DEFAULT 0
+	Process 50087: UPDATE sales SET total = total + 18500 WHERE id = 5530
+2026-12-03 01:30:12.551 WIB [50112] deploy@tokomaju HINT:  See server log for query details.
+2026-12-03 01:30:12.551 WIB [50112] deploy@tokomaju STATEMENT:  ALTER TABLE sale_items ADD COLUMN discount bigint NOT NULL DEFAULT 0

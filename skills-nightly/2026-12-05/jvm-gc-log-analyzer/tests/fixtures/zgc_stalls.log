@@ -1,0 +1,158 @@
+[2026-12-01T09:00:00.020+0700][0.020s][info][gc,init] Max Capacity: 2048M
+[2026-12-01T09:00:00.021+0700][0.021s][info][gc] Using The Z Garbage Collector
+[2026-12-01T09:00:10.000+0700][10.000s][info][gc,start] GC(0) Garbage Collection (Allocation Rate)
+[2026-12-01T09:00:10.002+0700][10.002s][info][gc,phases] GC(0) Pause Mark Start 0.012ms
+[2026-12-01T09:00:10.150+0700][10.150s][info][gc,phases] GC(0) Pause Mark End 0.021ms
+[2026-12-01T09:00:10.160+0700][10.160s][info][gc,phases] GC(0) Pause Relocate Start 0.010ms
+[2026-12-01T09:00:10.300+0700][10.300s][info][gc] GC(0) Garbage Collection (Allocation Rate) 1640M(80%)->600M(29%)
+[2026-12-01T09:00:30.000+0700][30.000s][info][gc,start] GC(1) Garbage Collection (Allocation Rate)
+[2026-12-01T09:00:30.002+0700][30.002s][info][gc,phases] GC(1) Pause Mark Start 0.012ms
+[2026-12-01T09:00:30.150+0700][30.150s][info][gc,phases] GC(1) Pause Mark End 0.021ms
+[2026-12-01T09:00:30.160+0700][30.160s][info][gc,phases] GC(1) Pause Relocate Start 0.010ms
+[2026-12-01T09:00:30.300+0700][30.300s][info][gc] GC(1) Garbage Collection (Allocation Rate) 1640M(80%)->605M(29%)
+[2026-12-01T09:00:50.000+0700][50.000s][info][gc,start] GC(2) Garbage Collection (Allocation Rate)
+[2026-12-01T09:00:50.002+0700][50.002s][info][gc,phases] GC(2) Pause Mark Start 0.012ms
+[2026-12-01T09:00:50.150+0700][50.150s][info][gc,phases] GC(2) Pause Mark End 0.021ms
+[2026-12-01T09:00:50.160+0700][50.160s][info][gc,phases] GC(2) Pause Relocate Start 0.010ms
+[2026-12-01T09:00:50.300+0700][50.300s][info][gc] GC(2) Garbage Collection (Allocation Rate) 1640M(80%)->610M(29%)
+[2026-12-01T09:01:10.000+0700][70.000s][info][gc,start] GC(3) Garbage Collection (Allocation Rate)
+[2026-12-01T09:01:10.002+0700][70.002s][info][gc,phases] GC(3) Pause Mark Start 0.012ms
+[2026-12-01T09:01:10.150+0700][70.150s][info][gc,phases] GC(3) Pause Mark End 0.021ms
+[2026-12-01T09:01:10.160+0700][70.160s][info][gc,phases] GC(3) Pause Relocate Start 0.010ms
+[2026-12-01T09:01:10.300+0700][70.300s][info][gc] GC(3) Garbage Collection (Allocation Rate) 1640M(80%)->615M(30%)
+[2026-12-01T09:01:30.000+0700][90.000s][info][gc,start] GC(4) Garbage Collection (Allocation Rate)
+[2026-12-01T09:01:30.002+0700][90.002s][info][gc,phases] GC(4) Pause Mark Start 0.012ms
+[2026-12-01T09:01:30.150+0700][90.150s][info][gc,phases] GC(4) Pause Mark End 0.021ms
+[2026-12-01T09:01:30.160+0700][90.160s][info][gc,phases] GC(4) Pause Relocate Start 0.010ms
+[2026-12-01T09:01:30.300+0700][90.300s][info][gc] GC(4) Garbage Collection (Allocation Rate) 1640M(80%)->620M(30%)
+[2026-12-01T09:01:50.000+0700][110.000s][info][gc,start] GC(5) Garbage Collection (Allocation Rate)
+[2026-12-01T09:01:50.002+0700][110.002s][info][gc,phases] GC(5) Pause Mark Start 0.012ms
+[2026-12-01T09:01:50.150+0700][110.150s][info][gc,phases] GC(5) Pause Mark End 0.021ms
+[2026-12-01T09:01:50.160+0700][110.160s][info][gc,phases] GC(5) Pause Relocate Start 0.010ms
+[2026-12-01T09:01:50.300+0700][110.300s][info][gc] GC(5) Garbage Collection (Allocation Rate) 1640M(80%)->625M(30%)
+[2026-12-01T09:02:10.000+0700][130.000s][info][gc,start] GC(6) Garbage Collection (Allocation Rate)
+[2026-12-01T09:02:10.002+0700][130.002s][info][gc,phases] GC(6) Pause Mark Start 0.012ms
+[2026-12-01T09:02:10.150+0700][130.150s][info][gc,phases] GC(6) Pause Mark End 0.021ms
+[2026-12-01T09:02:10.160+0700][130.160s][info][gc,phases] GC(6) Pause Relocate Start 0.010ms
+[2026-12-01T09:02:10.300+0700][130.300s][info][gc] GC(6) Garbage Collection (Allocation Rate) 1640M(80%)->630M(30%)
+[2026-12-01T09:02:30.000+0700][150.000s][info][gc,start] GC(7) Garbage Collection (Allocation Rate)
+[2026-12-01T09:02:30.002+0700][150.002s][info][gc,phases] GC(7) Pause Mark Start 0.012ms
+[2026-12-01T09:02:30.150+0700][150.150s][info][gc,phases] GC(7) Pause Mark End 0.021ms
+[2026-12-01T09:02:30.160+0700][150.160s][info][gc,phases] GC(7) Pause Relocate Start 0.010ms
+[2026-12-01T09:02:30.300+0700][150.300s][info][gc] GC(7) Garbage Collection (Allocation Rate) 1640M(80%)->635M(31%)
+[2026-12-01T09:02:50.000+0700][170.000s][info][gc,start] GC(8) Garbage Collection (Allocation Rate)
+[2026-12-01T09:02:50.002+0700][170.002s][info][gc,phases] GC(8) Pause Mark Start 0.012ms
+[2026-12-01T09:02:50.150+0700][170.150s][info][gc,phases] GC(8) Pause Mark End 0.021ms
+[2026-12-01T09:02:50.160+0700][170.160s][info][gc,phases] GC(8) Pause Relocate Start 0.010ms
+[2026-12-01T09:02:50.300+0700][170.300s][info][gc] GC(8) Garbage Collection (Allocation Rate) 1640M(80%)->640M(31%)
+[2026-12-01T09:03:10.000+0700][190.000s][info][gc,start] GC(9) Garbage Collection (Allocation Rate)
+[2026-12-01T09:03:10.002+0700][190.002s][info][gc,phases] GC(9) Pause Mark Start 0.012ms
+[2026-12-01T09:03:10.150+0700][190.150s][info][gc,phases] GC(9) Pause Mark End 0.021ms
+[2026-12-01T09:03:10.160+0700][190.160s][info][gc,phases] GC(9) Pause Relocate Start 0.010ms
+[2026-12-01T09:03:10.300+0700][190.300s][info][gc] GC(9) Garbage Collection (Allocation Rate) 1640M(80%)->645M(31%)
+[2026-12-01T09:03:30.000+0700][210.000s][info][gc,start] GC(10) Garbage Collection (Allocation Rate)
+[2026-12-01T09:03:30.002+0700][210.002s][info][gc,phases] GC(10) Pause Mark Start 0.012ms
+[2026-12-01T09:03:30.150+0700][210.150s][info][gc,phases] GC(10) Pause Mark End 0.021ms
+[2026-12-01T09:03:30.160+0700][210.160s][info][gc,phases] GC(10) Pause Relocate Start 0.010ms
+[2026-12-01T09:03:30.300+0700][210.300s][info][gc] GC(10) Garbage Collection (Allocation Rate) 1640M(80%)->650M(31%)
+[2026-12-01T09:03:50.000+0700][230.000s][info][gc,start] GC(11) Garbage Collection (Allocation Rate)
+[2026-12-01T09:03:50.002+0700][230.002s][info][gc,phases] GC(11) Pause Mark Start 0.012ms
+[2026-12-01T09:03:50.150+0700][230.150s][info][gc,phases] GC(11) Pause Mark End 0.021ms
+[2026-12-01T09:03:50.160+0700][230.160s][info][gc,phases] GC(11) Pause Relocate Start 0.010ms
+[2026-12-01T09:03:50.300+0700][230.300s][info][gc] GC(11) Garbage Collection (Allocation Rate) 1640M(80%)->655M(31%)
+[2026-12-01T09:04:10.000+0700][250.000s][info][gc,start] GC(12) Garbage Collection (Allocation Rate)
+[2026-12-01T09:04:10.002+0700][250.002s][info][gc,phases] GC(12) Pause Mark Start 0.012ms
+[2026-12-01T09:04:10.150+0700][250.150s][info][gc,phases] GC(12) Pause Mark End 0.021ms
+[2026-12-01T09:04:10.160+0700][250.160s][info][gc,phases] GC(12) Pause Relocate Start 0.010ms
+[2026-12-01T09:04:10.300+0700][250.300s][info][gc] GC(12) Garbage Collection (Allocation Rate) 1640M(80%)->660M(32%)
+[2026-12-01T09:04:10.100+0700][250.100s][info][gc] Allocation Stall (http-nio-8080-exec-12) 35.120ms
+[2026-12-01T09:04:10.100+0700][250.100s][info][gc] Allocation Stall (http-nio-8080-exec-3) 35.120ms
+[2026-12-01T09:04:30.000+0700][270.000s][info][gc,start] GC(13) Garbage Collection (Allocation Rate)
+[2026-12-01T09:04:30.002+0700][270.002s][info][gc,phases] GC(13) Pause Mark Start 0.012ms
+[2026-12-01T09:04:30.150+0700][270.150s][info][gc,phases] GC(13) Pause Mark End 0.021ms
+[2026-12-01T09:04:30.160+0700][270.160s][info][gc,phases] GC(13) Pause Relocate Start 0.010ms
+[2026-12-01T09:04:30.300+0700][270.300s][info][gc] GC(13) Garbage Collection (Allocation Rate) 1640M(80%)->665M(32%)
+[2026-12-01T09:04:30.100+0700][270.100s][info][gc] Allocation Stall (http-nio-8080-exec-12) 35.120ms
+[2026-12-01T09:04:30.100+0700][270.100s][info][gc] Allocation Stall (http-nio-8080-exec-3) 35.120ms
+[2026-12-01T09:04:50.000+0700][290.000s][info][gc,start] GC(14) Garbage Collection (Allocation Rate)
+[2026-12-01T09:04:50.002+0700][290.002s][info][gc,phases] GC(14) Pause Mark Start 0.012ms
+[2026-12-01T09:04:50.150+0700][290.150s][info][gc,phases] GC(14) Pause Mark End 0.021ms
+[2026-12-01T09:04:50.160+0700][290.160s][info][gc,phases] GC(14) Pause Relocate Start 0.010ms
+[2026-12-01T09:04:50.300+0700][290.300s][info][gc] GC(14) Garbage Collection (Allocation Rate) 1640M(80%)->670M(32%)
+[2026-12-01T09:05:10.000+0700][310.000s][info][gc,start] GC(15) Garbage Collection (Allocation Rate)
+[2026-12-01T09:05:10.002+0700][310.002s][info][gc,phases] GC(15) Pause Mark Start 0.012ms
+[2026-12-01T09:05:10.150+0700][310.150s][info][gc,phases] GC(15) Pause Mark End 0.021ms
+[2026-12-01T09:05:10.160+0700][310.160s][info][gc,phases] GC(15) Pause Relocate Start 0.010ms
+[2026-12-01T09:05:10.300+0700][310.300s][info][gc] GC(15) Garbage Collection (Allocation Rate) 1640M(80%)->675M(32%)
+[2026-12-01T09:05:30.000+0700][330.000s][info][gc,start] GC(16) Garbage Collection (Allocation Rate)
+[2026-12-01T09:05:30.002+0700][330.002s][info][gc,phases] GC(16) Pause Mark Start 0.012ms
+[2026-12-01T09:05:30.150+0700][330.150s][info][gc,phases] GC(16) Pause Mark End 0.021ms
+[2026-12-01T09:05:30.160+0700][330.160s][info][gc,phases] GC(16) Pause Relocate Start 0.010ms
+[2026-12-01T09:05:30.300+0700][330.300s][info][gc] GC(16) Garbage Collection (Allocation Rate) 1640M(80%)->680M(33%)
+[2026-12-01T09:05:50.000+0700][350.000s][info][gc,start] GC(17) Garbage Collection (Allocation Rate)
+[2026-12-01T09:05:50.002+0700][350.002s][info][gc,phases] GC(17) Pause Mark Start 0.012ms
+[2026-12-01T09:05:50.150+0700][350.150s][info][gc,phases] GC(17) Pause Mark End 0.021ms
+[2026-12-01T09:05:50.160+0700][350.160s][info][gc,phases] GC(17) Pause Relocate Start 0.010ms
+[2026-12-01T09:05:50.300+0700][350.300s][info][gc] GC(17) Garbage Collection (Allocation Rate) 1640M(80%)->685M(33%)
+[2026-12-01T09:06:10.000+0700][370.000s][info][gc,start] GC(18) Garbage Collection (Allocation Rate)
+[2026-12-01T09:06:10.002+0700][370.002s][info][gc,phases] GC(18) Pause Mark Start 0.012ms
+[2026-12-01T09:06:10.150+0700][370.150s][info][gc,phases] GC(18) Pause Mark End 0.021ms
+[2026-12-01T09:06:10.160+0700][370.160s][info][gc,phases] GC(18) Pause Relocate Start 0.010ms
+[2026-12-01T09:06:10.300+0700][370.300s][info][gc] GC(18) Garbage Collection (Allocation Rate) 1640M(80%)->690M(33%)
+[2026-12-01T09:06:30.000+0700][390.000s][info][gc,start] GC(19) Garbage Collection (Allocation Rate)
+[2026-12-01T09:06:30.002+0700][390.002s][info][gc,phases] GC(19) Pause Mark Start 0.012ms
+[2026-12-01T09:06:30.150+0700][390.150s][info][gc,phases] GC(19) Pause Mark End 0.021ms
+[2026-12-01T09:06:30.160+0700][390.160s][info][gc,phases] GC(19) Pause Relocate Start 0.010ms
+[2026-12-01T09:06:30.300+0700][390.300s][info][gc] GC(19) Garbage Collection (Allocation Rate) 1640M(80%)->695M(33%)
+[2026-12-01T09:06:50.000+0700][410.000s][info][gc,start] GC(20) Garbage Collection (Allocation Rate)
+[2026-12-01T09:06:50.002+0700][410.002s][info][gc,phases] GC(20) Pause Mark Start 0.012ms
+[2026-12-01T09:06:50.150+0700][410.150s][info][gc,phases] GC(20) Pause Mark End 0.021ms
+[2026-12-01T09:06:50.160+0700][410.160s][info][gc,phases] GC(20) Pause Relocate Start 0.010ms
+[2026-12-01T09:06:50.300+0700][410.300s][info][gc] GC(20) Garbage Collection (Allocation Rate) 1640M(80%)->700M(34%)
+[2026-12-01T09:07:10.000+0700][430.000s][info][gc,start] GC(21) Garbage Collection (Allocation Rate)
+[2026-12-01T09:07:10.002+0700][430.002s][info][gc,phases] GC(21) Pause Mark Start 0.012ms
+[2026-12-01T09:07:10.150+0700][430.150s][info][gc,phases] GC(21) Pause Mark End 0.021ms
+[2026-12-01T09:07:10.160+0700][430.160s][info][gc,phases] GC(21) Pause Relocate Start 0.010ms
+[2026-12-01T09:07:10.300+0700][430.300s][info][gc] GC(21) Garbage Collection (Allocation Rate) 1640M(80%)->705M(34%)
+[2026-12-01T09:07:30.000+0700][450.000s][info][gc,start] GC(22) Garbage Collection (Allocation Rate)
+[2026-12-01T09:07:30.002+0700][450.002s][info][gc,phases] GC(22) Pause Mark Start 0.012ms
+[2026-12-01T09:07:30.150+0700][450.150s][info][gc,phases] GC(22) Pause Mark End 0.021ms
+[2026-12-01T09:07:30.160+0700][450.160s][info][gc,phases] GC(22) Pause Relocate Start 0.010ms
+[2026-12-01T09:07:30.300+0700][450.300s][info][gc] GC(22) Garbage Collection (Allocation Rate) 1640M(80%)->710M(34%)
+[2026-12-01T09:07:50.000+0700][470.000s][info][gc,start] GC(23) Garbage Collection (Allocation Rate)
+[2026-12-01T09:07:50.002+0700][470.002s][info][gc,phases] GC(23) Pause Mark Start 0.012ms
+[2026-12-01T09:07:50.150+0700][470.150s][info][gc,phases] GC(23) Pause Mark End 0.021ms
+[2026-12-01T09:07:50.160+0700][470.160s][info][gc,phases] GC(23) Pause Relocate Start 0.010ms
+[2026-12-01T09:07:50.300+0700][470.300s][info][gc] GC(23) Garbage Collection (Allocation Rate) 1640M(80%)->715M(34%)
+[2026-12-01T09:08:10.000+0700][490.000s][info][gc,start] GC(24) Garbage Collection (Allocation Rate)
+[2026-12-01T09:08:10.002+0700][490.002s][info][gc,phases] GC(24) Pause Mark Start 0.012ms
+[2026-12-01T09:08:10.150+0700][490.150s][info][gc,phases] GC(24) Pause Mark End 0.021ms
+[2026-12-01T09:08:10.160+0700][490.160s][info][gc,phases] GC(24) Pause Relocate Start 0.010ms
+[2026-12-01T09:08:10.300+0700][490.300s][info][gc] GC(24) Garbage Collection (Allocation Rate) 1640M(80%)->720M(35%)
+[2026-12-01T09:08:30.000+0700][510.000s][info][gc,start] GC(25) Garbage Collection (Allocation Rate)
+[2026-12-01T09:08:30.002+0700][510.002s][info][gc,phases] GC(25) Pause Mark Start 0.012ms
+[2026-12-01T09:08:30.150+0700][510.150s][info][gc,phases] GC(25) Pause Mark End 0.021ms
+[2026-12-01T09:08:30.160+0700][510.160s][info][gc,phases] GC(25) Pause Relocate Start 0.010ms
+[2026-12-01T09:08:30.300+0700][510.300s][info][gc] GC(25) Garbage Collection (Allocation Rate) 1640M(80%)->725M(35%)
+[2026-12-01T09:08:30.100+0700][510.100s][info][gc] Allocation Stall (http-nio-8080-exec-12) 35.120ms
+[2026-12-01T09:08:30.100+0700][510.100s][info][gc] Allocation Stall (http-nio-8080-exec-3) 35.120ms
+[2026-12-01T09:08:50.000+0700][530.000s][info][gc,start] GC(26) Garbage Collection (Allocation Rate)
+[2026-12-01T09:08:50.002+0700][530.002s][info][gc,phases] GC(26) Pause Mark Start 0.012ms
+[2026-12-01T09:08:50.150+0700][530.150s][info][gc,phases] GC(26) Pause Mark End 0.021ms
+[2026-12-01T09:08:50.160+0700][530.160s][info][gc,phases] GC(26) Pause Relocate Start 0.010ms
+[2026-12-01T09:08:50.300+0700][530.300s][info][gc] GC(26) Garbage Collection (Allocation Rate) 1640M(80%)->730M(35%)
+[2026-12-01T09:09:10.000+0700][550.000s][info][gc,start] GC(27) Garbage Collection (Allocation Rate)
+[2026-12-01T09:09:10.002+0700][550.002s][info][gc,phases] GC(27) Pause Mark Start 0.012ms
+[2026-12-01T09:09:10.150+0700][550.150s][info][gc,phases] GC(27) Pause Mark End 0.021ms
+[2026-12-01T09:09:10.160+0700][550.160s][info][gc,phases] GC(27) Pause Relocate Start 0.010ms
+[2026-12-01T09:09:10.300+0700][550.300s][info][gc] GC(27) Garbage Collection (Allocation Rate) 1640M(80%)->735M(35%)
+[2026-12-01T09:09:30.000+0700][570.000s][info][gc,start] GC(28) Garbage Collection (Allocation Rate)
+[2026-12-01T09:09:30.002+0700][570.002s][info][gc,phases] GC(28) Pause Mark Start 0.012ms
+[2026-12-01T09:09:30.150+0700][570.150s][info][gc,phases] GC(28) Pause Mark End 0.021ms
+[2026-12-01T09:09:30.160+0700][570.160s][info][gc,phases] GC(28) Pause Relocate Start 0.010ms
+[2026-12-01T09:09:30.300+0700][570.300s][info][gc] GC(28) Garbage Collection (Allocation Rate) 1640M(80%)->740M(36%)
+[2026-12-01T09:09:50.000+0700][590.000s][info][gc,start] GC(29) Garbage Collection (Allocation Rate)
+[2026-12-01T09:09:50.002+0700][590.002s][info][gc,phases] GC(29) Pause Mark Start 0.012ms
+[2026-12-01T09:09:50.150+0700][590.150s][info][gc,phases] GC(29) Pause Mark End 0.021ms
+[2026-12-01T09:09:50.160+0700][590.160s][info][gc,phases] GC(29) Pause Relocate Start 0.010ms
+[2026-12-01T09:09:50.300+0700][590.300s][info][gc] GC(29) Garbage Collection (Allocation Rate) 1640M(80%)->745M(36%)

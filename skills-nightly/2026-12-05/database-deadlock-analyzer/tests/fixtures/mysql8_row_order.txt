@@ -1,0 +1,72 @@
+=====================================
+2026-11-30 14:02:15 140112934819584 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 12 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 1204 srv_active, 0 srv_shutdown, 88321 srv_idle
+------------------------
+LATEST DETECTED DEADLOCK
+------------------------
+2026-11-30 14:02:11 140112934819584
+*** (1) TRANSACTION:
+TRANSACTION 48213, ACTIVE 1 sec starting index read
+mysql tables in use 1, locked 1
+LOCK WAIT 3 lock struct(s), heap size 1128, 2 row lock(s), undo log entries 1
+MySQL thread id 211, OS thread handle 140112801498880, query id 90211 10.20.0.15 tokomaju_app updating
+UPDATE stock_levels SET qty = qty - 2 WHERE product_id = 1002
+
+*** (1) HOLDS THE LOCK(S):
+RECORD LOCKS space id 37 page no 4 n bits 80 index PRIMARY of table `tokomaju`.`stock_levels` trx id 48213 lock_mode X locks rec but not gap
+Record lock, heap no 2 PHYSICAL RECORD: n_fields 5; compact format; info bits 0
+ 0: len 4; hex 800003e9; asc     ;;
+ 1: len 6; hex 00000000bc55; asc      U;;
+ 2: len 7; hex 01000001200151; asc       Q;;
+ 3: len 4; hex 80000030; asc    0;;
+ 4: len 5; hex 99b8bce2c2; asc      ;;
+
+
+*** (1) WAITING FOR THIS LOCK TO BE GRANTED:
+RECORD LOCKS space id 37 page no 4 n bits 80 index PRIMARY of table `tokomaju`.`stock_levels` trx id 48213 lock_mode X locks rec but not gap waiting
+Record lock, heap no 3 PHYSICAL RECORD: n_fields 5; compact format; info bits 0
+ 0: len 4; hex 800003ea; asc     ;;
+ 1: len 6; hex 00000000bc56; asc      V;;
+ 2: len 7; hex 02000001210151; asc     ! Q;;
+ 3: len 4; hex 80000011; asc     ;;
+ 4: len 5; hex 99b8bce2c2; asc      ;;
+
+
+*** (2) TRANSACTION:
+TRANSACTION 48214, ACTIVE 1 sec starting index read
+mysql tables in use 1, locked 1
+LOCK WAIT 3 lock struct(s), heap size 1128, 2 row lock(s), undo log entries 1
+MySQL thread id 212, OS thread handle 140112800442112, query id 90212 10.20.0.16 tokomaju_app updating
+UPDATE stock_levels SET qty = qty - 1 WHERE product_id = 1001
+
+*** (2) HOLDS THE LOCK(S):
+RECORD LOCKS space id 37 page no 4 n bits 80 index PRIMARY of table `tokomaju`.`stock_levels` trx id 48214 lock_mode X locks rec but not gap
+Record lock, heap no 3 PHYSICAL RECORD: n_fields 5; compact format; info bits 0
+ 0: len 4; hex 800003ea; asc     ;;
+ 1: len 6; hex 00000000bc56; asc      V;;
+ 2: len 7; hex 02000001210151; asc     ! Q;;
+ 3: len 4; hex 80000011; asc     ;;
+ 4: len 5; hex 99b8bce2c2; asc      ;;
+
+
+*** (2) WAITING FOR THIS LOCK TO BE GRANTED:
+RECORD LOCKS space id 37 page no 4 n bits 80 index PRIMARY of table `tokomaju`.`stock_levels` trx id 48214 lock_mode X locks rec but not gap waiting
+Record lock, heap no 2 PHYSICAL RECORD: n_fields 5; compact format; info bits 0
+ 0: len 4; hex 800003e9; asc     ;;
+ 1: len 6; hex 00000000bc55; asc      U;;
+ 2: len 7; hex 01000001200151; asc       Q;;
+ 3: len 4; hex 80000030; asc    0;;
+ 4: len 5; hex 99b8bce2c2; asc      ;;
+
+*** WE ROLL BACK TRANSACTION (2)
+------------
+TRANSACTIONS
+------------
+Trx id counter 48230
+Purge done for trx's n:o < 48212 undo n:o < 0 state: running but idle
+History list length 12

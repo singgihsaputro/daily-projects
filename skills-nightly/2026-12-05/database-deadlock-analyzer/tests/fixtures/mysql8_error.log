@@ -1,0 +1,152 @@
+2026-12-01T01:00:02.004512Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.0.39'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012468] [InnoDB] Transactions deadlock detected, dumping detailed information. (lock0lock.cc:6482)
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (1) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 905511, ACTIVE 2 sec fetching rows
+mysql tables in use 1, locked 1
+LOCK WAIT 5 lock struct(s), heap size 1128, 4 row lock(s), undo log entries 1
+MySQL thread id 341, OS thread handle 139811402176256, query id 551203 10.20.0.31 gudang_app updating
+UPDATE orders
+   SET status = 'SHIPPED'
+ WHERE status = 'PAID' AND warehouse_id = 2
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (1) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 6 n bits 120 index idx_status of table `gudang`.`orders` trx id 905511 lock_mode X
+Record lock, heap no 5 PHYSICAL RECORD: n_fields 2; compact format; info bits 0
+ 0: len 4; hex 50414944; asc PAID;;
+ 1: len 8; hex 8000000000000008; asc         ;;
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (1) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 4 n bits 96 index PRIMARY of table `gudang`.`orders` trx id 905511 lock_mode X locks rec but not gap waiting
+Record lock, heap no 9 PHYSICAL RECORD: n_fields 7; compact format; info bits 0
+ 0: len 8; hex 8000000000000008; asc         ;;
+ 1: len 6; hex 0000000a1b2c; asc      ,;;
+ 2: len 7; hex 0200000123045a; asc     # Z;;
+ 3: len 4; hex 50414944; asc PAID;;
+ 4: len 4; hex 80000002; asc     ;;
+ 5: len 4; hex 80030d40; asc    @;;
+ 6: len 5; hex 99b8bce2c2; asc      ;;
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (2) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 905514, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+LOCK WAIT 3 lock struct(s), heap size 1128, 2 row lock(s), undo log entries 1
+MySQL thread id 344, OS thread handle 139811400062720, query id 551207 10.20.0.32 gudang_app updating
+UPDATE orders SET status = 'CANCELLED' WHERE id = 8
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (2) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 4 n bits 96 index PRIMARY of table `gudang`.`orders` trx id 905514 lock_mode X locks rec but not gap
+Record lock, heap no 9 PHYSICAL RECORD: n_fields 7; compact format; info bits 0
+ 0: len 8; hex 8000000000000008; asc         ;;
+ 1: len 6; hex 0000000a1b2c; asc      ,;;
+ 2: len 7; hex 0200000123045a; asc     # Z;;
+ 3: len 4; hex 50414944; asc PAID;;
+ 4: len 4; hex 80000002; asc     ;;
+ 5: len 4; hex 80030d40; asc    @;;
+ 6: len 5; hex 99b8bce2c2; asc      ;;
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** (2) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 6 n bits 120 index idx_status of table `gudang`.`orders` trx id 905514 lock_mode X locks rec but not gap waiting
+Record lock, heap no 5 PHYSICAL RECORD: n_fields 2; compact format; info bits 0
+ 0: len 4; hex 50414944; asc PAID;;
+ 1: len 8; hex 8000000000000008; asc         ;;
+
+2026-12-01T03:12:44.218771Z 0 [Note] [MY-012469] [InnoDB] *** WE ROLL BACK TRANSACTION (2) (lock0lock.cc:6496)
+2026-12-01T03:40:10.000112Z 1203 [Warning] [MY-010055] [Server] IP address '10.20.0.99' could not be resolved: Name or service not known
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012468] [InnoDB] Transactions deadlock detected, dumping detailed information. (lock0lock.cc:6482)
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (1) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 771201, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+LOCK WAIT 4 lock struct(s), heap size 1128, 3 row lock(s)
+MySQL thread id 402, OS thread handle 139811404020000, query id 600402 10.20.0.40 member_api update
+INSERT INTO members (phone, name, joined_at) VALUES ('081234567890', 'Sari Wulandari', NOW())
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (1) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 61 page no 5 n bits 72 index uq_phone of table `gudang`.`members` trx id 771201 lock mode S
+Record lock, heap no 4 PHYSICAL RECORD: n_fields 2; compact format; info bits 32
+ 0: len 12; hex 303831323334353637383930; asc 081234567890;;
+ 1: len 4; hex 8000001f; asc     ;;
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (1) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 61 page no 5 n bits 72 index uq_phone of table `gudang`.`members` trx id 771201 lock_mode X locks gap before rec insert intention waiting
+Record lock, heap no 4 PHYSICAL RECORD: n_fields 2; compact format; info bits 32
+ 0: len 12; hex 303831323334353637383930; asc 081234567890;;
+ 1: len 4; hex 8000001f; asc     ;;
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (2) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 771202, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+LOCK WAIT 4 lock struct(s), heap size 1128, 3 row lock(s)
+MySQL thread id 403, OS thread handle 139811404030000, query id 600403 10.20.0.40 member_api update
+INSERT INTO members (phone, name, joined_at) VALUES ('081234567890', 'Sari Wulandari', NOW())
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (2) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 61 page no 5 n bits 72 index uq_phone of table `gudang`.`members` trx id 771202 lock mode S
+Record lock, heap no 4 PHYSICAL RECORD: n_fields 2; compact format; info bits 32
+ 0: len 12; hex 303831323334353637383930; asc 081234567890;;
+ 1: len 4; hex 8000001f; asc     ;;
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** (2) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 61 page no 5 n bits 72 index uq_phone of table `gudang`.`members` trx id 771202 lock_mode X locks gap before rec insert intention waiting
+Record lock, heap no 4 PHYSICAL RECORD: n_fields 2; compact format; info bits 32
+ 0: len 12; hex 303831323334353637383930; asc 081234567890;;
+ 1: len 4; hex 8000001f; asc     ;;
+
+2026-12-01T04:05:19.552301Z 0 [Note] [MY-012469] [InnoDB] *** WE ROLL BACK TRANSACTION (2) (lock0lock.cc:6496)
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012468] [InnoDB] Transactions deadlock detected, dumping detailed information. (lock0lock.cc:6482)
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (1) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 918840, ACTIVE 2 sec fetching rows
+mysql tables in use 1, locked 1
+LOCK WAIT 5 lock struct(s), heap size 1128, 4 row lock(s), undo log entries 1
+MySQL thread id 341, OS thread handle 139811402176256, query id 551203 10.20.0.31 gudang_app updating
+UPDATE orders
+   SET status = 'SHIPPED'
+ WHERE status = 'PAID' AND warehouse_id = 3
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (1) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 6 n bits 120 index idx_status of table `gudang`.`orders` trx id 918840 lock_mode X
+Record lock, heap no 5 PHYSICAL RECORD: n_fields 2; compact format; info bits 0
+ 0: len 4; hex 50414944; asc PAID;;
+ 1: len 8; hex 800000000000000f; asc         ;;
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (1) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 4 n bits 96 index PRIMARY of table `gudang`.`orders` trx id 918840 lock_mode X locks rec but not gap waiting
+Record lock, heap no 9 PHYSICAL RECORD: n_fields 7; compact format; info bits 0
+ 0: len 8; hex 800000000000000f; asc         ;;
+ 1: len 6; hex 0000000a1b2c; asc      ,;;
+ 2: len 7; hex 0200000123045a; asc     # Z;;
+ 3: len 4; hex 50414944; asc PAID;;
+ 4: len 4; hex 80000003; asc     ;;
+ 5: len 4; hex 80030d40; asc    @;;
+ 6: len 5; hex 99b8bce2c2; asc      ;;
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (2) TRANSACTION:
+ (lock0lock.cc:6496)
+TRANSACTION 918846, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+LOCK WAIT 3 lock struct(s), heap size 1128, 2 row lock(s), undo log entries 1
+MySQL thread id 344, OS thread handle 139811400062720, query id 551207 10.20.0.32 gudang_app updating
+UPDATE orders SET status = 'CANCELLED' WHERE id = 15
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (2) HOLDS THE LOCK(S): (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 4 n bits 96 index PRIMARY of table `gudang`.`orders` trx id 918846 lock_mode X locks rec but not gap
+Record lock, heap no 9 PHYSICAL RECORD: n_fields 7; compact format; info bits 0
+ 0: len 8; hex 800000000000000f; asc         ;;
+ 1: len 6; hex 0000000a1b2c; asc      ,;;
+ 2: len 7; hex 0200000123045a; asc     # Z;;
+ 3: len 4; hex 50414944; asc PAID;;
+ 4: len 4; hex 80000003; asc     ;;
+ 5: len 4; hex 80030d40; asc    @;;
+ 6: len 5; hex 99b8bce2c2; asc      ;;
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** (2) WAITING FOR THIS LOCK TO BE GRANTED: (lock0lock.cc:6496)
+RECORD LOCKS space id 58 page no 6 n bits 120 index idx_status of table `gudang`.`orders` trx id 918846 lock_mode X locks rec but not gap waiting
+Record lock, heap no 5 PHYSICAL RECORD: n_fields 2; compact format; info bits 0
+ 0: len 4; hex 50414944; asc PAID;;
+ 1: len 8; hex 800000000000000f; asc         ;;
+
+2026-12-01T06:31:02.774120Z 0 [Note] [MY-012469] [InnoDB] *** WE ROLL BACK TRANSACTION (2) (lock0lock.cc:6496)

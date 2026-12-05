@@ -1,0 +1,10 @@
+FATAL EXCEPTION: DefaultDispatcher-worker-2
+Process: com.tokomaju.pos, PID: 20511
+com.google.gson.JsonIOException: Abstract classes can't be instantiated! Adjust the R8 configuration or register an InstanceCreator or a TypeAdapter for this type. Class name: com.tokomaju.pos.data.model.CartItem
+See https://github.com/google/gson/blob/main/Troubleshooting.md#r8-abstract-class
+	at com.google.gson.internal.ConstructorConstructor.checkInstantiable(SourceFile:9)
+	at com.google.gson.internal.ConstructorConstructor.get(SourceFile:47)
+	at com.google.gson.internal.bind.ReflectiveTypeAdapterFactory.create(SourceFile:121)
+	at com.google.gson.Gson.getAdapter(SourceFile:156)
+	at o.Lk.a(SourceFile:22)
+	at o.Lk.invokeSuspend(SourceFile:30)

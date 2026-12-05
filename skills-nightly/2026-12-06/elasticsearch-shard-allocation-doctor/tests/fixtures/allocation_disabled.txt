@@ -1,0 +1,60 @@
+GET _cluster/settings?flat_settings=true
+{
+  "persistent": {
+    "cluster.routing.allocation.enable": "primaries",
+    "cluster.routing.allocation.disk.watermark.low": "85%",
+    "indices.lifecycle.poll_interval": "10m"
+  },
+  "transient": {}
+}
+
+GET _cluster/allocation/explain
+{
+  "index": "pos-transactions-2026.12",
+  "shard": 0,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "NODE_RESTARTING",
+    "at": "2026-12-05T22:10:31.007Z",
+    "details": "node_left [Zp0wR4yUe7Ti2oPa9sDf6G]",
+    "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "no",
+  "allocate_explanation": "Elasticsearch isn't allowed to allocate this shard to any of the nodes in the cluster.",
+  "node_allocation_decisions": [
+    {
+      "node_name": "es-data-1",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "enable",
+          "decision": "NO",
+          "explanation": "replica allocations are forbidden due to cluster setting [cluster.routing.allocation.enable=primaries]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-2",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "enable",
+          "decision": "NO",
+          "explanation": "replica allocations are forbidden due to cluster setting [cluster.routing.allocation.enable=primaries]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-3",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "enable",
+          "decision": "NO",
+          "explanation": "replica allocations are forbidden due to cluster setting [cluster.routing.allocation.enable=primaries]"
+        }
+      ]
+    }
+  ]
+}

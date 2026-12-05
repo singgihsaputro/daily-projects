@@ -1,0 +1,11 @@
+FATAL EXCEPTION: main
+Process: com.tokomaju.pos, PID: 9902
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.tokomaju.pos/com.tokomaju.pos.ui.CheckoutActivity}: java.lang.ClassNotFoundException: com.tokomaju.pos.payment.QrisPaymentProvider
+	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4048)
+	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+Caused by: java.lang.ClassNotFoundException: com.tokomaju.pos.payment.QrisPaymentProvider
+	at java.lang.Class.classForName(Native Method)
+	at java.lang.Class.forName(Class.java:536)
+	at o.zG.a(SourceFile:17)
+	at o.zG.b(SourceFile:4)
+	at o.Qe.onCreate(SourceFile:88)

@@ -1,0 +1,28 @@
+GET _cluster/health
+{
+  "cluster_name": "kopisenja-dev",
+  "status": "yellow",
+  "timed_out": false,
+  "number_of_nodes": 1,
+  "number_of_data_nodes": 1,
+  "active_primary_shards": 3,
+  "active_shards": 3,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 2,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 60.0
+}
+
+GET _cat/indices?v
+health status index               uuid                   pri rep docs.count docs.deleted store.size pri.store.size dataset.size
+yellow open   kopisenja-orders    Qm2x8hLwTr6eY1v0fZbN4A   1   1      48213            0     21.3mb         21.3mb       21.3mb
+yellow open   kopisenja-customers b7Hc0aP2Rz-8kYtV3wLm9Q   1   1       3120           12      1.1mb          1.1mb        1.1mb
+green  open   kopisenja-menu      zT5r0Xc2Q9ytk3nLe6FhBw   1   0        512           40    240.2kb        240.2kb      240.2kb
+
+GET _cat/nodes?v
+ip        heap.percent ram.percent cpu load_1m load_5m load_15m node.role   master name
+127.0.0.1           38          91   4    0.31    0.42     0.40 cdfhilmrstw *      kopisenja-dev

@@ -1,0 +1,73 @@
+GET _cluster/health
+{
+  "cluster_name": "gudang-search",
+  "status": "red",
+  "timed_out": false,
+  "number_of_nodes": 4,
+  "number_of_data_nodes": 3,
+  "active_primary_shards": 59,
+  "active_shards": 118,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 2,
+  "unassigned_primary_shards": 1,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 98.33333333333333
+}
+
+GET _cat/shards/orders-2026.11?v
+index          shard prirep state      docs  store dataset ip        node
+orders-2026.11 0     p      STARTED    40211 18.9mb  18.9mb 10.0.2.11 es-data-1
+orders-2026.11 0     r      STARTED    40211 18.9mb  18.9mb 10.0.2.12 es-data-2
+orders-2026.11 1     p      STARTED    40377 19.0mb  19.0mb 10.0.2.12 es-data-2
+orders-2026.11 1     r      STARTED    40377 19.0mb  19.0mb 10.0.2.11 es-data-1
+orders-2026.11 2     p      UNASSIGNED
+orders-2026.11 2     r      UNASSIGNED
+
+GET _cluster/allocation/explain
+{
+  "index": "orders-2026.11",
+  "shard": 2,
+  "primary": true,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "NODE_LEFT",
+    "at": "2026-12-05T17:42:10.511Z",
+    "details": "node_left [Xk2pQ7aRT0uYw3c9LmB1Ng]",
+    "last_allocation_status": "no_valid_shard_copy"
+  },
+  "can_allocate": "no_valid_shard_copy",
+  "allocate_explanation": "Elasticsearch can't allocate this shard because there are no copies of its data in the cluster. Elasticsearch will allocate this shard when a node holding a good copy of its data joins the cluster. If no such node is available, restore this index from a recent snapshot.",
+  "node_allocation_decisions": [
+    {
+      "node_id": "q3Lk8sVnT2eW0xYb5cRm1A",
+      "node_name": "es-data-1",
+      "transport_address": "10.0.2.11:9300",
+      "node_decision": "no",
+      "store": {
+        "found": false
+      }
+    },
+    {
+      "node_id": "Zp0wR4yUe7Ti2oPa9sDf6G",
+      "node_name": "es-data-2",
+      "transport_address": "10.0.2.12:9300",
+      "node_decision": "no",
+      "store": {
+        "found": false
+      }
+    },
+    {
+      "node_id": "Hs8vN2kQS4m1cXo7pYt3Wg",
+      "node_name": "es-data-5",
+      "transport_address": "10.0.2.15:9300",
+      "node_decision": "no",
+      "store": {
+        "found": false
+      }
+    }
+  ]
+}

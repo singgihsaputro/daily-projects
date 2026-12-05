@@ -1,0 +1,26 @@
+{
+  "invoices-2025": {
+    "settings": {
+      "index": {
+        "routing": {
+          "allocation": {
+            "require": {
+              "_name": "es-data-old-4"
+            },
+            "include": {
+              "_tier_preference": "data_content"
+            }
+          }
+        },
+        "number_of_shards": "1",
+        "number_of_replicas": "1",
+        "provided_name": "invoices-2025",
+        "creation_date": "1735689600000",
+        "uuid": "Rr5tQ1mW0aB7vC3xZ9yU2k",
+        "version": {
+          "created": "8512000"
+        }
+      }
+    }
+  }
+}

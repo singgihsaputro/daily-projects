@@ -1,0 +1,121 @@
+GET _cluster/health
+{
+  "cluster_name" : "tokomaju-logs",
+  "status" : "yellow",
+  "timed_out" : false,
+  "number_of_nodes" : 3,
+  "number_of_data_nodes" : 3,
+  "active_primary_shards" : 412,
+  "active_shards" : 806,
+  "relocating_shards" : 0,
+  "initializing_shards" : 0,
+  "unassigned_shards" : 18,
+  "unassigned_primary_shards" : 0,
+  "delayed_unassigned_shards" : 0,
+  "number_of_pending_tasks" : 0,
+  "number_of_in_flight_fetch" : 0,
+  "task_max_waiting_in_queue_millis" : 0,
+  "active_shards_percent_as_number" : 97.81553398058253
+}
+
+GET _cat/allocation?v
+shards shards.undesired write_load.forecast disk.indices.forecast disk.indices disk.used disk.avail disk.total disk.percent host      ip        node      node.role
+   270                0                 0.0              412.5gb      412.5gb   457.9gb     42.1gb    500gb           91 10.0.1.11 10.0.1.11 es-data-1 dim
+   268                0                 0.0              418.2gb      418.2gb   462.3gb     37.7gb    500gb           92 10.0.1.12 10.0.1.12 es-data-2 dim
+   268                0                 0.0              201.7gb      201.7gb   246.0gb    254.0gb    500gb           49 10.0.1.13 10.0.1.13 es-data-3 dim
+    18                                                                                                                                   UNASSIGNED
+
+GET _cat/shards?v&h=index,shard,prirep,state,unassigned.reason&s=state
+index                  shard prirep state      unassigned.reason
+logs-app-2026.12.05    0     r      UNASSIGNED INDEX_CREATED
+logs-app-2026.12.05    1     r      UNASSIGNED INDEX_CREATED
+logs-app-2026.12.05    2     r      UNASSIGNED INDEX_CREATED
+logs-app-2026.12.05    3     r      UNASSIGNED INDEX_CREATED
+logs-app-2026.12.05    4     r      UNASSIGNED INDEX_CREATED
+logs-app-2026.12.05    5     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  0     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  1     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  2     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  3     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  4     r      UNASSIGNED INDEX_CREATED
+logs-nginx-2026.12.05  5     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 0     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 1     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 2     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 3     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 4     r      UNASSIGNED INDEX_CREATED
+metrics-pos-2026.12.05 5     r      UNASSIGNED INDEX_CREATED
+
+GET _cluster/allocation/explain
+{
+  "index": "logs-app-2026.12.05",
+  "shard": 0,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "INDEX_CREATED",
+    "at": "2026-12-05T00:00:03.418Z",
+    "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "no",
+  "allocate_explanation": "Elasticsearch isn't allowed to allocate this shard to any of the nodes in the cluster. Choose a node to which you expect this shard to be allocated, find this node in the node-by-node explanation, and address the reasons which prevent Elasticsearch from allocating this shard there.",
+  "node_allocation_decisions": [
+    {
+      "node_id": "q3Lk8sVnT2eW0xYb5cRm1A",
+      "node_name": "es-data-1",
+      "transport_address": "10.0.1.11:9300",
+      "roles": [
+        "data",
+        "ingest",
+        "master"
+      ],
+      "node_decision": "no",
+      "weight_ranking": 1,
+      "deciders": [
+        {
+          "decider": "disk_threshold",
+          "decision": "NO",
+          "explanation": "the node is above the low watermark cluster setting [cluster.routing.allocation.disk.watermark.low=85%], having less than the minimum required [15%] free space, actual free: [8.4%], actual used: [91.6%]"
+        }
+      ]
+    },
+    {
+      "node_id": "Zp0wR4yUe7Ti2oPa9sDf6G",
+      "node_name": "es-data-2",
+      "transport_address": "10.0.1.12:9300",
+      "roles": [
+        "data",
+        "ingest",
+        "master"
+      ],
+      "node_decision": "no",
+      "weight_ranking": 2,
+      "deciders": [
+        {
+          "decider": "disk_threshold",
+          "decision": "NO",
+          "explanation": "the node is above the low watermark cluster setting [cluster.routing.allocation.disk.watermark.low=85%], having less than the minimum required [15%] free space, actual free: [7.5%], actual used: [92.5%]"
+        }
+      ]
+    },
+    {
+      "node_id": "Hs8vN2kQS4m1cXo7pYt3Wg",
+      "node_name": "es-data-3",
+      "transport_address": "10.0.1.13:9300",
+      "roles": [
+        "data",
+        "ingest",
+        "master"
+      ],
+      "node_decision": "no",
+      "weight_ranking": 3,
+      "deciders": [
+        {
+          "decider": "same_shard",
+          "decision": "NO",
+          "explanation": "a copy of this shard is already allocated to this node [[logs-app-2026.12.05][0], node[Hs8vN2kQS4m1cXo7pYt3Wg], [P], s[STARTED], a[id=Jd7cP0aQRw2s8vXn4kLt5Y], failed_attempts[0]]"
+        }
+      ]
+    }
+  ]
+}

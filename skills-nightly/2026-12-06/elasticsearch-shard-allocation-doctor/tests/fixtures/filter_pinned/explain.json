@@ -1,0 +1,49 @@
+{
+  "index": "invoices-2025",
+  "shard": 0,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "NODE_LEFT",
+    "at": "2026-12-04T09:12:55.210Z",
+    "details": "node_left [Ys1fG5hJT8kL2mN4bV6cX0]",
+    "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "no",
+  "allocate_explanation": "Elasticsearch isn't allowed to allocate this shard to any of the nodes in the cluster.",
+  "node_allocation_decisions": [
+    {
+      "node_name": "es-data-1",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "filter",
+          "decision": "NO",
+          "explanation": "node does not match index setting [index.routing.allocation.require] filters [_name:\"es-data-old-4\"]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-2",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "filter",
+          "decision": "NO",
+          "explanation": "node does not match index setting [index.routing.allocation.require] filters [_name:\"es-data-old-4\"]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-3",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "filter",
+          "decision": "NO",
+          "explanation": "node does not match index setting [index.routing.allocation.require] filters [_name:\"es-data-old-4\"]"
+        }
+      ]
+    }
+  ]
+}

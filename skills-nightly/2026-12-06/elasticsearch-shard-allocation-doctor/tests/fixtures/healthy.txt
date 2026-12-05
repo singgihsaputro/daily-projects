@@ -1,0 +1,24 @@
+GET _cluster/health
+{
+  "cluster_name": "tokomaju-logs",
+  "status": "green",
+  "timed_out": false,
+  "number_of_nodes": 3,
+  "number_of_data_nodes": 3,
+  "active_primary_shards": 120,
+  "active_shards": 240,
+  "relocating_shards": 0,
+  "initializing_shards": 0,
+  "unassigned_shards": 0,
+  "delayed_unassigned_shards": 0,
+  "number_of_pending_tasks": 0,
+  "number_of_in_flight_fetch": 0,
+  "task_max_waiting_in_queue_millis": 0,
+  "active_shards_percent_as_number": 100.0
+}
+
+GET _cat/allocation?v
+shards disk.indices disk.used disk.avail disk.total disk.percent host      ip        node
+    80      120.4gb   161.0gb    339.0gb      500gb           32 10.0.1.11 10.0.1.11 es-data-1
+    80      118.9gb   160.2gb    339.8gb      500gb           32 10.0.1.12 10.0.1.12 es-data-2
+    80      121.7gb   163.5gb    336.5gb      500gb           32 10.0.1.13 10.0.1.13 es-data-3

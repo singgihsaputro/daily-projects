@@ -1,0 +1,16 @@
+no_faktur,tanggal,penjual,npwp_penjual,penjual_pkp,sk_pp55,jenis,kualifikasi,uraian,qty,harga_satuan,harga_jual,termasuk_ppn,mewah,ppn,pph,total,dibayar
+SP/2025/01/0012,2025-01-15,CV Sinar Plastik Jaya,0712345678901000,ya,,barang,,Kantong plastik 30x40 cm (pak),400,12.500,5.000.000,,,1.200.000,,11.200.000,11.200.000
+SP/2025/01/0012,,,,,,barang,,Kantong plastik 40x60 cm (pak),250,20.000,5.000.000,,,,,,
+BC/2025/02/0031,2025-02-03,PT Bersih Cemerlang Abadi,0823456789012000,ya,,jasa,,Jasa kebersihan toko Februari 2025,1,5.000.000,5.000.000,,,550.000,111.000,5.550.000,5.439.000
+GP/2025/03/0004,2025-03-01,PT Graha Properti Sentosa,0934567890123000,ya,,sewa_bangunan,,Sewa ruko Jl. Melati 12 Maret-Agustus 2025,1,24.000.000,24.000.000,,,2.640.000,480.000,26.640.000,
+OS/2025/03/0044,2025-03-10,PT Otomotif Sejahtera Motor,0378901234567000,ya,,barang,,Mobil operasional MPV 1.500 cc,1,300.000.000,300.000.000,,ya,33.000.000,,333.000.000,
+BK/2025/04/0019,2025-04-10,CV Bangun Karya Mandiri,0645678901234000,ya,,konstruksi,kecil,Renovasi atap gudang Cikarang,1,50.000.000,50.000.000,,,5.500.000,1.000.000,55.500.000,
+SJ/2025/04/0007,2025-04-22,CV Sejuk Jaya Teknik,,tidak,,jasa,,Servis dan isi freon AC toko (6 unit),6,500.000,3.000.000,,,0,60.000,3.000.000,
+MA/2025/05/0102,2025-05-06,UD Makmur Abadi,3174012345678901,tidak,,barang,,Kardus packing 40x30x30 cm,500,30.000,15.000.000,,,1.650.000,,16.650.000,
+TK/2025/05/0215,2025-05-14,PT Teknologi Kasir Indonesia,0267890123456000,ya,,barang,,Printer struk thermal 80 mm,3,1.850.000,5.550.000,ya,,610.500,,6.160.500,
+SK/2025/06/0009,2025-06-02,CV Studio Kreatif Nusantara,0489012345678000,tidak,ya,jasa,,Desain kemasan produk (5 varian),1,8.000.000,8.000.000,,,0,160.000,8.000.000,
+AK/2025/06/0130,2025-06-18,PT Anugerah Kemasan Prima,02.345.678.9-012.000,ya,,barang,,Lakban bening 48 mm,200,9.500,1.950.000,,,588.500,,5.938.500,
+,,,,,,barang,,Stretch film 50 cm,40,85.000,3.400.000,,,,,,
+PS/2024/11/0088,2024-11-20,PT Prima Sentosa Distribusi,0156789012345000,ya,,barang,,Sabun cuci piring 800 ml,120,18.500,2.220.000,,,437.800,,4.417.800,4.417.800
+PS/2024/11/0088,,,,,,barang,,Pembersih lantai 1 L,80,22.000,1.760.000,,,,,,
+MS/2025/07/0056,2025-07-01,PT Mitra Sistem Kasir,0590123456789000,ya,,jasa,,Jasa pemeliharaan sistem kasir Juli 2025,1,7.500.000,7.500.000,,,825.000,150.000,8.325.000,8.175.000

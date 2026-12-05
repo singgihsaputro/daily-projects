@@ -1,0 +1,55 @@
+{
+  "index": "pos-transactions-2026.12",
+  "shard": 1,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "ALLOCATION_FAILED",
+    "at": "2026-12-05T21:03:44.902Z",
+    "failed_allocation_attempts": 5,
+    "details": "failed shard on node [Hs8vN2kQS4m1cXo7pYt3Wg]: failed recovery, failure org.elasticsearch.indices.recovery.RecoveryFailedException: [pos-transactions-2026.12][1]: Recovery failed from {es-data-2}{Zp0wR4yUe7Ti2oPa9sDf6G}{10.0.1.12:9300} into {es-data-3}{Hs8vN2kQS4m1cXo7pYt3Wg}{10.0.1.13:9300}; nested: CircuitBreakingException[[parent] Data too large, data for [internal:index/shard/recovery/file_chunk] would be [4128512342/3.8gb], which is larger than the limit of [4080218931/3.7gb], real usage: [4127463766/3.8gb], new bytes reserved: [1048576/1mb]]",
+    "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "no",
+  "allocate_explanation": "Elasticsearch isn't allowed to allocate this shard to any of the nodes in the cluster. Choose a node to which you expect this shard to be allocated, find this node in the node-by-node explanation, and address the reasons which prevent Elasticsearch from allocating this shard there.",
+  "node_allocation_decisions": [
+    {
+      "node_name": "es-data-1",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "max_retry",
+          "decision": "NO",
+          "explanation": "shard has exceeded the maximum number of retries [5] on failed allocation attempts - manually call [POST /_cluster/reroute?retry_failed&metric=none] to retry, [unassigned_info[[reason=ALLOCATION_FAILED], at[2026-12-05T21:03:44.902Z], failed_attempts[5], failed_nodes[[Hs8vN2kQS4m1cXo7pYt3Wg]], delayed=false, last_node[Hs8vN2kQS4m1cXo7pYt3Wg], details[failed shard on node [Hs8vN2kQS4m1cXo7pYt3Wg]: failed recovery, failure org.elasticsearch.indices.recovery.RecoveryFailedException: [pos-transactions-2026.12][1]: Recovery failed from {es-data-2}{Zp0wR4yUe7Ti2oPa9sDf6G}{10.0.1.12:9300} into {es-data-3}{Hs8vN2kQS4m1cXo7pYt3Wg}{10.0.1.13:9300}; nested: CircuitBreakingException[[parent] Data too large, data for [internal:index/shard/recovery/file_chunk] would be [4128512342/3.8gb], which is larger than the limit of [4080218931/3.7gb], real usage: [4127463766/3.8gb], new bytes reserved: [1048576/1mb]]], allocation_status[no_attempt]]]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-2",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "max_retry",
+          "decision": "NO",
+          "explanation": "shard has exceeded the maximum number of retries [5] on failed allocation attempts - manually call [POST /_cluster/reroute?retry_failed&metric=none] to retry, [unassigned_info[[reason=ALLOCATION_FAILED], at[2026-12-05T21:03:44.902Z], failed_attempts[5], failed_nodes[[Hs8vN2kQS4m1cXo7pYt3Wg]], delayed=false, last_node[Hs8vN2kQS4m1cXo7pYt3Wg], details[failed shard on node [Hs8vN2kQS4m1cXo7pYt3Wg]: failed recovery, failure org.elasticsearch.indices.recovery.RecoveryFailedException: [pos-transactions-2026.12][1]: Recovery failed from {es-data-2}{Zp0wR4yUe7Ti2oPa9sDf6G}{10.0.1.12:9300} into {es-data-3}{Hs8vN2kQS4m1cXo7pYt3Wg}{10.0.1.13:9300}; nested: CircuitBreakingException[[parent] Data too large, data for [internal:index/shard/recovery/file_chunk] would be [4128512342/3.8gb], which is larger than the limit of [4080218931/3.7gb], real usage: [4127463766/3.8gb], new bytes reserved: [1048576/1mb]]], allocation_status[no_attempt]]]"
+        },
+        {
+          "decider": "same_shard",
+          "decision": "NO",
+          "explanation": "a copy of this shard is already allocated to this node [[pos-transactions-2026.12][1], node[Zp0wR4yUe7Ti2oPa9sDf6G], [P], s[STARTED], a[id=Wc3nD8yTQp6m2rLx0sKv7E], failed_attempts[0]]"
+        }
+      ]
+    },
+    {
+      "node_name": "es-data-3",
+      "node_decision": "no",
+      "deciders": [
+        {
+          "decider": "max_retry",
+          "decision": "NO",
+          "explanation": "shard has exceeded the maximum number of retries [5] on failed allocation attempts - manually call [POST /_cluster/reroute?retry_failed&metric=none] to retry, [unassigned_info[[reason=ALLOCATION_FAILED], at[2026-12-05T21:03:44.902Z], failed_attempts[5], failed_nodes[[Hs8vN2kQS4m1cXo7pYt3Wg]], delayed=false, last_node[Hs8vN2kQS4m1cXo7pYt3Wg], details[failed shard on node [Hs8vN2kQS4m1cXo7pYt3Wg]: failed recovery, failure org.elasticsearch.indices.recovery.RecoveryFailedException: [pos-transactions-2026.12][1]: Recovery failed from {es-data-2}{Zp0wR4yUe7Ti2oPa9sDf6G}{10.0.1.12:9300} into {es-data-3}{Hs8vN2kQS4m1cXo7pYt3Wg}{10.0.1.13:9300}; nested: CircuitBreakingException[[parent] Data too large, data for [internal:index/shard/recovery/file_chunk] would be [4128512342/3.8gb], which is larger than the limit of [4080218931/3.7gb], real usage: [4127463766/3.8gb], new bytes reserved: [1048576/1mb]]], allocation_status[no_attempt]]]"
+        }
+      ]
+    }
+  ]
+}

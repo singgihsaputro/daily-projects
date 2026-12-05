@@ -1,0 +1,35 @@
+> Task :app:compileReleaseKotlin
+> Task :app:dexBuilderRelease
+> Task :app:minifyReleaseWithR8 FAILED
+ERROR: Missing classes detected while running R8. Please add the missing classes or apply additional keep rules that are generated in /builds/tokomaju/pos-android/app/build/outputs/mapping/release/missing_rules.txt.
+ERROR: R8: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: com.google.crypto.tink.KeysetManager com.google.crypto.tink.KeysetManager.add(com.google.crypto.tink.KeyTemplate) and 12 other contexts)
+Missing class com.google.errorprone.annotations.CheckReturnValue (referenced from: com.google.crypto.tink.InsecureSecretKeyAccess)
+Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.crypto.tink.KeyTemplate and 4 other contexts)
+Missing class com.google.errorprone.annotations.RestrictedApi (referenced from: com.google.crypto.tink.aead.AesGcmKey$Builder)
+Missing class javax.annotation.Nullable (referenced from: java.lang.Integer com.google.crypto.tink.aead.AesGcmParameters.getIdRequirementOrNull() and 9 other contexts)
+Missing class javax.annotation.concurrent.GuardedBy (referenced from: com.google.crypto.tink.internal.MutableSerializationRegistry com.google.crypto.tink.internal.MutableSerializationRegistry.registry)
+Missing class org.bouncycastle.jsse.BCSSLParameters (referenced from: void okhttp3.internal.platform.BouncyCastlePlatform.configureTlsExtensions(javax.net.ssl.SSLSocket, java.lang.String, java.util.List))
+Missing class org.bouncycastle.jsse.BCSSLSocket (referenced from: void okhttp3.internal.platform.BouncyCastlePlatform.configureTlsExtensions(javax.net.ssl.SSLSocket, java.lang.String, java.util.List) and 1 other context)
+Missing class org.bouncycastle.jsse.provider.BouncyCastleJsseProvider (referenced from: void okhttp3.internal.platform.BouncyCastlePlatform.<init>())
+Missing class org.conscrypt.Conscrypt$Version (referenced from: boolean okhttp3.internal.platform.ConscryptPlatform$Companion.atLeastVersion(int, int, int))
+Missing class org.conscrypt.Conscrypt (referenced from: boolean okhttp3.internal.platform.ConscryptPlatform$Companion.atLeastVersion(int, int, int) and 4 other contexts)
+Missing class org.conscrypt.ConscryptHostnameVerifier (referenced from: okhttp3.internal.platform.ConscryptPlatform$DisabledHostnameVerifier)
+Missing class org.openjsse.javax.net.ssl.SSLParameters (referenced from: void okhttp3.internal.platform.OpenJSSEPlatform.configureTlsExtensions(javax.net.ssl.SSLSocket, java.lang.String, java.util.List))
+Missing class org.openjsse.javax.net.ssl.SSLSocket (referenced from: void okhttp3.internal.platform.OpenJSSEPlatform.configureTlsExtensions(javax.net.ssl.SSLSocket, java.lang.String, java.util.List))
+Missing class org.openjsse.net.ssl.OpenJSSE (referenced from: void okhttp3.internal.platform.OpenJSSEPlatform.<init>())
+Missing class org.slf4j.impl.StaticLoggerBinder (referenced from: void org.slf4j.LoggerFactory.bind() and 3 other contexts)
+Missing class java.beans.ConstructorProperties (referenced from: com.fasterxml.jackson.databind.PropertyName com.fasterxml.jackson.databind.ext.Java7SupportImpl.findConstructorName(com.fasterxml.jackson.databind.introspect.AnnotatedParameter))
+Missing class java.beans.Transient (referenced from: java.lang.Boolean com.fasterxml.jackson.databind.ext.Java7SupportImpl.findTransient(com.fasterxml.jackson.databind.introspect.Annotated))
+Missing class io.reactivex.rxjava3.core.Observable (referenced from: java.lang.Object retrofit2.adapter.rxjava3.RxJava3CallAdapter.adapt(retrofit2.Call) and 2 other contexts)
+Missing class io.reactivex.rxjava3.core.Scheduler (referenced from: retrofit2.adapter.rxjava3.RxJava3CallAdapter retrofit2.adapter.rxjava3.RxJava3CallAdapterFactory.scheduler)
+Missing class android.support.v4.content.ContextCompat (referenced from: boolean com.example.escpos.BluetoothPrinter.hasPermission(android.content.Context))
+Missing class com.tokomaju.pos.debug.DebugMenuActivity (referenced from: void com.tokomaju.pos.ui.MainActivity.openDebugMenu())
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:minifyReleaseWithR8'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.R8Task$R8Runnable
+   > Compilation failed to complete
+
+BUILD FAILED in 3m 7s

@@ -4,13 +4,27 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-06
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [elasticsearch-shard-allocation-doctor](2026-12-06/elasticsearch-shard-allocation-doctor/) | Red or yellow Elasticsearch and OpenSearch clusters from saved API output: disk watermarks and the read-only block, more replicas than nodes, allocation left disabled, filters pointing at a removed node, shard limits, failed allocation retries, a primary with no valid copy, missing data tiers, version mismatches, each with the API call that fixes it | Elasticsearch Unassigned Shards Fixer: Red/Yellow Cluster ($1, pending review) |
+| [android-r8-missing-class-fixer](2026-12-06/android-r8-missing-class-fixer/) | Release builds failing in minifyReleaseWithR8: each missing class sorted into safe to ignore, desktop Java, old Support Library, your own code or a real missing dependency, with the exact -dontwarn and -keep rules; R8 full-mode runtime crashes (Gson, Retrofit, classes loaded by name, kotlinx.serialization) and dangerous blanket rules | Android R8 Missing Classes Fixer for Release Builds ($1, pending review) |
+| [indonesian-invoice-tax-checker](2026-12-06/indonesian-invoice-tax-checker/) | PPN and withholding on Indonesian invoices from a CSV recap: 12% charged on the full price in 2025, PPN added on top of an inclusive price, a non-PKP charging PPN, PPh 23 on the total with PPN or not doubled without NPWP, 2% withheld on rent or construction instead of final PPh 4(2), PP 55 vendors, line arithmetic and payments | Indonesian Invoice Tax Checker: PPN 12%, PPh 23, PPh 4(2) ($1, pending review) |
+
+Rejected ideas: nginx error log analyzer (2 web-server log analyzers exist),
+Postgres migration safety linter (8+ listings), Terraform plan review (8), bank
+reconciliation (8), MySQL slow query log (2), inventory count variance and Linux
+OOM killer (exist), a TLA+ request (too broad for one night). Special DPP nilai
+lain rates and PPnBM amounts were left out of the invoice checker; it says so.
+
 ## 2026-12-05
 
 | Skill | Catches | Agensi |
 |---|---|---|
-| [database-deadlock-analyzer](2026-12-05/database-deadlock-analyzer/) | MySQL/InnoDB and PostgreSQL deadlock reports: the two transactions, their statements and locks, the pattern (row order, gap locks on insert, duplicate-key checks, foreign keys, S-to-X upgrades, DDL, advisory locks), repeats grouped, and the fix with a retry | Database Deadlock Analyzer for MySQL and PostgreSQL ($1, pending review) |
-| [indonesian-payroll-thr-bpjs](2026-12-05/indonesian-payroll-thr-bpjs/) | THR full or prorated (daily and piece-rate workers, PKWT/PKWTT leavers, H-7 deadline, 5% late fine), BPJS Kesehatan and Ketenagakerjaan shares with wage caps and the UMK floor, and the December PPh 21 settlement after TER | Indonesian Payroll Calculator: THR, BPJS, PPh 21 ($1, pending review) |
-| [jvm-gc-log-analyzer](2026-12-05/jvm-gc-log-analyzer/) | GC pauses and memory growth from JDK 8 and unified GC logs: leaks, Full GCs and their causes, evacuation failures, humongous allocations, metaspace, System.gc(), ZGC stalls, GC threads starved of CPU | JVM GC Log Analyzer: Pauses, Leaks, Full GCs ($1, pending review) |
+| [database-deadlock-analyzer](2026-12-05/database-deadlock-analyzer/) | MySQL/InnoDB and PostgreSQL deadlock reports: the two transactions, their statements and locks, the pattern (row order, gap locks on insert, duplicate-key checks, foreign keys, S-to-X upgrades, DDL, advisory locks), repeats grouped, and the fix with a retry | Database Deadlock Analyzer for MySQL and PostgreSQL ($1, live) |
+| [indonesian-payroll-thr-bpjs](2026-12-05/indonesian-payroll-thr-bpjs/) | THR full or prorated (daily and piece-rate workers, PKWT/PKWTT leavers, H-7 deadline, 5% late fine), BPJS Kesehatan and Ketenagakerjaan shares with wage caps and the UMK floor, and the December PPh 21 settlement after TER | Indonesian Payroll Calculator: THR, BPJS, PPh 21 ($1, live) |
+| [jvm-gc-log-analyzer](2026-12-05/jvm-gc-log-analyzer/) | GC pauses and memory growth from JDK 8 and unified GC logs: leaks, Full GCs and their causes, evacuation failures, humongous allocations, metaspace, System.gc(), ZGC stalls, GC threads starved of CPU | JVM GC Log Analyzer: Pauses, Leaks, Full GCs ($1, live) |
 
 Rejected ideas: Flutter Android build doctor (exists at $12), Laravel log
 analyzer (exists), OpenAPI breaking-change diff (5 listings), Docker build

@@ -1,0 +1,19 @@
+{
+  "index": "logs-app-2026.12.05",
+  "shard": 3,
+  "primary": false,
+  "current_state": "unassigned",
+  "unassigned_info": {
+    "reason": "NODE_LEFT",
+    "at": "2026-12-05T22:41:02.330Z",
+    "delayed": true,
+    "details": "node_left [q3Lk8sVnT2eW0xYb5cRm1A]",
+    "last_allocation_status": "no_attempt"
+  },
+  "can_allocate": "allocation_delayed",
+  "allocate_explanation": "The node containing this shard copy recently left the cluster. Elasticsearch is waiting for it to return. If the node does not return within [1m] then Elasticsearch will allocate this shard to another node.",
+  "configured_delay": "1m",
+  "configured_delay_in_millis": 60000,
+  "remaining_delay": "41.7s",
+  "remaining_delay_in_millis": 41712
+}

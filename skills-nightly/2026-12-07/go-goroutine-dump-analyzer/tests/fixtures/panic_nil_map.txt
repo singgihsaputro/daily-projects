@@ -1,0 +1,14 @@
+2025/11/28 02:00:04 import: reading /data/supplier/harga_sumber_rejeki.csv
+2025/11/28 02:00:04 import: 1824 rows
+panic: assignment to entry in nil map
+
+goroutine 1 [running]:
+github.com/tokomaju/kasir/internal/importer.(*Batch).Add(0xc0001a2000, {0xc00012e0a8, 0x8}, 0x2)
+	/build/internal/importer/batch.go:34 +0x8f
+github.com/tokomaju/kasir/internal/importer.(*CSV).Load(0xc000118080, {0x9b6f40, 0xc0002400e0})
+	/build/internal/importer/csv.go:61 +0x1c5
+main.run({0xc000020090, 0x1, 0x1})
+	/build/cmd/import-harga/main.go:47 +0x2b4
+main.main()
+	/build/cmd/import-harga/main.go:22 +0x25
+exit status 2

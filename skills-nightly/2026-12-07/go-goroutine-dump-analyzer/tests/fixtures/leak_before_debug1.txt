@@ -1,0 +1,41 @@
+goroutine profile: total 141
+120 @ 0x43e2b6 0x40a1fc 0x409d78 0x6f0b15 0x471c41
+#	0x6f0b14	github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1+0x54	/build/internal/notify/client.go:88
+
+12 @ 0x43e2b6 0x436e17 0x46b2e5 0x4f2a47 0x4f3d3a 0x4f3d28 0x5a4c25 0x5b3405 0x6a1a8f 0x5c7a1f 0x5c7b7a 0x6a5d52 0x471c41
+#	0x46b2e4	internal/poll.runtime_pollWait+0x84		/usr/local/go/src/runtime/netpoll.go:345
+#	0x4f2a46	internal/poll.(*pollDesc).wait+0x26		/usr/local/go/src/internal/poll/fd_poll_runtime.go:84
+#	0x4f3d39	internal/poll.(*pollDesc).waitRead+0x279	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89
+#	0x4f3d27	internal/poll.(*FD).Read+0x267			/usr/local/go/src/internal/poll/fd_unix.go:164
+#	0x5a4c24	net.(*netFD).Read+0x24				/usr/local/go/src/net/fd_posix.go:55
+#	0x5b3404	net.(*conn).Read+0x44				/usr/local/go/src/net/net.go:185
+#	0x6a1a8e	net/http.(*connReader).Read+0x14e		/usr/local/go/src/net/http/server.go:789
+#	0x5c7a1e	bufio.(*Reader).fill+0xfe			/usr/local/go/src/bufio/bufio.go:110
+#	0x5c7b79	bufio.(*Reader).Peek+0x59			/usr/local/go/src/bufio/bufio.go:148
+#	0x6a5d51	net/http.(*conn).serve+0x6f1			/usr/local/go/src/net/http/server.go:2074
+
+3 @ 0x43e2b6 0x44f705 0x6f0c61 0x6f8a3e 0x6a9a49 0x6ab1ad 0x6aa64e 0x6a5d52 0x471c41
+#	0x6f0c60	github.com/tokomaju/kasir/internal/notify.(*Client).Send+0x160	/build/internal/notify/client.go:94
+#	0x6f8a3d	github.com/tokomaju/kasir/internal/api.(*Handler).checkout+0x1dd	/build/internal/api/checkout.go:71
+#	0x6a9a48	net/http.HandlerFunc.ServeHTTP+0x28		/usr/local/go/src/net/http/server.go:2171
+#	0x6a5d51	net/http.(*conn).serve+0x6f1			/usr/local/go/src/net/http/server.go:2044
+
+1 @ 0x43e2b6 0x436e17 0x46b2e5 0x4f2a47 0x4f3fdc 0x4f3fca 0x5a5d45 0x5c0a2e 0x5bfa31 0x6ab8d5 0x6ab4f1 0x70a1c5 0x43dd27 0x471c41
+#	0x46b2e4	internal/poll.runtime_pollWait+0x84		/usr/local/go/src/runtime/netpoll.go:345
+#	0x4f3fdb	internal/poll.(*FD).Accept+0x29b		/usr/local/go/src/internal/poll/fd_unix.go:611
+#	0x5a5d44	net.(*netFD).accept+0x24			/usr/local/go/src/net/fd_unix.go:172
+#	0x6ab8d4	net/http.(*Server).Serve+0x344			/usr/local/go/src/net/http/server.go:3260
+#	0x70a1c4	main.main+0x584					/build/cmd/kasir/main.go:58
+
+1 @ 0x43e2b6 0x44f705 0x5e1a07 0x471c41
+#	0x5e1a06	database/sql.(*DB).connectionOpener+0x86	/usr/local/go/src/database/sql/sql.go:1218
+
+1 @ 0x43e2b6 0x44f705 0x6f2a11 0x471c41
+#	0x6f2a10	github.com/tokomaju/kasir/internal/stock.(*Syncer).run+0xf0	/build/internal/stock/sync.go:33
+
+1 @ 0x471c41 0x4682c5 0x5e6a5c 0x471c41
+#	0x4682c4	os/signal.signal_recv+0x24	/usr/local/go/src/runtime/sigqueue.go:152
+#	0x5e6a5b	os/signal.loop+0x1b		/usr/local/go/src/os/signal/signal_unix.go:23
+
+1 @ 0x43e2b6 0x40a1fc 0x409d78 0x6f0b15 0x471c41
+#	0x6f0c14	github.com/tokomaju/kasir/internal/report.(*Mailer).queue+0x54	/build/internal/report/mail.go:40

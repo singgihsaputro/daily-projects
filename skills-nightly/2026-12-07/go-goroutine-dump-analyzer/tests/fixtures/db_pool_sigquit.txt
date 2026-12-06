@@ -1,0 +1,1964 @@
+SIGQUIT: quit
+PC=0x4728e1 m=0 sigcode=0
+
+goroutine 0 gp=0x1b1c7a0 m=0 mp=0x1b1d5e0 [idle]:
+runtime.futex(0x1b1d720, 0x80, 0x0, 0x0, 0x0, 0x0)
+	/usr/local/go/src/runtime/sys_linux_amd64.s:557 +0x21
+runtime.futexsleep(0x7ffd3b2a1c68?, 0x43d2b0?, 0x1b1c7a0?)
+	/usr/local/go/src/runtime/os_linux.go:69 +0x30
+
+goroutine 1 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5e28, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x2c8
+internal/poll.(*pollDesc).wait(0xc0002530ca)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x6a
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x1b1
+internal/poll.(*FD).Accept(0xc000424205)
+	/usr/local/go/src/internal/poll/fd_unix.go:611 +0x5e
+net.(*netFD).accept(0xc0009a73cf)
+	/usr/local/go/src/net/fd_unix.go:172 +0x5eb
+net.(*TCPListener).accept(0xc000a7d210)
+	/usr/local/go/src/net/tcpsock_posix.go:159 +0x1b0
+net.(*TCPListener).Accept(0xc000d1930b)
+	/usr/local/go/src/net/tcpsock.go:327 +0x27
+net/http.(*Server).Serve(0xc000d29f0b)
+	/usr/local/go/src/net/http/server.go:3260 +0x2ae
+net/http.(*Server).ListenAndServe(0xc00069b3e3)
+	/usr/local/go/src/net/http/server.go:3189 +0x57d
+main.main()
+	/build/cmd/kasir/main.go:58 +0x309
+
+goroutine 6 [syscall]:
+os/signal.signal_recv()
+	/usr/local/go/src/runtime/sigqueue.go:152 +0x18b
+os/signal.loop()
+	/usr/local/go/src/os/signal/signal_unix.go:23 +0x507
+created by os/signal.Notify.func1.1 in goroutine 1
+	/usr/local/go/src/os/signal/signal.go:151 +0x28f
+
+goroutine 21 [select]:
+database/sql.(*DB).connectionOpener(0xc00014f388)
+	/usr/local/go/src/database/sql/sql.go:1218 +0x1b0
+created by database/sql.OpenDB in goroutine 1
+	/usr/local/go/src/database/sql/sql.go:791 +0x50
+
+goroutine 300 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc0008d4caa)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x3ee
+created by database/sql.(*Rows).initContextClose in goroutine 299
+	/usr/local/go/src/database/sql/sql.go:2949 +0x91
+
+goroutine 302 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc0001af48c)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x339
+created by database/sql.(*Rows).initContextClose in goroutine 301
+	/usr/local/go/src/database/sql/sql.go:2949 +0x55f
+
+goroutine 304 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc0002890bb)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x52d
+created by database/sql.(*Rows).initContextClose in goroutine 303
+	/usr/local/go/src/database/sql/sql.go:2949 +0x455
+
+goroutine 306 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc000a82ed5)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x15f
+created by database/sql.(*Rows).initContextClose in goroutine 305
+	/usr/local/go/src/database/sql/sql.go:2949 +0x33e
+
+goroutine 308 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc000466b31)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x357
+created by database/sql.(*Rows).initContextClose in goroutine 307
+	/usr/local/go/src/database/sql/sql.go:2949 +0x254
+
+goroutine 310 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc0004fbe98)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x367
+created by database/sql.(*Rows).initContextClose in goroutine 309
+	/usr/local/go/src/database/sql/sql.go:2949 +0x79
+
+goroutine 312 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc000bfce71)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x498
+created by database/sql.(*Rows).initContextClose in goroutine 311
+	/usr/local/go/src/database/sql/sql.go:2949 +0x2eb
+
+goroutine 314 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc0006b9c2a)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x35
+created by database/sql.(*Rows).initContextClose in goroutine 313
+	/usr/local/go/src/database/sql/sql.go:2949 +0x2f9
+
+goroutine 316 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc000337bcd)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x330
+created by database/sql.(*Rows).initContextClose in goroutine 315
+	/usr/local/go/src/database/sql/sql.go:2949 +0x5e3
+
+goroutine 318 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc000352388)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x1c
+created by database/sql.(*Rows).initContextClose in goroutine 317
+	/usr/local/go/src/database/sql/sql.go:2949 +0x389
+
+goroutine 320 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc0006d7b31)
+	/usr/local/go/src/database/sql/sql.go:2974 +0xf8
+created by database/sql.(*Rows).initContextClose in goroutine 319
+	/usr/local/go/src/database/sql/sql.go:2949 +0xc9
+
+goroutine 322 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc00094ea6a)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x2fa
+created by database/sql.(*Rows).initContextClose in goroutine 321
+	/usr/local/go/src/database/sql/sql.go:2949 +0x3bf
+
+goroutine 324 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc00022460c)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x2e
+created by database/sql.(*Rows).initContextClose in goroutine 323
+	/usr/local/go/src/database/sql/sql.go:2949 +0x79
+
+goroutine 326 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc000257aab)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x530
+created by database/sql.(*Rows).initContextClose in goroutine 325
+	/usr/local/go/src/database/sql/sql.go:2949 +0x33c
+
+goroutine 328 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc00093a73f)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x50a
+created by database/sql.(*Rows).initContextClose in goroutine 327
+	/usr/local/go/src/database/sql/sql.go:2949 +0x307
+
+goroutine 330 [select, 5 minutes]:
+database/sql.(*Rows).awaitDone(0xc00082247d)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x16f
+created by database/sql.(*Rows).initContextClose in goroutine 329
+	/usr/local/go/src/database/sql/sql.go:2949 +0x13a
+
+goroutine 332 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc000498605)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x15b
+created by database/sql.(*Rows).initContextClose in goroutine 331
+	/usr/local/go/src/database/sql/sql.go:2949 +0x43b
+
+goroutine 334 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc000eded8d)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x99
+created by database/sql.(*Rows).initContextClose in goroutine 333
+	/usr/local/go/src/database/sql/sql.go:2949 +0xee
+
+goroutine 336 [select, 4 minutes]:
+database/sql.(*Rows).awaitDone(0xc0007e920a)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x1a4
+created by database/sql.(*Rows).initContextClose in goroutine 335
+	/usr/local/go/src/database/sql/sql.go:2949 +0x279
+
+goroutine 338 [select, 3 minutes]:
+database/sql.(*Rows).awaitDone(0xc000d758c9)
+	/usr/local/go/src/database/sql/sql.go:2974 +0x69
+created by database/sql.(*Rows).initContextClose in goroutine 337
+	/usr/local/go/src/database/sql/sql.go:2949 +0x3ec
+
+goroutine 340 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0000ea9f4)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x4ec
+database/sql.(*DB).query(0xc000ee1955)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x527
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x32a
+database/sql.(*DB).retry(0xc000171764)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x5c2
+database/sql.(*DB).QueryContext(0xc0009fcecb)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x591
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000d41615)
+	/build/internal/report/repo.go:52 +0x158
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000a4ec4d)
+	/build/internal/api/report.go:31 +0x1d6
+net/http.HandlerFunc.ServeHTTP(0xc0009ffd55)
+	/usr/local/go/src/net/http/server.go:2171 +0x34c
+net/http.(*ServeMux).ServeHTTP(0xc0009e5ee2)
+	/usr/local/go/src/net/http/server.go:2688 +0x1a1
+net/http.serverHandler.ServeHTTP(0xc000d545a5)
+	/usr/local/go/src/net/http/server.go:3142 +0x3d8
+net/http.(*conn).serve(0xc0002fd6d4)
+	/usr/local/go/src/net/http/server.go:2044 +0x495
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1ce
+
+goroutine 341 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0006755b9)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x434
+database/sql.(*DB).query(0xc000290f00)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x321
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x2ef
+database/sql.(*DB).retry(0xc0002080a4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x142
+database/sql.(*DB).QueryContext(0xc000403f40)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5dc
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000d1ce6b)
+	/build/internal/report/repo.go:52 +0x19a
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0000b8577)
+	/build/internal/api/report.go:31 +0x48f
+net/http.HandlerFunc.ServeHTTP(0xc000d8ad18)
+	/usr/local/go/src/net/http/server.go:2171 +0x570
+net/http.(*ServeMux).ServeHTTP(0xc0000ac2cd)
+	/usr/local/go/src/net/http/server.go:2688 +0x567
+net/http.serverHandler.ServeHTTP(0xc000d7948d)
+	/usr/local/go/src/net/http/server.go:3142 +0x2a7
+net/http.(*conn).serve(0xc0001f239e)
+	/usr/local/go/src/net/http/server.go:2044 +0x32e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4db
+
+goroutine 342 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0008dd032)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x514
+database/sql.(*DB).query(0xc000c830a7)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x283
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x541
+database/sql.(*DB).retry(0xc0006c89d4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x287
+database/sql.(*DB).QueryContext(0xc0009626e3)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x20e
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0006dfd49)
+	/build/internal/report/repo.go:52 +0x32d
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000a9a9ea)
+	/build/internal/api/report.go:31 +0x300
+net/http.HandlerFunc.ServeHTTP(0xc0007360ca)
+	/usr/local/go/src/net/http/server.go:2171 +0x417
+net/http.(*ServeMux).ServeHTTP(0xc0007137e0)
+	/usr/local/go/src/net/http/server.go:2688 +0x17e
+net/http.serverHandler.ServeHTTP(0xc00006fbec)
+	/usr/local/go/src/net/http/server.go:3142 +0x17
+net/http.(*conn).serve(0xc0009f6fb2)
+	/usr/local/go/src/net/http/server.go:2044 +0x3fa
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3c8
+
+goroutine 343 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0007362b8)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x502
+database/sql.(*DB).query(0xc000c8ac6f)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3ba
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x17f
+database/sql.(*DB).retry(0xc000d07eda)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x3d9
+database/sql.(*DB).QueryContext(0xc000677cd6)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xeb
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000122ed1)
+	/build/internal/report/repo.go:52 +0x117
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0005ccb93)
+	/build/internal/api/report.go:31 +0x381
+net/http.HandlerFunc.ServeHTTP(0xc0005e866b)
+	/usr/local/go/src/net/http/server.go:2171 +0xcb
+net/http.(*ServeMux).ServeHTTP(0xc000ce625a)
+	/usr/local/go/src/net/http/server.go:2688 +0x399
+net/http.serverHandler.ServeHTTP(0xc000821c8f)
+	/usr/local/go/src/net/http/server.go:3142 +0x424
+net/http.(*conn).serve(0xc000a9376d)
+	/usr/local/go/src/net/http/server.go:2044 +0x63
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x63
+
+goroutine 344 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000160dbf)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x5ee
+database/sql.(*DB).query(0xc000515056)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5d3
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x427
+database/sql.(*DB).retry(0xc0001578c7)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x7f
+database/sql.(*DB).QueryContext(0xc000c186ee)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x418
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000e61609)
+	/build/internal/report/repo.go:52 +0x315
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000a81a56)
+	/build/internal/api/report.go:31 +0x126
+net/http.HandlerFunc.ServeHTTP(0xc000079e87)
+	/usr/local/go/src/net/http/server.go:2171 +0x97
+net/http.(*ServeMux).ServeHTTP(0xc0009e3737)
+	/usr/local/go/src/net/http/server.go:2688 +0x5eb
+net/http.serverHandler.ServeHTTP(0xc000b24aed)
+	/usr/local/go/src/net/http/server.go:3142 +0xf0
+net/http.(*conn).serve(0xc0003296cd)
+	/usr/local/go/src/net/http/server.go:2044 +0x11d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3ff
+
+goroutine 345 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000f5e64f)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x162
+database/sql.(*DB).query(0xc000b0a679)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5d4
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1d4
+database/sql.(*DB).retry(0xc00011c5ab)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2de
+database/sql.(*DB).QueryContext(0xc0009d4619)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x214
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00029a4fb)
+	/build/internal/report/repo.go:52 +0x2a7
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000e68376)
+	/build/internal/api/report.go:31 +0x4f8
+net/http.HandlerFunc.ServeHTTP(0xc0004765ea)
+	/usr/local/go/src/net/http/server.go:2171 +0x3b6
+net/http.(*ServeMux).ServeHTTP(0xc00025c127)
+	/usr/local/go/src/net/http/server.go:2688 +0x218
+net/http.serverHandler.ServeHTTP(0xc00081915a)
+	/usr/local/go/src/net/http/server.go:3142 +0x3e7
+net/http.(*conn).serve(0xc0003654ad)
+	/usr/local/go/src/net/http/server.go:2044 +0x4cc
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x22a
+
+goroutine 346 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00052af10)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x30a
+database/sql.(*DB).query(0xc0000a6de4)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1a7
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x184
+database/sql.(*DB).retry(0xc000684983)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x15a
+database/sql.(*DB).QueryContext(0xc000a3f65e)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x249
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000aeff81)
+	/build/internal/report/repo.go:52 +0x2af
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000e639cb)
+	/build/internal/api/report.go:31 +0x313
+net/http.HandlerFunc.ServeHTTP(0xc0002c32ad)
+	/usr/local/go/src/net/http/server.go:2171 +0x22d
+net/http.(*ServeMux).ServeHTTP(0xc0001e75cc)
+	/usr/local/go/src/net/http/server.go:2688 +0x44e
+net/http.serverHandler.ServeHTTP(0xc0000d6f2f)
+	/usr/local/go/src/net/http/server.go:3142 +0x527
+net/http.(*conn).serve(0xc000dcb8d3)
+	/usr/local/go/src/net/http/server.go:2044 +0x2f0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3af
+
+goroutine 347 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000418524)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x459
+database/sql.(*DB).query(0xc000a23903)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x337
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5f7
+database/sql.(*DB).retry(0xc000cd3424)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x308
+database/sql.(*DB).QueryContext(0xc00044c6ed)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x311
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000fe914b)
+	/build/internal/report/repo.go:52 +0x303
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00094cde6)
+	/build/internal/api/report.go:31 +0x13b
+net/http.HandlerFunc.ServeHTTP(0xc0005d396f)
+	/usr/local/go/src/net/http/server.go:2171 +0x2b5
+net/http.(*ServeMux).ServeHTTP(0xc000c4bf64)
+	/usr/local/go/src/net/http/server.go:2688 +0xb6
+net/http.serverHandler.ServeHTTP(0xc00072395e)
+	/usr/local/go/src/net/http/server.go:3142 +0x1e7
+net/http.(*conn).serve(0xc0002e3fe2)
+	/usr/local/go/src/net/http/server.go:2044 +0x4fc
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x72
+
+goroutine 348 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d2e001)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x430
+database/sql.(*DB).query(0xc00041ef5e)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x28b
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x52d
+database/sql.(*DB).retry(0xc000f848f9)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x4bf
+database/sql.(*DB).QueryContext(0xc000eeaf80)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x55f
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000e64e19)
+	/build/internal/report/repo.go:52 +0x290
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000bca86d)
+	/build/internal/api/report.go:31 +0x13
+net/http.HandlerFunc.ServeHTTP(0xc000c0433e)
+	/usr/local/go/src/net/http/server.go:2171 +0x55
+net/http.(*ServeMux).ServeHTTP(0xc00039bd3c)
+	/usr/local/go/src/net/http/server.go:2688 +0x141
+net/http.serverHandler.ServeHTTP(0xc0004b7d1d)
+	/usr/local/go/src/net/http/server.go:3142 +0x4fd
+net/http.(*conn).serve(0xc000a12880)
+	/usr/local/go/src/net/http/server.go:2044 +0x385
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x367
+
+goroutine 349 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000e64245)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x71
+database/sql.(*DB).query(0xc00022cc47)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3f8
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1e1
+database/sql.(*DB).retry(0xc0009dce12)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x549
+database/sql.(*DB).QueryContext(0xc0000cab5f)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x3d
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0000eecb3)
+	/build/internal/report/repo.go:52 +0x15
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000922eda)
+	/build/internal/api/report.go:31 +0x2e6
+net/http.HandlerFunc.ServeHTTP(0xc0004ec1d3)
+	/usr/local/go/src/net/http/server.go:2171 +0xe9
+net/http.(*ServeMux).ServeHTTP(0xc00086e925)
+	/usr/local/go/src/net/http/server.go:2688 +0x2eb
+net/http.serverHandler.ServeHTTP(0xc00089bba3)
+	/usr/local/go/src/net/http/server.go:3142 +0x1db
+net/http.(*conn).serve(0xc0006ac9fe)
+	/usr/local/go/src/net/http/server.go:2044 +0x4bb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x278
+
+goroutine 350 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00035456d)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x2fe
+database/sql.(*DB).query(0xc000a0b9d8)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3dc
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x154
+database/sql.(*DB).retry(0xc000237ee4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2c
+database/sql.(*DB).QueryContext(0xc000f0c46c)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x202
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000b61cec)
+	/build/internal/report/repo.go:52 +0x141
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000746b1b)
+	/build/internal/api/report.go:31 +0xd4
+net/http.HandlerFunc.ServeHTTP(0xc000114c96)
+	/usr/local/go/src/net/http/server.go:2171 +0x52b
+net/http.(*ServeMux).ServeHTTP(0xc000260a82)
+	/usr/local/go/src/net/http/server.go:2688 +0x562
+net/http.serverHandler.ServeHTTP(0xc000c93b62)
+	/usr/local/go/src/net/http/server.go:3142 +0x238
+net/http.(*conn).serve(0xc00067e662)
+	/usr/local/go/src/net/http/server.go:2044 +0x22d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x27
+
+goroutine 351 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000a61b45)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x48f
+database/sql.(*DB).query(0xc000e58673)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x2dd
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x4d1
+database/sql.(*DB).retry(0xc000a6464f)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x4b0
+database/sql.(*DB).QueryContext(0xc0007299e0)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x4e0
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000f0e987)
+	/build/internal/report/repo.go:52 +0x434
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000bcc81f)
+	/build/internal/api/report.go:31 +0x401
+net/http.HandlerFunc.ServeHTTP(0xc000409d80)
+	/usr/local/go/src/net/http/server.go:2171 +0x162
+net/http.(*ServeMux).ServeHTTP(0xc000e84c00)
+	/usr/local/go/src/net/http/server.go:2688 +0x10
+net/http.serverHandler.ServeHTTP(0xc0000c43b6)
+	/usr/local/go/src/net/http/server.go:3142 +0x8e
+net/http.(*conn).serve(0xc00089122e)
+	/usr/local/go/src/net/http/server.go:2044 +0x43
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x34f
+
+goroutine 352 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0003dd7dc)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x156
+database/sql.(*DB).query(0xc0000ff1f0)
+	/usr/local/go/src/database/sql/sql.go:1721 +0xe6
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x29
+database/sql.(*DB).retry(0xc0009dd5f2)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x478
+database/sql.(*DB).QueryContext(0xc000a92409)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x1a3
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000256b94)
+	/build/internal/report/repo.go:52 +0x35e
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0003413a1)
+	/build/internal/api/report.go:31 +0x435
+net/http.HandlerFunc.ServeHTTP(0xc0009cab53)
+	/usr/local/go/src/net/http/server.go:2171 +0x534
+net/http.(*ServeMux).ServeHTTP(0xc00082c75b)
+	/usr/local/go/src/net/http/server.go:2688 +0x53e
+net/http.serverHandler.ServeHTTP(0xc000a53ded)
+	/usr/local/go/src/net/http/server.go:3142 +0x362
+net/http.(*conn).serve(0xc000d139b9)
+	/usr/local/go/src/net/http/server.go:2044 +0x4f7
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x175
+
+goroutine 353 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc00011530b)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x276
+database/sql.(*DB).query(0xc000a13f2a)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x73
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5db
+database/sql.(*DB).retry(0xc000c970fe)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x3e2
+database/sql.(*DB).QueryContext(0xc000b8245d)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x45e
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00002a01d)
+	/build/internal/report/repo.go:52 +0x310
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000d92cba)
+	/build/internal/api/report.go:31 +0x38e
+net/http.HandlerFunc.ServeHTTP(0xc000bfc49a)
+	/usr/local/go/src/net/http/server.go:2171 +0x3c8
+net/http.(*ServeMux).ServeHTTP(0xc000159a3e)
+	/usr/local/go/src/net/http/server.go:2688 +0x54e
+net/http.serverHandler.ServeHTTP(0xc00074d634)
+	/usr/local/go/src/net/http/server.go:3142 +0x177
+net/http.(*conn).serve(0xc0003ad7c1)
+	/usr/local/go/src/net/http/server.go:2044 +0xe7
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x227
+
+goroutine 354 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000a5de7a)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x5f
+database/sql.(*DB).query(0xc000208e65)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x2bf
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x59f
+database/sql.(*DB).retry(0xc000f25ea8)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x22b
+database/sql.(*DB).QueryContext(0xc000b730f0)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x7b
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0004517c5)
+	/build/internal/report/repo.go:52 +0x526
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0008ec508)
+	/build/internal/api/report.go:31 +0x57f
+net/http.HandlerFunc.ServeHTTP(0xc00070a126)
+	/usr/local/go/src/net/http/server.go:2171 +0x58c
+net/http.(*ServeMux).ServeHTTP(0xc000cad7dc)
+	/usr/local/go/src/net/http/server.go:2688 +0x43f
+net/http.serverHandler.ServeHTTP(0xc000f9cde5)
+	/usr/local/go/src/net/http/server.go:3142 +0x22f
+net/http.(*conn).serve(0xc0004cad8e)
+	/usr/local/go/src/net/http/server.go:2044 +0x532
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1cc
+
+goroutine 355 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000e24aa4)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x41f
+database/sql.(*DB).query(0xc00004e5f6)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x16b
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x225
+database/sql.(*DB).retry(0xc000e89a95)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x1f3
+database/sql.(*DB).QueryContext(0xc000d87b26)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x1af
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000f2d7b8)
+	/build/internal/report/repo.go:52 +0x156
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000c003c6)
+	/build/internal/api/report.go:31 +0x2ad
+net/http.HandlerFunc.ServeHTTP(0xc0003222c8)
+	/usr/local/go/src/net/http/server.go:2171 +0x32c
+net/http.(*ServeMux).ServeHTTP(0xc000551c18)
+	/usr/local/go/src/net/http/server.go:2688 +0x4df
+net/http.serverHandler.ServeHTTP(0xc0003e3a19)
+	/usr/local/go/src/net/http/server.go:3142 +0x319
+net/http.(*conn).serve(0xc000e95666)
+	/usr/local/go/src/net/http/server.go:2044 +0x51b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x59a
+
+goroutine 356 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc00079de33)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x44e
+database/sql.(*DB).query(0xc000b3971b)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1d
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x46
+database/sql.(*DB).retry(0xc00070ed41)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x5dc
+database/sql.(*DB).QueryContext(0xc0003cdc2e)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x4a0
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000e37f8b)
+	/build/internal/report/repo.go:52 +0x286
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000cb092b)
+	/build/internal/api/report.go:31 +0x1c2
+net/http.HandlerFunc.ServeHTTP(0xc000653d79)
+	/usr/local/go/src/net/http/server.go:2171 +0x50b
+net/http.(*ServeMux).ServeHTTP(0xc00096d856)
+	/usr/local/go/src/net/http/server.go:2688 +0xaf
+net/http.serverHandler.ServeHTTP(0xc00091b13f)
+	/usr/local/go/src/net/http/server.go:3142 +0x16f
+net/http.(*conn).serve(0xc00026042c)
+	/usr/local/go/src/net/http/server.go:2044 +0x53
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x47
+
+goroutine 357 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0001c4f46)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x509
+database/sql.(*DB).query(0xc000eecf97)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x15b
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x2d2
+database/sql.(*DB).retry(0xc000fb376a)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x132
+database/sql.(*DB).QueryContext(0xc000b463af)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x4a
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00008e716)
+	/build/internal/report/repo.go:52 +0x65
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000246e53)
+	/build/internal/api/report.go:31 +0x59a
+net/http.HandlerFunc.ServeHTTP(0xc000a5bf58)
+	/usr/local/go/src/net/http/server.go:2171 +0x522
+net/http.(*ServeMux).ServeHTTP(0xc0000beade)
+	/usr/local/go/src/net/http/server.go:2688 +0x5a3
+net/http.serverHandler.ServeHTTP(0xc000125d27)
+	/usr/local/go/src/net/http/server.go:3142 +0x5f4
+net/http.(*conn).serve(0xc0000cf3d0)
+	/usr/local/go/src/net/http/server.go:2044 +0x96
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4c9
+
+goroutine 358 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc00034061f)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x455
+database/sql.(*DB).query(0xc000e52af0)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x560
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x97
+database/sql.(*DB).retry(0xc000e234f9)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x5c0
+database/sql.(*DB).QueryContext(0xc000f2bf55)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x322
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0001c6bf2)
+	/build/internal/report/repo.go:52 +0x208
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00035aa4a)
+	/build/internal/api/report.go:31 +0x1b0
+net/http.HandlerFunc.ServeHTTP(0xc0001daa0c)
+	/usr/local/go/src/net/http/server.go:2171 +0x55
+net/http.(*ServeMux).ServeHTTP(0xc00009d032)
+	/usr/local/go/src/net/http/server.go:2688 +0x522
+net/http.serverHandler.ServeHTTP(0xc00017646a)
+	/usr/local/go/src/net/http/server.go:3142 +0x51d
+net/http.(*conn).serve(0xc000a2dbbd)
+	/usr/local/go/src/net/http/server.go:2044 +0x25c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3e1
+
+goroutine 359 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00022f598)
+	/usr/local/go/src/database/sql/sql.go:1347 +0xd8
+database/sql.(*DB).query(0xc000cbbe5e)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x53b
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1b3
+database/sql.(*DB).retry(0xc0004c61b0)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x29d
+database/sql.(*DB).QueryContext(0xc0005725e6)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x373
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00043db5b)
+	/build/internal/report/repo.go:52 +0x3a
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0005ad4a2)
+	/build/internal/api/report.go:31 +0x21d
+net/http.HandlerFunc.ServeHTTP(0xc000ef1add)
+	/usr/local/go/src/net/http/server.go:2171 +0x252
+net/http.(*ServeMux).ServeHTTP(0xc0000d6478)
+	/usr/local/go/src/net/http/server.go:2688 +0x5c9
+net/http.serverHandler.ServeHTTP(0xc000c385a8)
+	/usr/local/go/src/net/http/server.go:3142 +0x301
+net/http.(*conn).serve(0xc000ea0ba8)
+	/usr/local/go/src/net/http/server.go:2044 +0x2a1
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4e0
+
+goroutine 360 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000daf3dd)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x25d
+database/sql.(*DB).query(0xc0009f4753)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x4f
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x35d
+database/sql.(*DB).retry(0xc00008ffe3)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x38d
+database/sql.(*DB).QueryContext(0xc00085c46f)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xd9
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00059c6ae)
+	/build/internal/report/repo.go:52 +0x3d0
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000b56490)
+	/build/internal/api/report.go:31 +0x72
+net/http.HandlerFunc.ServeHTTP(0xc0008ab28a)
+	/usr/local/go/src/net/http/server.go:2171 +0x497
+net/http.(*ServeMux).ServeHTTP(0xc000387169)
+	/usr/local/go/src/net/http/server.go:2688 +0x5c7
+net/http.serverHandler.ServeHTTP(0xc000ddbbb7)
+	/usr/local/go/src/net/http/server.go:3142 +0xca
+net/http.(*conn).serve(0xc00094151c)
+	/usr/local/go/src/net/http/server.go:2044 +0x25c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x16c
+
+goroutine 361 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000015522)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x440
+database/sql.(*DB).query(0xc00034b893)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x25e
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x7e
+database/sql.(*DB).retry(0xc000021dd8)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2d8
+database/sql.(*DB).QueryContext(0xc0007ea693)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xd3
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0007ed1e6)
+	/build/internal/report/repo.go:52 +0x59f
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000ccf93e)
+	/build/internal/api/report.go:31 +0x189
+net/http.HandlerFunc.ServeHTTP(0xc000f8978c)
+	/usr/local/go/src/net/http/server.go:2171 +0x404
+net/http.(*ServeMux).ServeHTTP(0xc00098b1ac)
+	/usr/local/go/src/net/http/server.go:2688 +0x2d7
+net/http.serverHandler.ServeHTTP(0xc000f60b7e)
+	/usr/local/go/src/net/http/server.go:3142 +0x42f
+net/http.(*conn).serve(0xc00043b50c)
+	/usr/local/go/src/net/http/server.go:2044 +0x4af
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x155
+
+goroutine 362 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d1b3a1)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x1c7
+database/sql.(*DB).query(0xc000f133b9)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5a8
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1ea
+database/sql.(*DB).retry(0xc00080919c)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x163
+database/sql.(*DB).QueryContext(0xc0001d23ed)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x527
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000c54da1)
+	/build/internal/report/repo.go:52 +0xb5
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0007e83c1)
+	/build/internal/api/report.go:31 +0x5a3
+net/http.HandlerFunc.ServeHTTP(0xc00090ae62)
+	/usr/local/go/src/net/http/server.go:2171 +0xe6
+net/http.(*ServeMux).ServeHTTP(0xc000a1c02a)
+	/usr/local/go/src/net/http/server.go:2688 +0x2ac
+net/http.serverHandler.ServeHTTP(0xc0005c09b8)
+	/usr/local/go/src/net/http/server.go:3142 +0xd2
+net/http.(*conn).serve(0xc00067b9aa)
+	/usr/local/go/src/net/http/server.go:2044 +0x338
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xc0
+
+goroutine 363 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000e47161)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x53a
+database/sql.(*DB).query(0xc0000771ce)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x309
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1b6
+database/sql.(*DB).retry(0xc0004e9aa6)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x22b
+database/sql.(*DB).QueryContext(0xc0006e9565)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x46c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000814dff)
+	/build/internal/report/repo.go:52 +0x16e
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000621a24)
+	/build/internal/api/report.go:31 +0x51b
+net/http.HandlerFunc.ServeHTTP(0xc0003ccb9b)
+	/usr/local/go/src/net/http/server.go:2171 +0x3bf
+net/http.(*ServeMux).ServeHTTP(0xc000217b3d)
+	/usr/local/go/src/net/http/server.go:2688 +0x450
+net/http.serverHandler.ServeHTTP(0xc00099162c)
+	/usr/local/go/src/net/http/server.go:3142 +0x593
+net/http.(*conn).serve(0xc000c1c3ea)
+	/usr/local/go/src/net/http/server.go:2044 +0x4e7
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x53b
+
+goroutine 364 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0005a3657)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x4b7
+database/sql.(*DB).query(0xc00054a000)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x43c
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x14e
+database/sql.(*DB).retry(0xc000df3521)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x3aa
+database/sql.(*DB).QueryContext(0xc000aa7f65)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x47e
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000bef2e0)
+	/build/internal/report/repo.go:52 +0x2a6
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0002c67a9)
+	/build/internal/api/report.go:31 +0x3c4
+net/http.HandlerFunc.ServeHTTP(0xc000715511)
+	/usr/local/go/src/net/http/server.go:2171 +0x593
+net/http.(*ServeMux).ServeHTTP(0xc000c6ffd9)
+	/usr/local/go/src/net/http/server.go:2688 +0x21e
+net/http.serverHandler.ServeHTTP(0xc000954478)
+	/usr/local/go/src/net/http/server.go:3142 +0x1e9
+net/http.(*conn).serve(0xc000214546)
+	/usr/local/go/src/net/http/server.go:2044 +0x2bc
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3c2
+
+goroutine 365 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00082f8d9)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x198
+database/sql.(*DB).query(0xc0004579c0)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x279
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5b0
+database/sql.(*DB).retry(0xc000d49714)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x500
+database/sql.(*DB).QueryContext(0xc00028937e)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5d9
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00028eeae)
+	/build/internal/report/repo.go:52 +0x20b
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000ba2101)
+	/build/internal/api/report.go:31 +0x2ac
+net/http.HandlerFunc.ServeHTTP(0xc0009b5755)
+	/usr/local/go/src/net/http/server.go:2171 +0x43d
+net/http.(*ServeMux).ServeHTTP(0xc0005a3ff3)
+	/usr/local/go/src/net/http/server.go:2688 +0x159
+net/http.serverHandler.ServeHTTP(0xc0003d7875)
+	/usr/local/go/src/net/http/server.go:3142 +0x2af
+net/http.(*conn).serve(0xc000f5aedd)
+	/usr/local/go/src/net/http/server.go:2044 +0x193
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x221
+
+goroutine 366 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0002b2353)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x553
+database/sql.(*DB).query(0xc0001b04f2)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1a0
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x322
+database/sql.(*DB).retry(0xc00027a552)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x13f
+database/sql.(*DB).QueryContext(0xc000cc7dc4)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x27a
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000bcb910)
+	/build/internal/report/repo.go:52 +0x271
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00070571d)
+	/build/internal/api/report.go:31 +0x240
+net/http.HandlerFunc.ServeHTTP(0xc000333991)
+	/usr/local/go/src/net/http/server.go:2171 +0xef
+net/http.(*ServeMux).ServeHTTP(0xc000a452b6)
+	/usr/local/go/src/net/http/server.go:2688 +0xea
+net/http.serverHandler.ServeHTTP(0xc00048e2cc)
+	/usr/local/go/src/net/http/server.go:3142 +0x1b6
+net/http.(*conn).serve(0xc000e39f9e)
+	/usr/local/go/src/net/http/server.go:2044 +0x32b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3c6
+
+goroutine 367 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000043ae3)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x341
+database/sql.(*DB).query(0xc000dbb537)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x38e
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x59c
+database/sql.(*DB).retry(0xc00039f2a0)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x410
+database/sql.(*DB).QueryContext(0xc000fc1b09)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x51f
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0004cd4a2)
+	/build/internal/report/repo.go:52 +0x3c4
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00006a97a)
+	/build/internal/api/report.go:31 +0x132
+net/http.HandlerFunc.ServeHTTP(0xc00042d8bf)
+	/usr/local/go/src/net/http/server.go:2171 +0x4e4
+net/http.(*ServeMux).ServeHTTP(0xc000bdfd52)
+	/usr/local/go/src/net/http/server.go:2688 +0x34c
+net/http.serverHandler.ServeHTTP(0xc00002699a)
+	/usr/local/go/src/net/http/server.go:3142 +0x5fd
+net/http.(*conn).serve(0xc0003f0657)
+	/usr/local/go/src/net/http/server.go:2044 +0x380
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5ab
+
+goroutine 368 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d99308)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x1e4
+database/sql.(*DB).query(0xc000abfb37)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5d7
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x548
+database/sql.(*DB).retry(0xc000e24cbd)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x532
+database/sql.(*DB).QueryContext(0xc000b43858)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x4bb
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000db39c4)
+	/build/internal/report/repo.go:52 +0x1e4
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000aefa09)
+	/build/internal/api/report.go:31 +0x183
+net/http.HandlerFunc.ServeHTTP(0xc000a53be3)
+	/usr/local/go/src/net/http/server.go:2171 +0x10e
+net/http.(*ServeMux).ServeHTTP(0xc0007532f7)
+	/usr/local/go/src/net/http/server.go:2688 +0x385
+net/http.serverHandler.ServeHTTP(0xc0005121b4)
+	/usr/local/go/src/net/http/server.go:3142 +0x224
+net/http.(*conn).serve(0xc000a1d6c1)
+	/usr/local/go/src/net/http/server.go:2044 +0x5aa
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xd8
+
+goroutine 369 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0003f0dac)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x343
+database/sql.(*DB).query(0xc000b79107)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5c3
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x519
+database/sql.(*DB).retry(0xc000290da8)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x210
+database/sql.(*DB).QueryContext(0xc000da74fe)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x373
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0007c9515)
+	/build/internal/report/repo.go:52 +0x3b4
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000060842)
+	/build/internal/api/report.go:31 +0x508
+net/http.HandlerFunc.ServeHTTP(0xc000dcc91d)
+	/usr/local/go/src/net/http/server.go:2171 +0x356
+net/http.(*ServeMux).ServeHTTP(0xc00085ac2e)
+	/usr/local/go/src/net/http/server.go:2688 +0x576
+net/http.serverHandler.ServeHTTP(0xc000aa3e0f)
+	/usr/local/go/src/net/http/server.go:3142 +0x186
+net/http.(*conn).serve(0xc000e5fd96)
+	/usr/local/go/src/net/http/server.go:2044 +0x54c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2af
+
+goroutine 370 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000648265)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x3fb
+database/sql.(*DB).query(0xc000e97f44)
+	/usr/local/go/src/database/sql/sql.go:1721 +0xe9
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5e
+database/sql.(*DB).retry(0xc000415028)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x468
+database/sql.(*DB).QueryContext(0xc00038c714)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x159
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000b859ef)
+	/build/internal/report/repo.go:52 +0x1a9
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00085eb99)
+	/build/internal/api/report.go:31 +0x2d9
+net/http.HandlerFunc.ServeHTTP(0xc0001ae0d6)
+	/usr/local/go/src/net/http/server.go:2171 +0x4a8
+net/http.(*ServeMux).ServeHTTP(0xc00075efd7)
+	/usr/local/go/src/net/http/server.go:2688 +0x464
+net/http.serverHandler.ServeHTTP(0xc0003579b1)
+	/usr/local/go/src/net/http/server.go:3142 +0x5cd
+net/http.(*conn).serve(0xc0007ac9cd)
+	/usr/local/go/src/net/http/server.go:2044 +0x428
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x30
+
+goroutine 371 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000868d5c)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x2ce
+database/sql.(*DB).query(0xc0006a0c9b)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3b7
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1be
+database/sql.(*DB).retry(0xc000fe82db)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x589
+database/sql.(*DB).QueryContext(0xc000300db0)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x333
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0008487e0)
+	/build/internal/report/repo.go:52 +0x10a
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000bba6b8)
+	/build/internal/api/report.go:31 +0x4f9
+net/http.HandlerFunc.ServeHTTP(0xc0005c0047)
+	/usr/local/go/src/net/http/server.go:2171 +0x529
+net/http.(*ServeMux).ServeHTTP(0xc0000f7e89)
+	/usr/local/go/src/net/http/server.go:2688 +0x215
+net/http.serverHandler.ServeHTTP(0xc000473c46)
+	/usr/local/go/src/net/http/server.go:3142 +0x31e
+net/http.(*conn).serve(0xc0006751b3)
+	/usr/local/go/src/net/http/server.go:2044 +0x8d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2b
+
+goroutine 372 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0006c2838)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x36d
+database/sql.(*DB).query(0xc000a1e99e)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5a6
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x576
+database/sql.(*DB).retry(0xc0005b24dd)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x4b4
+database/sql.(*DB).QueryContext(0xc00044e15c)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xef
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0003a7411)
+	/build/internal/report/repo.go:52 +0x27d
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000bed104)
+	/build/internal/api/report.go:31 +0x344
+net/http.HandlerFunc.ServeHTTP(0xc000f19f57)
+	/usr/local/go/src/net/http/server.go:2171 +0x447
+net/http.(*ServeMux).ServeHTTP(0xc000f9b44b)
+	/usr/local/go/src/net/http/server.go:2688 +0x1d0
+net/http.serverHandler.ServeHTTP(0xc000ff85df)
+	/usr/local/go/src/net/http/server.go:3142 +0x332
+net/http.(*conn).serve(0xc000774d45)
+	/usr/local/go/src/net/http/server.go:2044 +0x1c2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x160
+
+goroutine 373 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000eeee65)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x9d
+database/sql.(*DB).query(0xc000d04023)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x523
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x19b
+database/sql.(*DB).retry(0xc000791ac7)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x533
+database/sql.(*DB).QueryContext(0xc00090e2c3)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5d4
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0003ada45)
+	/build/internal/report/repo.go:52 +0x13b
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0005b66d7)
+	/build/internal/api/report.go:31 +0x564
+net/http.HandlerFunc.ServeHTTP(0xc000a4882a)
+	/usr/local/go/src/net/http/server.go:2171 +0x35e
+net/http.(*ServeMux).ServeHTTP(0xc00078d575)
+	/usr/local/go/src/net/http/server.go:2688 +0x26a
+net/http.serverHandler.ServeHTTP(0xc000c38803)
+	/usr/local/go/src/net/http/server.go:3142 +0x472
+net/http.(*conn).serve(0xc000a74cad)
+	/usr/local/go/src/net/http/server.go:2044 +0x110
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3d1
+
+goroutine 374 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000c99994)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x1e7
+database/sql.(*DB).query(0xc0004575ee)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5b2
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x312
+database/sql.(*DB).retry(0xc000b0fcd2)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x217
+database/sql.(*DB).QueryContext(0xc000fc9ebf)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x378
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000aec70e)
+	/build/internal/report/repo.go:52 +0x18c
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0007c481a)
+	/build/internal/api/report.go:31 +0x15
+net/http.HandlerFunc.ServeHTTP(0xc000cf3117)
+	/usr/local/go/src/net/http/server.go:2171 +0x5d6
+net/http.(*ServeMux).ServeHTTP(0xc000cd858e)
+	/usr/local/go/src/net/http/server.go:2688 +0x24f
+net/http.serverHandler.ServeHTTP(0xc0005ca468)
+	/usr/local/go/src/net/http/server.go:3142 +0x205
+net/http.(*conn).serve(0xc000a886ef)
+	/usr/local/go/src/net/http/server.go:2044 +0x27a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2a0
+
+goroutine 375 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0007d23aa)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x37d
+database/sql.(*DB).query(0xc000a094c7)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x529
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0xbe
+database/sql.(*DB).retry(0xc000a9c58d)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2f6
+database/sql.(*DB).QueryContext(0xc000281ad4)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x27c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000dbbcf0)
+	/build/internal/report/repo.go:52 +0x324
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0000f9bac)
+	/build/internal/api/report.go:31 +0xbe
+net/http.HandlerFunc.ServeHTTP(0xc000d4f13f)
+	/usr/local/go/src/net/http/server.go:2171 +0x494
+net/http.(*ServeMux).ServeHTTP(0xc000e8e2e6)
+	/usr/local/go/src/net/http/server.go:2688 +0x2a8
+net/http.serverHandler.ServeHTTP(0xc000c9b6be)
+	/usr/local/go/src/net/http/server.go:3142 +0x12f
+net/http.(*conn).serve(0xc00088d889)
+	/usr/local/go/src/net/http/server.go:2044 +0x2d2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x520
+
+goroutine 376 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000a94506)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x27
+database/sql.(*DB).query(0xc00036b224)
+	/usr/local/go/src/database/sql/sql.go:1721 +0xa3
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x54f
+database/sql.(*DB).retry(0xc0004c018c)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x210
+database/sql.(*DB).QueryContext(0xc0009cb308)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xdf
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0009517bb)
+	/build/internal/report/repo.go:52 +0x134
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000dbab23)
+	/build/internal/api/report.go:31 +0x1ee
+net/http.HandlerFunc.ServeHTTP(0xc0003087a4)
+	/usr/local/go/src/net/http/server.go:2171 +0x3ad
+net/http.(*ServeMux).ServeHTTP(0xc00059b08f)
+	/usr/local/go/src/net/http/server.go:2688 +0x148
+net/http.serverHandler.ServeHTTP(0xc0003662ef)
+	/usr/local/go/src/net/http/server.go:3142 +0x348
+net/http.(*conn).serve(0xc000cbab2b)
+	/usr/local/go/src/net/http/server.go:2044 +0x456
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x167
+
+goroutine 377 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000ac200e)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x473
+database/sql.(*DB).query(0xc000cabf34)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x527
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x270
+database/sql.(*DB).retry(0xc0003386df)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x404
+database/sql.(*DB).QueryContext(0xc000b25adc)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x1c4
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00088e236)
+	/build/internal/report/repo.go:52 +0xb1
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000beedf0)
+	/build/internal/api/report.go:31 +0x392
+net/http.HandlerFunc.ServeHTTP(0xc000acd5a1)
+	/usr/local/go/src/net/http/server.go:2171 +0xff
+net/http.(*ServeMux).ServeHTTP(0xc0008f18a9)
+	/usr/local/go/src/net/http/server.go:2688 +0x102
+net/http.serverHandler.ServeHTTP(0xc00044b5e6)
+	/usr/local/go/src/net/http/server.go:3142 +0x36a
+net/http.(*conn).serve(0xc0003cf2f1)
+	/usr/local/go/src/net/http/server.go:2044 +0x12d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3d9
+
+goroutine 378 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0008fa4dc)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x87
+database/sql.(*DB).query(0xc0007cffb6)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3cc
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x137
+database/sql.(*DB).retry(0xc000b44ed4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x3fe
+database/sql.(*DB).QueryContext(0xc000401efd)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x40c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0002b244c)
+	/build/internal/report/repo.go:52 +0x460
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0009a7f7d)
+	/build/internal/api/report.go:31 +0x5f0
+net/http.HandlerFunc.ServeHTTP(0xc00002b0fb)
+	/usr/local/go/src/net/http/server.go:2171 +0x158
+net/http.(*ServeMux).ServeHTTP(0xc000d83c8a)
+	/usr/local/go/src/net/http/server.go:2688 +0x2a0
+net/http.serverHandler.ServeHTTP(0xc00078cc40)
+	/usr/local/go/src/net/http/server.go:3142 +0x5a1
+net/http.(*conn).serve(0xc000910485)
+	/usr/local/go/src/net/http/server.go:2044 +0x40b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x562
+
+goroutine 379 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d82f53)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x3c9
+database/sql.(*DB).query(0xc00060fd3d)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x378
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x369
+database/sql.(*DB).retry(0xc000f6eac4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x578
+database/sql.(*DB).QueryContext(0xc000144d2c)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x181
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000a4151d)
+	/build/internal/report/repo.go:52 +0x2f2
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000a3d929)
+	/build/internal/api/report.go:31 +0x53c
+net/http.HandlerFunc.ServeHTTP(0xc000084db5)
+	/usr/local/go/src/net/http/server.go:2171 +0x3a
+net/http.(*ServeMux).ServeHTTP(0xc0009d13ae)
+	/usr/local/go/src/net/http/server.go:2688 +0x6d
+net/http.serverHandler.ServeHTTP(0xc000afbe17)
+	/usr/local/go/src/net/http/server.go:3142 +0x5f4
+net/http.(*conn).serve(0xc000ef7653)
+	/usr/local/go/src/net/http/server.go:2044 +0x2b4
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xd0
+
+goroutine 380 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0007d13b2)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x137
+database/sql.(*DB).query(0xc00009ad79)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1c4
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5ce
+database/sql.(*DB).retry(0xc0006b6435)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x510
+database/sql.(*DB).QueryContext(0xc000217c9f)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x2c5
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000192ee0)
+	/build/internal/report/repo.go:52 +0x555
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0005ebc8d)
+	/build/internal/api/report.go:31 +0x2cb
+net/http.HandlerFunc.ServeHTTP(0xc0007a7b07)
+	/usr/local/go/src/net/http/server.go:2171 +0x444
+net/http.(*ServeMux).ServeHTTP(0xc0008edb2b)
+	/usr/local/go/src/net/http/server.go:2688 +0x1bf
+net/http.serverHandler.ServeHTTP(0xc00049be1f)
+	/usr/local/go/src/net/http/server.go:3142 +0x38b
+net/http.(*conn).serve(0xc000588a62)
+	/usr/local/go/src/net/http/server.go:2044 +0x371
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x213
+
+goroutine 381 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000d4a43d)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x260
+database/sql.(*DB).query(0xc0004bfa5e)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x2e7
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x403
+database/sql.(*DB).retry(0xc000685ad4)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2bb
+database/sql.(*DB).QueryContext(0xc00081f5b4)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x23c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000e07a9c)
+	/build/internal/report/repo.go:52 +0x41d
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00059457b)
+	/build/internal/api/report.go:31 +0x1b0
+net/http.HandlerFunc.ServeHTTP(0xc000a89130)
+	/usr/local/go/src/net/http/server.go:2171 +0x400
+net/http.(*ServeMux).ServeHTTP(0xc000cbbd4f)
+	/usr/local/go/src/net/http/server.go:2688 +0x101
+net/http.serverHandler.ServeHTTP(0xc00055b59e)
+	/usr/local/go/src/net/http/server.go:3142 +0x199
+net/http.(*conn).serve(0xc000522d12)
+	/usr/local/go/src/net/http/server.go:2044 +0x5c4
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x274
+
+goroutine 382 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0009721a9)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x524
+database/sql.(*DB).query(0xc000176b65)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x62
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x340
+database/sql.(*DB).retry(0xc000ba0154)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x47f
+database/sql.(*DB).QueryContext(0xc000e3b6c5)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x34f
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0008c9f68)
+	/build/internal/report/repo.go:52 +0x4a7
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0000db91c)
+	/build/internal/api/report.go:31 +0x340
+net/http.HandlerFunc.ServeHTTP(0xc0004de76f)
+	/usr/local/go/src/net/http/server.go:2171 +0xee
+net/http.(*ServeMux).ServeHTTP(0xc000029705)
+	/usr/local/go/src/net/http/server.go:2688 +0x6f
+net/http.serverHandler.ServeHTTP(0xc000319ff5)
+	/usr/local/go/src/net/http/server.go:3142 +0x3dc
+net/http.(*conn).serve(0xc0009cd2d2)
+	/usr/local/go/src/net/http/server.go:2044 +0x553
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x8b
+
+goroutine 383 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0009edffe)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x13d
+database/sql.(*DB).query(0xc000a176e6)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x573
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x5a2
+database/sql.(*DB).retry(0xc000b16a7c)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x4d5
+database/sql.(*DB).QueryContext(0xc000e156a8)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x582
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000163fb2)
+	/build/internal/report/repo.go:52 +0x1c3
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0000b1afa)
+	/build/internal/api/report.go:31 +0x566
+net/http.HandlerFunc.ServeHTTP(0xc000a3330a)
+	/usr/local/go/src/net/http/server.go:2171 +0x3b9
+net/http.(*ServeMux).ServeHTTP(0xc000a11232)
+	/usr/local/go/src/net/http/server.go:2688 +0x174
+net/http.serverHandler.ServeHTTP(0xc0001af2d5)
+	/usr/local/go/src/net/http/server.go:3142 +0x55f
+net/http.(*conn).serve(0xc0002f698e)
+	/usr/local/go/src/net/http/server.go:2044 +0x5b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x36f
+
+goroutine 384 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000eb0155)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x54e
+database/sql.(*DB).query(0xc000046fea)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x303
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x12c
+database/sql.(*DB).retry(0xc000ca5ab0)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x289
+database/sql.(*DB).QueryContext(0xc00090e5e1)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5be
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000430c77)
+	/build/internal/report/repo.go:52 +0x27a
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000304d80)
+	/build/internal/api/report.go:31 +0x36f
+net/http.HandlerFunc.ServeHTTP(0xc00009c401)
+	/usr/local/go/src/net/http/server.go:2171 +0x29c
+net/http.(*ServeMux).ServeHTTP(0xc000063869)
+	/usr/local/go/src/net/http/server.go:2688 +0x382
+net/http.serverHandler.ServeHTTP(0xc00091fb2d)
+	/usr/local/go/src/net/http/server.go:3142 +0x532
+net/http.(*conn).serve(0xc000950a16)
+	/usr/local/go/src/net/http/server.go:2044 +0x7f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x40b
+
+goroutine 385 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000d42339)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x103
+database/sql.(*DB).query(0xc000c71642)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x36e
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x4aa
+database/sql.(*DB).retry(0xc000b31a30)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x34c
+database/sql.(*DB).QueryContext(0xc000734bf8)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x99
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000049e0d)
+	/build/internal/report/repo.go:52 +0x580
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000641bcb)
+	/build/internal/api/report.go:31 +0x4d0
+net/http.HandlerFunc.ServeHTTP(0xc000988b66)
+	/usr/local/go/src/net/http/server.go:2171 +0x556
+net/http.(*ServeMux).ServeHTTP(0xc000fc14b1)
+	/usr/local/go/src/net/http/server.go:2688 +0x14e
+net/http.serverHandler.ServeHTTP(0xc0007ab6fc)
+	/usr/local/go/src/net/http/server.go:3142 +0x35c
+net/http.(*conn).serve(0xc0008d7e80)
+	/usr/local/go/src/net/http/server.go:2044 +0xe0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xb9
+
+goroutine 386 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0003757c7)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x146
+database/sql.(*DB).query(0xc000a17c30)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x2f
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x37a
+database/sql.(*DB).retry(0xc00002397a)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x23
+database/sql.(*DB).QueryContext(0xc000b00af7)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x56a
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0002025d2)
+	/build/internal/report/repo.go:52 +0xc4
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00038deea)
+	/build/internal/api/report.go:31 +0x108
+net/http.HandlerFunc.ServeHTTP(0xc000220414)
+	/usr/local/go/src/net/http/server.go:2171 +0x3d7
+net/http.(*ServeMux).ServeHTTP(0xc000058d09)
+	/usr/local/go/src/net/http/server.go:2688 +0x244
+net/http.serverHandler.ServeHTTP(0xc000b92763)
+	/usr/local/go/src/net/http/server.go:3142 +0x49d
+net/http.(*conn).serve(0xc0003f056e)
+	/usr/local/go/src/net/http/server.go:2044 +0x3ab
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5ee
+
+goroutine 387 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000ed3cd4)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x76
+database/sql.(*DB).query(0xc0005ea9e5)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5c5
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x59f
+database/sql.(*DB).retry(0xc000dc01b9)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x138
+database/sql.(*DB).QueryContext(0xc000bbcf0b)
+	/usr/local/go/src/database/sql/sql.go:1703 +0xbc
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0004c0b70)
+	/build/internal/report/repo.go:52 +0x517
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0008fb798)
+	/build/internal/api/report.go:31 +0x5bc
+net/http.HandlerFunc.ServeHTTP(0xc000808345)
+	/usr/local/go/src/net/http/server.go:2171 +0x3bf
+net/http.(*ServeMux).ServeHTTP(0xc000ac670e)
+	/usr/local/go/src/net/http/server.go:2688 +0x218
+net/http.serverHandler.ServeHTTP(0xc000eadc85)
+	/usr/local/go/src/net/http/server.go:3142 +0x7b
+net/http.(*conn).serve(0xc000b89b14)
+	/usr/local/go/src/net/http/server.go:2044 +0x51
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x27
+
+goroutine 388 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00004c551)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x544
+database/sql.(*DB).query(0xc000b0c797)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x502
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0xb3
+database/sql.(*DB).retry(0xc000649224)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x28d
+database/sql.(*DB).QueryContext(0xc00050ffa8)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5e5
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0009aa16b)
+	/build/internal/report/repo.go:52 +0x163
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000f62bc6)
+	/build/internal/api/report.go:31 +0x3f4
+net/http.HandlerFunc.ServeHTTP(0xc0009ce407)
+	/usr/local/go/src/net/http/server.go:2171 +0x8a
+net/http.(*ServeMux).ServeHTTP(0xc00051f7b1)
+	/usr/local/go/src/net/http/server.go:2688 +0x300
+net/http.serverHandler.ServeHTTP(0xc000f3e1ee)
+	/usr/local/go/src/net/http/server.go:3142 +0x4a9
+net/http.(*conn).serve(0xc000bb4ee7)
+	/usr/local/go/src/net/http/server.go:2044 +0x392
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3d2
+
+goroutine 389 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000261898)
+	/usr/local/go/src/database/sql/sql.go:1347 +0xff
+database/sql.(*DB).query(0xc0005dfef9)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x538
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x15f
+database/sql.(*DB).retry(0xc000a23475)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x367
+database/sql.(*DB).QueryContext(0xc0007b1a32)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x325
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000c8311f)
+	/build/internal/report/repo.go:52 +0x3af
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000f2e667)
+	/build/internal/api/report.go:31 +0x23d
+net/http.HandlerFunc.ServeHTTP(0xc000c9dd21)
+	/usr/local/go/src/net/http/server.go:2171 +0x498
+net/http.(*ServeMux).ServeHTTP(0xc000567985)
+	/usr/local/go/src/net/http/server.go:2688 +0x266
+net/http.serverHandler.ServeHTTP(0xc00048a7fd)
+	/usr/local/go/src/net/http/server.go:3142 +0x8c
+net/http.(*conn).serve(0xc000a03163)
+	/usr/local/go/src/net/http/server.go:2044 +0x545
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5b0
+
+goroutine 390 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000df9b5d)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x4e8
+database/sql.(*DB).query(0xc000bac818)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x2f
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x145
+database/sql.(*DB).retry(0xc0009ae422)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x288
+database/sql.(*DB).QueryContext(0xc00096acd1)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x37d
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000faf488)
+	/build/internal/report/repo.go:52 +0x208
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000616de4)
+	/build/internal/api/report.go:31 +0x329
+net/http.HandlerFunc.ServeHTTP(0xc000b0507d)
+	/usr/local/go/src/net/http/server.go:2171 +0x312
+net/http.(*ServeMux).ServeHTTP(0xc0009b0e63)
+	/usr/local/go/src/net/http/server.go:2688 +0x1ef
+net/http.serverHandler.ServeHTTP(0xc000cfb71a)
+	/usr/local/go/src/net/http/server.go:3142 +0x3ac
+net/http.(*conn).serve(0xc0004986f5)
+	/usr/local/go/src/net/http/server.go:2044 +0x592
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x13
+
+goroutine 391 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0004456e3)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x234
+database/sql.(*DB).query(0xc0006d28f6)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x152
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x4c1
+database/sql.(*DB).retry(0xc000ecac31)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x66
+database/sql.(*DB).QueryContext(0xc0004adc8a)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x130
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000d0cf01)
+	/build/internal/report/repo.go:52 +0x4a3
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00026a1ba)
+	/build/internal/api/report.go:31 +0x240
+net/http.HandlerFunc.ServeHTTP(0xc000fab1de)
+	/usr/local/go/src/net/http/server.go:2171 +0x471
+net/http.(*ServeMux).ServeHTTP(0xc000b0447c)
+	/usr/local/go/src/net/http/server.go:2688 +0x40f
+net/http.serverHandler.ServeHTTP(0xc00059cb5f)
+	/usr/local/go/src/net/http/server.go:3142 +0x456
+net/http.(*conn).serve(0xc00016c6b9)
+	/usr/local/go/src/net/http/server.go:2044 +0x461
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x47d
+
+goroutine 392 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000cd21a8)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x31d
+database/sql.(*DB).query(0xc000344f6a)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x5d7
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1ef
+database/sql.(*DB).retry(0xc000503973)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x4ea
+database/sql.(*DB).QueryContext(0xc0000fbc4b)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x57b
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000663f38)
+	/build/internal/report/repo.go:52 +0x3c8
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000b655b9)
+	/build/internal/api/report.go:31 +0x1b7
+net/http.HandlerFunc.ServeHTTP(0xc000ee0e45)
+	/usr/local/go/src/net/http/server.go:2171 +0x219
+net/http.(*ServeMux).ServeHTTP(0xc000971d8b)
+	/usr/local/go/src/net/http/server.go:2688 +0x23
+net/http.serverHandler.ServeHTTP(0xc000cbaa8e)
+	/usr/local/go/src/net/http/server.go:3142 +0x324
+net/http.(*conn).serve(0xc00076b00b)
+	/usr/local/go/src/net/http/server.go:2044 +0x463
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xc3
+
+goroutine 393 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000c6acb0)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x90
+database/sql.(*DB).query(0xc0003c9d22)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x33f
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x4b3
+database/sql.(*DB).retry(0xc0008662da)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x223
+database/sql.(*DB).QueryContext(0xc000e39585)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x43c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000532c95)
+	/build/internal/report/repo.go:52 +0x3e0
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000829445)
+	/build/internal/api/report.go:31 +0x4c6
+net/http.HandlerFunc.ServeHTTP(0xc00034adba)
+	/usr/local/go/src/net/http/server.go:2171 +0x193
+net/http.(*ServeMux).ServeHTTP(0xc000377317)
+	/usr/local/go/src/net/http/server.go:2688 +0x199
+net/http.serverHandler.ServeHTTP(0xc0001899a7)
+	/usr/local/go/src/net/http/server.go:3142 +0x182
+net/http.(*conn).serve(0xc000cf4d2a)
+	/usr/local/go/src/net/http/server.go:2044 +0x5ab
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x261
+
+goroutine 394 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc00094ef07)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x493
+database/sql.(*DB).query(0xc0005ce040)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x348
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x433
+database/sql.(*DB).retry(0xc000dc611f)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x141
+database/sql.(*DB).QueryContext(0xc000400dd5)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x6b
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000ed30b3)
+	/build/internal/report/repo.go:52 +0x402
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00060c11c)
+	/build/internal/api/report.go:31 +0xe9
+net/http.HandlerFunc.ServeHTTP(0xc0006025a7)
+	/usr/local/go/src/net/http/server.go:2171 +0x51f
+net/http.(*ServeMux).ServeHTTP(0xc00077a399)
+	/usr/local/go/src/net/http/server.go:2688 +0xb7
+net/http.serverHandler.ServeHTTP(0xc00028f9c5)
+	/usr/local/go/src/net/http/server.go:3142 +0x296
+net/http.(*conn).serve(0xc00099e2e9)
+	/usr/local/go/src/net/http/server.go:2044 +0x4e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2d2
+
+goroutine 395 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc00085fb1f)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x4eb
+database/sql.(*DB).query(0xc000064415)
+	/usr/local/go/src/database/sql/sql.go:1721 +0xd0
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x54
+database/sql.(*DB).retry(0xc000356388)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x496
+database/sql.(*DB).QueryContext(0xc0007d7f2c)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x4c1
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0009232f7)
+	/build/internal/report/repo.go:52 +0x1c5
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00043f803)
+	/build/internal/api/report.go:31 +0x24d
+net/http.HandlerFunc.ServeHTTP(0xc0006e0b0e)
+	/usr/local/go/src/net/http/server.go:2171 +0xd6
+net/http.(*ServeMux).ServeHTTP(0xc000f34dcb)
+	/usr/local/go/src/net/http/server.go:2688 +0x3a3
+net/http.serverHandler.ServeHTTP(0xc000c56a6d)
+	/usr/local/go/src/net/http/server.go:3142 +0x4ce
+net/http.(*conn).serve(0xc000d29ee4)
+	/usr/local/go/src/net/http/server.go:2044 +0x4ee
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x11c
+
+goroutine 396 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d8ffc8)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x5d
+database/sql.(*DB).query(0xc00057be6d)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1ab
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x182
+database/sql.(*DB).retry(0xc00061d1d9)
+	/usr/local/go/src/database/sql/sql.go:1538 +0xbb
+database/sql.(*DB).QueryContext(0xc000080b80)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x78
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00009e950)
+	/build/internal/report/repo.go:52 +0x485
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0005fa049)
+	/build/internal/api/report.go:31 +0x5b5
+net/http.HandlerFunc.ServeHTTP(0xc0007651e6)
+	/usr/local/go/src/net/http/server.go:2171 +0x3f5
+net/http.(*ServeMux).ServeHTTP(0xc000f37c07)
+	/usr/local/go/src/net/http/server.go:2688 +0x93
+net/http.serverHandler.ServeHTTP(0xc000ddeb9e)
+	/usr/local/go/src/net/http/server.go:3142 +0x4d8
+net/http.(*conn).serve(0xc000a4ccb0)
+	/usr/local/go/src/net/http/server.go:2044 +0x33d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x105
+
+goroutine 397 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00042d772)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x29c
+database/sql.(*DB).query(0xc000918182)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1ed
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x530
+database/sql.(*DB).retry(0xc00017fc08)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x56b
+database/sql.(*DB).QueryContext(0xc00082aa0c)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x335
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0002fc37a)
+	/build/internal/report/repo.go:52 +0x3a6
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000da8592)
+	/build/internal/api/report.go:31 +0x157
+net/http.HandlerFunc.ServeHTTP(0xc0005ff407)
+	/usr/local/go/src/net/http/server.go:2171 +0x1f1
+net/http.(*ServeMux).ServeHTTP(0xc000fee115)
+	/usr/local/go/src/net/http/server.go:2688 +0x5d4
+net/http.serverHandler.ServeHTTP(0xc00039c2c3)
+	/usr/local/go/src/net/http/server.go:3142 +0x170
+net/http.(*conn).serve(0xc0000ae3c3)
+	/usr/local/go/src/net/http/server.go:2044 +0x21c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2e0
+
+goroutine 398 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000e81aeb)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x47c
+database/sql.(*DB).query(0xc000e8920c)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x48
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x70
+database/sql.(*DB).retry(0xc0004305f2)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x42b
+database/sql.(*DB).QueryContext(0xc000b6a8e3)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x5fa
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000a68d41)
+	/build/internal/report/repo.go:52 +0x3ee
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0000f46cc)
+	/build/internal/api/report.go:31 +0xde
+net/http.HandlerFunc.ServeHTTP(0xc000261174)
+	/usr/local/go/src/net/http/server.go:2171 +0x29a
+net/http.(*ServeMux).ServeHTTP(0xc000c24473)
+	/usr/local/go/src/net/http/server.go:2688 +0x1b
+net/http.serverHandler.ServeHTTP(0xc000f17b3e)
+	/usr/local/go/src/net/http/server.go:3142 +0x1a7
+net/http.(*conn).serve(0xc000ae489b)
+	/usr/local/go/src/net/http/server.go:2044 +0x273
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4c7
+
+goroutine 399 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000c30597)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x548
+database/sql.(*DB).query(0xc0001bfccd)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x3d4
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x2a7
+database/sql.(*DB).retry(0xc0006026f2)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x21e
+database/sql.(*DB).QueryContext(0xc00064da31)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x10e
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc00060fee5)
+	/build/internal/report/repo.go:52 +0x3e9
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00062307c)
+	/build/internal/api/report.go:31 +0x169
+net/http.HandlerFunc.ServeHTTP(0xc00071fe98)
+	/usr/local/go/src/net/http/server.go:2171 +0x1f8
+net/http.(*ServeMux).ServeHTTP(0xc000cfbbdc)
+	/usr/local/go/src/net/http/server.go:2688 +0x135
+net/http.serverHandler.ServeHTTP(0xc000eb0f77)
+	/usr/local/go/src/net/http/server.go:3142 +0x57b
+net/http.(*conn).serve(0xc000e5653d)
+	/usr/local/go/src/net/http/server.go:2044 +0x29
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3ce
+
+goroutine 400 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000cd8163)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x59
+database/sql.(*DB).query(0xc000292e47)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x1d3
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0xaf
+database/sql.(*DB).retry(0xc000f01919)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x503
+database/sql.(*DB).QueryContext(0xc000dee374)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x30c
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000e48256)
+	/build/internal/report/repo.go:52 +0x12e
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc000c83fa9)
+	/build/internal/api/report.go:31 +0x3a3
+net/http.HandlerFunc.ServeHTTP(0xc000f63c77)
+	/usr/local/go/src/net/http/server.go:2171 +0xd6
+net/http.(*ServeMux).ServeHTTP(0xc000ee0a65)
+	/usr/local/go/src/net/http/server.go:2688 +0x324
+net/http.serverHandler.ServeHTTP(0xc000d89da6)
+	/usr/local/go/src/net/http/server.go:3142 +0x3c
+net/http.(*conn).serve(0xc000a1dce6)
+	/usr/local/go/src/net/http/server.go:2044 +0xa9
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3ae
+
+goroutine 401 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc0005393a8)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x1ee
+database/sql.(*DB).query(0xc0007b3ff3)
+	/usr/local/go/src/database/sql/sql.go:1721 +0xfc
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x516
+database/sql.(*DB).retry(0xc0005eb447)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x134
+database/sql.(*DB).QueryContext(0xc00055fc94)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x1d5
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc000bd6e9d)
+	/build/internal/report/repo.go:52 +0x84
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc0002f242f)
+	/build/internal/api/report.go:31 +0x5c5
+net/http.HandlerFunc.ServeHTTP(0xc000748d7c)
+	/usr/local/go/src/net/http/server.go:2171 +0x47d
+net/http.(*ServeMux).ServeHTTP(0xc000e4aa47)
+	/usr/local/go/src/net/http/server.go:2688 +0x138
+net/http.serverHandler.ServeHTTP(0xc000716067)
+	/usr/local/go/src/net/http/server.go:3142 +0x141
+net/http.(*conn).serve(0xc000453294)
+	/usr/local/go/src/net/http/server.go:2044 +0x368
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x35b
+
+goroutine 402 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00028db11)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x44
+database/sql.(*DB).query(0xc000466746)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x4a1
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x26f
+database/sql.(*DB).retry(0xc00056a25f)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x167
+database/sql.(*DB).QueryContext(0xc00043bb68)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x3fd
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0001cf702)
+	/build/internal/report/repo.go:52 +0x29b
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00075c884)
+	/build/internal/api/report.go:31 +0x3ec
+net/http.HandlerFunc.ServeHTTP(0xc0001e3a20)
+	/usr/local/go/src/net/http/server.go:2171 +0x14a
+net/http.(*ServeMux).ServeHTTP(0xc000fb86f4)
+	/usr/local/go/src/net/http/server.go:2688 +0x42b
+net/http.serverHandler.ServeHTTP(0xc0000f8de9)
+	/usr/local/go/src/net/http/server.go:3142 +0x51c
+net/http.(*conn).serve(0xc000e6212f)
+	/usr/local/go/src/net/http/server.go:2044 +0x568
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1c0
+
+goroutine 403 [select, 2 minutes]:
+database/sql.(*DB).conn(0xc000d6d50f)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x25a
+database/sql.(*DB).query(0xc0001f832d)
+	/usr/local/go/src/database/sql/sql.go:1721 +0x21f
+database/sql.(*DB).QueryContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1704 +0x1ac
+database/sql.(*DB).retry(0xc000f97fcf)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2fa
+database/sql.(*DB).QueryContext(0xc0006f9b73)
+	/usr/local/go/src/database/sql/sql.go:1703 +0x227
+github.com/tokomaju/kasir/internal/report.(*Repo).Daily(0xc0003e19ce)
+	/build/internal/report/repo.go:52 +0x1f7
+github.com/tokomaju/kasir/internal/api.(*Handler).dailyReport(0xc00019fa02)
+	/build/internal/api/report.go:31 +0x32f
+net/http.HandlerFunc.ServeHTTP(0xc0004b17fe)
+	/usr/local/go/src/net/http/server.go:2171 +0x363
+net/http.(*ServeMux).ServeHTTP(0xc000e66d54)
+	/usr/local/go/src/net/http/server.go:2688 +0x15c
+net/http.serverHandler.ServeHTTP(0xc0000fb72a)
+	/usr/local/go/src/net/http/server.go:3142 +0x5df
+net/http.(*conn).serve(0xc000fb811b)
+	/usr/local/go/src/net/http/server.go:2044 +0x269
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x137
+
+goroutine 404 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000fb8792)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x52e
+database/sql.(*DB).exec(0xc000051a72)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x399
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x41f
+database/sql.(*DB).retry(0xc00058459c)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x426
+database/sql.(*DB).ExecContext(0xc00024e070)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x39b
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000017e07)
+	/build/internal/sales/repo.go:77 +0x446
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc0004a5125)
+	/build/internal/api/checkout.go:58 +0x18c
+net/http.HandlerFunc.ServeHTTP(0xc0005d2f76)
+	/usr/local/go/src/net/http/server.go:2171 +0x38b
+net/http.(*conn).serve(0xc0000b6158)
+	/usr/local/go/src/net/http/server.go:2044 +0x355
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1cf
+
+goroutine 405 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc00047df76)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x4a2
+database/sql.(*DB).exec(0xc0002f4177)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x12a
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x180
+database/sql.(*DB).retry(0xc000868b08)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x1e7
+database/sql.(*DB).ExecContext(0xc000b72c9d)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x177
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000335baf)
+	/build/internal/sales/repo.go:77 +0x4de
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000154ad2)
+	/build/internal/api/checkout.go:58 +0xc3
+net/http.HandlerFunc.ServeHTTP(0xc000e4aad2)
+	/usr/local/go/src/net/http/server.go:2171 +0x4ee
+net/http.(*conn).serve(0xc000bc18f1)
+	/usr/local/go/src/net/http/server.go:2044 +0x406
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x240
+
+goroutine 406 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc0002de1a3)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x1b5
+database/sql.(*DB).exec(0xc00024151b)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x4f6
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x56b
+database/sql.(*DB).retry(0xc000b62f9a)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x517
+database/sql.(*DB).ExecContext(0xc000d0c3f3)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x199
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000963b1a)
+	/build/internal/sales/repo.go:77 +0x286
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc00034c955)
+	/build/internal/api/checkout.go:58 +0x24
+net/http.HandlerFunc.ServeHTTP(0xc00011d168)
+	/usr/local/go/src/net/http/server.go:2171 +0x599
+net/http.(*conn).serve(0xc000bc933a)
+	/usr/local/go/src/net/http/server.go:2044 +0x438
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x353
+
+goroutine 407 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000d85037)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x5d5
+database/sql.(*DB).exec(0xc000eb8f3b)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x81
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x435
+database/sql.(*DB).retry(0xc000d08692)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2d7
+database/sql.(*DB).ExecContext(0xc00056d0f0)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x251
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000d88746)
+	/build/internal/sales/repo.go:77 +0x52d
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000de5038)
+	/build/internal/api/checkout.go:58 +0x401
+net/http.HandlerFunc.ServeHTTP(0xc000181fdd)
+	/usr/local/go/src/net/http/server.go:2171 +0x2f
+net/http.(*conn).serve(0xc00069d617)
+	/usr/local/go/src/net/http/server.go:2044 +0x3e0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x120
+
+goroutine 408 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000e03c49)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x562
+database/sql.(*DB).exec(0xc000452995)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x20c
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x18d
+database/sql.(*DB).retry(0xc000912921)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x2ff
+database/sql.(*DB).ExecContext(0xc0000a6342)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x15e
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000b4c721)
+	/build/internal/sales/repo.go:77 +0x308
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000942df0)
+	/build/internal/api/checkout.go:58 +0x4d2
+net/http.HandlerFunc.ServeHTTP(0xc000dcaaae)
+	/usr/local/go/src/net/http/server.go:2171 +0x19
+net/http.(*conn).serve(0xc0005c2d18)
+	/usr/local/go/src/net/http/server.go:2044 +0x438
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3a0
+
+goroutine 409 [select, 1 minutes]:
+database/sql.(*DB).conn(0xc000f8ff04)
+	/usr/local/go/src/database/sql/sql.go:1347 +0x430
+database/sql.(*DB).exec(0xc000134374)
+	/usr/local/go/src/database/sql/sql.go:1655 +0x107
+database/sql.(*DB).ExecContext.func1(0x0?)
+	/usr/local/go/src/database/sql/sql.go:1633 +0x2ea
+database/sql.(*DB).retry(0xc000b7ef5d)
+	/usr/local/go/src/database/sql/sql.go:1538 +0x205
+database/sql.(*DB).ExecContext(0xc000d20878)
+	/usr/local/go/src/database/sql/sql.go:1632 +0x2a1
+github.com/tokomaju/kasir/internal/sales.(*Repo).Save(0xc000c874b1)
+	/build/internal/sales/repo.go:77 +0x5c0
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000df3b3d)
+	/build/internal/api/checkout.go:58 +0x31d
+net/http.HandlerFunc.ServeHTTP(0xc00094892b)
+	/usr/local/go/src/net/http/server.go:2171 +0x8d
+net/http.(*conn).serve(0xc0004ba279)
+	/usr/local/go/src/net/http/server.go:2044 +0xec
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5e8
+
+rax    0xfffffffffffffffc
+rbx    0x0
+rip    0x4728e1

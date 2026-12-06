@@ -1,0 +1,71 @@
+=== RUN   TestCacheConcurrent
+==================
+WARNING: DATA RACE
+Write at 0x00c0001a6030 by goroutine 8:
+  runtime.mapassign_faststr()
+      /usr/local/go/src/runtime/map_faststr.go:203 +0x0
+  github.com/tokomaju/kasir/internal/stock.(*Cache).Set()
+      /build/internal/stock/cache.go:58 +0x8c
+  github.com/tokomaju/kasir/internal/stock.(*Syncer).run()
+      /build/internal/stock/sync.go:33 +0x1b2
+
+Previous read at 0x00c0001a6030 by goroutine 7:
+  runtime.mapaccess2_faststr()
+      /usr/local/go/src/runtime/map_faststr.go:117 +0x0
+  github.com/tokomaju/kasir/internal/stock.(*Cache).Get()
+      /build/internal/stock/cache.go:44 +0x6e
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent.func1()
+      /build/internal/stock/cache_test.go:22 +0x95
+
+Goroutine 8 (running) created at:
+  github.com/tokomaju/kasir/internal/stock.NewSyncer()
+      /build/internal/stock/sync.go:20 +0x1d6
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent()
+      /build/internal/stock/cache_test.go:17 +0x2a5
+
+Goroutine 7 (finished) created at:
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent()
+      /build/internal/stock/cache_test.go:20 +0x1c4
+==================
+==================
+WARNING: DATA RACE
+Write at 0x00c0001a6030 by goroutine 8:
+  runtime.mapassign_faststr()
+      /usr/local/go/src/runtime/map_faststr.go:203 +0x0
+  github.com/tokomaju/kasir/internal/stock.(*Cache).Set()
+      /build/internal/stock/cache.go:58 +0x8c
+  github.com/tokomaju/kasir/internal/stock.(*Syncer).run()
+      /build/internal/stock/sync.go:33 +0x1b2
+
+Previous read at 0x00c0001a6030 by goroutine 9:
+  runtime.mapaccess2_faststr()
+      /usr/local/go/src/runtime/map_faststr.go:117 +0x0
+  github.com/tokomaju/kasir/internal/stock.(*Cache).Get()
+      /build/internal/stock/cache.go:44 +0x6e
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent.func1()
+      /build/internal/stock/cache_test.go:22 +0x95
+
+Goroutine 9 (finished) created at:
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent()
+      /build/internal/stock/cache_test.go:20 +0x1c4
+==================
+==================
+WARNING: DATA RACE
+Read at 0x00c000124f88 by goroutine 12:
+  github.com/tokomaju/kasir/internal/stock.(*Syncer).Stats()
+      /build/internal/stock/sync.go:71 +0x3a
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent.func2()
+      /build/internal/stock/cache_test.go:29 +0x44
+
+Previous write at 0x00c000124f88 by goroutine 8:
+  github.com/tokomaju/kasir/internal/stock.(*Syncer).run()
+      /build/internal/stock/sync.go:36 +0x1f0
+
+Goroutine 12 (running) created at:
+  github.com/tokomaju/kasir/internal/stock.TestCacheConcurrent()
+      /build/internal/stock/cache_test.go:27 +0x30e
+==================
+    testing.go:1398: race detected during execution of test
+--- FAIL: TestCacheConcurrent (0.02s)
+FAIL
+FAIL	github.com/tokomaju/kasir/internal/stock	0.041s

@@ -1,0 +1,22 @@
+2025/11/20 10:14:02 GET /api/customers/4471 200 12ms
+2025/11/20 10:14:03 http: panic serving 10.20.0.7:53412: runtime error: invalid memory address or nil pointer dereference
+goroutine 2231 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1898 +0xbe
+panic({0x8a2f40?, 0xd4e1b0?})
+	/usr/local/go/src/runtime/panic.go:770 +0x132
+github.com/tokomaju/kasir/internal/customer.(*Customer).DisplayName(...)
+	/build/internal/customer/model.go:58
+github.com/tokomaju/kasir/internal/api.(*Handler).customer(0xc000118080, {0x9b6f40, 0xc0002400e0}, 0xc000254000)
+	/build/internal/api/customer.go:39 +0x1c5
+net/http.HandlerFunc.ServeHTTP(0xc000254000?, {0x9b6f40?, 0xc0002400e0?}, 0x0?)
+	/usr/local/go/src/net/http/server.go:2171 +0x29
+net/http.(*ServeMux).ServeHTTP(0x0?, {0x9b6f40, 0xc0002400e0}, 0xc000254000)
+	/usr/local/go/src/net/http/server.go:2688 +0x1ad
+net/http.serverHandler.ServeHTTP({0xc000210030?}, {0x9b6f40?, 0xc0002400e0?}, 0x6?)
+	/usr/local/go/src/net/http/server.go:3142 +0x8e
+net/http.(*conn).serve(0xc00021a000, {0x9b7500, 0xc0001f6e10})
+	/usr/local/go/src/net/http/server.go:2044 +0x5e8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4b4
+2025/11/20 10:14:03 GET /api/customers/4472 200 9ms

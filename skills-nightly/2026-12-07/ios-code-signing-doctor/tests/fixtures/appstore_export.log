@@ -1,0 +1,20 @@
+** ARCHIVE SUCCEEDED **
+
++ xcodebuild -exportArchive -archivePath build/Kasir.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath build/ipa
+Command line invocation:
+    /Applications/Xcode_16.2.app/Contents/Developer/usr/bin/xcodebuild -exportArchive -archivePath build/Kasir.xcarchive -exportOptionsPlist ExportOptions.plist -exportPath build/ipa
+
+User defaults from command line:
+    IDEPackageSupportUseBuiltinSCM = YES
+
+Command line name "app-store" is deprecated. Use "app-store-connect" instead.
+2026-12-07 09:12:44.512 xcodebuild[4821:118223] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/7k/x1y2z3/T/Kasir_2026-12-07_09-12-44.511.xcdistributionlogs".
+error: exportArchive: Provisioning profile "Kasir AppStore" doesn't include signing certificate "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)".
+
+Error Domain=IDEProfileQualificationErrorDomain Code=3 "Provisioning profile "Kasir AppStore" doesn't include signing certificate "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)"." UserInfo={IDEProfileQualificationErrorRecoverySuggestion=Add certificate "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)" to the provisioning profile., NSLocalizedDescription=Provisioning profile "Kasir AppStore" doesn't include signing certificate "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)".}
+
+error: exportArchive: "Kasir.app" requires a provisioning profile with the Associated Domains feature.
+
+Error Domain=IDEProvisioningErrorDomain Code=9 ""Kasir.app" requires a provisioning profile with the Associated Domains feature." UserInfo={IDEDistributionIssueSeverity=3, NSLocalizedDescription="Kasir.app" requires a provisioning profile with the Associated Domains feature., NSLocalizedRecoverySuggestion=Add a profile to the "provisioningProfiles" dictionary in your Export Options property list.}
+
+** EXPORT FAILED **

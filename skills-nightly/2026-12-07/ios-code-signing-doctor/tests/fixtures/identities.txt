@@ -1,0 +1,11 @@
+Policy: Code Signing
+  Matching identities
+  1) 8280CC2F5979863C5181F03879D095AE52AE485F "Apple Development: Budi Santoso (X9Y8Z7W6V5)"
+  2) A9BA61631007523EF52497756165183DDC20AF54 "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)"
+  3) F53B9D5565868B6895EF3AC69255F5983D464422 "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)" (CSSMERR_TP_CERT_EXPIRED)
+     3 identities found
+
+  Valid identities only
+  1) 8280CC2F5979863C5181F03879D095AE52AE485F "Apple Development: Budi Santoso (X9Y8Z7W6V5)"
+  2) A9BA61631007523EF52497756165183DDC20AF54 "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)"
+     2 valid identities found

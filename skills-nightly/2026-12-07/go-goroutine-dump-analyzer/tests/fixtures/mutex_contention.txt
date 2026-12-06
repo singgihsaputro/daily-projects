@@ -1,0 +1,2793 @@
+goroutine 1 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5e28, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x405
+internal/poll.(*pollDesc).wait(0xc0007349d1)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x42b
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x44
+internal/poll.(*FD).Accept(0xc00088cf89)
+	/usr/local/go/src/internal/poll/fd_unix.go:611 +0x45c
+net.(*netFD).accept(0xc00023662d)
+	/usr/local/go/src/net/fd_unix.go:172 +0x3a
+net.(*TCPListener).accept(0xc0003f587e)
+	/usr/local/go/src/net/tcpsock_posix.go:159 +0xc5
+net.(*TCPListener).Accept(0xc0003a4456)
+	/usr/local/go/src/net/tcpsock.go:327 +0x503
+net/http.(*Server).Serve(0xc0002fb15c)
+	/usr/local/go/src/net/http/server.go:3260 +0x167
+net/http.(*Server).ListenAndServe(0xc0001b48ef)
+	/usr/local/go/src/net/http/server.go:3189 +0x28e
+main.main()
+	/build/cmd/kasir/main.go:58 +0x210
+
+goroutine 6 [syscall]:
+os/signal.signal_recv()
+	/usr/local/go/src/runtime/sigqueue.go:152 +0x481
+os/signal.loop()
+	/usr/local/go/src/os/signal/signal_unix.go:23 +0x4d
+created by os/signal.Notify.func1.1 in goroutine 1
+	/usr/local/go/src/os/signal/signal.go:151 +0x37
+
+goroutine 21 [select]:
+database/sql.(*DB).connectionOpener(0xc00019b259)
+	/usr/local/go/src/database/sql/sql.go:1218 +0x5a7
+created by database/sql.OpenDB in goroutine 1
+	/usr/local/go/src/database/sql/sql.go:791 +0x5f8
+
+goroutine 77 [IO wait, 12 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5b40, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x19f
+internal/poll.(*pollDesc).wait(0xc00043ec60)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x34
+internal/poll.(*FD).Read(0xc000d75b61)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x4db
+net.(*conn).Read(0xc000a407c3)
+	/usr/local/go/src/net/net.go:185 +0x4ac
+crypto/tls.(*Conn).readRecordOrCCS(0xc00077c4c7)
+	/usr/local/go/src/crypto/tls/conn.go:633 +0x43e
+crypto/tls.(*Conn).Read(0xc0003e05a4)
+	/usr/local/go/src/crypto/tls/conn.go:1386 +0x5af
+bufio.(*Reader).Read(0xc00072b7e6)
+	/usr/local/go/src/bufio/bufio.go:241 +0xe2
+io.ReadAtLeast(0xc0005ac775)
+	/usr/local/go/src/io/io.go:335 +0xd0
+io.ReadAll(0xc000b893be)
+	/usr/local/go/src/io/io.go:712 +0x17e
+github.com/tokomaju/kasir/internal/stock.(*Cache).refresh(0xc0000c904d)
+	/build/internal/stock/cache.go:72 +0x23f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000208026)
+	/build/internal/stock/cache.go:45 +0x3c8
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0007f5c0a)
+	/build/internal/api/stock.go:22 +0x4bf
+net/http.HandlerFunc.ServeHTTP(0xc000813183)
+	/usr/local/go/src/net/http/server.go:2171 +0x24c
+net/http.(*conn).serve(0xc0001d2b94)
+	/usr/local/go/src/net/http/server.go:2044 +0x109
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x108
+
+goroutine 80 [IO wait, 12 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5c38, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x34e
+internal/poll.(*pollDesc).wait(0xc000e36a86)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x128
+internal/poll.(*FD).Read(0xc0008ba625)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x4cc
+net.(*conn).Read(0xc0003b390e)
+	/usr/local/go/src/net/net.go:185 +0x1e0
+net/http.(*persistConn).Read(0xc00026b03e)
+	/usr/local/go/src/net/http/transport.go:1977 +0x569
+bufio.(*Reader).fill(0xc00093a5bc)
+	/usr/local/go/src/bufio/bufio.go:110 +0x3c2
+bufio.(*Reader).Peek(0xc000c01fc5)
+	/usr/local/go/src/bufio/bufio.go:148 +0x33c
+net/http.(*persistConn).readLoop(0xc0002b1113)
+	/usr/local/go/src/net/http/transport.go:2141 +0x35
+created by net/http.(*Transport).dialConn in goroutine 77
+	/usr/local/go/src/net/http/transport.go:1874 +0x524
+
+goroutine 81 [select, 12 minutes]:
+net/http.(*persistConn).writeLoop(0xc0006484c6)
+	/usr/local/go/src/net/http/transport.go:2421 +0x59d
+created by net/http.(*Transport).dialConn in goroutine 77
+	/usr/local/go/src/net/http/transport.go:1875 +0x36d
+
+goroutine 500 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4e2
+sync.(*Mutex).lockSlow(0xc000878ebb)
+	/usr/local/go/src/sync/mutex.go:171 +0x5a
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x33a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f97226)
+	/build/internal/stock/cache.go:41 +0x7a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c7e362)
+	/build/internal/api/stock.go:22 +0x2f7
+net/http.HandlerFunc.ServeHTTP(0xc00057ab1e)
+	/usr/local/go/src/net/http/server.go:2171 +0x344
+net/http.(*conn).serve(0xc0003e895a)
+	/usr/local/go/src/net/http/server.go:2044 +0x2be
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5c9
+
+goroutine 501 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x493
+sync.(*Mutex).lockSlow(0xc000ceebbe)
+	/usr/local/go/src/sync/mutex.go:171 +0x2a0
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x344
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000d9fe52)
+	/build/internal/stock/cache.go:41 +0x48d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0000eb5a9)
+	/build/internal/api/stock.go:22 +0x2a9
+net/http.HandlerFunc.ServeHTTP(0xc0008572a7)
+	/usr/local/go/src/net/http/server.go:2171 +0x13c
+net/http.(*conn).serve(0xc000f63660)
+	/usr/local/go/src/net/http/server.go:2044 +0x580
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2e3
+
+goroutine 502 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x370
+sync.(*Mutex).lockSlow(0xc000aac220)
+	/usr/local/go/src/sync/mutex.go:171 +0x51f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x27
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0005e4b69)
+	/build/internal/stock/cache.go:41 +0xef
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00088e266)
+	/build/internal/api/stock.go:22 +0x18f
+net/http.HandlerFunc.ServeHTTP(0xc00012bb4c)
+	/usr/local/go/src/net/http/server.go:2171 +0x2a8
+net/http.(*conn).serve(0xc0006fdbbe)
+	/usr/local/go/src/net/http/server.go:2044 +0x1ab
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x419
+
+goroutine 503 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3a
+sync.(*Mutex).lockSlow(0xc0003ab8f4)
+	/usr/local/go/src/sync/mutex.go:171 +0x12d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x36d
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f93e02)
+	/build/internal/stock/cache.go:41 +0x33d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c7cdeb)
+	/build/internal/api/stock.go:22 +0x3b1
+net/http.HandlerFunc.ServeHTTP(0xc000a31a26)
+	/usr/local/go/src/net/http/server.go:2171 +0x6f
+net/http.(*conn).serve(0xc000d02c39)
+	/usr/local/go/src/net/http/server.go:2044 +0x62
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x56
+
+goroutine 504 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x507
+sync.(*Mutex).lockSlow(0xc0004509a2)
+	/usr/local/go/src/sync/mutex.go:171 +0x57d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x50c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00046ffb6)
+	/build/internal/stock/cache.go:41 +0x516
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008bd12f)
+	/build/internal/api/stock.go:22 +0x59
+net/http.HandlerFunc.ServeHTTP(0xc000a00ac0)
+	/usr/local/go/src/net/http/server.go:2171 +0xdd
+net/http.(*conn).serve(0xc000412615)
+	/usr/local/go/src/net/http/server.go:2044 +0x109
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x439
+
+goroutine 505 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x388
+sync.(*Mutex).lockSlow(0xc0003d953f)
+	/usr/local/go/src/sync/mutex.go:171 +0x60
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x25c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001df070)
+	/build/internal/stock/cache.go:41 +0x281
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00059f945)
+	/build/internal/api/stock.go:22 +0x53e
+net/http.HandlerFunc.ServeHTTP(0xc0002bbf16)
+	/usr/local/go/src/net/http/server.go:2171 +0x106
+net/http.(*conn).serve(0xc000107265)
+	/usr/local/go/src/net/http/server.go:2044 +0x4d1
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x42c
+
+goroutine 506 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0xbd
+sync.(*Mutex).lockSlow(0xc00078671f)
+	/usr/local/go/src/sync/mutex.go:171 +0x4c8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x455
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ef92b4)
+	/build/internal/stock/cache.go:41 +0x13f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00071a257)
+	/build/internal/api/stock.go:22 +0x10d
+net/http.HandlerFunc.ServeHTTP(0xc00083fa58)
+	/usr/local/go/src/net/http/server.go:2171 +0x11d
+net/http.(*conn).serve(0xc000e39bd7)
+	/usr/local/go/src/net/http/server.go:2044 +0x269
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x350
+
+goroutine 507 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x25e
+sync.(*Mutex).lockSlow(0xc000472c34)
+	/usr/local/go/src/sync/mutex.go:171 +0x202
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5f3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000177d27)
+	/build/internal/stock/cache.go:41 +0x5fc
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008cdb46)
+	/build/internal/api/stock.go:22 +0x25c
+net/http.HandlerFunc.ServeHTTP(0xc000d7f9ac)
+	/usr/local/go/src/net/http/server.go:2171 +0x3b2
+net/http.(*conn).serve(0xc0009d25da)
+	/usr/local/go/src/net/http/server.go:2044 +0x59f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x49f
+
+goroutine 508 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x543
+sync.(*Mutex).lockSlow(0xc00063fb96)
+	/usr/local/go/src/sync/mutex.go:171 +0x1ac
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x473
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b6da24)
+	/build/internal/stock/cache.go:41 +0x2ff
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00076fc74)
+	/build/internal/api/stock.go:22 +0x472
+net/http.HandlerFunc.ServeHTTP(0xc0004ebf5d)
+	/usr/local/go/src/net/http/server.go:2171 +0x4f7
+net/http.(*conn).serve(0xc0007b54c2)
+	/usr/local/go/src/net/http/server.go:2044 +0x3d0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x28b
+
+goroutine 509 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x200
+sync.(*Mutex).lockSlow(0xc000566b29)
+	/usr/local/go/src/sync/mutex.go:171 +0x1d5
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x192
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000842fe3)
+	/build/internal/stock/cache.go:41 +0x46e
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000631789)
+	/build/internal/api/stock.go:22 +0x4bf
+net/http.HandlerFunc.ServeHTTP(0xc000667e08)
+	/usr/local/go/src/net/http/server.go:2171 +0x28
+net/http.(*conn).serve(0xc000ed97d7)
+	/usr/local/go/src/net/http/server.go:2044 +0x2e2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x15c
+
+goroutine 510 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2a7
+sync.(*Mutex).lockSlow(0xc0008f80d2)
+	/usr/local/go/src/sync/mutex.go:171 +0x2aa
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3fe
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0004619fe)
+	/build/internal/stock/cache.go:41 +0x257
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e1dd06)
+	/build/internal/api/stock.go:22 +0x1ca
+net/http.HandlerFunc.ServeHTTP(0xc0004ca62a)
+	/usr/local/go/src/net/http/server.go:2171 +0x84
+net/http.(*conn).serve(0xc000c6aa38)
+	/usr/local/go/src/net/http/server.go:2044 +0x3c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x154
+
+goroutine 511 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x98
+sync.(*Mutex).lockSlow(0xc0009c1dda)
+	/usr/local/go/src/sync/mutex.go:171 +0x2d8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x395
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a96039)
+	/build/internal/stock/cache.go:41 +0x8f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008559d2)
+	/build/internal/api/stock.go:22 +0x32a
+net/http.HandlerFunc.ServeHTTP(0xc000d696a7)
+	/usr/local/go/src/net/http/server.go:2171 +0x394
+net/http.(*conn).serve(0xc0005ba72b)
+	/usr/local/go/src/net/http/server.go:2044 +0x5f2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xef
+
+goroutine 512 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1dd
+sync.(*Mutex).lockSlow(0xc000fe4334)
+	/usr/local/go/src/sync/mutex.go:171 +0x57b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5f8
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f0175e)
+	/build/internal/stock/cache.go:41 +0x14c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006bb03e)
+	/build/internal/api/stock.go:22 +0x2c2
+net/http.HandlerFunc.ServeHTTP(0xc000ac11f5)
+	/usr/local/go/src/net/http/server.go:2171 +0x2e1
+net/http.(*conn).serve(0xc00024ec7c)
+	/usr/local/go/src/net/http/server.go:2044 +0x577
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1ae
+
+goroutine 513 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4f2
+sync.(*Mutex).lockSlow(0xc000da991d)
+	/usr/local/go/src/sync/mutex.go:171 +0x246
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x434
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00019554f)
+	/build/internal/stock/cache.go:41 +0x5f8
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000dc340b)
+	/build/internal/api/stock.go:22 +0x3dd
+net/http.HandlerFunc.ServeHTTP(0xc00045c862)
+	/usr/local/go/src/net/http/server.go:2171 +0x51b
+net/http.(*conn).serve(0xc000b663aa)
+	/usr/local/go/src/net/http/server.go:2044 +0x51e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5b0
+
+goroutine 514 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x35d
+sync.(*Mutex).lockSlow(0xc000dfee73)
+	/usr/local/go/src/sync/mutex.go:171 +0xe3
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x18
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006a1124)
+	/build/internal/stock/cache.go:41 +0x476
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00096f940)
+	/build/internal/api/stock.go:22 +0x100
+net/http.HandlerFunc.ServeHTTP(0xc000807545)
+	/usr/local/go/src/net/http/server.go:2171 +0x33e
+net/http.(*conn).serve(0xc000f77649)
+	/usr/local/go/src/net/http/server.go:2044 +0x4a3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x142
+
+goroutine 515 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x24c
+sync.(*Mutex).lockSlow(0xc000e06d48)
+	/usr/local/go/src/sync/mutex.go:171 +0x508
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4eb
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001d6c34)
+	/build/internal/stock/cache.go:41 +0x319
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000db080c)
+	/build/internal/api/stock.go:22 +0x3ae
+net/http.HandlerFunc.ServeHTTP(0xc000b25114)
+	/usr/local/go/src/net/http/server.go:2171 +0x3b9
+net/http.(*conn).serve(0xc0004abe7f)
+	/usr/local/go/src/net/http/server.go:2044 +0x5d8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2e2
+
+goroutine 516 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2e2
+sync.(*Mutex).lockSlow(0xc0006503e5)
+	/usr/local/go/src/sync/mutex.go:171 +0x445
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x481
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000996d7a)
+	/build/internal/stock/cache.go:41 +0x323
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a6f083)
+	/build/internal/api/stock.go:22 +0x2a3
+net/http.HandlerFunc.ServeHTTP(0xc00002bb27)
+	/usr/local/go/src/net/http/server.go:2171 +0x40f
+net/http.(*conn).serve(0xc0006273db)
+	/usr/local/go/src/net/http/server.go:2044 +0x39d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x276
+
+goroutine 517 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x45b
+sync.(*Mutex).lockSlow(0xc0004ed516)
+	/usr/local/go/src/sync/mutex.go:171 +0x138
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x38c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000944f90)
+	/build/internal/stock/cache.go:41 +0x314
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00095e295)
+	/build/internal/api/stock.go:22 +0x1eb
+net/http.HandlerFunc.ServeHTTP(0xc000178290)
+	/usr/local/go/src/net/http/server.go:2171 +0x2b4
+net/http.(*conn).serve(0xc00053e8f1)
+	/usr/local/go/src/net/http/server.go:2044 +0x4ed
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x200
+
+goroutine 518 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1b2
+sync.(*Mutex).lockSlow(0xc000f9dce5)
+	/usr/local/go/src/sync/mutex.go:171 +0x379
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x25
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000078c19)
+	/build/internal/stock/cache.go:41 +0x71
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00042ad2c)
+	/build/internal/api/stock.go:22 +0x494
+net/http.HandlerFunc.ServeHTTP(0xc000e65929)
+	/usr/local/go/src/net/http/server.go:2171 +0x40a
+net/http.(*conn).serve(0xc0004dc0ee)
+	/usr/local/go/src/net/http/server.go:2044 +0x45a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x28f
+
+goroutine 519 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x505
+sync.(*Mutex).lockSlow(0xc00070e9b3)
+	/usr/local/go/src/sync/mutex.go:171 +0x433
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x433
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000bb243b)
+	/build/internal/stock/cache.go:41 +0x58b
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006f182b)
+	/build/internal/api/stock.go:22 +0x32d
+net/http.HandlerFunc.ServeHTTP(0xc00077d8fc)
+	/usr/local/go/src/net/http/server.go:2171 +0x2ec
+net/http.(*conn).serve(0xc0000b6c18)
+	/usr/local/go/src/net/http/server.go:2044 +0x4d1
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x578
+
+goroutine 520 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3af
+sync.(*Mutex).lockSlow(0xc000f3a991)
+	/usr/local/go/src/sync/mutex.go:171 +0x25
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x579
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000127a13)
+	/build/internal/stock/cache.go:41 +0x443
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0003bb18d)
+	/build/internal/api/stock.go:22 +0xda
+net/http.HandlerFunc.ServeHTTP(0xc00069d63e)
+	/usr/local/go/src/net/http/server.go:2171 +0x30e
+net/http.(*conn).serve(0xc000813b8f)
+	/usr/local/go/src/net/http/server.go:2044 +0x345
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x540
+
+goroutine 521 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4a7
+sync.(*Mutex).lockSlow(0xc000287afd)
+	/usr/local/go/src/sync/mutex.go:171 +0x191
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x36e
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0007d993a)
+	/build/internal/stock/cache.go:41 +0x346
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00071ae8c)
+	/build/internal/api/stock.go:22 +0x50f
+net/http.HandlerFunc.ServeHTTP(0xc000e72ee6)
+	/usr/local/go/src/net/http/server.go:2171 +0x4c3
+net/http.(*conn).serve(0xc00058e12d)
+	/usr/local/go/src/net/http/server.go:2044 +0x598
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x44d
+
+goroutine 522 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x16d
+sync.(*Mutex).lockSlow(0xc0005ddb03)
+	/usr/local/go/src/sync/mutex.go:171 +0x29b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2fe
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000fb7a2c)
+	/build/internal/stock/cache.go:41 +0xa9
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000d476a8)
+	/build/internal/api/stock.go:22 +0x28c
+net/http.HandlerFunc.ServeHTTP(0xc000843955)
+	/usr/local/go/src/net/http/server.go:2171 +0x177
+net/http.(*conn).serve(0xc0001d4a7f)
+	/usr/local/go/src/net/http/server.go:2044 +0x54f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x26b
+
+goroutine 523 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x422
+sync.(*Mutex).lockSlow(0xc000e45d60)
+	/usr/local/go/src/sync/mutex.go:171 +0x36d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x51c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0002909ce)
+	/build/internal/stock/cache.go:41 +0x441
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0004b389d)
+	/build/internal/api/stock.go:22 +0x427
+net/http.HandlerFunc.ServeHTTP(0xc000363200)
+	/usr/local/go/src/net/http/server.go:2171 +0x41a
+net/http.(*conn).serve(0xc000e5a4e6)
+	/usr/local/go/src/net/http/server.go:2044 +0x191
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x35c
+
+goroutine 524 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x8b
+sync.(*Mutex).lockSlow(0xc000a24e1d)
+	/usr/local/go/src/sync/mutex.go:171 +0x495
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4e3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001c4b76)
+	/build/internal/stock/cache.go:41 +0x2e3
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00092e2cd)
+	/build/internal/api/stock.go:22 +0x51c
+net/http.HandlerFunc.ServeHTTP(0xc000a3f279)
+	/usr/local/go/src/net/http/server.go:2171 +0x5d8
+net/http.(*conn).serve(0xc0000bd511)
+	/usr/local/go/src/net/http/server.go:2044 +0x598
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x35a
+
+goroutine 525 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x15
+sync.(*Mutex).lockSlow(0xc0004f868a)
+	/usr/local/go/src/sync/mutex.go:171 +0x5bf
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x596
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008e8cf9)
+	/build/internal/stock/cache.go:41 +0x18
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000ebc29d)
+	/build/internal/api/stock.go:22 +0x27f
+net/http.HandlerFunc.ServeHTTP(0xc00066c6e4)
+	/usr/local/go/src/net/http/server.go:2171 +0xd9
+net/http.(*conn).serve(0xc00097113b)
+	/usr/local/go/src/net/http/server.go:2044 +0x2f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x568
+
+goroutine 526 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1a2
+sync.(*Mutex).lockSlow(0xc0002dd986)
+	/usr/local/go/src/sync/mutex.go:171 +0x40b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x47d
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0009228a8)
+	/build/internal/stock/cache.go:41 +0x230
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e002ea)
+	/build/internal/api/stock.go:22 +0x53c
+net/http.HandlerFunc.ServeHTTP(0xc000e643ba)
+	/usr/local/go/src/net/http/server.go:2171 +0x450
+net/http.(*conn).serve(0xc00084ab84)
+	/usr/local/go/src/net/http/server.go:2044 +0x136
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4a8
+
+goroutine 527 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x359
+sync.(*Mutex).lockSlow(0xc0009b0bc1)
+	/usr/local/go/src/sync/mutex.go:171 +0x108
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x139
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000292222)
+	/build/internal/stock/cache.go:41 +0x435
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c36e52)
+	/build/internal/api/stock.go:22 +0x423
+net/http.HandlerFunc.ServeHTTP(0xc0001c4d29)
+	/usr/local/go/src/net/http/server.go:2171 +0x4b
+net/http.(*conn).serve(0xc0001aa064)
+	/usr/local/go/src/net/http/server.go:2044 +0xab
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x16d
+
+goroutine 528 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3fc
+sync.(*Mutex).lockSlow(0xc000d3b95b)
+	/usr/local/go/src/sync/mutex.go:171 +0x3cd
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4f7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006f3d32)
+	/build/internal/stock/cache.go:41 +0x8f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a76cf8)
+	/build/internal/api/stock.go:22 +0x29
+net/http.HandlerFunc.ServeHTTP(0xc000b03fa0)
+	/usr/local/go/src/net/http/server.go:2171 +0x4b1
+net/http.(*conn).serve(0xc00053a475)
+	/usr/local/go/src/net/http/server.go:2044 +0x136
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5c9
+
+goroutine 529 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2e4
+sync.(*Mutex).lockSlow(0xc0004783be)
+	/usr/local/go/src/sync/mutex.go:171 +0x16a
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x53
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00045408e)
+	/build/internal/stock/cache.go:41 +0x517
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001a75ee)
+	/build/internal/api/stock.go:22 +0x4b8
+net/http.HandlerFunc.ServeHTTP(0xc00011223e)
+	/usr/local/go/src/net/http/server.go:2171 +0x2da
+net/http.(*conn).serve(0xc000321028)
+	/usr/local/go/src/net/http/server.go:2044 +0x3a9
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x50d
+
+goroutine 530 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x38
+sync.(*Mutex).lockSlow(0xc0000eff6f)
+	/usr/local/go/src/sync/mutex.go:171 +0x1d2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x33a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000962958)
+	/build/internal/stock/cache.go:41 +0x69
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000718c51)
+	/build/internal/api/stock.go:22 +0x7f
+net/http.HandlerFunc.ServeHTTP(0xc0009fc3fd)
+	/usr/local/go/src/net/http/server.go:2171 +0x1f8
+net/http.(*conn).serve(0xc00040d40d)
+	/usr/local/go/src/net/http/server.go:2044 +0x1d8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x6a
+
+goroutine 531 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4c2
+sync.(*Mutex).lockSlow(0xc000dbcea3)
+	/usr/local/go/src/sync/mutex.go:171 +0x173
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x294
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0000293eb)
+	/build/internal/stock/cache.go:41 +0x3b4
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0004ebdbf)
+	/build/internal/api/stock.go:22 +0x368
+net/http.HandlerFunc.ServeHTTP(0xc0009b40e1)
+	/usr/local/go/src/net/http/server.go:2171 +0x214
+net/http.(*conn).serve(0xc000f6c475)
+	/usr/local/go/src/net/http/server.go:2044 +0x406
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x9a
+
+goroutine 532 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x57b
+sync.(*Mutex).lockSlow(0xc00064c9a0)
+	/usr/local/go/src/sync/mutex.go:171 +0x576
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5cf
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00096b6c7)
+	/build/internal/stock/cache.go:41 +0x1d5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006adace)
+	/build/internal/api/stock.go:22 +0x289
+net/http.HandlerFunc.ServeHTTP(0xc000670a83)
+	/usr/local/go/src/net/http/server.go:2171 +0x5c1
+net/http.(*conn).serve(0xc0007d00f4)
+	/usr/local/go/src/net/http/server.go:2044 +0x3d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x202
+
+goroutine 533 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x173
+sync.(*Mutex).lockSlow(0xc0002c8028)
+	/usr/local/go/src/sync/mutex.go:171 +0x2ed
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x318
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00030c1ec)
+	/build/internal/stock/cache.go:41 +0x1f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000f9b755)
+	/build/internal/api/stock.go:22 +0x263
+net/http.HandlerFunc.ServeHTTP(0xc000666204)
+	/usr/local/go/src/net/http/server.go:2171 +0x48e
+net/http.(*conn).serve(0xc0005de965)
+	/usr/local/go/src/net/http/server.go:2044 +0xfb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2be
+
+goroutine 534 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x325
+sync.(*Mutex).lockSlow(0xc00056fc41)
+	/usr/local/go/src/sync/mutex.go:171 +0x349
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x545
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00011c121)
+	/build/internal/stock/cache.go:41 +0x10c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006d1a58)
+	/build/internal/api/stock.go:22 +0x2df
+net/http.HandlerFunc.ServeHTTP(0xc0008ec886)
+	/usr/local/go/src/net/http/server.go:2171 +0x205
+net/http.(*conn).serve(0xc000642a42)
+	/usr/local/go/src/net/http/server.go:2044 +0x197
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3cc
+
+goroutine 535 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2d1
+sync.(*Mutex).lockSlow(0xc0003db77b)
+	/usr/local/go/src/sync/mutex.go:171 +0x38c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x57
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000487540)
+	/build/internal/stock/cache.go:41 +0x560
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000077906)
+	/build/internal/api/stock.go:22 +0x2cb
+net/http.HandlerFunc.ServeHTTP(0xc000cf0c07)
+	/usr/local/go/src/net/http/server.go:2171 +0x14f
+net/http.(*conn).serve(0xc0003ee695)
+	/usr/local/go/src/net/http/server.go:2044 +0x5b5
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x119
+
+goroutine 536 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1a2
+sync.(*Mutex).lockSlow(0xc0004608f0)
+	/usr/local/go/src/sync/mutex.go:171 +0x46b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x115
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008f12e4)
+	/build/internal/stock/cache.go:41 +0x39b
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0007890c6)
+	/build/internal/api/stock.go:22 +0x1fb
+net/http.HandlerFunc.ServeHTTP(0xc00029c2c5)
+	/usr/local/go/src/net/http/server.go:2171 +0x301
+net/http.(*conn).serve(0xc0005b58e0)
+	/usr/local/go/src/net/http/server.go:2044 +0x1cb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5d7
+
+goroutine 537 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x313
+sync.(*Mutex).lockSlow(0xc000a21cab)
+	/usr/local/go/src/sync/mutex.go:171 +0x4b5
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1ba
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0004d18d0)
+	/build/internal/stock/cache.go:41 +0x3de
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000823c85)
+	/build/internal/api/stock.go:22 +0x1b2
+net/http.HandlerFunc.ServeHTTP(0xc0003b2e90)
+	/usr/local/go/src/net/http/server.go:2171 +0x3af
+net/http.(*conn).serve(0xc000ade09f)
+	/usr/local/go/src/net/http/server.go:2044 +0x11c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5b6
+
+goroutine 538 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4d4
+sync.(*Mutex).lockSlow(0xc000e74d52)
+	/usr/local/go/src/sync/mutex.go:171 +0x395
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4c3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000fe6edc)
+	/build/internal/stock/cache.go:41 +0x301
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00089df8c)
+	/build/internal/api/stock.go:22 +0x208
+net/http.HandlerFunc.ServeHTTP(0xc00068766a)
+	/usr/local/go/src/net/http/server.go:2171 +0x4ed
+net/http.(*conn).serve(0xc000839c11)
+	/usr/local/go/src/net/http/server.go:2044 +0x1c3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x111
+
+goroutine 539 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x57c
+sync.(*Mutex).lockSlow(0xc0008455ce)
+	/usr/local/go/src/sync/mutex.go:171 +0xcb
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x467
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000db1356)
+	/build/internal/stock/cache.go:41 +0x239
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000bd6674)
+	/build/internal/api/stock.go:22 +0x324
+net/http.HandlerFunc.ServeHTTP(0xc0000859fc)
+	/usr/local/go/src/net/http/server.go:2171 +0x552
+net/http.(*conn).serve(0xc000b8ddc1)
+	/usr/local/go/src/net/http/server.go:2044 +0x49a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x139
+
+goroutine 540 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2e
+sync.(*Mutex).lockSlow(0xc00064d2c4)
+	/usr/local/go/src/sync/mutex.go:171 +0x5bf
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0xc0
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b2d575)
+	/build/internal/stock/cache.go:41 +0x17a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c7b0f8)
+	/build/internal/api/stock.go:22 +0x1ea
+net/http.HandlerFunc.ServeHTTP(0xc000532f7d)
+	/usr/local/go/src/net/http/server.go:2171 +0x191
+net/http.(*conn).serve(0xc000aaa9e7)
+	/usr/local/go/src/net/http/server.go:2044 +0xef
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x9b
+
+goroutine 541 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2f4
+sync.(*Mutex).lockSlow(0xc000cf204c)
+	/usr/local/go/src/sync/mutex.go:171 +0x410
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x270
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000325cef)
+	/build/internal/stock/cache.go:41 +0x96
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000b8fdf4)
+	/build/internal/api/stock.go:22 +0x28d
+net/http.HandlerFunc.ServeHTTP(0xc00017833e)
+	/usr/local/go/src/net/http/server.go:2171 +0x1df
+net/http.(*conn).serve(0xc0004adf9b)
+	/usr/local/go/src/net/http/server.go:2044 +0x112
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5cb
+
+goroutine 542 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x252
+sync.(*Mutex).lockSlow(0xc0005c1c27)
+	/usr/local/go/src/sync/mutex.go:171 +0x34a
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3c7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000c76630)
+	/build/internal/stock/cache.go:41 +0x516
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e2fc4c)
+	/build/internal/api/stock.go:22 +0x517
+net/http.HandlerFunc.ServeHTTP(0xc000dd7ce0)
+	/usr/local/go/src/net/http/server.go:2171 +0x11e
+net/http.(*conn).serve(0xc000f0ce33)
+	/usr/local/go/src/net/http/server.go:2044 +0x246
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x179
+
+goroutine 543 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2fe
+sync.(*Mutex).lockSlow(0xc000aefbe1)
+	/usr/local/go/src/sync/mutex.go:171 +0x55f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x597
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0005af741)
+	/build/internal/stock/cache.go:41 +0x35c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0000777ac)
+	/build/internal/api/stock.go:22 +0x555
+net/http.HandlerFunc.ServeHTTP(0xc000b52b57)
+	/usr/local/go/src/net/http/server.go:2171 +0x5a8
+net/http.(*conn).serve(0xc000776bc1)
+	/usr/local/go/src/net/http/server.go:2044 +0x20c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x344
+
+goroutine 544 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x517
+sync.(*Mutex).lockSlow(0xc0001a02ba)
+	/usr/local/go/src/sync/mutex.go:171 +0x184
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x264
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001e7fd3)
+	/build/internal/stock/cache.go:41 +0x23a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000eaa5cb)
+	/build/internal/api/stock.go:22 +0x4ef
+net/http.HandlerFunc.ServeHTTP(0xc000bceaec)
+	/usr/local/go/src/net/http/server.go:2171 +0x1d0
+net/http.(*conn).serve(0xc000b76c1b)
+	/usr/local/go/src/net/http/server.go:2044 +0x57b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x62
+
+goroutine 545 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x61
+sync.(*Mutex).lockSlow(0xc0009cc899)
+	/usr/local/go/src/sync/mutex.go:171 +0x15b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x382
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00033b5df)
+	/build/internal/stock/cache.go:41 +0x27c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00028fc03)
+	/build/internal/api/stock.go:22 +0x31b
+net/http.HandlerFunc.ServeHTTP(0xc000be02c4)
+	/usr/local/go/src/net/http/server.go:2171 +0x60
+net/http.(*conn).serve(0xc0008e6670)
+	/usr/local/go/src/net/http/server.go:2044 +0x28c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x519
+
+goroutine 546 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x17f
+sync.(*Mutex).lockSlow(0xc000918656)
+	/usr/local/go/src/sync/mutex.go:171 +0x1e2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x49f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008075d5)
+	/build/internal/stock/cache.go:41 +0x5cb
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008651cc)
+	/build/internal/api/stock.go:22 +0x219
+net/http.HandlerFunc.ServeHTTP(0xc000edfa35)
+	/usr/local/go/src/net/http/server.go:2171 +0x38a
+net/http.(*conn).serve(0xc000ac8de2)
+	/usr/local/go/src/net/http/server.go:2044 +0x589
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4aa
+
+goroutine 547 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x11
+sync.(*Mutex).lockSlow(0xc0001da3a6)
+	/usr/local/go/src/sync/mutex.go:171 +0x54e
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x25a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e7ac93)
+	/build/internal/stock/cache.go:41 +0x67
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e1075c)
+	/build/internal/api/stock.go:22 +0x4be
+net/http.HandlerFunc.ServeHTTP(0xc0009c7db9)
+	/usr/local/go/src/net/http/server.go:2171 +0x5a1
+net/http.(*conn).serve(0xc0000d1eeb)
+	/usr/local/go/src/net/http/server.go:2044 +0x204
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x582
+
+goroutine 548 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5c
+sync.(*Mutex).lockSlow(0xc000cb9ba7)
+	/usr/local/go/src/sync/mutex.go:171 +0x29c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1be
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000c7f15f)
+	/build/internal/stock/cache.go:41 +0x2d3
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c0e0dd)
+	/build/internal/api/stock.go:22 +0xc0
+net/http.HandlerFunc.ServeHTTP(0xc0006bcfff)
+	/usr/local/go/src/net/http/server.go:2171 +0x59e
+net/http.(*conn).serve(0xc000bf7264)
+	/usr/local/go/src/net/http/server.go:2044 +0x336
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4fc
+
+goroutine 549 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x24f
+sync.(*Mutex).lockSlow(0xc00087febe)
+	/usr/local/go/src/sync/mutex.go:171 +0xc8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2da
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f344bf)
+	/build/internal/stock/cache.go:41 +0x374
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000724b6c)
+	/build/internal/api/stock.go:22 +0x2c8
+net/http.HandlerFunc.ServeHTTP(0xc000b20e0b)
+	/usr/local/go/src/net/http/server.go:2171 +0x416
+net/http.(*conn).serve(0xc000be1597)
+	/usr/local/go/src/net/http/server.go:2044 +0x591
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x516
+
+goroutine 550 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3af
+sync.(*Mutex).lockSlow(0xc00083376e)
+	/usr/local/go/src/sync/mutex.go:171 +0x7f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x579
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b3c0da)
+	/build/internal/stock/cache.go:41 +0x1b5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006ea85f)
+	/build/internal/api/stock.go:22 +0x572
+net/http.HandlerFunc.ServeHTTP(0xc000840aa3)
+	/usr/local/go/src/net/http/server.go:2171 +0x115
+net/http.(*conn).serve(0xc0007e5088)
+	/usr/local/go/src/net/http/server.go:2044 +0x193
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x69
+
+goroutine 551 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x226
+sync.(*Mutex).lockSlow(0xc0002dae0c)
+	/usr/local/go/src/sync/mutex.go:171 +0x46f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x15f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f92b89)
+	/build/internal/stock/cache.go:41 +0x529
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0003d6ab6)
+	/build/internal/api/stock.go:22 +0x469
+net/http.HandlerFunc.ServeHTTP(0xc00043a180)
+	/usr/local/go/src/net/http/server.go:2171 +0x20f
+net/http.(*conn).serve(0xc000f7aeed)
+	/usr/local/go/src/net/http/server.go:2044 +0x89
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x168
+
+goroutine 552 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2d7
+sync.(*Mutex).lockSlow(0xc0006a611b)
+	/usr/local/go/src/sync/mutex.go:171 +0xcd
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1ac
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a3f204)
+	/build/internal/stock/cache.go:41 +0x28c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000241ee9)
+	/build/internal/api/stock.go:22 +0x127
+net/http.HandlerFunc.ServeHTTP(0xc000b0ace5)
+	/usr/local/go/src/net/http/server.go:2171 +0x5b7
+net/http.(*conn).serve(0xc0007d878b)
+	/usr/local/go/src/net/http/server.go:2044 +0x56c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3ec
+
+goroutine 553 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5b5
+sync.(*Mutex).lockSlow(0xc0003ee0cf)
+	/usr/local/go/src/sync/mutex.go:171 +0x1c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x42f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b207c9)
+	/build/internal/stock/cache.go:41 +0x39f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0002312fb)
+	/build/internal/api/stock.go:22 +0x530
+net/http.HandlerFunc.ServeHTTP(0xc0005af959)
+	/usr/local/go/src/net/http/server.go:2171 +0x5a5
+net/http.(*conn).serve(0xc0004da3a9)
+	/usr/local/go/src/net/http/server.go:2044 +0x121
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5b9
+
+goroutine 554 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4c3
+sync.(*Mutex).lockSlow(0xc00091325d)
+	/usr/local/go/src/sync/mutex.go:171 +0x1fd
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2bb
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a22077)
+	/build/internal/stock/cache.go:41 +0x101
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008d5ac7)
+	/build/internal/api/stock.go:22 +0x375
+net/http.HandlerFunc.ServeHTTP(0xc000c3b13e)
+	/usr/local/go/src/net/http/server.go:2171 +0x16a
+net/http.(*conn).serve(0xc000ae5183)
+	/usr/local/go/src/net/http/server.go:2044 +0x565
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x14d
+
+goroutine 555 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3c0
+sync.(*Mutex).lockSlow(0xc000d7e88d)
+	/usr/local/go/src/sync/mutex.go:171 +0x34f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1b6
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001e4e72)
+	/build/internal/stock/cache.go:41 +0x595
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0004b1232)
+	/build/internal/api/stock.go:22 +0x29
+net/http.HandlerFunc.ServeHTTP(0xc0005d4878)
+	/usr/local/go/src/net/http/server.go:2171 +0x3f4
+net/http.(*conn).serve(0xc00035d8c7)
+	/usr/local/go/src/net/http/server.go:2044 +0x68
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x8b
+
+goroutine 556 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x27e
+sync.(*Mutex).lockSlow(0xc000337601)
+	/usr/local/go/src/sync/mutex.go:171 +0xf2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5ac
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000501529)
+	/build/internal/stock/cache.go:41 +0x3a5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000f77fa0)
+	/build/internal/api/stock.go:22 +0xf7
+net/http.HandlerFunc.ServeHTTP(0xc0002a4c3d)
+	/usr/local/go/src/net/http/server.go:2171 +0x2a8
+net/http.(*conn).serve(0xc00072f045)
+	/usr/local/go/src/net/http/server.go:2044 +0x3cf
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x49d
+
+goroutine 557 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x260
+sync.(*Mutex).lockSlow(0xc0002c084b)
+	/usr/local/go/src/sync/mutex.go:171 +0x485
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0xa3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0000cab24)
+	/build/internal/stock/cache.go:41 +0x26
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00078f061)
+	/build/internal/api/stock.go:22 +0x3f2
+net/http.HandlerFunc.ServeHTTP(0xc000167f2c)
+	/usr/local/go/src/net/http/server.go:2171 +0x5cc
+net/http.(*conn).serve(0xc00055ebef)
+	/usr/local/go/src/net/http/server.go:2044 +0x5f9
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x492
+
+goroutine 558 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0xee
+sync.(*Mutex).lockSlow(0xc000a625c8)
+	/usr/local/go/src/sync/mutex.go:171 +0x3f9
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x389
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0007e0411)
+	/build/internal/stock/cache.go:41 +0x194
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c9ac1b)
+	/build/internal/api/stock.go:22 +0x468
+net/http.HandlerFunc.ServeHTTP(0xc000536256)
+	/usr/local/go/src/net/http/server.go:2171 +0x21
+net/http.(*conn).serve(0xc0005cfaca)
+	/usr/local/go/src/net/http/server.go:2044 +0xca
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x537
+
+goroutine 559 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x515
+sync.(*Mutex).lockSlow(0xc0009e04e3)
+	/usr/local/go/src/sync/mutex.go:171 +0x5e8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x548
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b40970)
+	/build/internal/stock/cache.go:41 +0x212
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a82fc9)
+	/build/internal/api/stock.go:22 +0x207
+net/http.HandlerFunc.ServeHTTP(0xc00015014c)
+	/usr/local/go/src/net/http/server.go:2171 +0x12b
+net/http.(*conn).serve(0xc000c058c5)
+	/usr/local/go/src/net/http/server.go:2044 +0x48
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x43
+
+goroutine 560 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x139
+sync.(*Mutex).lockSlow(0xc0004cdb52)
+	/usr/local/go/src/sync/mutex.go:171 +0x301
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x18c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f7471b)
+	/build/internal/stock/cache.go:41 +0x52a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008782ff)
+	/build/internal/api/stock.go:22 +0x584
+net/http.HandlerFunc.ServeHTTP(0xc0002c2023)
+	/usr/local/go/src/net/http/server.go:2171 +0xe1
+net/http.(*conn).serve(0xc000c9dca8)
+	/usr/local/go/src/net/http/server.go:2044 +0x5d0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x28b
+
+goroutine 561 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2ad
+sync.(*Mutex).lockSlow(0xc000621ec1)
+	/usr/local/go/src/sync/mutex.go:171 +0x189
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x53d
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000d4489d)
+	/build/internal/stock/cache.go:41 +0x2e9
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00052f5b7)
+	/build/internal/api/stock.go:22 +0x1e7
+net/http.HandlerFunc.ServeHTTP(0xc0005f57b3)
+	/usr/local/go/src/net/http/server.go:2171 +0x127
+net/http.(*conn).serve(0xc0008e1721)
+	/usr/local/go/src/net/http/server.go:2044 +0x304
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x217
+
+goroutine 562 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x86
+sync.(*Mutex).lockSlow(0xc0000b8f8e)
+	/usr/local/go/src/sync/mutex.go:171 +0xeb
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x498
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ce834b)
+	/build/internal/stock/cache.go:41 +0x516
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000eccbbc)
+	/build/internal/api/stock.go:22 +0x5b5
+net/http.HandlerFunc.ServeHTTP(0xc000683994)
+	/usr/local/go/src/net/http/server.go:2171 +0x77
+net/http.(*conn).serve(0xc000f2e72a)
+	/usr/local/go/src/net/http/server.go:2044 +0x1cb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x404
+
+goroutine 563 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x40f
+sync.(*Mutex).lockSlow(0xc000bc131b)
+	/usr/local/go/src/sync/mutex.go:171 +0x152
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x275
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0009b45a3)
+	/build/internal/stock/cache.go:41 +0x4b6
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a161eb)
+	/build/internal/api/stock.go:22 +0xb4
+net/http.HandlerFunc.ServeHTTP(0xc0002552c0)
+	/usr/local/go/src/net/http/server.go:2171 +0x590
+net/http.(*conn).serve(0xc0003b3d64)
+	/usr/local/go/src/net/http/server.go:2044 +0x15f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x12b
+
+goroutine 564 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x528
+sync.(*Mutex).lockSlow(0xc000f945a6)
+	/usr/local/go/src/sync/mutex.go:171 +0x346
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0xc7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000fba241)
+	/build/internal/stock/cache.go:41 +0x61
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000dac578)
+	/build/internal/api/stock.go:22 +0x394
+net/http.HandlerFunc.ServeHTTP(0xc0007bba0c)
+	/usr/local/go/src/net/http/server.go:2171 +0x196
+net/http.(*conn).serve(0xc00038e0e3)
+	/usr/local/go/src/net/http/server.go:2044 +0x5d8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x30a
+
+goroutine 565 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x51
+sync.(*Mutex).lockSlow(0xc000d8402e)
+	/usr/local/go/src/sync/mutex.go:171 +0x4f2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x427
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006de9eb)
+	/build/internal/stock/cache.go:41 +0x135
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000498383)
+	/build/internal/api/stock.go:22 +0xa3
+net/http.HandlerFunc.ServeHTTP(0xc000aa6042)
+	/usr/local/go/src/net/http/server.go:2171 +0x81
+net/http.(*conn).serve(0xc00084be43)
+	/usr/local/go/src/net/http/server.go:2044 +0x5bf
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x36e
+
+goroutine 566 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x90
+sync.(*Mutex).lockSlow(0xc000714e36)
+	/usr/local/go/src/sync/mutex.go:171 +0x22
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x564
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f5bcf1)
+	/build/internal/stock/cache.go:41 +0x179
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e86c80)
+	/build/internal/api/stock.go:22 +0x5dc
+net/http.HandlerFunc.ServeHTTP(0xc0002b1a5c)
+	/usr/local/go/src/net/http/server.go:2171 +0x317
+net/http.(*conn).serve(0xc0004cb5a3)
+	/usr/local/go/src/net/http/server.go:2044 +0x18
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x39b
+
+goroutine 567 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x576
+sync.(*Mutex).lockSlow(0xc0005a1d3e)
+	/usr/local/go/src/sync/mutex.go:171 +0x49a
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1a0
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0007905c0)
+	/build/internal/stock/cache.go:41 +0xbe
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008befce)
+	/build/internal/api/stock.go:22 +0x2a6
+net/http.HandlerFunc.ServeHTTP(0xc000854bb0)
+	/usr/local/go/src/net/http/server.go:2171 +0x3bf
+net/http.(*conn).serve(0xc0006ea9fc)
+	/usr/local/go/src/net/http/server.go:2044 +0x457
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x511
+
+goroutine 568 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x345
+sync.(*Mutex).lockSlow(0xc000f739b3)
+	/usr/local/go/src/sync/mutex.go:171 +0x4ef
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x505
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00015d92a)
+	/build/internal/stock/cache.go:41 +0x8a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000ba0759)
+	/build/internal/api/stock.go:22 +0x579
+net/http.HandlerFunc.ServeHTTP(0xc00055dfec)
+	/usr/local/go/src/net/http/server.go:2171 +0x4ef
+net/http.(*conn).serve(0xc000a98f44)
+	/usr/local/go/src/net/http/server.go:2044 +0x270
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x495
+
+goroutine 569 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x36e
+sync.(*Mutex).lockSlow(0xc000f4eb5e)
+	/usr/local/go/src/sync/mutex.go:171 +0x302
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3e8
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a91038)
+	/build/internal/stock/cache.go:41 +0x53d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0002408be)
+	/build/internal/api/stock.go:22 +0x274
+net/http.HandlerFunc.ServeHTTP(0xc000de81d9)
+	/usr/local/go/src/net/http/server.go:2171 +0x2cf
+net/http.(*conn).serve(0xc00088c88f)
+	/usr/local/go/src/net/http/server.go:2044 +0x521
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x49
+
+goroutine 570 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1d7
+sync.(*Mutex).lockSlow(0xc000aebe36)
+	/usr/local/go/src/sync/mutex.go:171 +0x5fa
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3a4
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b1fceb)
+	/build/internal/stock/cache.go:41 +0xbe
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000269c6b)
+	/build/internal/api/stock.go:22 +0x558
+net/http.HandlerFunc.ServeHTTP(0xc000953e07)
+	/usr/local/go/src/net/http/server.go:2171 +0x309
+net/http.(*conn).serve(0xc0008f0c6f)
+	/usr/local/go/src/net/http/server.go:2044 +0x4b5
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x364
+
+goroutine 571 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x44d
+sync.(*Mutex).lockSlow(0xc0003e8042)
+	/usr/local/go/src/sync/mutex.go:171 +0x494
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x397
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006676be)
+	/build/internal/stock/cache.go:41 +0x226
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001e3fb9)
+	/build/internal/api/stock.go:22 +0x1e1
+net/http.HandlerFunc.ServeHTTP(0xc0002f355b)
+	/usr/local/go/src/net/http/server.go:2171 +0x1af
+net/http.(*conn).serve(0xc0008d5130)
+	/usr/local/go/src/net/http/server.go:2044 +0xf5
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1d5
+
+goroutine 572 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x542
+sync.(*Mutex).lockSlow(0xc000194f9b)
+	/usr/local/go/src/sync/mutex.go:171 +0x190
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x44f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ac94c6)
+	/build/internal/stock/cache.go:41 +0x213
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000b68772)
+	/build/internal/api/stock.go:22 +0x3fa
+net/http.HandlerFunc.ServeHTTP(0xc0003b1c07)
+	/usr/local/go/src/net/http/server.go:2171 +0x47e
+net/http.(*conn).serve(0xc0007649a4)
+	/usr/local/go/src/net/http/server.go:2044 +0x1df
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x464
+
+goroutine 573 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5a2
+sync.(*Mutex).lockSlow(0xc0001deebc)
+	/usr/local/go/src/sync/mutex.go:171 +0x5f2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x42b
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e9c4d0)
+	/build/internal/stock/cache.go:41 +0x4c5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000921ddb)
+	/build/internal/api/stock.go:22 +0xb4
+net/http.HandlerFunc.ServeHTTP(0xc000dafe52)
+	/usr/local/go/src/net/http/server.go:2171 +0x353
+net/http.(*conn).serve(0xc000aef346)
+	/usr/local/go/src/net/http/server.go:2044 +0xa6
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x394
+
+goroutine 574 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x416
+sync.(*Mutex).lockSlow(0xc0008df1af)
+	/usr/local/go/src/sync/mutex.go:171 +0x41e
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5c7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000d7ab1c)
+	/build/internal/stock/cache.go:41 +0xfa
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a16882)
+	/build/internal/api/stock.go:22 +0x5d5
+net/http.HandlerFunc.ServeHTTP(0xc00084e147)
+	/usr/local/go/src/net/http/server.go:2171 +0xe1
+net/http.(*conn).serve(0xc00076c1bd)
+	/usr/local/go/src/net/http/server.go:2044 +0x58c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x332
+
+goroutine 575 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x16e
+sync.(*Mutex).lockSlow(0xc000f8cc45)
+	/usr/local/go/src/sync/mutex.go:171 +0x198
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x491
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0007aa0b6)
+	/build/internal/stock/cache.go:41 +0xce
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00024057a)
+	/build/internal/api/stock.go:22 +0x30c
+net/http.HandlerFunc.ServeHTTP(0xc000c7b2ad)
+	/usr/local/go/src/net/http/server.go:2171 +0x503
+net/http.(*conn).serve(0xc0000fbbe4)
+	/usr/local/go/src/net/http/server.go:2044 +0x34c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1f5
+
+goroutine 576 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x30a
+sync.(*Mutex).lockSlow(0xc0000baf5a)
+	/usr/local/go/src/sync/mutex.go:171 +0x2f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5ad
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00099248b)
+	/build/internal/stock/cache.go:41 +0x1c4
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00076af45)
+	/build/internal/api/stock.go:22 +0x276
+net/http.HandlerFunc.ServeHTTP(0xc0001fdb8e)
+	/usr/local/go/src/net/http/server.go:2171 +0x5b8
+net/http.(*conn).serve(0xc00023b65b)
+	/usr/local/go/src/net/http/server.go:2044 +0x378
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xc3
+
+goroutine 577 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1ac
+sync.(*Mutex).lockSlow(0xc000911e19)
+	/usr/local/go/src/sync/mutex.go:171 +0xfa
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5e3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000dfeb13)
+	/build/internal/stock/cache.go:41 +0x2e6
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0002c0261)
+	/build/internal/api/stock.go:22 +0x2ff
+net/http.HandlerFunc.ServeHTTP(0xc000bfd4c5)
+	/usr/local/go/src/net/http/server.go:2171 +0x2cb
+net/http.(*conn).serve(0xc000ceda24)
+	/usr/local/go/src/net/http/server.go:2044 +0x5f3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x581
+
+goroutine 578 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x21b
+sync.(*Mutex).lockSlow(0xc000206aba)
+	/usr/local/go/src/sync/mutex.go:171 +0x1fa
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x30b
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000845fd3)
+	/build/internal/stock/cache.go:41 +0x5f5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000875350)
+	/build/internal/api/stock.go:22 +0x2eb
+net/http.HandlerFunc.ServeHTTP(0xc000b9c682)
+	/usr/local/go/src/net/http/server.go:2171 +0x3f9
+net/http.(*conn).serve(0xc0000c2310)
+	/usr/local/go/src/net/http/server.go:2044 +0x4e4
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2e3
+
+goroutine 579 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2e8
+sync.(*Mutex).lockSlow(0xc0008d8051)
+	/usr/local/go/src/sync/mutex.go:171 +0x2ae
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4e3
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001deb8f)
+	/build/internal/stock/cache.go:41 +0x55
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000ede431)
+	/build/internal/api/stock.go:22 +0x576
+net/http.HandlerFunc.ServeHTTP(0xc0003f112f)
+	/usr/local/go/src/net/http/server.go:2171 +0x219
+net/http.(*conn).serve(0xc0005bb6f4)
+	/usr/local/go/src/net/http/server.go:2044 +0x19b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x59d
+
+goroutine 580 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3b
+sync.(*Mutex).lockSlow(0xc000d791cf)
+	/usr/local/go/src/sync/mutex.go:171 +0x4b6
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x394
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001e1353)
+	/build/internal/stock/cache.go:41 +0x3a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0007df0b2)
+	/build/internal/api/stock.go:22 +0xf2
+net/http.HandlerFunc.ServeHTTP(0xc00013e198)
+	/usr/local/go/src/net/http/server.go:2171 +0x221
+net/http.(*conn).serve(0xc000306dc6)
+	/usr/local/go/src/net/http/server.go:2044 +0x143
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x47f
+
+goroutine 581 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x58f
+sync.(*Mutex).lockSlow(0xc000ac68a7)
+	/usr/local/go/src/sync/mutex.go:171 +0x31b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x137
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000979bd7)
+	/build/internal/stock/cache.go:41 +0x210
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008ad6c9)
+	/build/internal/api/stock.go:22 +0x594
+net/http.HandlerFunc.ServeHTTP(0xc000c3edf8)
+	/usr/local/go/src/net/http/server.go:2171 +0x236
+net/http.(*conn).serve(0xc000f3e25c)
+	/usr/local/go/src/net/http/server.go:2044 +0x39d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2c
+
+goroutine 582 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2cd
+sync.(*Mutex).lockSlow(0xc000ff968f)
+	/usr/local/go/src/sync/mutex.go:171 +0x145
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3f5
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000817451)
+	/build/internal/stock/cache.go:41 +0x3ef
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e080c7)
+	/build/internal/api/stock.go:22 +0x50
+net/http.HandlerFunc.ServeHTTP(0xc000cdea93)
+	/usr/local/go/src/net/http/server.go:2171 +0x58
+net/http.(*conn).serve(0xc00014193d)
+	/usr/local/go/src/net/http/server.go:2044 +0x185
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x506
+
+goroutine 583 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x57f
+sync.(*Mutex).lockSlow(0xc0009a975e)
+	/usr/local/go/src/sync/mutex.go:171 +0x333
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3de
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f8b001)
+	/build/internal/stock/cache.go:41 +0x154
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000b26324)
+	/build/internal/api/stock.go:22 +0x3a6
+net/http.HandlerFunc.ServeHTTP(0xc00065b6ea)
+	/usr/local/go/src/net/http/server.go:2171 +0x1e5
+net/http.(*conn).serve(0xc000e07e44)
+	/usr/local/go/src/net/http/server.go:2044 +0x4f3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x432
+
+goroutine 584 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2f3
+sync.(*Mutex).lockSlow(0xc000554b31)
+	/usr/local/go/src/sync/mutex.go:171 +0x449
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1cb
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00050ae89)
+	/build/internal/stock/cache.go:41 +0x11c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00097d756)
+	/build/internal/api/stock.go:22 +0x50f
+net/http.HandlerFunc.ServeHTTP(0xc0000c2d0a)
+	/usr/local/go/src/net/http/server.go:2171 +0x1c0
+net/http.(*conn).serve(0xc0002c7348)
+	/usr/local/go/src/net/http/server.go:2044 +0x2f3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5e1
+
+goroutine 585 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2b6
+sync.(*Mutex).lockSlow(0xc00094b90d)
+	/usr/local/go/src/sync/mutex.go:171 +0x3cf
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x32a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f0fa41)
+	/build/internal/stock/cache.go:41 +0x2e4
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0005179e1)
+	/build/internal/api/stock.go:22 +0x1c
+net/http.HandlerFunc.ServeHTTP(0xc00056e3aa)
+	/usr/local/go/src/net/http/server.go:2171 +0x4b2
+net/http.(*conn).serve(0xc0007cc293)
+	/usr/local/go/src/net/http/server.go:2044 +0x2bb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1e0
+
+goroutine 586 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x20d
+sync.(*Mutex).lockSlow(0xc000769bbe)
+	/usr/local/go/src/sync/mutex.go:171 +0x4ee
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x6c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a280fe)
+	/build/internal/stock/cache.go:41 +0x13a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000bb1a40)
+	/build/internal/api/stock.go:22 +0x56e
+net/http.HandlerFunc.ServeHTTP(0xc00025c64f)
+	/usr/local/go/src/net/http/server.go:2171 +0x23e
+net/http.(*conn).serve(0xc000636a14)
+	/usr/local/go/src/net/http/server.go:2044 +0x23f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x92
+
+goroutine 587 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x228
+sync.(*Mutex).lockSlow(0xc0005c5974)
+	/usr/local/go/src/sync/mutex.go:171 +0x49d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4a6
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008834bd)
+	/build/internal/stock/cache.go:41 +0x4bc
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000f5fb5d)
+	/build/internal/api/stock.go:22 +0x12c
+net/http.HandlerFunc.ServeHTTP(0xc000feffac)
+	/usr/local/go/src/net/http/server.go:2171 +0x5a6
+net/http.(*conn).serve(0xc00009bb89)
+	/usr/local/go/src/net/http/server.go:2044 +0x48c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xd3
+
+goroutine 588 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x378
+sync.(*Mutex).lockSlow(0xc000a312f5)
+	/usr/local/go/src/sync/mutex.go:171 +0x4a2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x523
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001a5793)
+	/build/internal/stock/cache.go:41 +0x2f7
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000cbba1b)
+	/build/internal/api/stock.go:22 +0x250
+net/http.HandlerFunc.ServeHTTP(0xc000cc04ce)
+	/usr/local/go/src/net/http/server.go:2171 +0x1f7
+net/http.(*conn).serve(0xc000e070b4)
+	/usr/local/go/src/net/http/server.go:2044 +0x131
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x583
+
+goroutine 589 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x27e
+sync.(*Mutex).lockSlow(0xc000f7845d)
+	/usr/local/go/src/sync/mutex.go:171 +0x2cb
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5fa
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0005dd6d6)
+	/build/internal/stock/cache.go:41 +0x422
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000db6b87)
+	/build/internal/api/stock.go:22 +0x524
+net/http.HandlerFunc.ServeHTTP(0xc0003fc59d)
+	/usr/local/go/src/net/http/server.go:2171 +0x2dd
+net/http.(*conn).serve(0xc000e073e0)
+	/usr/local/go/src/net/http/server.go:2044 +0x477
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5c9
+
+goroutine 590 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2bc
+sync.(*Mutex).lockSlow(0xc000107996)
+	/usr/local/go/src/sync/mutex.go:171 +0x5b2
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2c2
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000acf802)
+	/build/internal/stock/cache.go:41 +0x2a5
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e337b3)
+	/build/internal/api/stock.go:22 +0x3ea
+net/http.HandlerFunc.ServeHTTP(0xc00081f4a9)
+	/usr/local/go/src/net/http/server.go:2171 +0x300
+net/http.(*conn).serve(0xc000e5ea4f)
+	/usr/local/go/src/net/http/server.go:2044 +0x202
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1f0
+
+goroutine 591 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x144
+sync.(*Mutex).lockSlow(0xc00023b7ff)
+	/usr/local/go/src/sync/mutex.go:171 +0x1b4
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1e
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e48620)
+	/build/internal/stock/cache.go:41 +0x56f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00075001f)
+	/build/internal/api/stock.go:22 +0x34d
+net/http.HandlerFunc.ServeHTTP(0xc000730d7c)
+	/usr/local/go/src/net/http/server.go:2171 +0x33b
+net/http.(*conn).serve(0xc000929816)
+	/usr/local/go/src/net/http/server.go:2044 +0x27b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x169
+
+goroutine 592 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x97
+sync.(*Mutex).lockSlow(0xc00025d10d)
+	/usr/local/go/src/sync/mutex.go:171 +0x279
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5d2
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0004ff99e)
+	/build/internal/stock/cache.go:41 +0x214
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000bb060e)
+	/build/internal/api/stock.go:22 +0x4a3
+net/http.HandlerFunc.ServeHTTP(0xc0008e200f)
+	/usr/local/go/src/net/http/server.go:2171 +0x555
+net/http.(*conn).serve(0xc000f0fb62)
+	/usr/local/go/src/net/http/server.go:2044 +0x2c9
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xa6
+
+goroutine 593 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4ba
+sync.(*Mutex).lockSlow(0xc000edbe43)
+	/usr/local/go/src/sync/mutex.go:171 +0xb3
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4bd
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0002ec220)
+	/build/internal/stock/cache.go:41 +0x27f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000959a5e)
+	/build/internal/api/stock.go:22 +0x2e3
+net/http.HandlerFunc.ServeHTTP(0xc000fdca53)
+	/usr/local/go/src/net/http/server.go:2171 +0x3ce
+net/http.(*conn).serve(0xc0005c62d3)
+	/usr/local/go/src/net/http/server.go:2044 +0x595
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x37d
+
+goroutine 594 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3f0
+sync.(*Mutex).lockSlow(0xc00052bad8)
+	/usr/local/go/src/sync/mutex.go:171 +0x176
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x244
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e6d1bb)
+	/build/internal/stock/cache.go:41 +0x21f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008ce66e)
+	/build/internal/api/stock.go:22 +0x3f
+net/http.HandlerFunc.ServeHTTP(0xc000c32c83)
+	/usr/local/go/src/net/http/server.go:2171 +0x161
+net/http.(*conn).serve(0xc000a15efd)
+	/usr/local/go/src/net/http/server.go:2044 +0x234
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1f5
+
+goroutine 595 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1cf
+sync.(*Mutex).lockSlow(0xc0000d35b2)
+	/usr/local/go/src/sync/mutex.go:171 +0x342
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3a5
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0003449fd)
+	/build/internal/stock/cache.go:41 +0x4e2
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000495aca)
+	/build/internal/api/stock.go:22 +0x413
+net/http.HandlerFunc.ServeHTTP(0xc000a6e97c)
+	/usr/local/go/src/net/http/server.go:2171 +0xdb
+net/http.(*conn).serve(0xc000335ba5)
+	/usr/local/go/src/net/http/server.go:2044 +0x1ff
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5ef
+
+goroutine 596 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x118
+sync.(*Mutex).lockSlow(0xc0009adc8e)
+	/usr/local/go/src/sync/mutex.go:171 +0x73
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0xb2
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00013cd46)
+	/build/internal/stock/cache.go:41 +0x4aa
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000585648)
+	/build/internal/api/stock.go:22 +0x5d0
+net/http.HandlerFunc.ServeHTTP(0xc00023fc81)
+	/usr/local/go/src/net/http/server.go:2171 +0x1a
+net/http.(*conn).serve(0xc000312c5d)
+	/usr/local/go/src/net/http/server.go:2044 +0x23a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x45b
+
+goroutine 597 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2e
+sync.(*Mutex).lockSlow(0xc000a4cffa)
+	/usr/local/go/src/sync/mutex.go:171 +0x2a5
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x48
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000375477)
+	/build/internal/stock/cache.go:41 +0x2a2
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00054a5e5)
+	/build/internal/api/stock.go:22 +0x47
+net/http.HandlerFunc.ServeHTTP(0xc000a7207b)
+	/usr/local/go/src/net/http/server.go:2171 +0x3f3
+net/http.(*conn).serve(0xc00068c2e9)
+	/usr/local/go/src/net/http/server.go:2044 +0x4f0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x57e
+
+goroutine 598 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x175
+sync.(*Mutex).lockSlow(0xc0000fb4ea)
+	/usr/local/go/src/sync/mutex.go:171 +0x360
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x6d
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00017529c)
+	/build/internal/stock/cache.go:41 +0x512
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0009ddfed)
+	/build/internal/api/stock.go:22 +0x2bd
+net/http.HandlerFunc.ServeHTTP(0xc000c7a55e)
+	/usr/local/go/src/net/http/server.go:2171 +0x404
+net/http.(*conn).serve(0xc000fde218)
+	/usr/local/go/src/net/http/server.go:2044 +0x4d8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x342
+
+goroutine 599 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3c4
+sync.(*Mutex).lockSlow(0xc000e09185)
+	/usr/local/go/src/sync/mutex.go:171 +0x2b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x44
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000eddfbd)
+	/build/internal/stock/cache.go:41 +0x298
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000916b6e)
+	/build/internal/api/stock.go:22 +0x54b
+net/http.HandlerFunc.ServeHTTP(0xc000fdce6b)
+	/usr/local/go/src/net/http/server.go:2171 +0x291
+net/http.(*conn).serve(0xc0000f572a)
+	/usr/local/go/src/net/http/server.go:2044 +0x362
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4f9
+
+goroutine 600 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x150
+sync.(*Mutex).lockSlow(0xc00018ec41)
+	/usr/local/go/src/sync/mutex.go:171 +0x36
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x14f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00036e226)
+	/build/internal/stock/cache.go:41 +0x134
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000888c24)
+	/build/internal/api/stock.go:22 +0xc8
+net/http.HandlerFunc.ServeHTTP(0xc0005c9bb6)
+	/usr/local/go/src/net/http/server.go:2171 +0x2f4
+net/http.(*conn).serve(0xc0006d58e5)
+	/usr/local/go/src/net/http/server.go:2044 +0x2d0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x45f
+
+goroutine 601 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4c5
+sync.(*Mutex).lockSlow(0xc000deaac3)
+	/usr/local/go/src/sync/mutex.go:171 +0x480
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x14a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a948b3)
+	/build/internal/stock/cache.go:41 +0x4e0
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00094317e)
+	/build/internal/api/stock.go:22 +0x2b5
+net/http.HandlerFunc.ServeHTTP(0xc0003be17b)
+	/usr/local/go/src/net/http/server.go:2171 +0x5fd
+net/http.(*conn).serve(0xc0009f618f)
+	/usr/local/go/src/net/http/server.go:2044 +0x220
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5c1
+
+goroutine 602 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x50
+sync.(*Mutex).lockSlow(0xc000c7a764)
+	/usr/local/go/src/sync/mutex.go:171 +0x53d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x289
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a7d1ee)
+	/build/internal/stock/cache.go:41 +0x475
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000fb35e4)
+	/build/internal/api/stock.go:22 +0x5b6
+net/http.HandlerFunc.ServeHTTP(0xc00075025c)
+	/usr/local/go/src/net/http/server.go:2171 +0x489
+net/http.(*conn).serve(0xc000483c3a)
+	/usr/local/go/src/net/http/server.go:2044 +0x2f4
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x43f
+
+goroutine 603 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x241
+sync.(*Mutex).lockSlow(0xc00022c1e1)
+	/usr/local/go/src/sync/mutex.go:171 +0x215
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x22
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008fe1be)
+	/build/internal/stock/cache.go:41 +0x3de
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001a8be2)
+	/build/internal/api/stock.go:22 +0x54e
+net/http.HandlerFunc.ServeHTTP(0xc000d0278c)
+	/usr/local/go/src/net/http/server.go:2171 +0x2f6
+net/http.(*conn).serve(0xc000278d45)
+	/usr/local/go/src/net/http/server.go:2044 +0x517
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1e3
+
+goroutine 604 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0xc8
+sync.(*Mutex).lockSlow(0xc000f0dbfb)
+	/usr/local/go/src/sync/mutex.go:171 +0x49
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x50f
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000235733)
+	/build/internal/stock/cache.go:41 +0x10a
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00010670e)
+	/build/internal/api/stock.go:22 +0x468
+net/http.HandlerFunc.ServeHTTP(0xc00081794d)
+	/usr/local/go/src/net/http/server.go:2171 +0x1b3
+net/http.(*conn).serve(0xc0008f24b8)
+	/usr/local/go/src/net/http/server.go:2044 +0x184
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x222
+
+goroutine 605 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2fc
+sync.(*Mutex).lockSlow(0xc000bdd321)
+	/usr/local/go/src/sync/mutex.go:171 +0x141
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x17b
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000dfef0e)
+	/build/internal/stock/cache.go:41 +0x5f6
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000dc0e20)
+	/build/internal/api/stock.go:22 +0x15b
+net/http.HandlerFunc.ServeHTTP(0xc000884ba5)
+	/usr/local/go/src/net/http/server.go:2171 +0x4b
+net/http.(*conn).serve(0xc0005acfdf)
+	/usr/local/go/src/net/http/server.go:2044 +0x5bd
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x200
+
+goroutine 606 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x40d
+sync.(*Mutex).lockSlow(0xc000379009)
+	/usr/local/go/src/sync/mutex.go:171 +0x526
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2d0
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e7a9e3)
+	/build/internal/stock/cache.go:41 +0x32c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00076c90b)
+	/build/internal/api/stock.go:22 +0x1c2
+net/http.HandlerFunc.ServeHTTP(0xc00053e6a3)
+	/usr/local/go/src/net/http/server.go:2171 +0x46
+net/http.(*conn).serve(0xc0001c990f)
+	/usr/local/go/src/net/http/server.go:2044 +0x557
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5ed
+
+goroutine 607 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x96
+sync.(*Mutex).lockSlow(0xc000cf8748)
+	/usr/local/go/src/sync/mutex.go:171 +0x539
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x346
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ad992b)
+	/build/internal/stock/cache.go:41 +0x2de
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000105b36)
+	/build/internal/api/stock.go:22 +0x1e3
+net/http.HandlerFunc.ServeHTTP(0xc000916f7b)
+	/usr/local/go/src/net/http/server.go:2171 +0x312
+net/http.(*conn).serve(0xc00069f100)
+	/usr/local/go/src/net/http/server.go:2044 +0x311
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x551
+
+goroutine 608 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1da
+sync.(*Mutex).lockSlow(0xc00008dc63)
+	/usr/local/go/src/sync/mutex.go:171 +0x213
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000442774)
+	/build/internal/stock/cache.go:41 +0x5bc
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000700d27)
+	/build/internal/api/stock.go:22 +0x1ff
+net/http.HandlerFunc.ServeHTTP(0xc0003c3bc3)
+	/usr/local/go/src/net/http/server.go:2171 +0x2e5
+net/http.(*conn).serve(0xc000350542)
+	/usr/local/go/src/net/http/server.go:2044 +0x2ab
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x377
+
+goroutine 609 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x24a
+sync.(*Mutex).lockSlow(0xc0004d67e5)
+	/usr/local/go/src/sync/mutex.go:171 +0x40d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1cb
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000fc3969)
+	/build/internal/stock/cache.go:41 +0x49e
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000cb73cd)
+	/build/internal/api/stock.go:22 +0x150
+net/http.HandlerFunc.ServeHTTP(0xc0007b34ff)
+	/usr/local/go/src/net/http/server.go:2171 +0x233
+net/http.(*conn).serve(0xc000f54ac0)
+	/usr/local/go/src/net/http/server.go:2044 +0x127
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x276
+
+goroutine 610 [sync.Mutex.Lock, 5 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0xc5
+sync.(*Mutex).lockSlow(0xc00055df08)
+	/usr/local/go/src/sync/mutex.go:171 +0x18
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3f2
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e041fd)
+	/build/internal/stock/cache.go:41 +0x20f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0002a5e77)
+	/build/internal/api/stock.go:22 +0x29e
+net/http.HandlerFunc.ServeHTTP(0xc000afca3c)
+	/usr/local/go/src/net/http/server.go:2171 +0x4f1
+net/http.(*conn).serve(0xc00099fbcb)
+	/usr/local/go/src/net/http/server.go:2044 +0x3af
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1c2
+
+goroutine 611 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x7a
+sync.(*Mutex).lockSlow(0xc000e302fb)
+	/usr/local/go/src/sync/mutex.go:171 +0x1bd
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x5f2
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0005d40d6)
+	/build/internal/stock/cache.go:41 +0x6e
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c8a1f2)
+	/build/internal/api/stock.go:22 +0x393
+net/http.HandlerFunc.ServeHTTP(0xc0002fab07)
+	/usr/local/go/src/net/http/server.go:2171 +0x38a
+net/http.(*conn).serve(0xc000de2cef)
+	/usr/local/go/src/net/http/server.go:2044 +0x12e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x271
+
+goroutine 612 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x42
+sync.(*Mutex).lockSlow(0xc000cf15d2)
+	/usr/local/go/src/sync/mutex.go:171 +0xf4
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x147
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000fa6e1c)
+	/build/internal/stock/cache.go:41 +0x23
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000232578)
+	/build/internal/api/stock.go:22 +0x27b
+net/http.HandlerFunc.ServeHTTP(0xc000279afe)
+	/usr/local/go/src/net/http/server.go:2171 +0x415
+net/http.(*conn).serve(0xc000bd6b8b)
+	/usr/local/go/src/net/http/server.go:2044 +0x2e0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xd7
+
+goroutine 613 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3c7
+sync.(*Mutex).lockSlow(0xc000afc9fc)
+	/usr/local/go/src/sync/mutex.go:171 +0x33d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0xc8
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006b091d)
+	/build/internal/stock/cache.go:41 +0x2c7
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000a564b6)
+	/build/internal/api/stock.go:22 +0x562
+net/http.HandlerFunc.ServeHTTP(0xc000b86325)
+	/usr/local/go/src/net/http/server.go:2171 +0x33c
+net/http.(*conn).serve(0xc000e2c78f)
+	/usr/local/go/src/net/http/server.go:2044 +0x2bf
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x53
+
+goroutine 614 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1f0
+sync.(*Mutex).lockSlow(0xc000348d81)
+	/usr/local/go/src/sync/mutex.go:171 +0x514
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x594
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00004ee5c)
+	/build/internal/stock/cache.go:41 +0x5d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000238455)
+	/build/internal/api/stock.go:22 +0x419
+net/http.HandlerFunc.ServeHTTP(0xc000995db3)
+	/usr/local/go/src/net/http/server.go:2171 +0x1ea
+net/http.(*conn).serve(0xc00094296b)
+	/usr/local/go/src/net/http/server.go:2044 +0x381
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5a6
+
+goroutine 615 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5e3
+sync.(*Mutex).lockSlow(0xc000061a77)
+	/usr/local/go/src/sync/mutex.go:171 +0x72
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x298
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0001186ca)
+	/build/internal/stock/cache.go:41 +0xf1
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001fd6b4)
+	/build/internal/api/stock.go:22 +0x3f6
+net/http.HandlerFunc.ServeHTTP(0xc000f97873)
+	/usr/local/go/src/net/http/server.go:2171 +0x126
+net/http.(*conn).serve(0xc0008781a5)
+	/usr/local/go/src/net/http/server.go:2044 +0x37d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x15
+
+goroutine 616 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1da
+sync.(*Mutex).lockSlow(0xc000b075c1)
+	/usr/local/go/src/sync/mutex.go:171 +0x462
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x13e
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a3197b)
+	/build/internal/stock/cache.go:41 +0x5f7
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008ca741)
+	/build/internal/api/stock.go:22 +0x411
+net/http.HandlerFunc.ServeHTTP(0xc000ff4ec0)
+	/usr/local/go/src/net/http/server.go:2171 +0xf6
+net/http.(*conn).serve(0xc00088a99b)
+	/usr/local/go/src/net/http/server.go:2044 +0x2e4
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x408
+
+goroutine 617 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2db
+sync.(*Mutex).lockSlow(0xc000f97213)
+	/usr/local/go/src/sync/mutex.go:171 +0x1c8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1da
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000bc3cec)
+	/build/internal/stock/cache.go:41 +0xa4
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00046e18c)
+	/build/internal/api/stock.go:22 +0x5b0
+net/http.HandlerFunc.ServeHTTP(0xc0002e5e44)
+	/usr/local/go/src/net/http/server.go:2171 +0x2f
+net/http.(*conn).serve(0xc00044bffd)
+	/usr/local/go/src/net/http/server.go:2044 +0x236
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x9d
+
+goroutine 618 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1a2
+sync.(*Mutex).lockSlow(0xc000833d86)
+	/usr/local/go/src/sync/mutex.go:171 +0x72
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x353
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000cb1de7)
+	/build/internal/stock/cache.go:41 +0x483
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000f4b188)
+	/build/internal/api/stock.go:22 +0x2f6
+net/http.HandlerFunc.ServeHTTP(0xc0004567bd)
+	/usr/local/go/src/net/http/server.go:2171 +0x25
+net/http.(*conn).serve(0xc0005461db)
+	/usr/local/go/src/net/http/server.go:2044 +0x591
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x64
+
+goroutine 619 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3b1
+sync.(*Mutex).lockSlow(0xc0008c4197)
+	/usr/local/go/src/sync/mutex.go:171 +0x251
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x473
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00055ac36)
+	/build/internal/stock/cache.go:41 +0x595
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006a0e36)
+	/build/internal/api/stock.go:22 +0x5cd
+net/http.HandlerFunc.ServeHTTP(0xc00045c25d)
+	/usr/local/go/src/net/http/server.go:2171 +0x341
+net/http.(*conn).serve(0xc0006d05af)
+	/usr/local/go/src/net/http/server.go:2044 +0x29b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x461
+
+goroutine 620 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x320
+sync.(*Mutex).lockSlow(0xc000fa125b)
+	/usr/local/go/src/sync/mutex.go:171 +0x145
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x328
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000c3ce24)
+	/build/internal/stock/cache.go:41 +0x325
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000e2b5c1)
+	/build/internal/api/stock.go:22 +0x357
+net/http.HandlerFunc.ServeHTTP(0xc000cec2d1)
+	/usr/local/go/src/net/http/server.go:2171 +0x134
+net/http.(*conn).serve(0xc000e6e9b3)
+	/usr/local/go/src/net/http/server.go:2044 +0x524
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1a
+
+goroutine 621 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4ec
+sync.(*Mutex).lockSlow(0xc0008144e8)
+	/usr/local/go/src/sync/mutex.go:171 +0x219
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x59c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0009d6472)
+	/build/internal/stock/cache.go:41 +0x5e7
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006180fc)
+	/build/internal/api/stock.go:22 +0x1fd
+net/http.HandlerFunc.ServeHTTP(0xc000d4579e)
+	/usr/local/go/src/net/http/server.go:2171 +0x1a6
+net/http.(*conn).serve(0xc000aad658)
+	/usr/local/go/src/net/http/server.go:2044 +0xfd
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0xc1
+
+goroutine 622 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x54
+sync.(*Mutex).lockSlow(0xc000e994d3)
+	/usr/local/go/src/sync/mutex.go:171 +0x5cb
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x75
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00068e3c7)
+	/build/internal/stock/cache.go:41 +0x59d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008ffb1f)
+	/build/internal/api/stock.go:22 +0x2a8
+net/http.HandlerFunc.ServeHTTP(0xc000b05264)
+	/usr/local/go/src/net/http/server.go:2171 +0x53b
+net/http.(*conn).serve(0xc0007242db)
+	/usr/local/go/src/net/http/server.go:2044 +0x474
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x568
+
+goroutine 623 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x3b4
+sync.(*Mutex).lockSlow(0xc000f9bba2)
+	/usr/local/go/src/sync/mutex.go:171 +0x4af
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x11
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0007a3556)
+	/build/internal/stock/cache.go:41 +0x53d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000db7d30)
+	/build/internal/api/stock.go:22 +0x3d3
+net/http.HandlerFunc.ServeHTTP(0xc0008397d4)
+	/usr/local/go/src/net/http/server.go:2171 +0x2cd
+net/http.(*conn).serve(0xc00098a092)
+	/usr/local/go/src/net/http/server.go:2044 +0x46e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x31a
+
+goroutine 624 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x519
+sync.(*Mutex).lockSlow(0xc000cb973c)
+	/usr/local/go/src/sync/mutex.go:171 +0x317
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x2e7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000b750f7)
+	/build/internal/stock/cache.go:41 +0x93
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00065bdfa)
+	/build/internal/api/stock.go:22 +0x445
+net/http.HandlerFunc.ServeHTTP(0xc00045336a)
+	/usr/local/go/src/net/http/server.go:2171 +0x4f7
+net/http.(*conn).serve(0xc000a9db9b)
+	/usr/local/go/src/net/http/server.go:2044 +0x57a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2a3
+
+goroutine 625 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x517
+sync.(*Mutex).lockSlow(0xc000cd1cf8)
+	/usr/local/go/src/sync/mutex.go:171 +0x468
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x560
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0003a27d2)
+	/build/internal/stock/cache.go:41 +0x4f6
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000c4f084)
+	/build/internal/api/stock.go:22 +0x22e
+net/http.HandlerFunc.ServeHTTP(0xc0004424a4)
+	/usr/local/go/src/net/http/server.go:2171 +0x3d9
+net/http.(*conn).serve(0xc000dc929b)
+	/usr/local/go/src/net/http/server.go:2044 +0x5d5
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2d8
+
+goroutine 626 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x4c7
+sync.(*Mutex).lockSlow(0xc0007b03a6)
+	/usr/local/go/src/sync/mutex.go:171 +0x4a0
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1d5
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000255ffb)
+	/build/internal/stock/cache.go:41 +0x96
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000ee6569)
+	/build/internal/api/stock.go:22 +0x44a
+net/http.HandlerFunc.ServeHTTP(0xc0005e3558)
+	/usr/local/go/src/net/http/server.go:2171 +0x441
+net/http.(*conn).serve(0xc00035707d)
+	/usr/local/go/src/net/http/server.go:2044 +0x448
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x16a
+
+goroutine 627 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1f8
+sync.(*Mutex).lockSlow(0xc000ad7674)
+	/usr/local/go/src/sync/mutex.go:171 +0x170
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x148
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000d3670e)
+	/build/internal/stock/cache.go:41 +0x55b
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00076d623)
+	/build/internal/api/stock.go:22 +0x17b
+net/http.HandlerFunc.ServeHTTP(0xc000a4f980)
+	/usr/local/go/src/net/http/server.go:2171 +0x547
+net/http.(*conn).serve(0xc000df26e2)
+	/usr/local/go/src/net/http/server.go:2044 +0x68
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2a3
+
+goroutine 628 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2f4
+sync.(*Mutex).lockSlow(0xc000d605df)
+	/usr/local/go/src/sync/mutex.go:171 +0x37c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x10b
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00069f778)
+	/build/internal/stock/cache.go:41 +0x14b
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000b4df05)
+	/build/internal/api/stock.go:22 +0x213
+net/http.HandlerFunc.ServeHTTP(0xc0006109a0)
+	/usr/local/go/src/net/http/server.go:2171 +0xe2
+net/http.(*conn).serve(0xc0005e61d9)
+	/usr/local/go/src/net/http/server.go:2044 +0x2ea
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x55d
+
+goroutine 629 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x43b
+sync.(*Mutex).lockSlow(0xc0004e6a21)
+	/usr/local/go/src/sync/mutex.go:171 +0x3af
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x55c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00017872f)
+	/build/internal/stock/cache.go:41 +0x243
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0006642a6)
+	/build/internal/api/stock.go:22 +0x262
+net/http.HandlerFunc.ServeHTTP(0xc000733a41)
+	/usr/local/go/src/net/http/server.go:2171 +0x59f
+net/http.(*conn).serve(0xc0001d9ed2)
+	/usr/local/go/src/net/http/server.go:2044 +0x3a8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x523
+
+goroutine 630 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5e8
+sync.(*Mutex).lockSlow(0xc000cd5c2f)
+	/usr/local/go/src/sync/mutex.go:171 +0x175
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x433
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000275e91)
+	/build/internal/stock/cache.go:41 +0x1c
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000af2045)
+	/build/internal/api/stock.go:22 +0x11b
+net/http.HandlerFunc.ServeHTTP(0xc0005eeed3)
+	/usr/local/go/src/net/http/server.go:2171 +0x3f9
+net/http.(*conn).serve(0xc000864c2f)
+	/usr/local/go/src/net/http/server.go:2044 +0x558
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1f6
+
+goroutine 631 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x307
+sync.(*Mutex).lockSlow(0xc00086fca4)
+	/usr/local/go/src/sync/mutex.go:171 +0x2c8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x31c
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00041bbd6)
+	/build/internal/stock/cache.go:41 +0x34
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008f6326)
+	/build/internal/api/stock.go:22 +0x1ab
+net/http.HandlerFunc.ServeHTTP(0xc0000134f2)
+	/usr/local/go/src/net/http/server.go:2171 +0x4a0
+net/http.(*conn).serve(0xc00043798c)
+	/usr/local/go/src/net/http/server.go:2044 +0x86
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4c9
+
+goroutine 632 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x283
+sync.(*Mutex).lockSlow(0xc000b8daad)
+	/usr/local/go/src/sync/mutex.go:171 +0x46b
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x242
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ebbb98)
+	/build/internal/stock/cache.go:41 +0x2a7
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000427065)
+	/build/internal/api/stock.go:22 +0x1ff
+net/http.HandlerFunc.ServeHTTP(0xc00044f184)
+	/usr/local/go/src/net/http/server.go:2171 +0x391
+net/http.(*conn).serve(0xc000186151)
+	/usr/local/go/src/net/http/server.go:2044 +0x443
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x526
+
+goroutine 633 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0xc5
+sync.(*Mutex).lockSlow(0xc00034a17e)
+	/usr/local/go/src/sync/mutex.go:171 +0x116
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x372
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000f65796)
+	/build/internal/stock/cache.go:41 +0x262
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0009f2c2b)
+	/build/internal/api/stock.go:22 +0x309
+net/http.HandlerFunc.ServeHTTP(0xc000eca732)
+	/usr/local/go/src/net/http/server.go:2171 +0x69
+net/http.(*conn).serve(0xc000b8a7cc)
+	/usr/local/go/src/net/http/server.go:2044 +0x39a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x311
+
+goroutine 634 [sync.Mutex.Lock, 6 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x65
+sync.(*Mutex).lockSlow(0xc000b768c9)
+	/usr/local/go/src/sync/mutex.go:171 +0x26c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x353
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006f53db)
+	/build/internal/stock/cache.go:41 +0x53f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0009c8128)
+	/build/internal/api/stock.go:22 +0x21d
+net/http.HandlerFunc.ServeHTTP(0xc0005b33c6)
+	/usr/local/go/src/net/http/server.go:2171 +0x1f8
+net/http.(*conn).serve(0xc00063a6c5)
+	/usr/local/go/src/net/http/server.go:2044 +0x4b1
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x119
+
+goroutine 635 [sync.Mutex.Lock, 10 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x198
+sync.(*Mutex).lockSlow(0xc000fb49d3)
+	/usr/local/go/src/sync/mutex.go:171 +0x5c1
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4b4
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0006052b8)
+	/build/internal/stock/cache.go:41 +0x91
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000ab64da)
+	/build/internal/api/stock.go:22 +0x1b0
+net/http.HandlerFunc.ServeHTTP(0xc0005556df)
+	/usr/local/go/src/net/http/server.go:2171 +0xa0
+net/http.(*conn).serve(0xc0001576e3)
+	/usr/local/go/src/net/http/server.go:2044 +0x3a0
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x319
+
+goroutine 636 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x444
+sync.(*Mutex).lockSlow(0xc0006b2a93)
+	/usr/local/go/src/sync/mutex.go:171 +0x409
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x534
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000c2cd24)
+	/build/internal/stock/cache.go:41 +0x44
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001c9958)
+	/build/internal/api/stock.go:22 +0x4ce
+net/http.HandlerFunc.ServeHTTP(0xc0009140d8)
+	/usr/local/go/src/net/http/server.go:2171 +0x3c3
+net/http.(*conn).serve(0xc000f06002)
+	/usr/local/go/src/net/http/server.go:2044 +0x3c2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x5ab
+
+goroutine 637 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x361
+sync.(*Mutex).lockSlow(0xc000ffb3bf)
+	/usr/local/go/src/sync/mutex.go:171 +0x3d9
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x178
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000e4ee1d)
+	/build/internal/stock/cache.go:41 +0x95
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000719933)
+	/build/internal/api/stock.go:22 +0x33e
+net/http.HandlerFunc.ServeHTTP(0xc0007ec3e1)
+	/usr/local/go/src/net/http/server.go:2171 +0x125
+net/http.(*conn).serve(0xc0008404d7)
+	/usr/local/go/src/net/http/server.go:2044 +0x23
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x56c
+
+goroutine 638 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5fc
+sync.(*Mutex).lockSlow(0xc00034433e)
+	/usr/local/go/src/sync/mutex.go:171 +0x346
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x465
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0000b63f9)
+	/build/internal/stock/cache.go:41 +0x580
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0004c425b)
+	/build/internal/api/stock.go:22 +0x47e
+net/http.HandlerFunc.ServeHTTP(0xc0005584d1)
+	/usr/local/go/src/net/http/server.go:2171 +0x329
+net/http.(*conn).serve(0xc000c616bd)
+	/usr/local/go/src/net/http/server.go:2044 +0x3bd
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x101
+
+goroutine 639 [sync.Mutex.Lock, 2 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1d4
+sync.(*Mutex).lockSlow(0xc000da0f42)
+	/usr/local/go/src/sync/mutex.go:171 +0xad
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x4a1
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000d2465c)
+	/build/internal/stock/cache.go:41 +0x2f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0001b096f)
+	/build/internal/api/stock.go:22 +0x409
+net/http.HandlerFunc.ServeHTTP(0xc000179791)
+	/usr/local/go/src/net/http/server.go:2171 +0x1c9
+net/http.(*conn).serve(0xc000917d6b)
+	/usr/local/go/src/net/http/server.go:2044 +0x3b2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x80
+
+goroutine 640 [sync.Mutex.Lock, 11 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1a9
+sync.(*Mutex).lockSlow(0xc000b70802)
+	/usr/local/go/src/sync/mutex.go:171 +0x2bf
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3ec
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000dded67)
+	/build/internal/stock/cache.go:41 +0x80
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0008de586)
+	/build/internal/api/stock.go:22 +0x597
+net/http.HandlerFunc.ServeHTTP(0xc000c07840)
+	/usr/local/go/src/net/http/server.go:2171 +0x367
+net/http.(*conn).serve(0xc000d8f741)
+	/usr/local/go/src/net/http/server.go:2044 +0x4bb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x12f
+
+goroutine 641 [sync.Mutex.Lock, 7 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x76
+sync.(*Mutex).lockSlow(0xc000e036fb)
+	/usr/local/go/src/sync/mutex.go:171 +0x513
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x13a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000530b88)
+	/build/internal/stock/cache.go:41 +0x2bc
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00031b440)
+	/build/internal/api/stock.go:22 +0x435
+net/http.HandlerFunc.ServeHTTP(0xc000fc736a)
+	/usr/local/go/src/net/http/server.go:2171 +0x1c
+net/http.(*conn).serve(0xc00030a744)
+	/usr/local/go/src/net/http/server.go:2044 +0x45f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x242
+
+goroutine 642 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x229
+sync.(*Mutex).lockSlow(0xc000172c5e)
+	/usr/local/go/src/sync/mutex.go:171 +0x291
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x321
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc00042493f)
+	/build/internal/stock/cache.go:41 +0x55f
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000dcdf73)
+	/build/internal/api/stock.go:22 +0x273
+net/http.HandlerFunc.ServeHTTP(0xc0008f41f1)
+	/usr/local/go/src/net/http/server.go:2171 +0x338
+net/http.(*conn).serve(0xc00083cfa5)
+	/usr/local/go/src/net/http/server.go:2044 +0x36c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x582
+
+goroutine 643 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x284
+sync.(*Mutex).lockSlow(0xc0004ef309)
+	/usr/local/go/src/sync/mutex.go:171 +0x20c
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x31a
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000ce4e0a)
+	/build/internal/stock/cache.go:41 +0x38d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000dc4cd6)
+	/build/internal/api/stock.go:22 +0x461
+net/http.HandlerFunc.ServeHTTP(0xc00042d04e)
+	/usr/local/go/src/net/http/server.go:2171 +0x280
+net/http.(*conn).serve(0xc00034b6c0)
+	/usr/local/go/src/net/http/server.go:2044 +0x11d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x7a
+
+goroutine 644 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x45b
+sync.(*Mutex).lockSlow(0xc000a7fa0c)
+	/usr/local/go/src/sync/mutex.go:171 +0x30d
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x3c6
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000a904b5)
+	/build/internal/stock/cache.go:41 +0x3f9
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000b6ba54)
+	/build/internal/api/stock.go:22 +0x4bb
+net/http.HandlerFunc.ServeHTTP(0xc000252b22)
+	/usr/local/go/src/net/http/server.go:2171 +0x2fd
+net/http.(*conn).serve(0xc000ef32a4)
+	/usr/local/go/src/net/http/server.go:2044 +0x2cb
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1aa
+
+goroutine 645 [sync.Mutex.Lock, 8 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x5b7
+sync.(*Mutex).lockSlow(0xc0008f5e5c)
+	/usr/local/go/src/sync/mutex.go:171 +0x55f
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x78
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000bbb0c1)
+	/build/internal/stock/cache.go:41 +0x293
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000032db4)
+	/build/internal/api/stock.go:22 +0x453
+net/http.HandlerFunc.ServeHTTP(0xc0001250ff)
+	/usr/local/go/src/net/http/server.go:2171 +0x355
+net/http.(*conn).serve(0xc000f49003)
+	/usr/local/go/src/net/http/server.go:2044 +0x494
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2a6
+
+goroutine 646 [sync.Mutex.Lock, 1 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x240
+sync.(*Mutex).lockSlow(0xc000393dc1)
+	/usr/local/go/src/sync/mutex.go:171 +0x393
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x265
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000345742)
+	/build/internal/stock/cache.go:41 +0x5bf
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0003698ec)
+	/build/internal/api/stock.go:22 +0x4cc
+net/http.HandlerFunc.ServeHTTP(0xc0009d5890)
+	/usr/local/go/src/net/http/server.go:2171 +0x3b3
+net/http.(*conn).serve(0xc00068efec)
+	/usr/local/go/src/net/http/server.go:2044 +0x5e2
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x39f
+
+goroutine 647 [sync.Mutex.Lock, 4 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x1b0
+sync.(*Mutex).lockSlow(0xc0000fc680)
+	/usr/local/go/src/sync/mutex.go:171 +0x180
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x388
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000dcae00)
+	/build/internal/stock/cache.go:41 +0x52d
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc00020dcd5)
+	/build/internal/api/stock.go:22 +0x74
+net/http.HandlerFunc.ServeHTTP(0xc000241247)
+	/usr/local/go/src/net/http/server.go:2171 +0xa3
+net/http.(*conn).serve(0xc000d175b6)
+	/usr/local/go/src/net/http/server.go:2044 +0x4d5
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x40a
+
+goroutine 648 [sync.Mutex.Lock, 3 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x2d
+sync.(*Mutex).lockSlow(0xc000ed224e)
+	/usr/local/go/src/sync/mutex.go:171 +0x5d5
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x48d
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc000bdb91f)
+	/build/internal/stock/cache.go:41 +0x160
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc000808b25)
+	/build/internal/api/stock.go:22 +0x1d4
+net/http.HandlerFunc.ServeHTTP(0xc000ad818d)
+	/usr/local/go/src/net/http/server.go:2171 +0x5d3
+net/http.(*conn).serve(0xc000adca14)
+	/usr/local/go/src/net/http/server.go:2044 +0x26b
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x1c0
+
+goroutine 649 [sync.Mutex.Lock, 9 minutes]:
+sync.runtime_SemacquireMutex(0xc0000a4004?, 0x0?, 0x1?)
+	/usr/local/go/src/runtime/sema.go:77 +0x155
+sync.(*Mutex).lockSlow(0xc00026518b)
+	/usr/local/go/src/sync/mutex.go:171 +0x5c8
+sync.(*Mutex).Lock(...)
+	/usr/local/go/src/sync/mutex.go:90 +0x1b7
+github.com/tokomaju/kasir/internal/stock.(*Cache).Get(0xc0008527c6)
+	/build/internal/stock/cache.go:41 +0xde
+github.com/tokomaju/kasir/internal/api.(*Handler).stock(0xc0007835b4)
+	/build/internal/api/stock.go:22 +0xd3
+net/http.HandlerFunc.ServeHTTP(0xc000349dd9)
+	/usr/local/go/src/net/http/server.go:2171 +0xcb
+net/http.(*conn).serve(0xc000f46c45)
+	/usr/local/go/src/net/http/server.go:2044 +0x77
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x361

@@ -1,0 +1,237 @@
+goroutine 1 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5e28, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x1da
+internal/poll.(*pollDesc).wait(0xc000a9ac60)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x21f
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x5b6
+internal/poll.(*FD).Accept(0xc000e8e7a4)
+	/usr/local/go/src/internal/poll/fd_unix.go:611 +0x39a
+net.(*netFD).accept(0xc000b097fa)
+	/usr/local/go/src/net/fd_unix.go:172 +0x375
+net.(*TCPListener).accept(0xc00028a363)
+	/usr/local/go/src/net/tcpsock_posix.go:159 +0x84
+net.(*TCPListener).Accept(0xc000ed81cd)
+	/usr/local/go/src/net/tcpsock.go:327 +0x5a0
+net/http.(*Server).Serve(0xc000232619)
+	/usr/local/go/src/net/http/server.go:3260 +0x65
+net/http.(*Server).ListenAndServe(0xc00029ff34)
+	/usr/local/go/src/net/http/server.go:3189 +0x3a2
+main.main()
+	/build/cmd/kasir/main.go:58 +0x269
+
+goroutine 6 [syscall]:
+os/signal.signal_recv()
+	/usr/local/go/src/runtime/sigqueue.go:152 +0x1ec
+os/signal.loop()
+	/usr/local/go/src/os/signal/signal_unix.go:23 +0x4b8
+created by os/signal.Notify.func1.1 in goroutine 1
+	/usr/local/go/src/os/signal/signal.go:151 +0x29c
+
+goroutine 21 [select]:
+database/sql.(*DB).connectionOpener(0xc000b5fa23)
+	/usr/local/go/src/database/sql/sql.go:1218 +0x48c
+created by database/sql.OpenDB in goroutine 1
+	/usr/local/go/src/database/sql/sql.go:791 +0x5d1
+
+goroutine 22 [select, 30 minutes]:
+github.com/tokomaju/kasir/internal/stock.(*Syncer).run(0xc000286bcf)
+	/build/internal/stock/sync.go:33 +0x289
+created by github.com/tokomaju/kasir/internal/stock.NewSyncer in goroutine 1
+	/build/internal/stock/sync.go:20 +0x220
+
+goroutine 40 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x473
+internal/poll.(*pollDesc).wait(0xc000d85fc8)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x1c7
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x147
+internal/poll.(*FD).Read(0xc000f30fff)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x562
+net.(*netFD).Read(0xc000fbe7b0)
+	/usr/local/go/src/net/fd_posix.go:55 +0x1e8
+net.(*conn).Read(0xc00065396b)
+	/usr/local/go/src/net/net.go:185 +0x53
+net/http.(*connReader).Read(0xc00054de9e)
+	/usr/local/go/src/net/http/server.go:789 +0x31a
+bufio.(*Reader).fill(0xc00028ee8e)
+	/usr/local/go/src/bufio/bufio.go:110 +0x530
+bufio.(*Reader).Peek(0xc0004b82ee)
+	/usr/local/go/src/bufio/bufio.go:148 +0x1d9
+net/http.(*conn).serve(0xc000a8a2dd)
+	/usr/local/go/src/net/http/server.go:2074 +0x46d
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x59d
+
+goroutine 41 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x1a5
+internal/poll.(*pollDesc).wait(0xc00077e662)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x140
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x5e3
+internal/poll.(*FD).Read(0xc000301751)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x380
+net.(*netFD).Read(0xc000564b64)
+	/usr/local/go/src/net/fd_posix.go:55 +0x57e
+net.(*conn).Read(0xc00067c06d)
+	/usr/local/go/src/net/net.go:185 +0xfa
+net/http.(*connReader).Read(0xc0000aef9c)
+	/usr/local/go/src/net/http/server.go:789 +0x2e0
+bufio.(*Reader).fill(0xc0002043ba)
+	/usr/local/go/src/bufio/bufio.go:110 +0x552
+bufio.(*Reader).Peek(0xc000ed5e83)
+	/usr/local/go/src/bufio/bufio.go:148 +0x1bf
+net/http.(*conn).serve(0xc000a8f7d6)
+	/usr/local/go/src/net/http/server.go:2074 +0x441
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x445
+
+goroutine 42 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x263
+internal/poll.(*pollDesc).wait(0xc0007e6b20)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x2d8
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x34
+internal/poll.(*FD).Read(0xc000c1182c)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x408
+net.(*netFD).Read(0xc000e4af42)
+	/usr/local/go/src/net/fd_posix.go:55 +0xce
+net.(*conn).Read(0xc00034549b)
+	/usr/local/go/src/net/net.go:185 +0x3f0
+net/http.(*connReader).Read(0xc00048ae00)
+	/usr/local/go/src/net/http/server.go:789 +0x27c
+bufio.(*Reader).fill(0xc0009a07e9)
+	/usr/local/go/src/bufio/bufio.go:110 +0x4bb
+bufio.(*Reader).Peek(0xc0008b6c63)
+	/usr/local/go/src/bufio/bufio.go:148 +0xc5
+net/http.(*conn).serve(0xc000348a07)
+	/usr/local/go/src/net/http/server.go:2074 +0x12e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3d3
+
+goroutine 43 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x1e1
+internal/poll.(*pollDesc).wait(0xc000952b6e)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x276
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x52
+internal/poll.(*FD).Read(0xc000958220)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x4da
+net.(*netFD).Read(0xc0001ac549)
+	/usr/local/go/src/net/fd_posix.go:55 +0x12
+net.(*conn).Read(0xc0005923f3)
+	/usr/local/go/src/net/net.go:185 +0x19e
+net/http.(*connReader).Read(0xc000f2c443)
+	/usr/local/go/src/net/http/server.go:789 +0x147
+bufio.(*Reader).fill(0xc000a91279)
+	/usr/local/go/src/bufio/bufio.go:110 +0x276
+bufio.(*Reader).Peek(0xc0000dd073)
+	/usr/local/go/src/bufio/bufio.go:148 +0x170
+net/http.(*conn).serve(0xc000564859)
+	/usr/local/go/src/net/http/server.go:2074 +0x2dd
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3a8
+
+goroutine 44 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x20a
+internal/poll.(*pollDesc).wait(0xc000555dbe)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x2f9
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x17e
+internal/poll.(*FD).Read(0xc0001d11e7)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x272
+net.(*netFD).Read(0xc000d01b44)
+	/usr/local/go/src/net/fd_posix.go:55 +0x9e
+net.(*conn).Read(0xc000ba4307)
+	/usr/local/go/src/net/net.go:185 +0x489
+net/http.(*connReader).Read(0xc0007579bf)
+	/usr/local/go/src/net/http/server.go:789 +0xd3
+bufio.(*Reader).fill(0xc000c038ba)
+	/usr/local/go/src/bufio/bufio.go:110 +0x479
+bufio.(*Reader).Peek(0xc0001dea7e)
+	/usr/local/go/src/bufio/bufio.go:148 +0x15a
+net/http.(*conn).serve(0xc0009978f6)
+	/usr/local/go/src/net/http/server.go:2074 +0x335
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3c0
+
+goroutine 45 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x55
+internal/poll.(*pollDesc).wait(0xc0000b23fb)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x42b
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x4b2
+internal/poll.(*FD).Read(0xc00019e3da)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x35d
+net.(*netFD).Read(0xc000a69567)
+	/usr/local/go/src/net/fd_posix.go:55 +0x5a2
+net.(*conn).Read(0xc00022c8be)
+	/usr/local/go/src/net/net.go:185 +0x362
+net/http.(*connReader).Read(0xc00094f72e)
+	/usr/local/go/src/net/http/server.go:789 +0x2e2
+bufio.(*Reader).fill(0xc000148406)
+	/usr/local/go/src/bufio/bufio.go:110 +0x30f
+bufio.(*Reader).Peek(0xc000bb458e)
+	/usr/local/go/src/bufio/bufio.go:148 +0x55e
+net/http.(*conn).serve(0xc000bcf73c)
+	/usr/local/go/src/net/http/server.go:2074 +0x15f
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x2f0
+
+goroutine 60 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5c38, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x16b
+internal/poll.(*pollDesc).wait(0xc000aaa9b5)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0xc8
+internal/poll.(*FD).Read(0xc00055e5c2)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x1a
+net.(*conn).Read(0xc000d8a0b7)
+	/usr/local/go/src/net/net.go:185 +0x538
+net/http.(*persistConn).Read(0xc000e0995c)
+	/usr/local/go/src/net/http/transport.go:1977 +0x3e7
+bufio.(*Reader).fill(0xc0004eaa8a)
+	/usr/local/go/src/bufio/bufio.go:110 +0x141
+bufio.(*Reader).Peek(0xc00043e34f)
+	/usr/local/go/src/bufio/bufio.go:148 +0xd0
+net/http.(*persistConn).readLoop(0xc0001c45e8)
+	/usr/local/go/src/net/http/transport.go:2141 +0x1f8
+created by net/http.(*Transport).dialConn in goroutine 57
+	/usr/local/go/src/net/http/transport.go:1874 +0xff
+
+goroutine 61 [select, 2 minutes]:
+net/http.(*persistConn).writeLoop(0xc000282ff6)
+	/usr/local/go/src/net/http/transport.go:2421 +0x408
+created by net/http.(*Transport).dialConn in goroutine 57
+	/usr/local/go/src/net/http/transport.go:1875 +0x239
+
+goroutine 70 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5c38, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x459
+internal/poll.(*pollDesc).wait(0xc0008b81ee)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x100
+internal/poll.(*FD).Read(0xc000540373)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x3ce
+net.(*conn).Read(0xc0003ff7e5)
+	/usr/local/go/src/net/net.go:185 +0x15f
+net/http.(*persistConn).Read(0xc0009280f6)
+	/usr/local/go/src/net/http/transport.go:1977 +0x458
+bufio.(*Reader).fill(0xc0000bc4a8)
+	/usr/local/go/src/bufio/bufio.go:110 +0x41d
+bufio.(*Reader).Peek(0xc000429818)
+	/usr/local/go/src/bufio/bufio.go:148 +0x2ff
+net/http.(*persistConn).readLoop(0xc000f40b8d)
+	/usr/local/go/src/net/http/transport.go:2141 +0x1a4
+created by net/http.(*Transport).dialConn in goroutine 67
+	/usr/local/go/src/net/http/transport.go:1874 +0x254
+
+goroutine 71 [select]:
+net/http.(*persistConn).writeLoop(0xc000685a18)
+	/usr/local/go/src/net/http/transport.go:2421 +0x481
+created by net/http.(*Transport).dialConn in goroutine 67
+	/usr/local/go/src/net/http/transport.go:1875 +0x1b0

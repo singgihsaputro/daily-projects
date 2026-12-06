@@ -1,0 +1,3 @@
+Build target Kasir of project Kasir with configuration Debug
+/Users/budi/kasir/Kasir.xcodeproj: error: Provisioning profile "iOS Team Provisioning Profile: com.tokomaju.kasir" doesn't include the currently selected device "iPhone Siti" (identifier 00008110-001A2B3C4D5E801E). (in target 'Kasir' from project 'Kasir')
+** BUILD FAILED **

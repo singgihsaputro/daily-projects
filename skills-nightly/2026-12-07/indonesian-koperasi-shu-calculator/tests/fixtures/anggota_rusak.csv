@@ -1,0 +1,8 @@
+no_anggota;nama;simpanan_pokok;simpanan_wajib;pembelian;status;tanggal_masuk
+A-001;Sri Wahyuni;500.000;500.000;4.000.000;aktif;2021-03-01
+A-002;Bambang Prasetyo;500.000;1.500.000;1.000.000;aktif;2020-07-15
+A-002;Bambang Prasetyo;500.000;1.500.000;1.000.000;aktif;2020-07-15
+A-003;Dewi Lestari;500.000;5OO.000;3.000.000;aktif;2022-01-10
+A-004;Agus Salim;250.000;-250.000;0;cuti;31/02/2023
+A-005;Rina Marlina;250.000;250.000;2.000.000;aktif;2027-01-05
+Jumlah;;2.500.000;4.000.000;11.000.000;;

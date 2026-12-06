@@ -1,0 +1,22 @@
+fatal error: all goroutines are asleep - deadlock!
+
+goroutine 1 [semacquire]:
+sync.runtime_Semacquire(0xc000012118?)
+	/usr/local/go/src/runtime/sema.go:62 +0x25
+sync.(*WaitGroup).Wait(0xc000012110)
+	/usr/local/go/src/sync/waitgroup.go:116 +0x48
+main.main()
+	/build/cmd/rekap-stok/main.go:44 +0x1f8
+
+goroutine 18 [chan send]:
+main.hitung(0x0?, 0xc000020120, 0xc000012110)
+	/build/cmd/rekap-stok/main.go:21 +0x9c
+created by main.main in goroutine 1
+	/build/cmd/rekap-stok/main.go:38 +0xd6
+
+goroutine 19 [chan send]:
+main.hitung(0x1?, 0xc000020120, 0xc000012110)
+	/build/cmd/rekap-stok/main.go:21 +0x9c
+created by main.main in goroutine 1
+	/build/cmd/rekap-stok/main.go:38 +0xd6
+exit status 2

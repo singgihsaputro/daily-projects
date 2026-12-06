@@ -4,13 +4,27 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-07
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [go-goroutine-dump-analyzer](2026-12-07/go-goroutine-dump-analyzer/) | Go SIGQUIT dumps, pprof goroutine profiles (debug=1 and 2), panics and race reports: identical goroutines grouped, leaks (sends nobody receives, selects without ctx.Done), database/sql pools held by unclosed rows or open transactions, sql.Open per request, HTTP client connections held by unread bodies, mutex contention with the likely holder, deadlocks, nil map and nil pointer panics, races, unbounded recursion, and growth between two dumps | Go Goroutine Dump Analyzer: Leaks, Deadlocks, Panics ($1, live) |
+| [ios-code-signing-doctor](2026-12-07/ios-code-signing-doctor/) | iOS signing and provisioning failures from the build log, .mobileprovision files, security find-identity output, entitlements, ExportOptions.plist and project.pbxproj: the certificate a profile is missing after a renewal (by SHA-1), expired profiles and certificates, devices not in the profile, capabilities missing from the profile, extensions missing from ExportOptions, automatic/manual signing conflicts, missing teams, errSecInternalComponent on CI | iOS Code Signing Doctor: Provisioning Profile Fixer ($1, live) |
+| [indonesian-koperasi-shu-calculator](2026-12-07/indonesian-koperasi-shu-calculator/) | SHU distribution for a koperasi's RAT from an INI file and the member CSV: allocation by AD/ART percentages, jasa modal by simpanan and jasa usaha by transactions (or jasa pinjaman), indeks per Rp1.000, prorata for new members, members who left or died, rounding with the remainder shown; flags percentages not totalling 100, SHU not matching pendapatan minus biaya, neraca and Jumlah-row mismatches, duplicate members and unreadable amounts | Koperasi SHU Calculator: Pembagian Sisa Hasil Usaha ($1, pending review) |
+
+Rejected ideas: iOS privacy manifest checker (2 listings), Postgres EXPLAIN
+analyzer (8), Kafka consumer lag (4, including a Kafka log analyzer), a TLA+
+request (too broad for one night). Redis doctor, Flutter pub version solving and
+CocoaPods errors were kept for later nights. Tax on SHU is left out of the
+koperasi calculator; it says so.
+
 ## 2026-12-06
 
 | Skill | Catches | Agensi |
 |---|---|---|
-| [elasticsearch-shard-allocation-doctor](2026-12-06/elasticsearch-shard-allocation-doctor/) | Red or yellow Elasticsearch and OpenSearch clusters from saved API output: disk watermarks and the read-only block, more replicas than nodes, allocation left disabled, filters pointing at a removed node, shard limits, failed allocation retries, a primary with no valid copy, missing data tiers, version mismatches, each with the API call that fixes it | Elasticsearch Unassigned Shards Fixer: Red/Yellow Cluster ($1, pending review) |
-| [android-r8-missing-class-fixer](2026-12-06/android-r8-missing-class-fixer/) | Release builds failing in minifyReleaseWithR8: each missing class sorted into safe to ignore, desktop Java, old Support Library, your own code or a real missing dependency, with the exact -dontwarn and -keep rules; R8 full-mode runtime crashes (Gson, Retrofit, classes loaded by name, kotlinx.serialization) and dangerous blanket rules | Android R8 Missing Classes Fixer for Release Builds ($1, pending review) |
-| [indonesian-invoice-tax-checker](2026-12-06/indonesian-invoice-tax-checker/) | PPN and withholding on Indonesian invoices from a CSV recap: 12% charged on the full price in 2025, PPN added on top of an inclusive price, a non-PKP charging PPN, PPh 23 on the total with PPN or not doubled without NPWP, 2% withheld on rent or construction instead of final PPh 4(2), PP 55 vendors, line arithmetic and payments | Indonesian Invoice Tax Checker: PPN 12%, PPh 23, PPh 4(2) ($1, pending review) |
+| [elasticsearch-shard-allocation-doctor](2026-12-06/elasticsearch-shard-allocation-doctor/) | Red or yellow Elasticsearch and OpenSearch clusters from saved API output: disk watermarks and the read-only block, more replicas than nodes, allocation left disabled, filters pointing at a removed node, shard limits, failed allocation retries, a primary with no valid copy, missing data tiers, version mismatches, each with the API call that fixes it | Elasticsearch Unassigned Shards Fixer: Red/Yellow Cluster ($1, live) |
+| [android-r8-missing-class-fixer](2026-12-06/android-r8-missing-class-fixer/) | Release builds failing in minifyReleaseWithR8: each missing class sorted into safe to ignore, desktop Java, old Support Library, your own code or a real missing dependency, with the exact -dontwarn and -keep rules; R8 full-mode runtime crashes (Gson, Retrofit, classes loaded by name, kotlinx.serialization) and dangerous blanket rules | Android R8 Missing Classes Fixer for Release Builds ($1, live) |
+| [indonesian-invoice-tax-checker](2026-12-06/indonesian-invoice-tax-checker/) | PPN and withholding on Indonesian invoices from a CSV recap: 12% charged on the full price in 2025, PPN added on top of an inclusive price, a non-PKP charging PPN, PPh 23 on the total with PPN or not doubled without NPWP, 2% withheld on rent or construction instead of final PPh 4(2), PP 55 vendors, line arithmetic and payments | Indonesian Invoice Tax Checker: PPN 12%, PPh 23, PPh 4(2) ($1, live) |
 
 Rejected ideas: nginx error log analyzer (2 web-server log analyzers exist),
 Postgres migration safety linter (8+ listings), Terraform plan review (8), bank

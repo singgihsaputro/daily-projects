@@ -1,0 +1,99 @@
+runtime: goroutine stack exceeds 1000000000-byte limit
+runtime: sp=0xc0201603a0 stack=[0xc020160000, 0xc040160000]
+fatal error: stack overflow
+
+runtime stack:
+runtime.throw({0x8a1b2e?, 0x7ffd5c2f1e40?})
+	/usr/local/go/src/runtime/panic.go:1023 +0x5c fp=0x7ffd5c2f1e28 sp=0x7ffd5c2f1df8 pc=0x43b5fc
+runtime.newstack()
+	/usr/local/go/src/runtime/stack.go:1103 +0x5bd fp=0x7ffd5c2f1fd8 sp=0x7ffd5c2f1e28 pc=0x456e1d
+
+goroutine 34 gp=0xc000502380 m=0 mp=0x1b1d5e0 [running]:
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+github.com/tokomaju/kasir/internal/catalog.(*Category).Path(0xc000180a50)
+	/build/internal/catalog/category.go:22 +0x8e fp=0xc0201603f8 sp=0xc0201603b0 pc=0x6e9f2e
+...additional frames elided...
+created by github.com/tokomaju/kasir/internal/catalog.(*Importer).Start in goroutine 1
+	/build/internal/catalog/import.go:61 +0x9a
+
+goroutine 2 gp=0xc000002e00 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/local/go/src/runtime/proc.go:402 +0xce fp=0xc000062fa8 sp=0xc000062f88 pc=0x43e2ae
+exit status 2

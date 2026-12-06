@@ -1,0 +1,16 @@
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Kasir-fkqzbdmxvwhcuz/Build/Intermediates.noindex/ArchiveIntermediates/Kasir/InstallationBuildProductsLocation/Applications/Kasir.app (in target 'Kasir' from project 'Kasir')
+    cd /Users/runner/work/kasir/kasir
+    Signing Identity:     "Apple Distribution: PT Toko Maju Sejahtera (A1B2C3D4E5)"
+    Provisioning Profile: "Kasir AppStore"
+                          (5c1f0e2a-8b3d-4e6f-9a7b-1c2d3e4f5a6b)
+
+    /usr/bin/codesign --force --sign 7D2F4A61C0E8B5A9D3F1C7E2B4A6D8F0C1E3A5B7 --entitlements /Users/runner/Library/Developer/Xcode/DerivedData/Kasir-fkqzbdmxvwhcuz/Build/Intermediates.noindex/ArchiveIntermediates/Kasir/IntermediateBuildFilesPath/Kasir.build/Release-iphoneos/Kasir.build/Kasir.app.xcent --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Kasir-fkqzbdmxvwhcuz/Build/Intermediates.noindex/ArchiveIntermediates/Kasir/InstallationBuildProductsLocation/Applications/Kasir.app
+
+/Users/runner/Library/Developer/Xcode/DerivedData/Kasir-fkqzbdmxvwhcuz/Build/Intermediates.noindex/ArchiveIntermediates/Kasir/InstallationBuildProductsLocation/Applications/Kasir.app: errSecInternalComponent
+Command CodeSign failed with a nonzero exit code
+
+** ARCHIVE FAILED **
+
+The following build commands failed:
+	CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Kasir-fkqzbdmxvwhcuz/Build/Intermediates.noindex/ArchiveIntermediates/Kasir/InstallationBuildProductsLocation/Applications/Kasir.app (in target 'Kasir' from project 'Kasir')
+(1 failure)

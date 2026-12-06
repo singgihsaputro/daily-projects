@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppIDName</key>
+	<string>Kasir Toko Maju</string>
+	<key>ApplicationIdentifierPrefix</key>
+	<array>
+		<string>A1B2C3D4E5</string>
+	</array>
+	<key>CreationDate</key>
+	<date>2026-11-28T03:00:00Z</date>
+	<key>DER-Encoded-Profile</key>
+	<data>
+	BGfYxc7Jw5xmfQIVKXoofXGAvt75fVAHRwiMgTw8BOCalLi5H50Zi/Rtv3DX1gwF+xdg
+	MiB5e5SY6TOQKzcEDA==
+	</data>
+	<key>DeveloperCertificates</key>
+	<array>
+		<data>
+		MIIDjDCCAnSgAwIBAgIIKjO40EzuMfwwDQYJKoZIhvcNAQELBQAwdTFEMEIG
+		A1UEAww7QXBwbGUgV29ybGR3aWRlIERldmVsb3BlciBSZWxhdGlvbnMgQ2Vy
+		dGlmaWNhdGlvbiBBdXRob3JpdHkxCzAJBgNVBAsMAkczMRMwEQYDVQQKDApB
+		cHBsZSBJbmMuMQswCQYDVQQGEwJVUzAeFw0yNjAzMTQwNDAyMTFaFw0yNzAz
+		MTQwNDAyMTBaMIGWMRowGAYKCZImiZPyLGQBAQwKWDlZOFo3VzZWNTE1MDMG
+		A1UEAwwsQXBwbGUgRGV2ZWxvcG1lbnQ6IEJ1ZGkgU2FudG9zbyAoWDlZOFo3
+		VzZWNSkxEzARBgNVBAsMCkExQjJDM0Q0RTUxHzAdBgNVBAoMFlBUIFRva28g
+		TWFqdSBTZWphaHRlcmExCzAJBgNVBAYTAklEMIIBIjANBgkqhkiG9w0BAQEF
+		AAOCAQ8A8omzScMFv/eM63QASuG8U61rHmYmrM8sCR9yLtjjOdhFoFMaVyrN
+		1vD0xA8qYoW2ucWeOoF4q7q+Ww7D3BANcdoWxmg0cFsnjBLdjf+wGuu8aq2Q
+		6fP2elXtul1gcAOJrlt7BBR+O7hPDKWPPHX0+rWG41PllReOqONtkYIOAQ1D
+		iNdGe2be8R6EFNXcL89lsbzFUghPDxMl1GbCMrRgn4r7P2zJfSTQtqUqqkgu
+		n59c37taD2v54/hbHa7peqcxcgO4u49n3ZdwS6pT7cd/6+sZdNDK4Ro2n7MI
+		pP+4nVdF9HNEgP0X27qS0ZDHpEtAhBDB09mGrdDC/MTMXVZpgjiJG7ecRp9s
+		DJ0VBldkMA0GCSqGSIb3DQEBCwUAA4IBAQBenws0uv9m5TIDQMn5lu+2xtQO
+		jgpP+7s02s+/JEKyH3Y32CscBH8POQ5082nrrNihe8gsrB65SJg++EWOBmV1
+		P/ffrs+ircP4r2O5IHauxYhA4Y6Br9Y0PfxYuU+Nwauev7Wp6yRYzGilu7NI
+		l6yqyxWoJTOAU/gun1fgdZAid2BkjD5sXfWe6kP3yOHux7iLZHr4rbXMnEUM
+		JpXHlPZN16BbhNjTGkgZ5zudfVFrPsL7nS9iSnTCg7tgQGo3eoUR4zf6Xh3f
+		mgv8xLfMKyfozAS+1EgMqyWNn3CZ0I/JKReSupKxKj8VOkggTERVWrRyzglK
+		kOrpp1WABZLd3mlW
+		</data>
+	</array>
+	<key>Entitlements</key>
+	<dict>
+		<key>application-identifier</key>
+		<string>A1B2C3D4E5.com.tokomaju.kasir</string>
+		<key>aps-environment</key>
+		<string>development</string>
+		<key>com.apple.developer.associated-domains</key>
+		<string>*</string>
+		<key>com.apple.developer.team-identifier</key>
+		<string>A1B2C3D4E5</string>
+		<key>get-task-allow</key>
+		<true/>
+		<key>keychain-access-groups</key>
+		<array>
+			<string>A1B2C3D4E5.*</string>
+			<string>com.apple.token</string>
+		</array>
+	</dict>
+	<key>ExpirationDate</key>
+	<date>2027-02-01T03:00:00Z</date>
+	<key>IsXcodeManaged</key>
+	<true/>
+	<key>Name</key>
+	<string>iOS Team Provisioning Profile: com.tokomaju.kasir</string>
+	<key>Platform</key>
+	<array>
+		<string>iOS</string>
+		<string>xrOS</string>
+		<string>visionOS</string>
+	</array>
+	<key>ProvisionedDevices</key>
+	<array>
+		<string>00008110-000A1C2E3F40801E</string>
+		<string>00008030-001B2D4C5A6E802E</string>
+		<string>00008120-0012345A6B7C803A</string>
+	</array>
+	<key>TeamIdentifier</key>
+	<array>
+		<string>A1B2C3D4E5</string>
+	</array>
+	<key>TeamName</key>
+	<string>PT Toko Maju Sejahtera</string>
+	<key>TimeToLive</key>
+	<integer>65</integer>
+	<key>UUID</key>
+	<string>0e635c49-4ede-30a6-4db5-b8c415cfd2d5</string>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>

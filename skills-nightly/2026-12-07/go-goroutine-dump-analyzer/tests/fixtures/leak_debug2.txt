@@ -1,0 +1,2417 @@
+goroutine 1 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5e28, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x2a7
+internal/poll.(*pollDesc).wait(0xc000f3a74d)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x144
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x338
+internal/poll.(*FD).Accept(0xc000a7a3a4)
+	/usr/local/go/src/internal/poll/fd_unix.go:611 +0x72
+net.(*netFD).accept(0xc000138b2f)
+	/usr/local/go/src/net/fd_unix.go:172 +0x459
+net.(*TCPListener).accept(0xc0001918e8)
+	/usr/local/go/src/net/tcpsock_posix.go:159 +0x2fc
+net.(*TCPListener).Accept(0xc000963198)
+	/usr/local/go/src/net/tcpsock.go:327 +0x86
+net/http.(*Server).Serve(0xc000e9e25d)
+	/usr/local/go/src/net/http/server.go:3260 +0x41f
+net/http.(*Server).ListenAndServe(0xc00037f675)
+	/usr/local/go/src/net/http/server.go:3189 +0x5c
+main.main()
+	/build/cmd/kasir/main.go:58 +0xc0
+
+goroutine 6 [syscall]:
+os/signal.signal_recv()
+	/usr/local/go/src/runtime/sigqueue.go:152 +0x388
+os/signal.loop()
+	/usr/local/go/src/os/signal/signal_unix.go:23 +0x368
+created by os/signal.Notify.func1.1 in goroutine 1
+	/usr/local/go/src/os/signal/signal.go:151 +0x9f
+
+goroutine 21 [select]:
+database/sql.(*DB).connectionOpener(0xc0003e9c17)
+	/usr/local/go/src/database/sql/sql.go:1218 +0xc9
+created by database/sql.OpenDB in goroutine 1
+	/usr/local/go/src/database/sql/sql.go:791 +0x478
+
+goroutine 22 [select, 41 minutes]:
+github.com/tokomaju/kasir/internal/stock.(*Syncer).run(0xc0006dad4a)
+	/build/internal/stock/sync.go:33 +0x89
+created by github.com/tokomaju/kasir/internal/stock.NewSyncer in goroutine 1
+	/build/internal/stock/sync.go:20 +0x496
+
+goroutine 40 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x1d9
+internal/poll.(*pollDesc).wait(0xc000a270b3)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x514
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x4b9
+internal/poll.(*FD).Read(0xc000f39d0d)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x8e
+net.(*netFD).Read(0xc00094bd04)
+	/usr/local/go/src/net/fd_posix.go:55 +0x4bf
+net.(*conn).Read(0xc000668cda)
+	/usr/local/go/src/net/net.go:185 +0x75
+net/http.(*connReader).Read(0xc000faebda)
+	/usr/local/go/src/net/http/server.go:789 +0x1d4
+bufio.(*Reader).fill(0xc0000cecd7)
+	/usr/local/go/src/bufio/bufio.go:110 +0x484
+bufio.(*Reader).Peek(0xc000dcc496)
+	/usr/local/go/src/bufio/bufio.go:148 +0x120
+net/http.(*conn).serve(0xc0004b23d5)
+	/usr/local/go/src/net/http/server.go:2074 +0x36a
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x137
+
+goroutine 41 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x101
+internal/poll.(*pollDesc).wait(0xc000932766)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x287
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x48b
+internal/poll.(*FD).Read(0xc000d1eda8)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x584
+net.(*netFD).Read(0xc0002f4415)
+	/usr/local/go/src/net/fd_posix.go:55 +0xe3
+net.(*conn).Read(0xc00095e3bf)
+	/usr/local/go/src/net/net.go:185 +0x4a1
+net/http.(*connReader).Read(0xc000a48fd5)
+	/usr/local/go/src/net/http/server.go:789 +0x190
+bufio.(*Reader).fill(0xc000605572)
+	/usr/local/go/src/bufio/bufio.go:110 +0xd7
+bufio.(*Reader).Peek(0xc0008d38fb)
+	/usr/local/go/src/bufio/bufio.go:148 +0x5c2
+net/http.(*conn).serve(0xc0001112f0)
+	/usr/local/go/src/net/http/server.go:2074 +0x493
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x8a
+
+goroutine 42 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x1b5
+internal/poll.(*pollDesc).wait(0xc000801505)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x581
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x450
+internal/poll.(*FD).Read(0xc0006e76b0)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x293
+net.(*netFD).Read(0xc0007831af)
+	/usr/local/go/src/net/fd_posix.go:55 +0x4bf
+net.(*conn).Read(0xc000ed66a7)
+	/usr/local/go/src/net/net.go:185 +0x3b0
+net/http.(*connReader).Read(0xc0005d90a9)
+	/usr/local/go/src/net/http/server.go:789 +0x275
+bufio.(*Reader).fill(0xc0004098e2)
+	/usr/local/go/src/bufio/bufio.go:110 +0x180
+bufio.(*Reader).Peek(0xc000b3f14c)
+	/usr/local/go/src/bufio/bufio.go:148 +0x203
+net/http.(*conn).serve(0xc00015f473)
+	/usr/local/go/src/net/http/server.go:2074 +0x4a8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x276
+
+goroutine 43 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x405
+internal/poll.(*pollDesc).wait(0xc000e10902)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x2cf
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x5e5
+internal/poll.(*FD).Read(0xc00073e6cc)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x25d
+net.(*netFD).Read(0xc0009ce4bc)
+	/usr/local/go/src/net/fd_posix.go:55 +0xa5
+net.(*conn).Read(0xc0001f398f)
+	/usr/local/go/src/net/net.go:185 +0x428
+net/http.(*connReader).Read(0xc0006c0a18)
+	/usr/local/go/src/net/http/server.go:789 +0x161
+bufio.(*Reader).fill(0xc000c2d3fc)
+	/usr/local/go/src/bufio/bufio.go:110 +0x2cc
+bufio.(*Reader).Peek(0xc00027e875)
+	/usr/local/go/src/bufio/bufio.go:148 +0x3f9
+net/http.(*conn).serve(0xc0006cf46c)
+	/usr/local/go/src/net/http/server.go:2074 +0x60
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x568
+
+goroutine 44 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x486
+internal/poll.(*pollDesc).wait(0xc00093b1d3)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x292
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x2c8
+internal/poll.(*FD).Read(0xc000b2fee0)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x2dd
+net.(*netFD).Read(0xc00099289f)
+	/usr/local/go/src/net/fd_posix.go:55 +0x409
+net.(*conn).Read(0xc000957403)
+	/usr/local/go/src/net/net.go:185 +0x3b6
+net/http.(*connReader).Read(0xc000129a72)
+	/usr/local/go/src/net/http/server.go:789 +0xcf
+bufio.(*Reader).fill(0xc000f2d69e)
+	/usr/local/go/src/bufio/bufio.go:110 +0x238
+bufio.(*Reader).Peek(0xc0007a5e82)
+	/usr/local/go/src/bufio/bufio.go:148 +0x5a3
+net/http.(*conn).serve(0xc000ab05e1)
+	/usr/local/go/src/net/http/server.go:2074 +0x95
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x8c
+
+goroutine 45 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x5ac
+internal/poll.(*pollDesc).wait(0xc00050426d)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x53d
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x4af
+internal/poll.(*FD).Read(0xc000ff3b89)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x583
+net.(*netFD).Read(0xc000d369a9)
+	/usr/local/go/src/net/fd_posix.go:55 +0x3a0
+net.(*conn).Read(0xc00049db40)
+	/usr/local/go/src/net/net.go:185 +0x5cb
+net/http.(*connReader).Read(0xc00063c33a)
+	/usr/local/go/src/net/http/server.go:789 +0x569
+bufio.(*Reader).fill(0xc00059d556)
+	/usr/local/go/src/bufio/bufio.go:110 +0x3e
+bufio.(*Reader).Peek(0xc000f1ce58)
+	/usr/local/go/src/bufio/bufio.go:148 +0x3c1
+net/http.(*conn).serve(0xc0005bffb2)
+	/usr/local/go/src/net/http/server.go:2074 +0x168
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4f3
+
+goroutine 46 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x403
+internal/poll.(*pollDesc).wait(0xc0001017a3)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x1ce
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x25c
+internal/poll.(*FD).Read(0xc000221c70)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x5f8
+net.(*netFD).Read(0xc0004063af)
+	/usr/local/go/src/net/fd_posix.go:55 +0x33e
+net.(*conn).Read(0xc000651547)
+	/usr/local/go/src/net/net.go:185 +0x408
+net/http.(*connReader).Read(0xc00015a0f9)
+	/usr/local/go/src/net/http/server.go:789 +0x164
+bufio.(*Reader).fill(0xc00073fdf2)
+	/usr/local/go/src/bufio/bufio.go:110 +0x346
+bufio.(*Reader).Peek(0xc0008da818)
+	/usr/local/go/src/bufio/bufio.go:148 +0x249
+net/http.(*conn).serve(0xc000e32571)
+	/usr/local/go/src/net/http/server.go:2074 +0x128
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x381
+
+goroutine 47 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x24a
+internal/poll.(*pollDesc).wait(0xc000b5d66a)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x362
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x2ee
+internal/poll.(*FD).Read(0xc000afc6f0)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x31b
+net.(*netFD).Read(0xc000f62ddf)
+	/usr/local/go/src/net/fd_posix.go:55 +0x1e8
+net.(*conn).Read(0xc00027a2c0)
+	/usr/local/go/src/net/net.go:185 +0xb9
+net/http.(*connReader).Read(0xc0002e1c9a)
+	/usr/local/go/src/net/http/server.go:789 +0x145
+bufio.(*Reader).fill(0xc0003c6186)
+	/usr/local/go/src/bufio/bufio.go:110 +0x554
+bufio.(*Reader).Peek(0xc0003cbbe9)
+	/usr/local/go/src/bufio/bufio.go:148 +0x28
+net/http.(*conn).serve(0xc0007d2684)
+	/usr/local/go/src/net/http/server.go:2074 +0x4c6
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x185
+
+goroutine 48 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x251
+internal/poll.(*pollDesc).wait(0xc000020c47)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x13a
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x36a
+internal/poll.(*FD).Read(0xc00089daf4)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x304
+net.(*netFD).Read(0xc0009d1caa)
+	/usr/local/go/src/net/fd_posix.go:55 +0x497
+net.(*conn).Read(0xc000529088)
+	/usr/local/go/src/net/net.go:185 +0x111
+net/http.(*connReader).Read(0xc000b1c431)
+	/usr/local/go/src/net/http/server.go:789 +0x42f
+bufio.(*Reader).fill(0xc000f441e0)
+	/usr/local/go/src/bufio/bufio.go:110 +0x500
+bufio.(*Reader).Peek(0xc000a8abe1)
+	/usr/local/go/src/bufio/bufio.go:148 +0x578
+net/http.(*conn).serve(0xc000be6288)
+	/usr/local/go/src/net/http/server.go:2074 +0x7e
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x3b7
+
+goroutine 49 [IO wait, 2 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x489
+internal/poll.(*pollDesc).wait(0xc0006572f1)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x33f
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x341
+internal/poll.(*FD).Read(0xc00065e50c)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0xe4
+net.(*netFD).Read(0xc0007c4514)
+	/usr/local/go/src/net/fd_posix.go:55 +0x523
+net.(*conn).Read(0xc000678368)
+	/usr/local/go/src/net/net.go:185 +0x8f
+net/http.(*connReader).Read(0xc00031cbc9)
+	/usr/local/go/src/net/http/server.go:789 +0x99
+bufio.(*Reader).fill(0xc000fd132d)
+	/usr/local/go/src/bufio/bufio.go:110 +0x1bb
+bufio.(*Reader).Peek(0xc00071ccec)
+	/usr/local/go/src/bufio/bufio.go:148 +0x15c
+net/http.(*conn).serve(0xc0001d2442)
+	/usr/local/go/src/net/http/server.go:2074 +0x2c8
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4de
+
+goroutine 50 [IO wait]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0xe1
+internal/poll.(*pollDesc).wait(0xc000010f49)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0x498
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x145
+internal/poll.(*FD).Read(0xc0008a5fd7)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0xdf
+net.(*netFD).Read(0xc000f3ee4e)
+	/usr/local/go/src/net/fd_posix.go:55 +0x2f8
+net.(*conn).Read(0xc0009e1de2)
+	/usr/local/go/src/net/net.go:185 +0x44
+net/http.(*connReader).Read(0xc000130033)
+	/usr/local/go/src/net/http/server.go:789 +0x1b9
+bufio.(*Reader).fill(0xc0009e33a0)
+	/usr/local/go/src/bufio/bufio.go:110 +0x312
+bufio.(*Reader).Peek(0xc000270767)
+	/usr/local/go/src/bufio/bufio.go:148 +0x523
+net/http.(*conn).serve(0xc0004193f6)
+	/usr/local/go/src/net/http/server.go:2074 +0x2d7
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x4e1
+
+goroutine 51 [IO wait, 1 minutes]:
+internal/poll.runtime_pollWait(0x7f3a1c2b5d30, 0x72)
+	/usr/local/go/src/runtime/netpoll.go:345 +0x3db
+internal/poll.(*pollDesc).wait(0xc000207296)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:84 +0xfc
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/local/go/src/internal/poll/fd_poll_runtime.go:89 +0x3f7
+internal/poll.(*FD).Read(0xc000ff3bfa)
+	/usr/local/go/src/internal/poll/fd_unix.go:164 +0x3ca
+net.(*netFD).Read(0xc0007bfb2c)
+	/usr/local/go/src/net/fd_posix.go:55 +0x3ee
+net.(*conn).Read(0xc00050d58d)
+	/usr/local/go/src/net/net.go:185 +0xbf
+net/http.(*connReader).Read(0xc00025e4e2)
+	/usr/local/go/src/net/http/server.go:789 +0xe1
+bufio.(*Reader).fill(0xc000c0eaa1)
+	/usr/local/go/src/bufio/bufio.go:110 +0x2cd
+bufio.(*Reader).Peek(0xc000be87a8)
+	/usr/local/go/src/bufio/bufio.go:148 +0x22e
+net/http.(*conn).serve(0xc0007b86f7)
+	/usr/local/go/src/net/http/server.go:2074 +0x599
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x15a
+
+goroutine 1000 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 999
+	/build/internal/notify/client.go:86 +0x1b4
+
+goroutine 1002 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2f4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1001
+	/build/internal/notify/client.go:86 +0x13c
+
+goroutine 1004 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x468
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1003
+	/build/internal/notify/client.go:86 +0x47
+
+goroutine 1006 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x272
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1005
+	/build/internal/notify/client.go:86 +0x534
+
+goroutine 1008 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5a1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1007
+	/build/internal/notify/client.go:86 +0x226
+
+goroutine 1010 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ff
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1009
+	/build/internal/notify/client.go:86 +0x166
+
+goroutine 1012 [chan send, 23 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1d8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1011
+	/build/internal/notify/client.go:86 +0x452
+
+goroutine 1014 [chan send, 35 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x415
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1013
+	/build/internal/notify/client.go:86 +0x2b3
+
+goroutine 1016 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1d8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1015
+	/build/internal/notify/client.go:86 +0x4f7
+
+goroutine 1018 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1fa
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1017
+	/build/internal/notify/client.go:86 +0x344
+
+goroutine 1020 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1a9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1019
+	/build/internal/notify/client.go:86 +0x434
+
+goroutine 1022 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2e8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1021
+	/build/internal/notify/client.go:86 +0x5e9
+
+goroutine 1024 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x49
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1023
+	/build/internal/notify/client.go:86 +0x24c
+
+goroutine 1026 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x222
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1025
+	/build/internal/notify/client.go:86 +0x19c
+
+goroutine 1028 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4e7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1027
+	/build/internal/notify/client.go:86 +0x2d1
+
+goroutine 1030 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5d8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1029
+	/build/internal/notify/client.go:86 +0x2db
+
+goroutine 1032 [chan send, 24 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xb4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1031
+	/build/internal/notify/client.go:86 +0x1d3
+
+goroutine 1034 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1033
+	/build/internal/notify/client.go:86 +0x3d2
+
+goroutine 1036 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2c3
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1035
+	/build/internal/notify/client.go:86 +0x1b2
+
+goroutine 1038 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x50e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1037
+	/build/internal/notify/client.go:86 +0x4f1
+
+goroutine 1040 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3e5
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1039
+	/build/internal/notify/client.go:86 +0x549
+
+goroutine 1042 [chan send, 23 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x535
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1041
+	/build/internal/notify/client.go:86 +0xbd
+
+goroutine 1044 [chan send, 43 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x105
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1043
+	/build/internal/notify/client.go:86 +0x32b
+
+goroutine 1046 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1a8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1045
+	/build/internal/notify/client.go:86 +0x3e3
+
+goroutine 1048 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x388
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1047
+	/build/internal/notify/client.go:86 +0x526
+
+goroutine 1050 [chan send, 22 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xc1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1049
+	/build/internal/notify/client.go:86 +0x5d6
+
+goroutine 1052 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3c4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1051
+	/build/internal/notify/client.go:86 +0x346
+
+goroutine 1054 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5dc
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1053
+	/build/internal/notify/client.go:86 +0x155
+
+goroutine 1056 [chan send, 11 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x114
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1055
+	/build/internal/notify/client.go:86 +0x48
+
+goroutine 1058 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4c9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1057
+	/build/internal/notify/client.go:86 +0x3c9
+
+goroutine 1060 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x13b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1059
+	/build/internal/notify/client.go:86 +0x4f4
+
+goroutine 1062 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3db
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1061
+	/build/internal/notify/client.go:86 +0x552
+
+goroutine 1064 [chan send, 23 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x14f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1063
+	/build/internal/notify/client.go:86 +0x473
+
+goroutine 1066 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x11c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1065
+	/build/internal/notify/client.go:86 +0x3b
+
+goroutine 1068 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5df
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1067
+	/build/internal/notify/client.go:86 +0x542
+
+goroutine 1070 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x446
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1069
+	/build/internal/notify/client.go:86 +0x12d
+
+goroutine 1072 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x19e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1071
+	/build/internal/notify/client.go:86 +0x1c0
+
+goroutine 1074 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x213
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1073
+	/build/internal/notify/client.go:86 +0x1c3
+
+goroutine 1076 [chan send, 19 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x412
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1075
+	/build/internal/notify/client.go:86 +0x1fc
+
+goroutine 1078 [chan send, 38 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ab
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1077
+	/build/internal/notify/client.go:86 +0x223
+
+goroutine 1080 [chan send, 35 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x36a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1079
+	/build/internal/notify/client.go:86 +0x11c
+
+goroutine 1082 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5fb
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1081
+	/build/internal/notify/client.go:86 +0x2e4
+
+goroutine 1084 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x55c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1083
+	/build/internal/notify/client.go:86 +0x4ba
+
+goroutine 1086 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x36d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1085
+	/build/internal/notify/client.go:86 +0x413
+
+goroutine 1088 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x451
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1087
+	/build/internal/notify/client.go:86 +0x146
+
+goroutine 1090 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x425
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1089
+	/build/internal/notify/client.go:86 +0x36
+
+goroutine 1092 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x187
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1091
+	/build/internal/notify/client.go:86 +0x4ee
+
+goroutine 1094 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x142
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1093
+	/build/internal/notify/client.go:86 +0x170
+
+goroutine 1096 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3d9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1095
+	/build/internal/notify/client.go:86 +0x503
+
+goroutine 1098 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x483
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1097
+	/build/internal/notify/client.go:86 +0x8e
+
+goroutine 1100 [chan send, 21 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x585
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1099
+	/build/internal/notify/client.go:86 +0x435
+
+goroutine 1102 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x481
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1101
+	/build/internal/notify/client.go:86 +0x3ec
+
+goroutine 1104 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x48b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1103
+	/build/internal/notify/client.go:86 +0x84
+
+goroutine 1106 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x197
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1105
+	/build/internal/notify/client.go:86 +0x247
+
+goroutine 1108 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xd8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1107
+	/build/internal/notify/client.go:86 +0x41f
+
+goroutine 1110 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x48e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1109
+	/build/internal/notify/client.go:86 +0x49
+
+goroutine 1112 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x39b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1111
+	/build/internal/notify/client.go:86 +0x2aa
+
+goroutine 1114 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x41b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1113
+	/build/internal/notify/client.go:86 +0x4e9
+
+goroutine 1116 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1a8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1115
+	/build/internal/notify/client.go:86 +0x59a
+
+goroutine 1118 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3ae
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1117
+	/build/internal/notify/client.go:86 +0x420
+
+goroutine 1120 [chan send, 35 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3e3
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1119
+	/build/internal/notify/client.go:86 +0x41f
+
+goroutine 1122 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5a7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1121
+	/build/internal/notify/client.go:86 +0x43f
+
+goroutine 1124 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x489
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1123
+	/build/internal/notify/client.go:86 +0x1ae
+
+goroutine 1126 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x128
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1125
+	/build/internal/notify/client.go:86 +0x365
+
+goroutine 1128 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x333
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1127
+	/build/internal/notify/client.go:86 +0x399
+
+goroutine 1130 [chan send, 21 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xa4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1129
+	/build/internal/notify/client.go:86 +0x56e
+
+goroutine 1132 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x37d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1131
+	/build/internal/notify/client.go:86 +0xa5
+
+goroutine 1134 [chan send, 14 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x56b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1133
+	/build/internal/notify/client.go:86 +0x27c
+
+goroutine 1136 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x14c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1135
+	/build/internal/notify/client.go:86 +0x5ca
+
+goroutine 1138 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x558
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1137
+	/build/internal/notify/client.go:86 +0x2fd
+
+goroutine 1140 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x216
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1139
+	/build/internal/notify/client.go:86 +0x129
+
+goroutine 1142 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1d1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1141
+	/build/internal/notify/client.go:86 +0xd0
+
+goroutine 1144 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3f5
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1143
+	/build/internal/notify/client.go:86 +0x15d
+
+goroutine 1146 [chan send, 43 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1da
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1145
+	/build/internal/notify/client.go:86 +0x15a
+
+goroutine 1148 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x383
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1147
+	/build/internal/notify/client.go:86 +0x42f
+
+goroutine 1150 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2c6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1149
+	/build/internal/notify/client.go:86 +0x36e
+
+goroutine 1152 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ea
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1151
+	/build/internal/notify/client.go:86 +0x29c
+
+goroutine 1154 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5d6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1153
+	/build/internal/notify/client.go:86 +0x2fd
+
+goroutine 1156 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2c4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1155
+	/build/internal/notify/client.go:86 +0x47e
+
+goroutine 1158 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x396
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1157
+	/build/internal/notify/client.go:86 +0x5b0
+
+goroutine 1160 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x323
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1159
+	/build/internal/notify/client.go:86 +0x2b6
+
+goroutine 1162 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x50d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1161
+	/build/internal/notify/client.go:86 +0x26d
+
+goroutine 1164 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x93
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1163
+	/build/internal/notify/client.go:86 +0xf7
+
+goroutine 1166 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xe6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1165
+	/build/internal/notify/client.go:86 +0xbc
+
+goroutine 1168 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x23c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1167
+	/build/internal/notify/client.go:86 +0x61
+
+goroutine 1170 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x239
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1169
+	/build/internal/notify/client.go:86 +0x119
+
+goroutine 1172 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x578
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1171
+	/build/internal/notify/client.go:86 +0x221
+
+goroutine 1174 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x141
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1173
+	/build/internal/notify/client.go:86 +0x45a
+
+goroutine 1176 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4a0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1175
+	/build/internal/notify/client.go:86 +0x404
+
+goroutine 1178 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ad
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1177
+	/build/internal/notify/client.go:86 +0xc7
+
+goroutine 1180 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x85
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1179
+	/build/internal/notify/client.go:86 +0x591
+
+goroutine 1182 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x377
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1181
+	/build/internal/notify/client.go:86 +0xa4
+
+goroutine 1184 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x32
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1183
+	/build/internal/notify/client.go:86 +0x523
+
+goroutine 1186 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x225
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1185
+	/build/internal/notify/client.go:86 +0xbb
+
+goroutine 1188 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1d7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1187
+	/build/internal/notify/client.go:86 +0x98
+
+goroutine 1190 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x109
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1189
+	/build/internal/notify/client.go:86 +0x3b1
+
+goroutine 1192 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2c6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1191
+	/build/internal/notify/client.go:86 +0x47c
+
+goroutine 1194 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x234
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1193
+	/build/internal/notify/client.go:86 +0x509
+
+goroutine 1196 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x68
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1195
+	/build/internal/notify/client.go:86 +0x447
+
+goroutine 1198 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1197
+	/build/internal/notify/client.go:86 +0xf0
+
+goroutine 1200 [chan send, 11 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x228
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1199
+	/build/internal/notify/client.go:86 +0x77
+
+goroutine 1202 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1ad
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1201
+	/build/internal/notify/client.go:86 +0x28e
+
+goroutine 1204 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x280
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1203
+	/build/internal/notify/client.go:86 +0x44f
+
+goroutine 1206 [chan send, 14 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x261
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1205
+	/build/internal/notify/client.go:86 +0x3a0
+
+goroutine 1208 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x570
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1207
+	/build/internal/notify/client.go:86 +0x17c
+
+goroutine 1210 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2d6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1209
+	/build/internal/notify/client.go:86 +0x35
+
+goroutine 1212 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1211
+	/build/internal/notify/client.go:86 +0x2f
+
+goroutine 1214 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5ed
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1213
+	/build/internal/notify/client.go:86 +0x41b
+
+goroutine 1216 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x194
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1215
+	/build/internal/notify/client.go:86 +0x42d
+
+goroutine 1218 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x207
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1217
+	/build/internal/notify/client.go:86 +0x3a3
+
+goroutine 1220 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x554
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1219
+	/build/internal/notify/client.go:86 +0x543
+
+goroutine 1222 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x550
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1221
+	/build/internal/notify/client.go:86 +0x405
+
+goroutine 1224 [chan send, 35 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x335
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1223
+	/build/internal/notify/client.go:86 +0x41d
+
+goroutine 1226 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x590
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1225
+	/build/internal/notify/client.go:86 +0x1c8
+
+goroutine 1228 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2cd
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1227
+	/build/internal/notify/client.go:86 +0x1a6
+
+goroutine 1230 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5e4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1229
+	/build/internal/notify/client.go:86 +0x526
+
+goroutine 1232 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x34c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1231
+	/build/internal/notify/client.go:86 +0x2d7
+
+goroutine 1234 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x119
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1233
+	/build/internal/notify/client.go:86 +0x2d
+
+goroutine 1236 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x510
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1235
+	/build/internal/notify/client.go:86 +0x5fd
+
+goroutine 1238 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x382
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1237
+	/build/internal/notify/client.go:86 +0x15e
+
+goroutine 1240 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xbd
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1239
+	/build/internal/notify/client.go:86 +0x562
+
+goroutine 1242 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x41c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1241
+	/build/internal/notify/client.go:86 +0x56d
+
+goroutine 1244 [chan send, 19 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4da
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1243
+	/build/internal/notify/client.go:86 +0x200
+
+goroutine 1246 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x268
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1245
+	/build/internal/notify/client.go:86 +0x6c
+
+goroutine 1248 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x18b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1247
+	/build/internal/notify/client.go:86 +0x152
+
+goroutine 1250 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3a1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1249
+	/build/internal/notify/client.go:86 +0x17
+
+goroutine 1252 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2f9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1251
+	/build/internal/notify/client.go:86 +0x2b1
+
+goroutine 1254 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2a6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1253
+	/build/internal/notify/client.go:86 +0x204
+
+goroutine 1256 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x289
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1255
+	/build/internal/notify/client.go:86 +0x1ce
+
+goroutine 1258 [chan send, 23 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x186
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1257
+	/build/internal/notify/client.go:86 +0x12
+
+goroutine 1260 [chan send, 22 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x31d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1259
+	/build/internal/notify/client.go:86 +0xbb
+
+goroutine 1262 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x24b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1261
+	/build/internal/notify/client.go:86 +0x415
+
+goroutine 1264 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1ab
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1263
+	/build/internal/notify/client.go:86 +0x20c
+
+goroutine 1266 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1265
+	/build/internal/notify/client.go:86 +0xca
+
+goroutine 1268 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xc7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1267
+	/build/internal/notify/client.go:86 +0x136
+
+goroutine 1270 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4c1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1269
+	/build/internal/notify/client.go:86 +0x65
+
+goroutine 1272 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1271
+	/build/internal/notify/client.go:86 +0x275
+
+goroutine 1274 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x519
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1273
+	/build/internal/notify/client.go:86 +0x1ec
+
+goroutine 1276 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4bf
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1275
+	/build/internal/notify/client.go:86 +0x44b
+
+goroutine 1278 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x552
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1277
+	/build/internal/notify/client.go:86 +0x5ca
+
+goroutine 1280 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x32d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1279
+	/build/internal/notify/client.go:86 +0x2ab
+
+goroutine 1282 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x142
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1281
+	/build/internal/notify/client.go:86 +0x255
+
+goroutine 1284 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x535
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1283
+	/build/internal/notify/client.go:86 +0x138
+
+goroutine 1286 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5c8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1285
+	/build/internal/notify/client.go:86 +0x42a
+
+goroutine 1288 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x37f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1287
+	/build/internal/notify/client.go:86 +0x5ee
+
+goroutine 1290 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x41b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1289
+	/build/internal/notify/client.go:86 +0x12d
+
+goroutine 1292 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x418
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1291
+	/build/internal/notify/client.go:86 +0x49c
+
+goroutine 1294 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x58d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1293
+	/build/internal/notify/client.go:86 +0x4bc
+
+goroutine 1296 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x586
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1295
+	/build/internal/notify/client.go:86 +0x59b
+
+goroutine 1298 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1297
+	/build/internal/notify/client.go:86 +0xbe
+
+goroutine 1300 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x65
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1299
+	/build/internal/notify/client.go:86 +0x120
+
+goroutine 1302 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2f2
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1301
+	/build/internal/notify/client.go:86 +0xe6
+
+goroutine 1304 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3ac
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1303
+	/build/internal/notify/client.go:86 +0x487
+
+goroutine 1306 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x515
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1305
+	/build/internal/notify/client.go:86 +0x36
+
+goroutine 1308 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x450
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1307
+	/build/internal/notify/client.go:86 +0x582
+
+goroutine 1310 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3fa
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1309
+	/build/internal/notify/client.go:86 +0x22c
+
+goroutine 1312 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3b7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1311
+	/build/internal/notify/client.go:86 +0x9f
+
+goroutine 1314 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x458
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1313
+	/build/internal/notify/client.go:86 +0xcc
+
+goroutine 1316 [chan send, 43 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x445
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1315
+	/build/internal/notify/client.go:86 +0x97
+
+goroutine 1318 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x214
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1317
+	/build/internal/notify/client.go:86 +0xa8
+
+goroutine 1320 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1319
+	/build/internal/notify/client.go:86 +0x5e5
+
+goroutine 1322 [chan send, 14 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1321
+	/build/internal/notify/client.go:86 +0x5fb
+
+goroutine 1324 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3be
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1323
+	/build/internal/notify/client.go:86 +0x403
+
+goroutine 1326 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xad
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1325
+	/build/internal/notify/client.go:86 +0x3e5
+
+goroutine 1328 [chan send, 44 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x25c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1327
+	/build/internal/notify/client.go:86 +0x6f
+
+goroutine 1330 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x51f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1329
+	/build/internal/notify/client.go:86 +0x534
+
+goroutine 1332 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xae
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1331
+	/build/internal/notify/client.go:86 +0x4dc
+
+goroutine 1334 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2b7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1333
+	/build/internal/notify/client.go:86 +0x218
+
+goroutine 1336 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x59b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1335
+	/build/internal/notify/client.go:86 +0x27f
+
+goroutine 1338 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x49a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1337
+	/build/internal/notify/client.go:86 +0x121
+
+goroutine 1340 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3eb
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1339
+	/build/internal/notify/client.go:86 +0x8c
+
+goroutine 1342 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x236
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1341
+	/build/internal/notify/client.go:86 +0x570
+
+goroutine 1344 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x599
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1343
+	/build/internal/notify/client.go:86 +0x1cd
+
+goroutine 1346 [chan send, 44 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3fa
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1345
+	/build/internal/notify/client.go:86 +0x263
+
+goroutine 1348 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x431
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1347
+	/build/internal/notify/client.go:86 +0x258
+
+goroutine 1350 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3ca
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1349
+	/build/internal/notify/client.go:86 +0x3cb
+
+goroutine 1352 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x474
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1351
+	/build/internal/notify/client.go:86 +0x1a8
+
+goroutine 1354 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xbf
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1353
+	/build/internal/notify/client.go:86 +0x3d8
+
+goroutine 1356 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x261
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1355
+	/build/internal/notify/client.go:86 +0x3bb
+
+goroutine 1358 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x41d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1357
+	/build/internal/notify/client.go:86 +0x3a8
+
+goroutine 1360 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x328
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1359
+	/build/internal/notify/client.go:86 +0x1bd
+
+goroutine 1362 [chan send, 14 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xa8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1361
+	/build/internal/notify/client.go:86 +0x4b6
+
+goroutine 1364 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x132
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1363
+	/build/internal/notify/client.go:86 +0x441
+
+goroutine 1366 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2f0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1365
+	/build/internal/notify/client.go:86 +0x11f
+
+goroutine 1368 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x51d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1367
+	/build/internal/notify/client.go:86 +0x421
+
+goroutine 1370 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xf6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1369
+	/build/internal/notify/client.go:86 +0x5b0
+
+goroutine 1372 [chan send, 24 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1371
+	/build/internal/notify/client.go:86 +0x40b
+
+goroutine 1374 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x337
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1373
+	/build/internal/notify/client.go:86 +0x42
+
+goroutine 1376 [chan send, 11 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x17
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1375
+	/build/internal/notify/client.go:86 +0x3fe
+
+goroutine 1378 [chan send, 44 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3ab
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1377
+	/build/internal/notify/client.go:86 +0x34e
+
+goroutine 1380 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5e1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1379
+	/build/internal/notify/client.go:86 +0x130
+
+goroutine 1382 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2d0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1381
+	/build/internal/notify/client.go:86 +0x312
+
+goroutine 1384 [chan send, 21 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x107
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1383
+	/build/internal/notify/client.go:86 +0x2b6
+
+goroutine 1386 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2a8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1385
+	/build/internal/notify/client.go:86 +0x2c4
+
+goroutine 1388 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x105
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1387
+	/build/internal/notify/client.go:86 +0x1a0
+
+goroutine 1390 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x28
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1389
+	/build/internal/notify/client.go:86 +0x5fb
+
+goroutine 1392 [chan send, 19 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x216
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1391
+	/build/internal/notify/client.go:86 +0x30a
+
+goroutine 1394 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x334
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1393
+	/build/internal/notify/client.go:86 +0x32f
+
+goroutine 1396 [chan send, 38 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xac
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1395
+	/build/internal/notify/client.go:86 +0x2f2
+
+goroutine 1398 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x243
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1397
+	/build/internal/notify/client.go:86 +0x72
+
+goroutine 1400 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xe0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1399
+	/build/internal/notify/client.go:86 +0x79
+
+goroutine 1402 [chan send, 43 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x258
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1401
+	/build/internal/notify/client.go:86 +0x524
+
+goroutine 1404 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x20e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1403
+	/build/internal/notify/client.go:86 +0x230
+
+goroutine 1406 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x426
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1405
+	/build/internal/notify/client.go:86 +0x296
+
+goroutine 1408 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x30c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1407
+	/build/internal/notify/client.go:86 +0x37c
+
+goroutine 1410 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x51c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1409
+	/build/internal/notify/client.go:86 +0x343
+
+goroutine 1412 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x474
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1411
+	/build/internal/notify/client.go:86 +0x1b0
+
+goroutine 1414 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x75
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1413
+	/build/internal/notify/client.go:86 +0x5eb
+
+goroutine 1416 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3ab
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1415
+	/build/internal/notify/client.go:86 +0x4fb
+
+goroutine 1418 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x537
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1417
+	/build/internal/notify/client.go:86 +0x25a
+
+goroutine 1420 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x74
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1419
+	/build/internal/notify/client.go:86 +0x476
+
+goroutine 1422 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x16d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1421
+	/build/internal/notify/client.go:86 +0x3d7
+
+goroutine 1424 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2cf
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1423
+	/build/internal/notify/client.go:86 +0x251
+
+goroutine 1426 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x21b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1425
+	/build/internal/notify/client.go:86 +0x5f9
+
+goroutine 1428 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x224
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1427
+	/build/internal/notify/client.go:86 +0x34f
+
+goroutine 1430 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1429
+	/build/internal/notify/client.go:86 +0x278
+
+goroutine 1432 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x485
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1431
+	/build/internal/notify/client.go:86 +0x569
+
+goroutine 1434 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x105
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1433
+	/build/internal/notify/client.go:86 +0x166
+
+goroutine 1436 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x15b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1435
+	/build/internal/notify/client.go:86 +0xa9
+
+goroutine 1438 [chan send, 14 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x411
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1437
+	/build/internal/notify/client.go:86 +0x40a
+
+goroutine 1440 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1d2
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1439
+	/build/internal/notify/client.go:86 +0x3af
+
+goroutine 1442 [chan send, 22 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3a9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1441
+	/build/internal/notify/client.go:86 +0x37b
+
+goroutine 1444 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x471
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1443
+	/build/internal/notify/client.go:86 +0x19a
+
+goroutine 1446 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xc9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1445
+	/build/internal/notify/client.go:86 +0x175
+
+goroutine 1448 [chan send, 22 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x482
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1447
+	/build/internal/notify/client.go:86 +0xca
+
+goroutine 1450 [chan send, 21 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1449
+	/build/internal/notify/client.go:86 +0x302
+
+goroutine 1452 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x49e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1451
+	/build/internal/notify/client.go:86 +0x1ad
+
+goroutine 1454 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x35d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1453
+	/build/internal/notify/client.go:86 +0x320
+
+goroutine 1456 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x441
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1455
+	/build/internal/notify/client.go:86 +0x1be
+
+goroutine 1458 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x239
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1457
+	/build/internal/notify/client.go:86 +0x2c4
+
+goroutine 1460 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x40c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1459
+	/build/internal/notify/client.go:86 +0x248
+
+goroutine 1462 [chan send, 37 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2f1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1461
+	/build/internal/notify/client.go:86 +0x111
+
+goroutine 1464 [chan send, 44 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x416
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1463
+	/build/internal/notify/client.go:86 +0x44b
+
+goroutine 1466 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1ca
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1465
+	/build/internal/notify/client.go:86 +0xcd
+
+goroutine 1468 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x20c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1467
+	/build/internal/notify/client.go:86 +0x323
+
+goroutine 1470 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x53a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1469
+	/build/internal/notify/client.go:86 +0x3a1
+
+goroutine 1472 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x28f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1471
+	/build/internal/notify/client.go:86 +0x3c
+
+goroutine 1474 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x52
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1473
+	/build/internal/notify/client.go:86 +0x376
+
+goroutine 1476 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3d9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1475
+	/build/internal/notify/client.go:86 +0x4c2
+
+goroutine 1478 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x10
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1477
+	/build/internal/notify/client.go:86 +0xa5
+
+goroutine 1480 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x449
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1479
+	/build/internal/notify/client.go:86 +0x3ce
+
+goroutine 1482 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x20c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1481
+	/build/internal/notify/client.go:86 +0xef
+
+goroutine 1484 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x14c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1483
+	/build/internal/notify/client.go:86 +0x147
+
+goroutine 1486 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x584
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1485
+	/build/internal/notify/client.go:86 +0xef
+
+goroutine 1488 [chan send, 45 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x53d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1487
+	/build/internal/notify/client.go:86 +0x3b8
+
+goroutine 1490 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x479
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1489
+	/build/internal/notify/client.go:86 +0x60
+
+goroutine 1492 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x111
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1491
+	/build/internal/notify/client.go:86 +0x1ec
+
+goroutine 1494 [chan send, 37 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1493
+	/build/internal/notify/client.go:86 +0x539
+
+goroutine 1496 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x27e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1495
+	/build/internal/notify/client.go:86 +0x116
+
+goroutine 1498 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x213
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1497
+	/build/internal/notify/client.go:86 +0x449
+
+goroutine 1500 [chan send, 41 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x38f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1499
+	/build/internal/notify/client.go:86 +0x5a6
+
+goroutine 1502 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xdb
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1501
+	/build/internal/notify/client.go:86 +0xa0
+
+goroutine 1504 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x442
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1503
+	/build/internal/notify/client.go:86 +0x4b9
+
+goroutine 1506 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x32a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1505
+	/build/internal/notify/client.go:86 +0x226
+
+goroutine 1508 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4de
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1507
+	/build/internal/notify/client.go:86 +0x12
+
+goroutine 1510 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x45c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1509
+	/build/internal/notify/client.go:86 +0x279
+
+goroutine 1512 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x24a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1511
+	/build/internal/notify/client.go:86 +0x297
+
+goroutine 1514 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x200
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1513
+	/build/internal/notify/client.go:86 +0x3dd
+
+goroutine 1516 [chan send, 34 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1515
+	/build/internal/notify/client.go:86 +0x470
+
+goroutine 1518 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1517
+	/build/internal/notify/client.go:86 +0x35b
+
+goroutine 1520 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x542
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1519
+	/build/internal/notify/client.go:86 +0x285
+
+goroutine 1522 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1521
+	/build/internal/notify/client.go:86 +0x19d
+
+goroutine 1524 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x575
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1523
+	/build/internal/notify/client.go:86 +0x53d
+
+goroutine 1526 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xb6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1525
+	/build/internal/notify/client.go:86 +0x21e
+
+goroutine 1528 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x566
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1527
+	/build/internal/notify/client.go:86 +0x375
+
+goroutine 1530 [chan send, 24 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1529
+	/build/internal/notify/client.go:86 +0x401
+
+goroutine 1532 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5a1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1531
+	/build/internal/notify/client.go:86 +0x2c4
+
+goroutine 1534 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x36d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1533
+	/build/internal/notify/client.go:86 +0x2f6
+
+goroutine 1536 [chan send, 44 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x33b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1535
+	/build/internal/notify/client.go:86 +0x1a5
+
+goroutine 1538 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x266
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1537
+	/build/internal/notify/client.go:86 +0x5f9
+
+goroutine 1540 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x9a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1539
+	/build/internal/notify/client.go:86 +0x1b4
+
+goroutine 1542 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1aa
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1541
+	/build/internal/notify/client.go:86 +0x28e
+
+goroutine 1544 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1e8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1543
+	/build/internal/notify/client.go:86 +0x3c8
+
+goroutine 1546 [chan send, 15 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x22e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1545
+	/build/internal/notify/client.go:86 +0x26c
+
+goroutine 1548 [chan send, 7 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x50d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1547
+	/build/internal/notify/client.go:86 +0x407
+
+goroutine 1550 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x18f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1549
+	/build/internal/notify/client.go:86 +0x1d9
+
+goroutine 1552 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x366
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1551
+	/build/internal/notify/client.go:86 +0x562
+
+goroutine 1554 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4d2
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1553
+	/build/internal/notify/client.go:86 +0x13b
+
+goroutine 1556 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x7f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1555
+	/build/internal/notify/client.go:86 +0x1c4
+
+goroutine 1558 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4d4
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1557
+	/build/internal/notify/client.go:86 +0x132
+
+goroutine 1560 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x7a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1559
+	/build/internal/notify/client.go:86 +0x5bd
+
+goroutine 1562 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x189
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1561
+	/build/internal/notify/client.go:86 +0x335
+
+goroutine 1564 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5c2
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1563
+	/build/internal/notify/client.go:86 +0x293
+
+goroutine 1566 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xb2
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1565
+	/build/internal/notify/client.go:86 +0x163
+
+goroutine 1568 [chan send, 22 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x196
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1567
+	/build/internal/notify/client.go:86 +0x18b
+
+goroutine 1570 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x442
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1569
+	/build/internal/notify/client.go:86 +0x3cd
+
+goroutine 1572 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x28e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1571
+	/build/internal/notify/client.go:86 +0x560
+
+goroutine 1574 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x30d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1573
+	/build/internal/notify/client.go:86 +0x2b7
+
+goroutine 1576 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x16a
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1575
+	/build/internal/notify/client.go:86 +0xef
+
+goroutine 1578 [chan send, 1 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xb0
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1577
+	/build/internal/notify/client.go:86 +0x24d
+
+goroutine 1580 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2df
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1579
+	/build/internal/notify/client.go:86 +0x36c
+
+goroutine 1582 [chan send, 8 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x48d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1581
+	/build/internal/notify/client.go:86 +0x1b8
+
+goroutine 1584 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ea
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1583
+	/build/internal/notify/client.go:86 +0x288
+
+goroutine 1586 [chan send, 28 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xc3
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1585
+	/build/internal/notify/client.go:86 +0x74
+
+goroutine 1588 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3d9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1587
+	/build/internal/notify/client.go:86 +0x1a0
+
+goroutine 1590 [chan send, 24 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x465
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1589
+	/build/internal/notify/client.go:86 +0x3a2
+
+goroutine 1592 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2a6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1591
+	/build/internal/notify/client.go:86 +0x2f9
+
+goroutine 1594 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1593
+	/build/internal/notify/client.go:86 +0x51d
+
+goroutine 1596 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x20b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1595
+	/build/internal/notify/client.go:86 +0x510
+
+goroutine 1598 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x63
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1597
+	/build/internal/notify/client.go:86 +0x311
+
+goroutine 1600 [chan send, 3 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3c6
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1599
+	/build/internal/notify/client.go:86 +0x90
+
+goroutine 1602 [chan send, 4 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x21e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1601
+	/build/internal/notify/client.go:86 +0x19f
+
+goroutine 1604 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x4e8
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1603
+	/build/internal/notify/client.go:86 +0x2c6
+
+goroutine 1606 [chan send, 24 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x23d
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1605
+	/build/internal/notify/client.go:86 +0x2be
+
+goroutine 1608 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x69
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1607
+	/build/internal/notify/client.go:86 +0x228
+
+goroutine 1610 [chan send, 46 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x594
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1609
+	/build/internal/notify/client.go:86 +0x298
+
+goroutine 1612 [chan send, 18 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x271
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1611
+	/build/internal/notify/client.go:86 +0x17
+
+goroutine 1614 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x522
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1613
+	/build/internal/notify/client.go:86 +0x95
+
+goroutine 1616 [chan send, 2 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1ee
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1615
+	/build/internal/notify/client.go:86 +0xeb
+
+goroutine 1618 [chan send, 31 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5c9
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1617
+	/build/internal/notify/client.go:86 +0x3c9
+
+goroutine 1620 [chan send, 25 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x212
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1619
+	/build/internal/notify/client.go:86 +0x380
+
+goroutine 1622 [chan send, 32 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x11f
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1621
+	/build/internal/notify/client.go:86 +0x408
+
+goroutine 1624 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x21
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1623
+	/build/internal/notify/client.go:86 +0x5f8
+
+goroutine 1626 [chan send, 20 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x599
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1625
+	/build/internal/notify/client.go:86 +0x145
+
+goroutine 1628 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1f3
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1627
+	/build/internal/notify/client.go:86 +0x2af
+
+goroutine 1630 [chan send, 21 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x3bf
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1629
+	/build/internal/notify/client.go:86 +0x2f5
+
+goroutine 1632 [chan send, 39 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xb1
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1631
+	/build/internal/notify/client.go:86 +0x428
+
+goroutine 1634 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x332
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1633
+	/build/internal/notify/client.go:86 +0x157
+
+goroutine 1636 [chan send, 16 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x353
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1635
+	/build/internal/notify/client.go:86 +0x94
+
+goroutine 1638 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x55
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1637
+	/build/internal/notify/client.go:86 +0x3ea
+
+goroutine 1640 [chan send, 36 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x46b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1639
+	/build/internal/notify/client.go:86 +0x2ab
+
+goroutine 1642 [chan send, 11 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x379
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1641
+	/build/internal/notify/client.go:86 +0xe7
+
+goroutine 1644 [chan send, 5 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x22e
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1643
+	/build/internal/notify/client.go:86 +0x50f
+
+goroutine 1646 [chan send, 6 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x1ba
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1645
+	/build/internal/notify/client.go:86 +0xd5
+
+goroutine 1648 [chan send, 27 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x40c
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1647
+	/build/internal/notify/client.go:86 +0x5bd
+
+goroutine 1650 [chan send, 29 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x172
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1649
+	/build/internal/notify/client.go:86 +0x1ef
+
+goroutine 1652 [chan send, 9 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x365
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1651
+	/build/internal/notify/client.go:86 +0x3bf
+
+goroutine 1654 [chan send, 40 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x574
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1653
+	/build/internal/notify/client.go:86 +0x1f1
+
+goroutine 1656 [chan send, 35 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x560
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1655
+	/build/internal/notify/client.go:86 +0x108
+
+goroutine 1658 [chan send, 19 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x269
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1657
+	/build/internal/notify/client.go:86 +0x24c
+
+goroutine 1660 [chan send, 37 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x234
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1659
+	/build/internal/notify/client.go:86 +0x30b
+
+goroutine 1662 [chan send, 17 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5f7
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1661
+	/build/internal/notify/client.go:86 +0x225
+
+goroutine 1664 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x393
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1663
+	/build/internal/notify/client.go:86 +0x20a
+
+goroutine 1666 [chan send, 12 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x206
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1665
+	/build/internal/notify/client.go:86 +0x1f2
+
+goroutine 1668 [chan send, 10 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x250
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1667
+	/build/internal/notify/client.go:86 +0x4b0
+
+goroutine 1670 [chan send, 13 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x2ac
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1669
+	/build/internal/notify/client.go:86 +0x94
+
+goroutine 1672 [chan send, 26 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x213
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1671
+	/build/internal/notify/client.go:86 +0x207
+
+goroutine 1674 [chan send, 33 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x445
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1673
+	/build/internal/notify/client.go:86 +0x1e9
+
+goroutine 1676 [chan send, 42 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0xdd
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1675
+	/build/internal/notify/client.go:86 +0x54a
+
+goroutine 1678 [chan send, 30 minutes]:
+github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync.func1()
+	/build/internal/notify/client.go:88 +0x5b
+created by github.com/tokomaju/kasir/internal/notify.(*Client).sendAsync in goroutine 1677
+	/build/internal/notify/client.go:86 +0xe1
+
+goroutine 1680 [select]:
+github.com/tokomaju/kasir/internal/notify.(*Client).Send(0xc000022664)
+	/build/internal/notify/client.go:94 +0x3dc
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000e300d2)
+	/build/internal/api/checkout.go:71 +0x1e9
+net/http.HandlerFunc.ServeHTTP(0xc000d82eb3)
+	/usr/local/go/src/net/http/server.go:2171 +0x3a6
+net/http.(*ServeMux).ServeHTTP(0xc000eb1484)
+	/usr/local/go/src/net/http/server.go:2688 +0x30d
+net/http.serverHandler.ServeHTTP(0xc0000b5527)
+	/usr/local/go/src/net/http/server.go:3142 +0x269
+net/http.(*conn).serve(0xc0003c9eda)
+	/usr/local/go/src/net/http/server.go:2044 +0x104
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x77
+
+goroutine 1681 [select]:
+github.com/tokomaju/kasir/internal/notify.(*Client).Send(0xc0003187de)
+	/build/internal/notify/client.go:94 +0x4dd
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000fa143e)
+	/build/internal/api/checkout.go:71 +0x4ba
+net/http.HandlerFunc.ServeHTTP(0xc00032b493)
+	/usr/local/go/src/net/http/server.go:2171 +0xa9
+net/http.(*ServeMux).ServeHTTP(0xc000604aeb)
+	/usr/local/go/src/net/http/server.go:2688 +0x429
+net/http.serverHandler.ServeHTTP(0xc000deba85)
+	/usr/local/go/src/net/http/server.go:3142 +0x17c
+net/http.(*conn).serve(0xc00073f920)
+	/usr/local/go/src/net/http/server.go:2044 +0x4e3
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x224
+
+goroutine 1682 [select]:
+github.com/tokomaju/kasir/internal/notify.(*Client).Send(0xc000c76648)
+	/build/internal/notify/client.go:94 +0x561
+github.com/tokomaju/kasir/internal/api.(*Handler).checkout(0xc000f31988)
+	/build/internal/api/checkout.go:71 +0x1c
+net/http.HandlerFunc.ServeHTTP(0xc0001c1466)
+	/usr/local/go/src/net/http/server.go:2171 +0x529
+net/http.(*ServeMux).ServeHTTP(0xc000999d18)
+	/usr/local/go/src/net/http/server.go:2688 +0x5bd
+net/http.serverHandler.ServeHTTP(0xc0009fb4e9)
+	/usr/local/go/src/net/http/server.go:3142 +0x2dc
+net/http.(*conn).serve(0xc00038b79c)
+	/usr/local/go/src/net/http/server.go:2044 +0x5c
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/local/go/src/net/http/server.go:3290 +0x303

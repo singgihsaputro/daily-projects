@@ -1,0 +1,10 @@
+Resolving dependencies...
+The current Dart SDK version is 3.2.3.
+
+Because kasir_toko depends on go_router >=13.1.0 which requires SDK version >=3.3.0 <4.0.0, version solving failed.
+
+
+You can try one of the following suggestions to make the pubspec resolve:
+* Consider downgrading your constraint on go_router: flutter pub add go_router:^13.0.1
+* Try updating your SDK constraint to the latest Dart: dart pub upgrade --tighten
+Failed to update packages.

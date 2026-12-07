@@ -1,0 +1,8 @@
+Resolving dependencies...
+Because cloud_firestore >=4.17.4 <5.0.0 depends on firebase_core ^2.32.0 and firebase_auth >=5.0.0 depends on firebase_core ^3.0.0, cloud_firestore >=4.17.4 <5.0.0 is incompatible with firebase_auth >=5.0.0.
+So, because kasir_toko depends on both cloud_firestore ^4.17.4 and firebase_auth ^5.1.0, version solving failed.
+
+
+You can try the following suggestion to make the pubspec resolve:
+* Try an upgrade of your constraints: flutter pub upgrade --major-versions
+Failed to update packages.

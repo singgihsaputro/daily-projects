@@ -1,0 +1,14 @@
+kode,nama,jenis,kelompok,tanggal_perolehan,harga_perolehan,metode,mulai,masa_manfaat,tanggal_jual,harga_jual,komersial
+TNH-01,Tanah gudang kavling 12,tanah,,2021-03-10,850000000,,,,,,
+BGN-01,Gudang utama (permanen),bangunan,permanen,2021-03-10,1200000000,GL,,,,,48000000
+BGN-02,Kantor lapangan semi permanen,bangunan,tidak permanen,2024-10-01,180000000,GL,,,,,18000000
+KND-01,Mobil box 4 roda,bukan_bangunan,2,2022-07-15,400000000,SM,,,,,50000000
+KND-02,Mobil operasional MPV,bukan_bangunan,2,2022-07-04,240000000,GL,,,2025-09-12,150000000,24000000
+KND-03,Sepeda motor kurir,bukan_bangunan,1,2025-02-20,26500000,GL,,,,,5300000
+KMP-01,Laptop admin gudang,bukan_bangunan,1,2023-07-03,24000000,GL,,,,,6000000
+KMP-02,Printer label barcode,bukan_bangunan,1,2021-01-15,9600000,GL,,,,,
+PRL-01,AC kantor 2 PK (3 unit),bukan_bangunan,2,2024-04-18,31500000,SM,,,,,6300000
+MSN-01,Mesin wrapping palet,bukan_bangunan,3,2023-11-27,312000000,GL,,,,,31200000
+MSN-02,Forklift listrik 2 ton,bukan_bangunan,2,2025-05-02,385000000,SM,,,,,
+SWR-01,Lisensi software WMS,tak_berwujud,1,2024-01-08,96000000,GL,,,,,24000000
+BGN-03,Rak gudang mezzanine (dalam pengerjaan),bangunan,permanen,2025-06-01,210000000,GL,2026-01,,,,

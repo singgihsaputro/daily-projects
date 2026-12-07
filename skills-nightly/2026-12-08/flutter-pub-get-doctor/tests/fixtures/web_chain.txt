@@ -1,0 +1,6 @@
+Resolving dependencies...
+Because no versions of http match >1.2.2 <2.0.0 and http 1.2.2 depends on web ^1.0.0, http ^1.2.2 requires web ^1.0.0.
+And because every version of flutter_web_plugins from sdk depends on web 0.5.1, http ^1.2.2 is incompatible with flutter_web_plugins from sdk.
+And because shared_preferences_web >=2.4.0 depends on flutter_web_plugins from sdk and shared_preferences >=2.3.0 depends on shared_preferences_web ^2.4.0, http ^1.2.2 is incompatible with shared_preferences >=2.3.0.
+So, because kasir_toko depends on both shared_preferences ^2.3.2 and http ^1.2.2, version solving failed.
+Failed to update packages.

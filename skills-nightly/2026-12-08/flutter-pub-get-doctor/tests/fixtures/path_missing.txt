@@ -1,0 +1,3 @@
+Resolving dependencies...
+Because kasir_toko depends on toko_core from path which doesn't exist (could not find package toko_core at "../toko_core"), version solving failed.
+Failed to update packages.

@@ -1,0 +1,41 @@
+name: kasir_toko
+description: "Aplikasi kasir untuk Toko Sinar Jaya Abadi."
+publish_to: 'none'
+version: 1.4.2+42
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  cloud_firestore: ^4.17.4
+  firebase_auth: ^5.1.0
+  firebase_core: 2.32.0
+  go_router: ^13.2.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  collection: ^1.19.0
+  esc_pos_utils: any
+  toko_core:
+    path: ../toko_core
+  printer_bluetooth_kasir:
+    git:
+      url: https://git.example.com/sinar-jaya/printer_bluetooth_kasir.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  mockito: ^5.4.4
+  collection: ^1.18.0
+
+dependency_overrides:
+  # sementara, sampai plugin printer diperbarui
+  esc_pos_utils: 1.1.0
+
+flutter:
+  uses-material-design: true

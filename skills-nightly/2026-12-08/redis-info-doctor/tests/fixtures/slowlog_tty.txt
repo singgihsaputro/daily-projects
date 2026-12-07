@@ -1,0 +1,103 @@
+127.0.0.1:6379> SLOWLOG GET 12
+ 1) 1) (integer) 90412
+    2) (integer) 1764919873
+    3) (integer) 431207
+    4) 1) "KEYS"
+       2) "sesi:pelanggan:*"
+    5) "10.20.3.41:51822"
+    6) "api-pesanan"
+ 2) 1) (integer) 90411
+    2) (integer) 1764919811
+    3) (integer) 38211
+    4) 1) "HGETALL"
+       2) "katalog:produk:semua"
+    5) "10.20.3.42:40112"
+    6) "api-katalog"
+ 3) 1) (integer) 90410
+    2) (integer) 1764919790
+    3) (integer) 41023
+    4) 1) "HGETALL"
+       2) "katalog:produk:semua"
+    5) "10.20.3.43:40998"
+    6) "api-katalog"
+ 4) 1) (integer) 90409
+    2) (integer) 1764919702
+    3) (integer) 212331
+    4) 1) "DEL"
+       2) "laporan:harian:2026-12-04"
+    5) "10.20.3.50:33190"
+    6) "worker-laporan"
+ 5) 1) (integer) 90408
+    2) (integer) 1764919655
+    3) (integer) 27123
+    4) 1) "LRANGE"
+       2) "antrian:notifikasi"
+       3) "0"
+       4) "-1"
+    5) "10.20.3.51:60112"
+    6) "worker-notifikasi"
+ 6) 1) (integer) 90407
+    2) (integer) 1764919601
+    3) (integer) 18821
+    4)  1) "MGET"
+        2) "stok:SKU-1001"
+        3) "stok:SKU-1002"
+        4) "stok:SKU-1003"
+        5) "stok:SKU-1004"
+        6) "stok:SKU-1005"
+        7) "stok:SKU-1006"
+        8) "stok:SKU-1007"
+        9) "stok:SKU-1008"
+       10) "stok:SKU-1009"
+       11) "stok:SKU-1010"
+       12) "stok:SKU-1011"
+       13) "... (310 more arguments)"
+    5) "10.20.3.44:51234"
+    6) "api-stok"
+ 7) 1) (integer) 90406
+    2) (integer) 1764919577
+    3) (integer) 15231
+    4) 1) "EVALSHA"
+       2) "6b1bf486c81ceb7edf3c093f4c48582e38c0e791"
+       3) "1"
+       4) "kuota:toko-sinar-jaya"
+       5) "100"
+    5) "10.20.3.41:51830"
+    6) "api-pesanan"
+ 8) 1) (integer) 90405
+    2) (integer) 1764919512
+    3) (integer) 398112
+    4) 1) "KEYS"
+       2) "sesi:pelanggan:*"
+    5) "10.20.3.41:51822"
+    6) "api-pesanan"
+ 9) 1) (integer) 90404
+    2) (integer) 1764919480
+    3) (integer) 11203
+    4) 1) "INFO"
+       2) "all"
+    5) "10.20.9.2:44120"
+    6) "exporter"
+10) 1) (integer) 90403
+    2) (integer) 1764919433
+    3) (integer) 1120331
+    4) 1) "FLUSHDB"
+    5) "10.20.3.60:41022"
+    6) ""
+11) 1) (integer) 90402
+    2) (integer) 1764919401
+    3) (integer) 12811
+    4) 1) "SMEMBERS"
+       2) "promo:pelanggan-aktif"
+    5) "10.20.3.45:39811"
+    6) "api-promo"
+12) 1) (integer) 90401
+    2) (integer) 1764919390
+    3) (integer) 10512
+    4) 1) "ZRANGE"
+       2) "papan:skor:mingguan"
+       3) "0"
+       4) "-1"
+       5) "WITHSCORES"
+    5) "10.20.3.46:42001"
+    6) "api-game"

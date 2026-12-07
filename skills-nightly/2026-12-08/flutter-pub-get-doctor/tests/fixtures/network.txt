@@ -1,0 +1,10 @@
+Resolving dependencies...
+Got socket error trying to find package dio at https://pub.dev.
+pub get failed
+command: "/opt/flutter/bin/cache/dart-sdk/bin/dart __deprecated_pub --color --directory . get --example"
+pub env: {
+  "FLUTTER_ROOT": "/opt/flutter",
+  "PUB_ENVIRONMENT": "flutter_cli:get",
+  "PUB_CACHE": "/home/builder/.pub-cache",
+}
+exit code: 69

@@ -1,0 +1,3 @@
+Resolving dependencies...
+Because kasir_toko depends on shared_preferences ^9.2.0 which doesn't match any versions, version solving failed.
+Failed to update packages.

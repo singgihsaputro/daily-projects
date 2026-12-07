@@ -1,0 +1,32 @@
+
+# Scanning the entire keyspace to find biggest keys as well as
+# average sizes per key type.  You can use -i 0.1 to sleep 0.1 sec
+# per 100 SCAN commands (not usually needed).
+
+[00.00%] Biggest string found so far '"sesi:pelanggan:7f3a9c"' with 1843 bytes
+[00.00%] Biggest hash   found so far '"keranjang:u-1029"' with 14 fields
+[03.21%] Biggest list   found so far '"antrian:notifikasi"' with 1823112 items
+[11.48%] Biggest hash   found so far '"katalog:produk:semua"' with 182311 fields
+[22.90%] Biggest set    found so far '"promo:pelanggan-aktif"' with 61231 members
+[40.12%] Biggest zset   found so far '"papan:skor:mingguan"' with 9123 members
+[51.77%] Biggest string found so far '"laporan:pdf:2026-11"' with 18874368 bytes
+[78.31%] Biggest stream found so far '"event:pesanan"' with 4123 entries
+
+-------- summary -------
+
+Sampled 912331 keys in the keyspace!
+Total key length in bytes is 21231231 (avg len 23.27)
+
+Biggest   list found '"antrian:notifikasi"' has 1823112 items
+Biggest   hash found '"katalog:produk:semua"' has 182311 fields
+Biggest string found '"laporan:pdf:2026-11"' has 18874368 bytes
+Biggest stream found '"event:pesanan"' has 4123 entries
+Biggest    set found '"promo:pelanggan-aktif"' has 61231 members
+Biggest   zset found '"papan:skor:mingguan"' has 9123 members
+
+1 lists with 1823112 items (00.00% of keys, avg size 1823112.00)
+88123 hashs with 1912331 fields (09.66% of keys, avg size 21.70)
+822231 strings with 1512312312 bytes (90.12% of keys, avg size 1839.28)
+1 streams with 4123 entries (00.00% of keys, avg size 4123.00)
+1823 sets with 91231 members (00.20% of keys, avg size 50.04)
+152 zsets with 18231 members (00.02% of keys, avg size 119.94)

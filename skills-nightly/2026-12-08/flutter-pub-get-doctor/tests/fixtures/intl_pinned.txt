@@ -1,0 +1,12 @@
+Resolving dependencies...
+Note: intl is pinned to version 0.19.0 by flutter_localizations from the flutter SDK.
+See https://dart.dev/go/sdk-version-pinning for details.
+
+
+Because kasir_toko depends on flutter_localizations from sdk which depends on intl 0.19.0, intl 0.19.0 is required.
+So, because kasir_toko depends on intl ^0.18.1, version solving failed.
+
+
+You can try the following suggestion to make the pubspec resolve:
+* Try an upgrade of your constraints: flutter pub upgrade --major-versions
+Failed to update packages.

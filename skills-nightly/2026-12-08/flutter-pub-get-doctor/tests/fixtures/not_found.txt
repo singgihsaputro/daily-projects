@@ -1,0 +1,3 @@
+Resolving dependencies...
+Because kasir_toko depends on shared_preference any which doesn't exist (could not find package shared_preference at https://pub.dev), version solving failed.
+Failed to update packages.

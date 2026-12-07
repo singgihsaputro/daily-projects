@@ -1,0 +1,18 @@
+# Scanning the entire keyspace to find biggest keys as well as
+# average sizes per key type.  You can use -i 0.1 to sleep 0.1 sec
+# per 100 SCAN commands (not usually needed).
+
+-------- summary -------
+
+Total key length in bytes is 812331 (avg len 18.40)
+
+Biggest   hash found "katalog:produk:semua" has 61231232 bytes
+Biggest string found "sesi:pelanggan:7f3a9c" has 4120 bytes
+Biggest   list found "antrian:email" has 2131232 bytes
+
+12 hashs with 64123123 bytes (27.27% of keys, avg size 5343593.58)
+31 strings with 91231 bytes (70.45% of keys, avg size 2942.94)
+1 lists with 2131232 bytes (02.27% of keys, avg size 2131232.00)
+0 streams with 0 bytes (00.00% of keys, avg size 0.00)
+0 sets with 0 bytes (00.00% of keys, avg size 0.00)
+0 zsets with 0 bytes (00.00% of keys, avg size 0.00)

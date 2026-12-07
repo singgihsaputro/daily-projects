@@ -1,0 +1,5 @@
+Resolving dependencies...
+The current Flutter SDK version is 3.16.9.
+
+Because kasir_toko depends on image_picker >=1.1.0 which requires Flutter SDK version >=3.19.0, version solving failed.
+Failed to update packages.

@@ -4,13 +4,28 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-08
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [redis-info-doctor](2026-12-08/redis-info-doctor/) | Redis trouble from saved INFO, SLOWLOG GET (redis-cli or JSON), --bigkeys / --memkeys and CLIENT LIST output: OOM with noeviction or a volatile policy and no TTLs, evictions, fragmentation (and when activedefrag helps), fork and persistence failures, replicas down or lagging, blocked and runaway clients, buffer limits, slow commands grouped by pattern (KEYS, big MGET/HGETALL, Lua), big keys and the commands that delete them without blocking | Redis Doctor: Diagnose OOM, Slow Commands, Big Keys ($1, live) |
+| [flutter-pub-get-doctor](2026-12-08/flutter-pub-get-doctor/) | A failed flutter/dart pub get explained as who needs which version of what: versions pinned by the Flutter SDK (intl, collection, web), two packages on different majors, packages needing a newer Dart or Flutter (mapped to the Flutter release), Dart 2 projects on Dart 3, misspelled or missing packages, path and git dependencies, network and YAML errors; with the pubspec.yaml line to change and dependency_overrides only as a last resort. Also audits pubspec.yaml on its own | Flutter pub get Fix: Version Solving Failed Explained ($1, live) |
+| [indonesian-fiscal-depreciation](2026-12-08/indonesian-fiscal-depreciation/) | Penyusutan and amortisasi fiskal for one tax year from an asset register CSV (UU PPh Pasal 11 and 11A): Kelompok 1-4 with garis lurus or saldo menurun, permanent and non-permanent buildings, intangibles, land, assets under construction, the remaining book value in the last year, disposals with laba/rugi pengalihan, and the koreksi fiskal against commercial depreciation; flags buildings on saldo menurun, unknown groups, bad dates or amounts, duplicate codes and Jumlah-row mismatches | Penyusutan Fiskal Calculator (Indonesia, UU PPh Pasal 11) ($1, pending review) |
+
+Rejected ideas: CocoaPods pod install doctor (kept for a later night; one mobile
+skill tonight), a request for a zero-cost AI-agent business growth review (not a
+deterministic skill), a TLA+ helper (too broad for one night), and generic popular
+topics (writing, video, LinkedIn scraping) that already have many listings. The
+depreciation calculator uses the asset groups it is given and does not classify
+assets itself; it says so.
+
 ## 2026-12-07
 
 | Skill | Catches | Agensi |
 |---|---|---|
 | [go-goroutine-dump-analyzer](2026-12-07/go-goroutine-dump-analyzer/) | Go SIGQUIT dumps, pprof goroutine profiles (debug=1 and 2), panics and race reports: identical goroutines grouped, leaks (sends nobody receives, selects without ctx.Done), database/sql pools held by unclosed rows or open transactions, sql.Open per request, HTTP client connections held by unread bodies, mutex contention with the likely holder, deadlocks, nil map and nil pointer panics, races, unbounded recursion, and growth between two dumps | Go Goroutine Dump Analyzer: Leaks, Deadlocks, Panics ($1, live) |
 | [ios-code-signing-doctor](2026-12-07/ios-code-signing-doctor/) | iOS signing and provisioning failures from the build log, .mobileprovision files, security find-identity output, entitlements, ExportOptions.plist and project.pbxproj: the certificate a profile is missing after a renewal (by SHA-1), expired profiles and certificates, devices not in the profile, capabilities missing from the profile, extensions missing from ExportOptions, automatic/manual signing conflicts, missing teams, errSecInternalComponent on CI | iOS Code Signing Doctor: Provisioning Profile Fixer ($1, live) |
-| [indonesian-koperasi-shu-calculator](2026-12-07/indonesian-koperasi-shu-calculator/) | SHU distribution for a koperasi's RAT from an INI file and the member CSV: allocation by AD/ART percentages, jasa modal by simpanan and jasa usaha by transactions (or jasa pinjaman), indeks per Rp1.000, prorata for new members, members who left or died, rounding with the remainder shown; flags percentages not totalling 100, SHU not matching pendapatan minus biaya, neraca and Jumlah-row mismatches, duplicate members and unreadable amounts | Koperasi SHU Calculator: Pembagian Sisa Hasil Usaha ($1, pending review) |
+| [indonesian-koperasi-shu-calculator](2026-12-07/indonesian-koperasi-shu-calculator/) | SHU distribution for a koperasi's RAT from an INI file and the member CSV: allocation by AD/ART percentages, jasa modal by simpanan and jasa usaha by transactions (or jasa pinjaman), indeks per Rp1.000, prorata for new members, members who left or died, rounding with the remainder shown; flags percentages not totalling 100, SHU not matching pendapatan minus biaya, neraca and Jumlah-row mismatches, duplicate members and unreadable amounts | Koperasi SHU Calculator: Pembagian Sisa Hasil Usaha ($1, live) |
 
 Rejected ideas: iOS privacy manifest checker (2 listings), Postgres EXPLAIN
 analyzer (8), Kafka consumer lag (4, including a Kafka log analyzer), a TLA+

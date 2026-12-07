@@ -1,0 +1,11 @@
+kode,nama,jenis,kelompok,tanggal_perolehan,harga_perolehan,metode,tanggal_jual,harga_jual,komersial
+A-01,Ruko kantor,bangunan,permanen,2023-01-05,950000000,SM,,,47500000
+A-02,Truk engkel,bukan_bangunan,1,2024-03-11,310000000,GL,,,
+A-03,Meja kasir,bukan_bangunan,5,2024-03-11,4500000,GL,,,
+A-04,Kendaraan bekas,bukan_bangunan,2,2024-08-01,-35000000,GL,,,
+A-05,Laptop kasir,bukan_bangunan,1,2024-09-01,12000000,GL,2024-05-01,,
+A-05,Printer struk,bukan_bangunan,1,2024-09-01,3200000,GL,,,
+A-06,Tanah parkir,tanah,,2022-02-01,400000000,,,,20000000
+A-07,Mesin kopi,bukan_bangunan,2,32/2024,18000000,GL,,,
+A-08,Etalase kaca,bukan_bangunan,2,2023-06-01,14000000,GL,2025-03-15,,
+A-09,Kulkas display,bukan_bangunan,2,2026-01-10,22000000,GL,,,

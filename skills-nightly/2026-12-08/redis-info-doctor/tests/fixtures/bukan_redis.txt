@@ -1,0 +1,2 @@
+2026-12-05 08:12:01 INFO  Starting order service on port 8080
+2026-12-05 08:12:03 WARN  Cache warm-up took 2311 ms

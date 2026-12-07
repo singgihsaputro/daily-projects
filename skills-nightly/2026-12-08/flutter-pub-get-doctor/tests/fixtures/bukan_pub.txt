@@ -1,0 +1,2 @@
+> Task :app:compileDebugKotlin
+BUILD SUCCESSFUL in 41s

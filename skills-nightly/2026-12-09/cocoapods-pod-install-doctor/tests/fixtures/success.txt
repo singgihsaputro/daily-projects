@@ -1,0 +1,7 @@
+Analyzing dependencies
+Downloading dependencies
+Installing Alamofire (5.9.1)
+Installing SnapKit (5.7.1)
+Generating Pods project
+Integrating client project
+Pod installation complete! There are 2 dependencies from the Podfile and 2 total pods installed.

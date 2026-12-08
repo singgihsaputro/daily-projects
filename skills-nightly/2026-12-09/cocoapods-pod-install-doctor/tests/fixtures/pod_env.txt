@@ -1,0 +1,42 @@
+### Stack
+
+```
+   CocoaPods : 1.12.1
+        Ruby : ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin23]
+    RubyGems : 3.0.3.1
+        Host : macOS 14.2 (23C64)
+       Xcode : 15.1 (15C65)
+         Git : git version 2.39.3 (Apple Git-145)
+Ruby lib dir : /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib
+Repositories : trunk - CDN - https://cdn.cocoapods.org/
+```
+
+### Installation Source
+
+```
+Executable Path: /usr/local/bin/pod
+```
+
+### Plugins
+
+```
+cocoapods-deintegrate : 1.0.5
+cocoapods-plugins     : 1.0.0
+cocoapods-search      : 1.0.1
+cocoapods-trunk       : 1.6.0
+cocoapods-try         : 1.2.0
+```
+
+### Podfile
+
+```ruby
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '11.0'
+use_frameworks!
+
+target 'KasirPintar' do
+  pod 'Alamofire', '~> 5.9'
+  pod 'SDWebImage', '~> 5.18'
+  pod 'MBProgressHUD', '~> 1.2'
+end
+```

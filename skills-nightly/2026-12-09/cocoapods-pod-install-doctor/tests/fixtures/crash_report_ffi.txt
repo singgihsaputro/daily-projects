@@ -1,0 +1,45 @@
+### Command
+
+```
+/usr/local/bin/pod install
+```
+
+### Report
+
+* What did you do?
+
+* What did you expect to happen?
+
+* What happened instead?
+
+### Stack
+
+```
+   CocoaPods : 1.11.3
+        Ruby : ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin22]
+    RubyGems : 3.0.3.1
+        Host : macOS 13.4 (22F66)
+       Xcode : 14.3.1 (14E300c)
+         Git : git version 2.39.2 (Apple Git-143)
+Ruby lib dir : /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib
+Repositories : trunk - CDN - https://cdn.cocoapods.org/
+```
+
+### Podfile
+
+```ruby
+platform :ios, '13.0'
+
+target 'AntarJemput' do
+  use_frameworks!
+  pod 'Alamofire', '~> 5.6'
+end
+```
+
+### Error
+
+```
+LoadError - dlopen(/Library/Ruby/Gems/2.6.0/gems/ffi-1.15.5/lib/ffi_c.bundle, 0x0009): tried: '/Library/Ruby/Gems/2.6.0/gems/ffi-1.15.5/lib/ffi_c.bundle' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e')) - /Library/Ruby/Gems/2.6.0/gems/ffi-1.15.5/lib/ffi_c.bundle
+/System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/core_ext/kernel_require.rb:54:in `require'
+/Library/Ruby/Gems/2.6.0/gems/ffi-1.15.5/lib/ffi.rb:5:in `rescue in <top (required)>'
+```

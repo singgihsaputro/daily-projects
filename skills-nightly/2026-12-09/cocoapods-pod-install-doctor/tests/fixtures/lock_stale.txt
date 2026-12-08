@@ -1,0 +1,15 @@
+$ pod install
+Analyzing dependencies
+[!] CocoaPods could not find compatible versions for pod "GoogleUtilities/Environment":
+  In snapshot (Podfile.lock):
+    GoogleUtilities/Environment (= 7.11.5, ~> 7.8)
+
+  In Podfile:
+    FirebaseAnalytics (~> 10.25) was resolved to 10.25.0, which depends on
+      GoogleUtilities/AppDelegateSwizzler (~> 7.13) was resolved to 7.13.0, which depends on
+        GoogleUtilities/Environment (~> 7.13)
+
+You have either:
+ * out-of-date source repos which you can update with `pod repo update` or with `pod install --repo-update`.
+ * changed the constraints of dependency `GoogleUtilities/Environment` inside your development pod `GoogleUtilities`.
+   You should run `pod update GoogleUtilities/Environment` to apply changes you've made.

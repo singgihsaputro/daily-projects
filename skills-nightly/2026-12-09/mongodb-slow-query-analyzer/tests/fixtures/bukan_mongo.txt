@@ -1,0 +1,5 @@
+10.20.1.7 - - [18/Nov/2026:09:12:03 +0700] "GET /api/pesanan?page=2 HTTP/1.1" 200 5120 "-" "okhttp/4.12.0"
+10.20.1.7 - - [18/Nov/2026:09:12:03 +0700] "GET /api/pesanan?page=2 HTTP/1.1" 200 5120 "-" "okhttp/4.12.0"
+10.20.1.7 - - [18/Nov/2026:09:12:03 +0700] "GET /api/pesanan?page=2 HTTP/1.1" 200 5120 "-" "okhttp/4.12.0"
+10.20.1.7 - - [18/Nov/2026:09:12:03 +0700] "GET /api/pesanan?page=2 HTTP/1.1" 200 5120 "-" "okhttp/4.12.0"
+10.20.1.7 - - [18/Nov/2026:09:12:03 +0700] "GET /api/pesanan?page=2 HTTP/1.1" 200 5120 "-" "okhttp/4.12.0"

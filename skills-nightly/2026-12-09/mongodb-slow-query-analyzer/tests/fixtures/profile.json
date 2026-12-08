@@ -1,0 +1,391 @@
+[
+ {
+  "op": "command",
+  "ns": "tokoku.orders",
+  "command": {
+   "aggregate": "orders",
+   "pipeline": [
+    {
+     "$match": {
+      "status": "SELESAI",
+      "createdAt": {
+       "$gte": {
+        "$date": "2026-11-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "orderItems",
+      "localField": "_id",
+      "foreignField": "orderId",
+      "as": "items"
+     }
+    },
+    {
+     "$unwind": "$items"
+    },
+    {
+     "$group": {
+      "_id": "$items.sku",
+      "qty": {
+       "$sum": "$items.qty"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "$db": "tokoku"
+  },
+  "keysExamined": 8200,
+  "docsExamined": 8200,
+  "cursorExhausted": true,
+  "numYield": 9,
+  "nreturned": 312,
+  "planSummary": "IXSCAN { status: 1, createdAt: 1 }",
+  "millis": 20625,
+  "ts": {
+   "$date": "2026-11-18T02:10:00.000Z"
+  },
+  "client": "10.20.1.9",
+  "appName": "worker-laporan",
+  "user": ""
+ },
+ {
+  "op": "command",
+  "ns": "tokoku.orders",
+  "command": {
+   "aggregate": "orders",
+   "pipeline": [
+    {
+     "$match": {
+      "status": "SELESAI",
+      "createdAt": {
+       "$gte": {
+        "$date": "2026-11-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "orderItems",
+      "localField": "_id",
+      "foreignField": "orderId",
+      "as": "items"
+     }
+    },
+    {
+     "$unwind": "$items"
+    },
+    {
+     "$group": {
+      "_id": "$items.sku",
+      "qty": {
+       "$sum": "$items.qty"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "$db": "tokoku"
+  },
+  "keysExamined": 8200,
+  "docsExamined": 8200,
+  "cursorExhausted": true,
+  "numYield": 9,
+  "nreturned": 312,
+  "planSummary": "IXSCAN { status: 1, createdAt: 1 }",
+  "millis": 20520,
+  "ts": {
+   "$date": "2026-11-18T02:11:00.000Z"
+  },
+  "client": "10.20.1.9",
+  "appName": "worker-laporan",
+  "user": ""
+ },
+ {
+  "op": "command",
+  "ns": "tokoku.orders",
+  "command": {
+   "aggregate": "orders",
+   "pipeline": [
+    {
+     "$match": {
+      "status": "SELESAI",
+      "createdAt": {
+       "$gte": {
+        "$date": "2026-11-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "orderItems",
+      "localField": "_id",
+      "foreignField": "orderId",
+      "as": "items"
+     }
+    },
+    {
+     "$unwind": "$items"
+    },
+    {
+     "$group": {
+      "_id": "$items.sku",
+      "qty": {
+       "$sum": "$items.qty"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "$db": "tokoku"
+  },
+  "keysExamined": 8200,
+  "docsExamined": 8200,
+  "cursorExhausted": true,
+  "numYield": 9,
+  "nreturned": 312,
+  "planSummary": "IXSCAN { status: 1, createdAt: 1 }",
+  "millis": 14512,
+  "ts": {
+   "$date": "2026-11-18T02:12:00.000Z"
+  },
+  "client": "10.20.1.9",
+  "appName": "worker-laporan",
+  "user": ""
+ },
+ {
+  "op": "command",
+  "ns": "tokoku.orders",
+  "command": {
+   "aggregate": "orders",
+   "pipeline": [
+    {
+     "$match": {
+      "status": "SELESAI",
+      "createdAt": {
+       "$gte": {
+        "$date": "2026-11-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "orderItems",
+      "localField": "_id",
+      "foreignField": "orderId",
+      "as": "items"
+     }
+    },
+    {
+     "$unwind": "$items"
+    },
+    {
+     "$group": {
+      "_id": "$items.sku",
+      "qty": {
+       "$sum": "$items.qty"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "$db": "tokoku"
+  },
+  "keysExamined": 8200,
+  "docsExamined": 8200,
+  "cursorExhausted": true,
+  "numYield": 9,
+  "nreturned": 312,
+  "planSummary": "IXSCAN { status: 1, createdAt: 1 }",
+  "millis": 18729,
+  "ts": {
+   "$date": "2026-11-18T02:13:00.000Z"
+  },
+  "client": "10.20.1.9",
+  "appName": "worker-laporan",
+  "user": ""
+ },
+ {
+  "op": "command",
+  "ns": "tokoku.orders",
+  "command": {
+   "aggregate": "orders",
+   "pipeline": [
+    {
+     "$match": {
+      "status": "SELESAI",
+      "createdAt": {
+       "$gte": {
+        "$date": "2026-11-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "orderItems",
+      "localField": "_id",
+      "foreignField": "orderId",
+      "as": "items"
+     }
+    },
+    {
+     "$unwind": "$items"
+    },
+    {
+     "$group": {
+      "_id": "$items.sku",
+      "qty": {
+       "$sum": "$items.qty"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "$db": "tokoku"
+  },
+  "keysExamined": 8200,
+  "docsExamined": 8200,
+  "cursorExhausted": true,
+  "numYield": 9,
+  "nreturned": 312,
+  "planSummary": "IXSCAN { status: 1, createdAt: 1 }",
+  "millis": 14833,
+  "ts": {
+   "$date": "2026-11-18T02:14:00.000Z"
+  },
+  "client": "10.20.1.9",
+  "appName": "worker-laporan",
+  "user": ""
+ },
+ {
+  "op": "update",
+  "ns": "tokoku.customers",
+  "command": {
+   "q": {
+    "telepon": "081272060023"
+   },
+   "u": {
+    "$set": {
+     "terakhirBelanja": {
+      "$date": "2026-11-18T03:00:00Z"
+     }
+    }
+   },
+   "multi": false,
+   "upsert": true
+  },
+  "keysExamined": 0,
+  "docsExamined": 64000,
+  "nMatched": 1,
+  "nModified": 1,
+  "numYield": 64,
+  "planSummary": "COLLSCAN",
+  "millis": 167,
+  "ts": {
+   "$date": "2026-11-18T03:00:00.000Z"
+  },
+  "client": "10.20.1.12",
+  "appName": "api-pesanan",
+  "user": ""
+ },
+ {
+  "op": "update",
+  "ns": "tokoku.customers",
+  "command": {
+   "q": {
+    "telepon": "081249095909"
+   },
+   "u": {
+    "$set": {
+     "terakhirBelanja": {
+      "$date": "2026-11-18T03:00:00Z"
+     }
+    }
+   },
+   "multi": false,
+   "upsert": true
+  },
+  "keysExamined": 0,
+  "docsExamined": 64000,
+  "nMatched": 1,
+  "nModified": 1,
+  "numYield": 64,
+  "planSummary": "COLLSCAN",
+  "millis": 203,
+  "ts": {
+   "$date": "2026-11-18T03:01:00.000Z"
+  },
+  "client": "10.20.1.12",
+  "appName": "api-pesanan",
+  "user": ""
+ },
+ {
+  "op": "update",
+  "ns": "tokoku.customers",
+  "command": {
+   "q": {
+    "telepon": "081226450861"
+   },
+   "u": {
+    "$set": {
+     "terakhirBelanja": {
+      "$date": "2026-11-18T03:00:00Z"
+     }
+    }
+   },
+   "multi": false,
+   "upsert": true
+  },
+  "keysExamined": 0,
+  "docsExamined": 64000,
+  "nMatched": 1,
+  "nModified": 1,
+  "numYield": 64,
+  "planSummary": "COLLSCAN",
+  "millis": 237,
+  "ts": {
+   "$date": "2026-11-18T03:02:00.000Z"
+  },
+  "client": "10.20.1.12",
+  "appName": "api-pesanan",
+  "user": ""
+ },
+ {
+  "op": "update",
+  "ns": "tokoku.customers",
+  "command": {
+   "q": {
+    "telepon": "081215294777"
+   },
+   "u": {
+    "$set": {
+     "terakhirBelanja": {
+      "$date": "2026-11-18T03:00:00Z"
+     }
+    }
+   },
+   "multi": false,
+   "upsert": true
+  },
+  "keysExamined": 0,
+  "docsExamined": 64000,
+  "nMatched": 1,
+  "nModified": 1,
+  "numYield": 64,
+  "planSummary": "COLLSCAN",
+  "millis": 187,
+  "ts": {
+   "$date": "2026-11-18T03:03:00.000Z"
+  },
+  "client": "10.20.1.12",
+  "appName": "api-pesanan",
+  "user": ""
+ }
+]

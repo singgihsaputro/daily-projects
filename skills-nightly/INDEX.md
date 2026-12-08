@@ -4,13 +4,30 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-09
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [mongodb-slow-query-analyzer](2026-12-09/mongodb-slow-query-analyzer/) | Slow MongoDB operations from the mongod log (4.4+ JSON lines, plain or .gz) or a system.profile export, grouped by query shape: COLLSCAN and missing or weak indexes (with a createIndex in equality-sort-range order), in-memory sorts and disk spills, unanchored or case-insensitive regex, skip pagination, unindexed $lookup, expiry deletes that should be a TTL index, lock, disk, ticket, write-concern and write-conflict waits, and redundant indexes from getIndexes() | MongoDB Slow Query Analyzer: Missing Indexes, COLLSCAN ($1, live) |
+| [cocoapods-pod-install-doctor](2026-12-09/cocoapods-pod-install-doctor/) | A failed pod install or pod update explained: version conflicts between two libraries told apart from a stale Podfile.lock (which pod pins what, and the one command that fixes it), Flutter and React Native specifics, deployment target too low, misspelled pods, CDN and trunk errors, ffi / Ruby / activesupport crashes on Apple Silicon, libarclite and DT_TOOLCHAIN_DIR errors on new Xcode, script sandboxing; also reads pod env and crash reports and audits a Podfile and Podfile.lock | CocoaPods pod install Doctor: Fix Version Conflicts ($1, live) |
+| [indonesian-umkm-final-tax](2026-12-09/indonesian-umkm-final-tax/) | PPh Final UMKM 0,5% (PP 55/2022) per masa from an omzet CSV (monthly or per transaction): the Rp500 juta exemption for individuals, the 7/4/3-year limits, the Rp4,8 miliar threshold and PKP registration, amounts withheld by customers, due dates; flags kurang setor with the billing code, late payments with an interest estimate, excess withholding, 2% PPh 23 withheld instead of 0,5%, income outside PP 55 (rent, construction, professions) and the last or a past eligible year | Indonesian UMKM Tax 0.5% Calculator: PPh Final PP 55 ($1, pending review) |
+
+Rejected ideas: a DMARC report analyzer (3+ listings already), recipe and menu
+costing (4 listings), MySQL replication repair (a bulk creator already covers it),
+Postgres vacuum and bloat (exists), a Docker container doctor (many listings),
+certbot renewal (covered by the TLS guard skill), systemd failures (3 broad
+listings), an Android 16 KB page-size check (covered by a target-SDK-36 listing), a
+zero-cost business growth review request (not deterministic) and a TLA+ helper (too
+broad). The tax calculator follows PP 55/2022 as written and offers --batas-tahun for
+later extensions; it says so.
+
 ## 2026-12-08
 
 | Skill | Catches | Agensi |
 |---|---|---|
 | [redis-info-doctor](2026-12-08/redis-info-doctor/) | Redis trouble from saved INFO, SLOWLOG GET (redis-cli or JSON), --bigkeys / --memkeys and CLIENT LIST output: OOM with noeviction or a volatile policy and no TTLs, evictions, fragmentation (and when activedefrag helps), fork and persistence failures, replicas down or lagging, blocked and runaway clients, buffer limits, slow commands grouped by pattern (KEYS, big MGET/HGETALL, Lua), big keys and the commands that delete them without blocking | Redis Doctor: Diagnose OOM, Slow Commands, Big Keys ($1, live) |
 | [flutter-pub-get-doctor](2026-12-08/flutter-pub-get-doctor/) | A failed flutter/dart pub get explained as who needs which version of what: versions pinned by the Flutter SDK (intl, collection, web), two packages on different majors, packages needing a newer Dart or Flutter (mapped to the Flutter release), Dart 2 projects on Dart 3, misspelled or missing packages, path and git dependencies, network and YAML errors; with the pubspec.yaml line to change and dependency_overrides only as a last resort. Also audits pubspec.yaml on its own | Flutter pub get Fix: Version Solving Failed Explained ($1, live) |
-| [indonesian-fiscal-depreciation](2026-12-08/indonesian-fiscal-depreciation/) | Penyusutan and amortisasi fiskal for one tax year from an asset register CSV (UU PPh Pasal 11 and 11A): Kelompok 1-4 with garis lurus or saldo menurun, permanent and non-permanent buildings, intangibles, land, assets under construction, the remaining book value in the last year, disposals with laba/rugi pengalihan, and the koreksi fiskal against commercial depreciation; flags buildings on saldo menurun, unknown groups, bad dates or amounts, duplicate codes and Jumlah-row mismatches | Penyusutan Fiskal Calculator (Indonesia, UU PPh Pasal 11) ($1, pending review) |
+| [indonesian-fiscal-depreciation](2026-12-08/indonesian-fiscal-depreciation/) | Penyusutan and amortisasi fiskal for one tax year from an asset register CSV (UU PPh Pasal 11 and 11A): Kelompok 1-4 with garis lurus or saldo menurun, permanent and non-permanent buildings, intangibles, land, assets under construction, the remaining book value in the last year, disposals with laba/rugi pengalihan, and the koreksi fiskal against commercial depreciation; flags buildings on saldo menurun, unknown groups, bad dates or amounts, duplicate codes and Jumlah-row mismatches | Penyusutan Fiskal Calculator (Indonesia, UU PPh Pasal 11) ($1, live) |
 
 Rejected ideas: CocoaPods pod install doctor (kept for a later night; one mobile
 skill tonight), a request for a zero-cost AI-agent business growth review (not a

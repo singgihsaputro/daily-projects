@@ -1,0 +1,140 @@
+{
+ "orders": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "status": 1
+   },
+   "name": "status_1"
+  },
+  {
+   "v": 2,
+   "key": {
+    "status": 1,
+    "createdAt": 1
+   },
+   "name": "status_1_createdAt_1"
+  },
+  {
+   "v": 2,
+   "key": {
+    "createdAt": 1
+   },
+   "name": "createdAt_1"
+  }
+ ],
+ "orderItems": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "sku": 1
+   },
+   "name": "sku_1"
+  }
+ ],
+ "products": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "aktif": 1
+   },
+   "name": "aktif_1"
+  },
+  {
+   "v": 2,
+   "key": {
+    "harga": 1
+   },
+   "name": "harga_1"
+  }
+ ],
+ "customers": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "email": 1
+   },
+   "name": "email_1",
+   "unique": true
+  }
+ ],
+ "sessions": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "token": 1
+   },
+   "name": "token_1",
+   "unique": true
+  }
+ ],
+ "inventory": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "sku": 1,
+    "gudangId": 1
+   },
+   "name": "sku_1_gudangId_1",
+   "unique": true
+  }
+ ],
+ "payments": [
+  {
+   "v": 2,
+   "key": {
+    "_id": 1
+   },
+   "name": "_id_"
+  },
+  {
+   "v": 2,
+   "key": {
+    "orderId": 1
+   },
+   "name": "orderId_1"
+  }
+ ]
+}

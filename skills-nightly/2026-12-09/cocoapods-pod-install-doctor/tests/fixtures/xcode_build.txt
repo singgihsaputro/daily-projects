@@ -1,0 +1,8 @@
+** BUILD FAILED **
+
+The following build commands failed:
+error: DT_TOOLCHAIN_DIR cannot be used to evaluate LIBRARY_SEARCH_PATHS, use TOOLCHAIN_DIR instead (in target 'SDWebImage' from project 'Pods')
+ld: file not found: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/arc/libarclite_iphoneos.a
+error: SDK does not contain 'libarclite' at the path '/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/arc/libarclite_iphoneos.a'; try increasing the minimum deployment target (in target 'MBProgressHUD' from project 'Pods')
+Sandbox: rsync.samba(48213) deny(1) file-write-create /Users/dewi/Library/Developer/Xcode/DerivedData/KasirPintar-bqzk/Build/Products/Debug-iphoneos/KasirPintar.app/Frameworks/Alamofire.framework/.Alamofire.Hd7Kq2
+Command PhaseScriptExecution failed with a nonzero exit code

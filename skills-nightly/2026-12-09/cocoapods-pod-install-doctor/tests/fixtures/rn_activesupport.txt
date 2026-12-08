@@ -1,0 +1,7 @@
+$ cd ios && bundle exec pod install
+/Users/raka/antarjemput/vendor/bundle/ruby/3.3.0/gems/activesupport-7.0.8.4/lib/active_support/logger_thread_safe_level.rb:12:in `<module:LoggerThreadSafeLevel>': uninitialized constant ActiveSupport::LoggerThreadSafeLevel::Logger (NameError)
+
+    Logger::Severity.constants.each do |severity|
+    ^^^^^^
+	from /Users/raka/antarjemput/vendor/bundle/ruby/3.3.0/gems/activesupport-7.0.8.4/lib/active_support/logger_thread_safe_level.rb:9:in `<module:ActiveSupport>'
+	from /Users/raka/antarjemput/vendor/bundle/ruby/3.3.0/gems/cocoapods-1.15.2/lib/cocoapods.rb:9:in `<top (required)>'

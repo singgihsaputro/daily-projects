@@ -1,0 +1,2 @@
+2026-11-18T09:12:01.120+0700 I  NETWORK  [listener] connection accepted from 10.20.1.7:51122 #5101 (87 connections now open)
+2026-11-18T09:12:03.457+0700 I  COMMAND  [conn5101] command tokoku.orders command: find { find: "orders", filter: { status: "PAID" }, sort: { createdAt: -1 }, limit: 20, $db: "tokoku" } planSummary: COLLSCAN keysExamined:0 docsExamined:184211 hasSortStage:1 cursorExhausted:1 numYields:184 nreturned:20 reslen:24410 locks:{ Global: { acquireCount: { r: 185 } } } protocol:op_msg 1840ms

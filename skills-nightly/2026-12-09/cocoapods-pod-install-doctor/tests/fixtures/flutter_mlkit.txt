@@ -1,0 +1,17 @@
+Running pod install...
+CocoaPods' output:
+    Analyzing dependencies
+    Fetching external sources
+    -> Fetching podspec for `Flutter` from `Flutter`
+    -> Fetching podspec for `google_mlkit_commons` from `.symlinks/plugins/google_mlkit_commons/ios`
+    -> Fetching podspec for `google_mlkit_text_recognition` from `.symlinks/plugins/google_mlkit_text_recognition/ios`
+
+    Resolving dependencies of `Podfile`
+    [!] CocoaPods could not find compatible versions for pod "GoogleMLKit/TextRecognition":
+      In Podfile:
+        google_mlkit_text_recognition (from `.symlinks/plugins/google_mlkit_text_recognition/ios`) was resolved to 0.13.0, which depends on
+          GoogleMLKit/TextRecognition (~> 6.0.0)
+
+    Specs satisfying the `GoogleMLKit/TextRecognition (~> 6.0.0)` dependency were found, but they required a higher minimum deployment target.
+
+Error running pod install

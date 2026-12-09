@@ -1,0 +1,57 @@
+Name:             stok-api-7c9d8b6f5-x2k4q
+Namespace:        toko
+Priority:         0
+Service Account:  default
+Node:             node-gudang-2/10.20.3.12
+Start Time:       Sun, 07 Dec 2026 21:05:44 +0700
+Labels:           app=stok-api
+                  pod-template-hash=7c9d8b6f5
+Status:           Running
+IP:               10.244.2.31
+Controlled By:  ReplicaSet/stok-api-7c9d8b6f5
+Containers:
+  stok-api:
+    Container ID:   containerd://8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f
+    Image:          registry.contoh.id/toko/stok-api:2.14.1
+    Port:           8080/TCP
+    State:          Running
+      Started:      Mon, 08 Dec 2026 02:50:03 +0700
+    Last State:     Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Mon, 08 Dec 2026 02:32:10 +0700
+      Finished:     Mon, 08 Dec 2026 02:49:40 +0700
+    Ready:          True
+    Restart Count:  14
+    Limits:
+      cpu:     1
+      memory:  1Gi
+    Requests:
+      cpu:      250m
+      memory:   512Mi
+    Liveness:   http-get http://:8080/actuator/health delay=60s timeout=1s period=10s #success=1 #failure=3
+    Environment:
+      JAVA_TOOL_OPTIONS:  -Xmx1g -XX:+UseG1GC
+      DB_HOST:            pg-stok.toko.svc
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-7x2lq (ro)
+  log-shipper:
+    Container ID:   containerd://1f2e3d4c5b6a79881f2e3d4c5b6a79881f2e3d4c5b6a79881f2e3d4c5b6a7988
+    Image:          registry.contoh.id/infra/log-shipper:1.3.0
+    State:          Running
+      Started:      Sun, 07 Dec 2026 21:05:50 +0700
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      memory:  128Mi
+    Requests:
+      memory:     64Mi
+Conditions:
+  Type              Status
+  Ready             True
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Events:
+  Type     Reason   Age                  From     Message
+  ----     ------   ----                 ----     -------
+  Warning  BackOff  12m (x31 over 5h)    kubelet  Back-off restarting failed container stok-api in pod stok-api-7c9d8b6f5-x2k4q_toko(5b2f8c1e-9d4a-4e7b-a3c6-0f1e2d3c4b5a)

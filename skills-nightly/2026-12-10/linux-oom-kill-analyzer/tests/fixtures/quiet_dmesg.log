@@ -1,0 +1,4 @@
+[    0.000000] Linux version 6.8.0-49-generic (buildd@lcy02-amd64-103) #49-Ubuntu SMP
+[    0.000000] Command line: BOOT_IMAGE=/vmlinuz-6.8.0-49-generic root=/dev/vda1 ro
+[    2.118812] EXT4-fs (vda1): mounted filesystem with ordered data mode.
+[   14.002110] e1000e: eth0 NIC Link is Up 1000 Mbps Full Duplex

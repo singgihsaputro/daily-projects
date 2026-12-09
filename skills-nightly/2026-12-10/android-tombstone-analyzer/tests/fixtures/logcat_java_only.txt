@@ -1,0 +1,5 @@
+12-09 14:22:07.011 23011 23040 E AndroidRuntime: FATAL EXCEPTION: main
+12-09 14:22:07.011 23011 23040 E AndroidRuntime: Process: id.contoh.kasir, PID: 23011
+12-09 14:22:07.011 23011 23040 E AndroidRuntime: java.lang.IllegalStateException: Printer belum terhubung
+12-09 14:22:07.011 23011 23040 E AndroidRuntime: 	at id.contoh.kasir.printer.PrintJob.run(PrintJob.kt:41)
+12-09 14:22:07.020 23011 23040 I Process : Sending signal. PID: 23011 SIG: 9

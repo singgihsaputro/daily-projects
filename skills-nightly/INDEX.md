@@ -4,13 +4,30 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-10
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [nginx-error-log-doctor](2026-12-10/nginx-error-log-doctor/) | nginx 502, 504, 499, 413, 403 and 500 errors from the error log (plain, .gz or docker compose), with the access log and nginx -T as backup: a slow backend (the read timeout confirmed from request times) told apart from one that is down, restarting during a deploy (a burst that stops), crashing mid-request or resetting reused keep-alive connections, IPv4 backends behind [::1], PHP-FPM sockets missing, not permitted or out of workers, too-big headers, no live upstreams, SELinux, client_max_body_size, limit_req, worker_connections, try_files loops and startup or nginx -t failures; each with when it happened and the directive to change | nginx 502/504 Error Log Doctor: Upstream Timeouts Explained ($1, pending review) |
+| [android-tombstone-analyzer](2026-12-10/android-tombstone-analyzer/) | Android native crashes (SIGSEGV, SIGABRT, SIGBUS, SIGTRAP) from tombstones, logcat or Play Console backtraces: null pointer, use-after-free, Scudo double free, FORTIFY overflow, stack overflow with the recursing function, CheckJNI misuse, uncaught C++ exceptions, fdsan, seccomp and MTE, with the first frame owned by the app, a bundled engine (Flutter, Unity, React Native, Hermes) or the system (WebView, GPU driver, libart); groups many crashes by signature with device and Android version counts, and gives the ndk-stack, llvm-addr2line or flutter symbolize command with the BuildId to check | Android Native Crash (Tombstone) Analyzer ($1, live) |
+| [linux-oom-kill-analyzer](2026-12-10/linux-oom-kill-analyzer/) | Linux OOM kills from dmesg, journalctl -k, syslog, systemd-oomd, earlyoom and kubectl describe pod: a Kubernetes container, Docker container or systemd service at its own limit (pod UID, QoS class and container ID decoded from the cgroup path) told apart from the whole machine running out, and who held the memory (processes, a PHP-FPM or Apache worker pool, slab, tmpfs and shared memory, unused huge pages); flags restart loops, databases and sshd killed instead of the culprit, oom_score_adj, fragmentation and a JVM -Xmx equal to the container limit | Linux OOM Kill Analyzer (dmesg, Docker, Kubernetes) ($1, pending review) |
+
+Rejected ideas: an Indonesian severance (pesangon) calculator (the new labour law
+passed in October 2026 changes the multipliers and its implementing rules are still
+pending), a Node.js heap snapshot leak finder (exists), an APK/AAB size analyzer
+(2 listings), an iOS privacy manifest audit (3), R8 mapping retrace (exists), an
+Android Gradle/Kotlin/JDK compatibility checker (its version table would go stale
+within weeks), a PostgreSQL log analyzer (2), Terraform plan review (5), bank
+reconciliation (5+), a zakat calculator (2), a TLA+ helper (too broad) and a
+zero-cost growth review request (not deterministic).
+
 ## 2026-12-09
 
 | Skill | Catches | Agensi |
 |---|---|---|
 | [mongodb-slow-query-analyzer](2026-12-09/mongodb-slow-query-analyzer/) | Slow MongoDB operations from the mongod log (4.4+ JSON lines, plain or .gz) or a system.profile export, grouped by query shape: COLLSCAN and missing or weak indexes (with a createIndex in equality-sort-range order), in-memory sorts and disk spills, unanchored or case-insensitive regex, skip pagination, unindexed $lookup, expiry deletes that should be a TTL index, lock, disk, ticket, write-concern and write-conflict waits, and redundant indexes from getIndexes() | MongoDB Slow Query Analyzer: Missing Indexes, COLLSCAN ($1, live) |
 | [cocoapods-pod-install-doctor](2026-12-09/cocoapods-pod-install-doctor/) | A failed pod install or pod update explained: version conflicts between two libraries told apart from a stale Podfile.lock (which pod pins what, and the one command that fixes it), Flutter and React Native specifics, deployment target too low, misspelled pods, CDN and trunk errors, ffi / Ruby / activesupport crashes on Apple Silicon, libarclite and DT_TOOLCHAIN_DIR errors on new Xcode, script sandboxing; also reads pod env and crash reports and audits a Podfile and Podfile.lock | CocoaPods pod install Doctor: Fix Version Conflicts ($1, live) |
-| [indonesian-umkm-final-tax](2026-12-09/indonesian-umkm-final-tax/) | PPh Final UMKM 0,5% (PP 55/2022) per masa from an omzet CSV (monthly or per transaction): the Rp500 juta exemption for individuals, the 7/4/3-year limits, the Rp4,8 miliar threshold and PKP registration, amounts withheld by customers, due dates; flags kurang setor with the billing code, late payments with an interest estimate, excess withholding, 2% PPh 23 withheld instead of 0,5%, income outside PP 55 (rent, construction, professions) and the last or a past eligible year | Indonesian UMKM Tax 0.5% Calculator: PPh Final PP 55 ($1, pending review) |
+| [indonesian-umkm-final-tax](2026-12-09/indonesian-umkm-final-tax/) | PPh Final UMKM 0,5% (PP 55/2022) per masa from an omzet CSV (monthly or per transaction): the Rp500 juta exemption for individuals, the 7/4/3-year limits, the Rp4,8 miliar threshold and PKP registration, amounts withheld by customers, due dates; flags kurang setor with the billing code, late payments with an interest estimate, excess withholding, 2% PPh 23 withheld instead of 0,5%, income outside PP 55 (rent, construction, professions) and the last or a past eligible year | Indonesian UMKM Tax 0.5% Calculator: PPh Final PP 55 ($1, live) |
 
 Rejected ideas: a DMARC report analyzer (3+ listings already), recipe and menu
 costing (4 listings), MySQL replication repair (a bulk creator already covers it),

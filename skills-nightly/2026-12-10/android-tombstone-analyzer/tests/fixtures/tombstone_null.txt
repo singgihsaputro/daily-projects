@@ -1,0 +1,48 @@
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/husky/husky:14/AP2A.240905.003/12231197:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 37s
+Cmdline: id.contoh.kasir
+pid: 21544, tid: 21731, name: Thread-7  >>> id.contoh.kasir <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000018
+Cause: null pointer dereference
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000000023e54  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #01 pc 0000000000024f10  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #02 pc 0000000000025a88  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (Java_id_contoh_kasir_printer_EscPos_nativePrint+120) (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #03 pc 0000000000377630  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+      #04 pc 0000000000360a14  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+      #05 pc 00000000001b2c4c  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/oat/arm64/base.odex (id.contoh.kasir.printer.EscPos.print+236)
+      #06 pc 00000000001b31f0  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/oat/arm64/base.odex (id.contoh.kasir.printer.PrintJob.run+88)
+      #07 pc 00000000000c9a14  /system/framework/arm64/boot.oat (java.lang.Thread.run+68) (BuildId: 1f2e3d4c5b6a79881f2e3d4c5b6a7988)
+      #08 pc 00000000000f2a6c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 5a0d720732600c94ad8354a1188e9f52)
+
+memory near x5 ([anon:scudo:primary]):
+    0000007a1c2e45d0 0000000000000000 0000000000000000  ................
+
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- ---
+pid: 21544, tid: 21544, name: id.contoh.kasir  >>> id.contoh.kasir <<<
+uid: 10287
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 00000000000a4b38  /apex/com.android.runtime/lib64/bionic/libc.so (__epoll_pwait+8) (BuildId: 5a0d720732600c94ad8354a1188e9f52)
+      #01 pc 0000000000010dc0  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+176) (BuildId: 3f83a4b81d4e5f1b8bd0c2a7a2a9f0e1)
+
+memory map (4 entries):
+    0000005d8c4a0000-0000005d8c4a3fff r--         0      4000  /system/bin/app_process64
+    0000007a8b1a0000-0000007a8b1c5fff r-x         0     26000  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so
+

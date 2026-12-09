@@ -1,0 +1,23 @@
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'samsung/a54xnsxx/a54x:14/UP1A.231005.007/A546EXXS8CXH2:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 212s
+Cmdline: id.contoh.kasir:sandboxed_process0
+pid: 30120, tid: 30188, name: CrRendererMain  >>> id.contoh.kasir:sandboxed_process0 <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 5 (SIGTRAP), code 1 (TRAP_BRKPT), fault addr 0x0000007a2f3b8c10
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000004a2bc10  /data/app/~~wV7Rx==/com.google.android.trichromelibrary_684110333-Kq2==/base.apk!libmonochrome_64.so (BuildId: 8a7b6c5d4e3f20118a7b6c5d4e3f2011)
+      #01 pc 0000000004a29e04  /data/app/~~wV7Rx==/com.google.android.trichromelibrary_684110333-Kq2==/base.apk!libmonochrome_64.so (BuildId: 8a7b6c5d4e3f20118a7b6c5d4e3f2011)
+      #02 pc 00000000037d1a90  /data/app/~~wV7Rx==/com.google.android.trichromelibrary_684110333-Kq2==/base.apk!libmonochrome_64.so (BuildId: 8a7b6c5d4e3f20118a7b6c5d4e3f2011)
+      #03 pc 00000000000f2a6c  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 5a0d720732600c94ad8354a1188e9f52)
+

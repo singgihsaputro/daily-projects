@@ -1,0 +1,167 @@
+[Sun Dec  7 19:02:11 2026] EXT4-fs (vda1): re-mounted 6f1e2d3c. Quota mode: none.
+[Sun Dec  7 20:41:33 2026] php-fpm8.2 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[Sun Dec  7 20:41:33 2026] CPU: 1 PID: 2017 Comm: php-fpm8.2 Not tainted 6.1.0-28-amd64 #1  Debian 6.1.119-1
+[Sun Dec  7 20:41:33 2026] Call Trace:
+[Sun Dec  7 20:41:33 2026]  <TASK>
+[Sun Dec  7 20:41:33 2026]  dump_stack_lvl+0x76/0xa0
+[Sun Dec  7 20:41:33 2026]  dump_header+0x47/0x1f0
+[Sun Dec  7 20:41:33 2026]  oom_kill_process+0x118/0x280
+[Sun Dec  7 20:41:33 2026]  out_of_memory+0x103/0x350
+[Sun Dec  7 20:41:33 2026]  __alloc_pages_slowpath.constprop.0+0xa4e/0xd80
+[Sun Dec  7 20:41:33 2026]  </TASK>
+[Sun Dec  7 20:41:33 2026] Mem-Info:
+[Sun Dec  7 20:41:33 2026] active_anon:120034 inactive_anon:821402 isolated_anon:0
+[Sun Dec  7 20:41:33 2026]  active_file:310 inactive_file:205 isolated_file:0
+[Sun Dec  7 20:41:33 2026]  unevictable:0 dirty:0 writeback:0
+[Sun Dec  7 20:41:33 2026]  slab_reclaimable:14020 slab_unreclaimable:21040
+[Sun Dec  7 20:41:33 2026]  mapped:1022 shmem:1532 pagetables:12210
+[Sun Dec  7 20:41:33 2026]  sec_pagetables:0 bounce:0
+[Sun Dec  7 20:41:33 2026]  kernel_misc_reclaimable:0
+[Sun Dec  7 20:41:33 2026]  free:20311 free_pcp:62 free_cma:0
+[Sun Dec  7 20:41:33 2026] Node 0 active_anon:480136kB inactive_anon:3285608kB active_file:1240kB inactive_file:820kB
+[Sun Dec  7 20:41:33 2026] Node 0 DMA free:14336kB boost:0kB min:136kB low:168kB high:200kB
+[Sun Dec  7 20:41:33 2026] lowmem_reserve[]: 0 2911 3866 3866 3866
+[Sun Dec  7 20:41:33 2026] Node 0 Normal: 1022*4kB (UME) 391*8kB (UME) 110*16kB (UME) 22*32kB (UM) 0*64kB 0*128kB = 9776kB
+[Sun Dec  7 20:41:33 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Sun Dec  7 20:41:33 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Sun Dec  7 20:41:33 2026] 2047 total pagecache pages
+[Sun Dec  7 20:41:33 2026] 0 pages in swap cache
+[Sun Dec  7 20:41:33 2026] Free swap  = 0kB
+[Sun Dec  7 20:41:33 2026] Total swap = 0kB
+[Sun Dec  7 20:41:33 2026] 1048446 pages RAM
+[Sun Dec  7 20:41:33 2026] 0 pages HighMem/MovableOnly
+[Sun Dec  7 20:41:33 2026] 27012 pages reserved
+[Sun Dec  7 20:41:33 2026] Tasks state (memory values in pages):
+[Sun Dec  7 20:41:33 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Sun Dec  7 20:41:33 2026] [    312]     0   312    12010     2210     1910      300         0          90112        0          -250 systemd-journal
+[Sun Dec  7 20:41:33 2026] [    402]     0   402     4211      910      610      300         0          90112        0         -1000 sshd
+[Sun Dec  7 20:41:33 2026] [    811]     0   811    18321     3011     2711      300         0          90112        0             0 nginx
+[Sun Dec  7 20:41:33 2026] [    812]    33   812    18501     4021     3721      300         0          90112        0             0 nginx
+[Sun Dec  7 20:41:33 2026] [    813]    33   813    18501     4102     3802      300         0          90112        0             0 nginx
+[Sun Dec  7 20:41:33 2026] [   1290]   110  1290   595511   209603   209303      300         0          90112        0             0 mysqld
+[Sun Dec  7 20:41:33 2026] [   1402]     0  1402    62012     5210     4910      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   1610]   113  1610    41022    11880    11580      300         0          90112        0             0 redis-server
+[Sun Dec  7 20:41:33 2026] [   2001]    33  2001    71200    16727    16427      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2002]    33  2002    71200    15816    15516      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2003]    33  2003    71200    15403    15103      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2004]    33  2004    71200    16505    16205      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2005]    33  2005    71200    16067    15767      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2006]    33  2006    71200    15967    15667      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2007]    33  2007    71200    15245    14945      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2008]    33  2008    71200    16281    15981      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2009]    33  2009    71200    17024    16724      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2010]    33  2010    71200    15332    15032      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2011]    33  2011    71200    15477    15177      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2012]    33  2012    71200    16640    16340      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2013]    33  2013    71200    17039    16739      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2014]    33  2014    71200    15039    14739      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2015]    33  2015    71200    16862    16562      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2016]    33  2016    71200    17076    16776      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2017]    33  2017    71200    15058    14758      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2018]    33  2018    71200    15804    15504      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2019]    33  2019    71200    16714    16414      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2020]    33  2020    71200    15234    14934      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2021]    33  2021    71200    16179    15879      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2022]    33  2022    71200    16374    16074      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2023]    33  2023    71200    16750    16450      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2024]    33  2024    71200    14825    14525      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2025]    33  2025    71200    16384    16084      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2026]    33  2026    71200    16378    16078      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2027]    33  2027    71200    16118    15818      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2028]    33  2028    71200    16559    16259      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2029]    33  2029    71200    15936    15636      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2030]    33  2030    71200    16492    16192      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2031]    33  2031    71200    16123    15823      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2032]    33  2032    71200    16448    16148      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2033]    33  2033    71200    14942    14642      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2034]    33  2034    71200    16233    15933      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2035]    33  2035    71200    16343    16043      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2036]    33  2036    71200    15716    15416      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2037]    33  2037    71200    15612    15312      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] [   2038]    33  2038    71200    15279    14979      300         0          90112        0             0 php-fpm8.2
+[Sun Dec  7 20:41:33 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/mysql.service,task=mysqld,pid=1290,uid=110
+[Sun Dec  7 20:41:33 2026] Out of memory: Killed process 1290 (mysqld) total-vm:2382044kB, anon-rss:838412kB, file-rss:0kB, shmem-rss:0kB, UID:110 pgtables:2140kB oom_score_adj:0
+[Sun Dec  7 20:41:33 2026] oom_reaper: reaped process 1290 (mysqld), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB
+[Mon Dec  8 20:38:05 2026] php-fpm8.2 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[Mon Dec  8 20:38:05 2026] CPU: 1 PID: 2131 Comm: php-fpm8.2 Not tainted 6.1.0-28-amd64 #1  Debian 6.1.119-1
+[Mon Dec  8 20:38:05 2026] Call Trace:
+[Mon Dec  8 20:38:05 2026]  <TASK>
+[Mon Dec  8 20:38:05 2026]  dump_stack_lvl+0x76/0xa0
+[Mon Dec  8 20:38:05 2026]  dump_header+0x47/0x1f0
+[Mon Dec  8 20:38:05 2026]  oom_kill_process+0x118/0x280
+[Mon Dec  8 20:38:05 2026]  out_of_memory+0x103/0x350
+[Mon Dec  8 20:38:05 2026]  __alloc_pages_slowpath.constprop.0+0xa4e/0xd80
+[Mon Dec  8 20:38:05 2026]  </TASK>
+[Mon Dec  8 20:38:05 2026] Mem-Info:
+[Mon Dec  8 20:38:05 2026] active_anon:120034 inactive_anon:821402 isolated_anon:0
+[Mon Dec  8 20:38:05 2026]  active_file:310 inactive_file:205 isolated_file:0
+[Mon Dec  8 20:38:05 2026]  unevictable:0 dirty:0 writeback:0
+[Mon Dec  8 20:38:05 2026]  slab_reclaimable:14020 slab_unreclaimable:21040
+[Mon Dec  8 20:38:05 2026]  mapped:1022 shmem:1532 pagetables:12210
+[Mon Dec  8 20:38:05 2026]  sec_pagetables:0 bounce:0
+[Mon Dec  8 20:38:05 2026]  kernel_misc_reclaimable:0
+[Mon Dec  8 20:38:05 2026]  free:20311 free_pcp:62 free_cma:0
+[Mon Dec  8 20:38:05 2026] Node 0 active_anon:480136kB inactive_anon:3285608kB active_file:1240kB inactive_file:820kB
+[Mon Dec  8 20:38:05 2026] Node 0 DMA free:14336kB boost:0kB min:136kB low:168kB high:200kB
+[Mon Dec  8 20:38:05 2026] lowmem_reserve[]: 0 2911 3866 3866 3866
+[Mon Dec  8 20:38:05 2026] Node 0 Normal: 1022*4kB (UME) 391*8kB (UME) 110*16kB (UME) 22*32kB (UM) 0*64kB 0*128kB = 9776kB
+[Mon Dec  8 20:38:05 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Mon Dec  8 20:38:05 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Mon Dec  8 20:38:05 2026] 2047 total pagecache pages
+[Mon Dec  8 20:38:05 2026] 0 pages in swap cache
+[Mon Dec  8 20:38:05 2026] Free swap  = 0kB
+[Mon Dec  8 20:38:05 2026] Total swap = 0kB
+[Mon Dec  8 20:38:05 2026] 1048446 pages RAM
+[Mon Dec  8 20:38:05 2026] 0 pages HighMem/MovableOnly
+[Mon Dec  8 20:38:05 2026] 27012 pages reserved
+[Mon Dec  8 20:38:05 2026] Tasks state (memory values in pages):
+[Mon Dec  8 20:38:05 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Mon Dec  8 20:38:05 2026] [    312]     0   312    12010     2210     1910      300         0          90112        0          -250 systemd-journal
+[Mon Dec  8 20:38:05 2026] [    402]     0   402     4211      910      610      300         0          90112        0         -1000 sshd
+[Mon Dec  8 20:38:05 2026] [    811]     0   811    18321     3011     2711      300         0          90112        0             0 nginx
+[Mon Dec  8 20:38:05 2026] [    812]    33   812    18501     4021     3721      300         0          90112        0             0 nginx
+[Mon Dec  8 20:38:05 2026] [    813]    33   813    18501     4102     3802      300         0          90112        0             0 nginx
+[Mon Dec  8 20:38:05 2026] [   1290]   110  1290   595511   209603   209303      300         0          90112        0             0 mysqld
+[Mon Dec  8 20:38:05 2026] [   1402]     0  1402    62012     5210     4910      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   1610]   113  1610    41022    11880    11580      300         0          90112        0             0 redis-server
+[Mon Dec  8 20:38:05 2026] [   2101]    33  2101    71200    16729    16429      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2102]    33  2102    71200    15896    15596      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2103]    33  2103    71200    16219    15919      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2104]    33  2104    71200    15218    14918      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2105]    33  2105    71200    15887    15587      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2106]    33  2106    71200    15396    15096      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2107]    33  2107    71200    16596    16296      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2108]    33  2108    71200    14865    14565      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2109]    33  2109    71200    16413    16113      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2110]    33  2110    71200    16735    16435      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2111]    33  2111    71200    16574    16274      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2112]    33  2112    71200    16485    16185      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2113]    33  2113    71200    16694    16394      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2114]    33  2114    71200    15600    15300      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2115]    33  2115    71200    15531    15231      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2116]    33  2116    71200    14876    14576      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2117]    33  2117    71200    15325    15025      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2118]    33  2118    71200    15388    15088      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2119]    33  2119    71200    16823    16523      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2120]    33  2120    71200    15889    15589      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2121]    33  2121    71200    15210    14910      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2122]    33  2122    71200    16841    16541      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2123]    33  2123    71200    15270    14970      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2124]    33  2124    71200    16136    15836      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2125]    33  2125    71200    15010    14710      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2126]    33  2126    71200    16729    16429      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2127]    33  2127    71200    15029    14729      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2128]    33  2128    71200    16870    16570      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2129]    33  2129    71200    15170    14870      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2130]    33  2130    71200    15651    15351      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2131]    33  2131    71200    16200    15900      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2132]    33  2132    71200    17077    16777      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2133]    33  2133    71200    15356    15056      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2134]    33  2134    71200    16633    16333      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2135]    33  2135    71200    14873    14573      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2136]    33  2136    71200    15799    15499      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2137]    33  2137    71200    15404    15104      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] [   2138]    33  2138    71200    15749    15449      300         0          90112        0             0 php-fpm8.2
+[Mon Dec  8 20:38:05 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/mysql.service,task=mysqld,pid=1290,uid=110
+[Mon Dec  8 20:38:05 2026] Out of memory: Killed process 1290 (mysqld) total-vm:2382044kB, anon-rss:838412kB, file-rss:0kB, shmem-rss:0kB, UID:110 pgtables:2140kB oom_score_adj:0
+[Mon Dec  8 20:38:05 2026] oom_reaper: reaped process 1290 (mysqld), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB

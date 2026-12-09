@@ -1,0 +1,64 @@
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+# configuration file /etc/nginx/nginx.conf:
+user www-data;
+worker_processes auto;
+pid /run/nginx.pid;
+
+events {
+    worker_connections 768;
+}
+
+http {
+    sendfile on;
+    keepalive_timeout 65;
+    client_max_body_size 2m;
+    include /etc/nginx/conf.d/*.conf;
+    include /etc/nginx/sites-enabled/*;
+}
+
+# configuration file /etc/nginx/sites-enabled/toko-sinar:
+upstream api_backend {
+    server 127.0.0.1:3000 max_fails=1 fail_timeout=10s;
+    keepalive 32;
+}
+
+limit_req_zone $binary_remote_addr zone=login:10m rate=5r/m;
+
+server {
+    listen 443 ssl http2;
+    server_name toko-sinar.example;
+    root /var/www/toko/public;
+
+    ssl_certificate /etc/letsencrypt/live/toko-sinar.example/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/toko-sinar.example/privkey.pem;
+
+    location /api/auth/login {
+        limit_req zone=login burst=3 nodelay;
+        proxy_pass http://api_backend;
+    }
+
+    location /api/ {
+        proxy_pass http://api_backend;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+
+# configuration file /etc/nginx/sites-enabled/blog:
+server {
+    listen 443 ssl http2;
+    server_name blog.toko-sinar.example;
+    root /var/www/blog;
+    index index.php;
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.2-fpm.sock;
+        fastcgi_read_timeout 120s;
+    }
+}

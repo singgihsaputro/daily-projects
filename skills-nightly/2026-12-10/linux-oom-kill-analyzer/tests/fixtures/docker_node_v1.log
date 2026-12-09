@@ -1,0 +1,13 @@
+[2345678.123469] node invoked oom-killer: gfp_mask=0x14000c0(GFP_KERNEL), nodemask=(null), order=0, oom_score_adj=0
+[2345678.123482] node cpuset=3d9a0f1c7b2e4d6a8c0b1e3f5a7c9d2b4e6f8a0c1d3e5f7a9b2c4d6e8f0a1b3c mems_allowed=0
+[2345678.123495] CPU: 0 PID: 31040 Comm: node Not tainted 4.15.0-213-generic #224-Ubuntu
+[2345678.123508] Task in /docker/3d9a0f1c7b2e4d6a8c0b1e3f5a7c9d2b4e6f8a0c1d3e5f7a9b2c4d6e8f0a1b3c killed as a result of limit of /docker/3d9a0f1c7b2e4d6a8c0b1e3f5a7c9d2b4e6f8a0c1d3e5f7a9b2c4d6e8f0a1b3c
+[2345678.123521] memory: usage 524288kB, limit 524288kB, failcnt 9811
+[2345678.123534] memory+swap: usage 0kB, limit 9007199254740988kB, failcnt 0
+[2345678.123547] kmem: usage 6120kB, limit 9007199254740988kB, failcnt 0
+[2345678.123560] Memory cgroup stats for /docker/3d9a0f1c7b2e4d6a8c0b1e3f5a7c9d2b4e6f8a0c1d3e5f7a9b2c4d6e8f0a1b3c: cache:120KB rss:518044KB rss_huge:0KB shmem:0KB mapped_file:0KB dirty:0KB writeback:0KB inactive_anon:0KB active_anon:518020KB inactive_file:60KB active_file:60KB unevictable:0KB
+[2345678.123573] [ pid ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[2345678.123586] [31022]  1000 31022   302310   129533  1658880        0             0 node
+[2345678.123599] Memory cgroup out of memory: Kill process 31022 (node) score 990 or sacrifice child
+[2345678.123612] Killed process 31022 (node) total-vm:1209240kB, anon-rss:517960kB, file-rss:172kB, shmem-rss:0kB
+[2345678.123625] oom_reaper: reaped process 31022 (node), now anon-rss:0kB, file-rss:0kB, shmem-rss:0kB

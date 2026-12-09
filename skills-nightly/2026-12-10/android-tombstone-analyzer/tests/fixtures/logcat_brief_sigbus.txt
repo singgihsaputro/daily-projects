@@ -1,0 +1,5 @@
+F/DEBUG   ( 1201): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+F/DEBUG   ( 1201): pid: 5000, tid: 5011, name: Thread-3  >>> id.contoh.kasir <<<
+F/DEBUG   ( 1201): signal 7 (SIGBUS), code 1 (BUS_ADRALN), fault addr 0x7a1c2e45d3
+F/DEBUG   ( 1201): backtrace:
+F/DEBUG   ( 1201):     #00 pc 0000000000011234  /data/app/id.contoh.kasir-1/lib/arm/libkasirprinter.so

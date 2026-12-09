@@ -1,0 +1,7 @@
+2026-12-08T09:12:44+0700 laptop-andi systemd-oomd[702]: Considered 18 cgroups for killing, top candidates were:
+2026-12-08T09:12:44+0700 laptop-andi systemd-oomd[702]:         Path: /user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-code-4412.scope
+2026-12-08T09:12:44+0700 laptop-andi systemd-oomd[702]: Killed /user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome-code-4412.scope due to memory pressure for /user.slice/user-1000.slice/user@1000.service being 71.23% > 50.00% for > 20s with reclaim activity
+2026-12-08T10:02:10+0700 laptop-andi earlyoom[811]: mem avail:   312 of 15812 MiB ( 1.97%), swap free:  210 of 4095 MiB ( 5.13%)
+2026-12-08T10:02:10+0700 laptop-andi earlyoom[811]: low memory! at or below SIGTERM limits: mem 10.00%, swap 10.00%
+2026-12-08T10:02:10+0700 laptop-andi earlyoom[811]: sending SIGTERM to process 9921 uid 1000 "chrome": badness 911, VmRSS 2140 MiB
+2026-12-08T10:02:11+0700 laptop-andi earlyoom[811]: process exited after 0.4 seconds

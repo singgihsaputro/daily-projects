@@ -1,0 +1,8 @@
+Dec 09 11:00:01 toko-web-01 kernel: python3 invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=0
+Dec 09 11:00:01 toko-web-01 kernel: memory: usage 262144kB, limit 262144kB, failcnt 77
+Dec 09 11:00:01 toko-web-01 kernel: Memory cgroup stats for /system.slice/laporan-harian.service:
+Dec 09 11:00:01 toko-web-01 kernel: anon 201326592
+                                    file 1048576
+                                    shmem 52428800
+Dec 09 11:00:01 toko-web-01 kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=/,mems_allowed=0,oom_memcg=/system.slice/laporan-harian.service,task_memcg=/system.slice/laporan-harian.service,task=python3,pid=7712,uid=998
+Dec 09 11:00:01 toko-web-01 kernel: Memory cgroup out of memory: Killed process 7712 (python3) total-vm:612044kB, anon-rss:196608kB, file-rss:2048kB, shmem-rss:0kB, UID:998 pgtables:640kB oom_score_adj:0

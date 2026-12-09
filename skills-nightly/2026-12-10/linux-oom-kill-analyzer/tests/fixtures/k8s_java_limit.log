@@ -1,0 +1,86 @@
+Dec 08 02:00:01 node-gudang-2 kernel: eth0: renamed from tmp1f2e3
+Dec 08 02:14:07 node-gudang-2 kernel: java invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=968
+Dec 08 02:14:07 node-gudang-2 kernel: CPU: 3 PID: 48233 Comm: java Not tainted 6.8.0-49-generic #49-Ubuntu
+Dec 08 02:14:07 node-gudang-2 kernel: Hardware name: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+Dec 08 02:14:07 node-gudang-2 kernel: Call Trace:
+Dec 08 02:14:07 node-gudang-2 kernel:  <TASK>
+Dec 08 02:14:07 node-gudang-2 kernel:  dump_stack_lvl+0x76/0xa0
+Dec 08 02:14:07 node-gudang-2 kernel:  dump_header+0x47/0x1f0
+Dec 08 02:14:07 node-gudang-2 kernel:  oom_kill_process+0x118/0x280
+Dec 08 02:14:07 node-gudang-2 kernel:  out_of_memory+0x103/0x350
+Dec 08 02:14:07 node-gudang-2 kernel:  mem_cgroup_out_of_memory+0x13a/0x150
+Dec 08 02:14:07 node-gudang-2 kernel:  try_charge_memcg+0x75d/0x860
+Dec 08 02:14:07 node-gudang-2 kernel:  </TASK>
+Dec 08 02:14:07 node-gudang-2 kernel: memory: usage 1048576kB, limit 1048576kB, failcnt 441
+Dec 08 02:14:07 node-gudang-2 kernel: swap: usage 0kB, limit 0kB, failcnt 0
+Dec 08 02:14:07 node-gudang-2 kernel: Memory cgroup stats for /kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope:
+Dec 08 02:14:07 node-gudang-2 kernel: anon 1063256064
+Dec 08 02:14:07 node-gudang-2 kernel: file 4096000
+Dec 08 02:14:07 node-gudang-2 kernel: kernel 10715136
+Dec 08 02:14:07 node-gudang-2 kernel: kernel_stack 1146880
+Dec 08 02:14:07 node-gudang-2 kernel: pagetables 3891200
+Dec 08 02:14:07 node-gudang-2 kernel: sock 0
+Dec 08 02:14:07 node-gudang-2 kernel: shmem 0
+Dec 08 02:14:07 node-gudang-2 kernel: file_mapped 2048000
+Dec 08 02:14:07 node-gudang-2 kernel: Tasks state (memory values in pages):
+Dec 08 02:14:07 node-gudang-2 kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Dec 08 02:14:07 node-gudang-2 kernel: [  48211]  1000 48211   1163211   260411   259610      801         0  3891200        0           968 java
+Dec 08 02:14:07 node-gudang-2 kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,mems_allowed=0,oom_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task=java,pid=48211,uid=1000
+Dec 08 02:14:07 node-gudang-2 kernel: Memory cgroup out of memory: Killed process 48211 (java) total-vm:4652844kB, anon-rss:1038440kB, file-rss:3204kB, shmem-rss:0kB, UID:1000 pgtables:3800kB oom_score_adj:968
+Dec 08 02:31:52 node-gudang-2 kernel: java invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=968
+Dec 08 02:31:52 node-gudang-2 kernel: CPU: 3 PID: 49124 Comm: java Not tainted 6.8.0-49-generic #49-Ubuntu
+Dec 08 02:31:52 node-gudang-2 kernel: Hardware name: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+Dec 08 02:31:52 node-gudang-2 kernel: Call Trace:
+Dec 08 02:31:52 node-gudang-2 kernel:  <TASK>
+Dec 08 02:31:52 node-gudang-2 kernel:  dump_stack_lvl+0x76/0xa0
+Dec 08 02:31:52 node-gudang-2 kernel:  dump_header+0x47/0x1f0
+Dec 08 02:31:52 node-gudang-2 kernel:  oom_kill_process+0x118/0x280
+Dec 08 02:31:52 node-gudang-2 kernel:  out_of_memory+0x103/0x350
+Dec 08 02:31:52 node-gudang-2 kernel:  mem_cgroup_out_of_memory+0x13a/0x150
+Dec 08 02:31:52 node-gudang-2 kernel:  try_charge_memcg+0x75d/0x860
+Dec 08 02:31:52 node-gudang-2 kernel:  </TASK>
+Dec 08 02:31:52 node-gudang-2 kernel: memory: usage 1048576kB, limit 1048576kB, failcnt 377
+Dec 08 02:31:52 node-gudang-2 kernel: swap: usage 0kB, limit 0kB, failcnt 0
+Dec 08 02:31:52 node-gudang-2 kernel: Memory cgroup stats for /kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope:
+Dec 08 02:31:52 node-gudang-2 kernel: anon 1063256064
+Dec 08 02:31:52 node-gudang-2 kernel: file 4096000
+Dec 08 02:31:52 node-gudang-2 kernel: kernel 10715136
+Dec 08 02:31:52 node-gudang-2 kernel: kernel_stack 1146880
+Dec 08 02:31:52 node-gudang-2 kernel: pagetables 3891200
+Dec 08 02:31:52 node-gudang-2 kernel: sock 0
+Dec 08 02:31:52 node-gudang-2 kernel: shmem 0
+Dec 08 02:31:52 node-gudang-2 kernel: file_mapped 2048000
+Dec 08 02:31:52 node-gudang-2 kernel: Tasks state (memory values in pages):
+Dec 08 02:31:52 node-gudang-2 kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Dec 08 02:31:52 node-gudang-2 kernel: [  49102]  1000 49102   1163211   260411   259610      801         0  3891200        0           968 java
+Dec 08 02:31:52 node-gudang-2 kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,mems_allowed=0,oom_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task=java,pid=49102,uid=1000
+Dec 08 02:31:52 node-gudang-2 kernel: Memory cgroup out of memory: Killed process 49102 (java) total-vm:4652844kB, anon-rss:1038440kB, file-rss:3204kB, shmem-rss:0kB, UID:1000 pgtables:3800kB oom_score_adj:968
+Dec 08 02:49:40 node-gudang-2 kernel: java invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=968
+Dec 08 02:49:40 node-gudang-2 kernel: CPU: 3 PID: 50039 Comm: java Not tainted 6.8.0-49-generic #49-Ubuntu
+Dec 08 02:49:40 node-gudang-2 kernel: Hardware name: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+Dec 08 02:49:40 node-gudang-2 kernel: Call Trace:
+Dec 08 02:49:40 node-gudang-2 kernel:  <TASK>
+Dec 08 02:49:40 node-gudang-2 kernel:  dump_stack_lvl+0x76/0xa0
+Dec 08 02:49:40 node-gudang-2 kernel:  dump_header+0x47/0x1f0
+Dec 08 02:49:40 node-gudang-2 kernel:  oom_kill_process+0x118/0x280
+Dec 08 02:49:40 node-gudang-2 kernel:  out_of_memory+0x103/0x350
+Dec 08 02:49:40 node-gudang-2 kernel:  mem_cgroup_out_of_memory+0x13a/0x150
+Dec 08 02:49:40 node-gudang-2 kernel:  try_charge_memcg+0x75d/0x860
+Dec 08 02:49:40 node-gudang-2 kernel:  </TASK>
+Dec 08 02:49:40 node-gudang-2 kernel: memory: usage 1048576kB, limit 1048576kB, failcnt 423
+Dec 08 02:49:40 node-gudang-2 kernel: swap: usage 0kB, limit 0kB, failcnt 0
+Dec 08 02:49:40 node-gudang-2 kernel: Memory cgroup stats for /kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope:
+Dec 08 02:49:40 node-gudang-2 kernel: anon 1063256064
+Dec 08 02:49:40 node-gudang-2 kernel: file 4096000
+Dec 08 02:49:40 node-gudang-2 kernel: kernel 10715136
+Dec 08 02:49:40 node-gudang-2 kernel: kernel_stack 1146880
+Dec 08 02:49:40 node-gudang-2 kernel: pagetables 3891200
+Dec 08 02:49:40 node-gudang-2 kernel: sock 0
+Dec 08 02:49:40 node-gudang-2 kernel: shmem 0
+Dec 08 02:49:40 node-gudang-2 kernel: file_mapped 2048000
+Dec 08 02:49:40 node-gudang-2 kernel: Tasks state (memory values in pages):
+Dec 08 02:49:40 node-gudang-2 kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Dec 08 02:49:40 node-gudang-2 kernel: [  50017]  1000 50017   1163211   260411   259610      801         0  3891200        0           968 java
+Dec 08 02:49:40 node-gudang-2 kernel: oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,mems_allowed=0,oom_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task_memcg=/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5b2f8c1e_9d4a_4e7b_a3c6_0f1e2d3c4b5a.slice/cri-containerd-8e4f2a1b9c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f.scope,task=java,pid=50017,uid=1000
+Dec 08 02:49:40 node-gudang-2 kernel: Memory cgroup out of memory: Killed process 50017 (java) total-vm:4652844kB, anon-rss:1038440kB, file-rss:3204kB, shmem-rss:0kB, UID:1000 pgtables:3800kB oom_score_adj:968
+Dec 08 02:50:03 node-gudang-2 kernel: IPv6: ADDRCONF(NETDEV_CHANGE): veth3a1b2c4: link becomes ready

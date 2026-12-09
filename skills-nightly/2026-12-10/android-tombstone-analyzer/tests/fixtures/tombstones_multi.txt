@@ -1,0 +1,101 @@
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'Redmi/sapphire_id/sapphire:13/TKQ1.221114.001/V14.0.10.0.TMGIDXM:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 903s
+Cmdline: id.contoh.kasir
+pid: 4380, tid: 4410, name: Thread-12  >>> id.contoh.kasir <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000018
+Cause: null pointer dereference
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000000023e54  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #01 pc 0000000000025a88  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (Java_id_contoh_kasir_printer_EscPos_nativePrint+120) (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #02 pc 0000000000377630  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'samsung/a54xnsxx/a54x:14/UP1A.231005.007/A546EXXS8CXH2:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 903s
+Cmdline: id.contoh.kasir
+pid: 7751, tid: 7781, name: Thread-12  >>> id.contoh.kasir <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000018
+Cause: null pointer dereference
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000000023e54  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #01 pc 0000000000025a88  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirprinter.so (Java_id_contoh_kasir_printer_EscPos_nativePrint+120) (BuildId: 7c1e9a2b4d6f8e0a1c3b5d7f9e2a4c6b)
+      #02 pc 0000000000377630  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/husky/husky:14/AP2A.240905.003/12231197:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 48s
+Cmdline: id.contoh.kasir
+pid: 9120, tid: 9177, name: DefaultDispatch  >>> id.contoh.kasir <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x0000007b8a4e2ff0
+Cause: stack pointer is in a non-existent map; likely due to stack overflow.
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #01 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #02 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #03 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #04 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #05 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #06 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #07 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #08 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #09 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #10 pc 0000000000001a40  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+64) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+      #11 pc 0000000000001a70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libkasirsync.so (sync::Tree::walk(sync::Node const*, sync::Visitor&)+112) (BuildId: 1a2b3c4d5e6f70811a2b3c4d5e6f7081)
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'Redmi/sapphire_id/sapphire:13/TKQ1.221114.001/V14.0.10.0.TMGIDXM:user/release-keys'
+Revision: '0'
+ABI: 'arm64'
+Timestamp: 2026-12-09 10:41:22.518331207+0700
+Process uptime: 611s
+Cmdline: id.contoh.kasir
+pid: 5511, tid: 5560, name: RenderThread  >>> id.contoh.kasir <<<
+uid: 10287
+tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x00000077e1c0a000
+    x0  0000000000000000  x1  0000007fc2b1e3a0  x2  0000000000000040  x3  0000000000000001
+    x4  0000007fc2b1e3e0  x5  b400007a1c2e45d0  x6  0000000000000000  x7  7f7f7f7f7f7f7f7f
+    x8  0000000000000000  x9  0000000000000001  x10 0000000000000000  x11 0000000000000000
+    lr  0000007a8b1c4f10  sp  0000007a91d3e2a0  pc  0000007a8b1c4e54  pst 0000000060001000
+
+backtrace:
+      #00 pc 0000000000b1e2f4  /vendor/lib64/egl/libGLESv2_adreno.so (BuildId: 77aa88bb99cc00dd77aa88bb99cc00dd)
+      #01 pc 0000000000b0f7a8  /vendor/lib64/egl/libGLESv2_adreno.so (BuildId: 77aa88bb99cc00dd77aa88bb99cc00dd)
+      #02 pc 00000000002e6c14  /system/lib64/libhwui.so (android::uirenderer::skiapipeline::SkiaOpenGLPipeline::draw()+580) (BuildId: 6f1e2d3c4b5a69786f1e2d3c4b5a6978)
+      #03 pc 00000000002a9b30  /system/lib64/libhwui.so (android::uirenderer::renderthread::RenderThread::threadLoop()+412) (BuildId: 6f1e2d3c4b5a69786f1e2d3c4b5a6978)
+

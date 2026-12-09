@@ -1,0 +1,12 @@
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+pid: 0, tid: 0 >>> id.contoh.kasir <<<
+
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000007c3a0e1ff8
+
+backtrace:
+  #00  pc 0x0000000001c35e4c  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libflutter.so (BuildId: e6c2a4f8b0d1c3e5a7f9b2d4c6e8a0f1)
+  #01  pc 0x0000000001c3612c  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libflutter.so (BuildId: e6c2a4f8b0d1c3e5a7f9b2d4c6e8a0f1)
+  #02  pc 0x0000000001b9a3d0  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libflutter.so (BuildId: e6c2a4f8b0d1c3e5a7f9b2d4c6e8a0f1)
+  #03  pc 0x00000000003f1a24  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libapp.so (BuildId: 2b4d6f8a0c1e3a5c7e9b1d3f5a7c9e0b)
+  #04  pc 0x00000000003f0e18  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libapp.so (BuildId: 2b4d6f8a0c1e3a5c7e9b1d3f5a7c9e0b)
+  #05  pc 0x00000000002d77c0  /data/app/~~p0L4yC0ns0le==/id.contoh.kasir-Zz9==/split_config.arm64_v8a.apk!libapp.so (BuildId: 2b4d6f8a0c1e3a5c7e9b1d3f5a7c9e0b)

@@ -1,0 +1,29 @@
+Dec  7 23:10:02 kasir-db kernel: [88231.101202] kworker/u8:3: page allocation failure: order:4, mode:0x40cc0(GFP_KERNEL|__GFP_COMP), nodemask=(null),cpuset=/,mems_allowed=0
+Dec  7 23:10:02 kasir-db kernel: [88231.101240] CPU: 2 PID: 18822 Comm: kworker/u8:3 Not tainted 5.14.0-427.13.1.el9_4.x86_64 #1
+Dec  7 23:41:55 kasir-db kernel: [90144.551230] postgres invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Dec  7 23:41:55 kasir-db kernel: [90144.551300] Mem-Info:
+Dec  7 23:41:55 kasir-db kernel: [90144.551301] active_anon:180210 inactive_anon:402113 isolated_anon:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551302]  active_file:1210 inactive_file:902 isolated_file:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551303]  unevictable:0 dirty:12 writeback:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551304]  slab_reclaimable:41022 slab_unreclaimable:690112
+Dec  7 23:41:55 kasir-db kernel: [90144.551305]  mapped:310221 shmem:520331 pagetables:9120
+Dec  7 23:41:55 kasir-db kernel: [90144.551306]  sec_pagetables:0 bounce:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551307]  kernel_misc_reclaimable:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551308]  free:33012 free_pcp:12 free_cma:0
+Dec  7 23:41:55 kasir-db kernel: [90144.551320] Node 0 hugepages_total=512 hugepages_free=512 hugepages_surp=0 hugepages_size=2048kB
+Dec  7 23:41:55 kasir-db kernel: [90144.551330] Free swap  = 1124kB
+Dec  7 23:41:55 kasir-db kernel: [90144.551331] Total swap = 2097148kB
+Dec  7 23:41:55 kasir-db kernel: [90144.551332] 2097022 pages RAM
+Dec  7 23:41:55 kasir-db kernel: [90144.551333] 51120 pages reserved
+Dec  7 23:41:55 kasir-db kernel: [90144.551340] Tasks state (memory values in pages):
+Dec  7 23:41:55 kasir-db kernel: [90144.551341] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [    701]     0   701    30112     3011         184320        0         -1000 sshd
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [    988]     0   988    22011     4210         184320      210          -250 systemd-journal
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [   1501]    26  1501  1102331   330112         184320    51200             0 postgres
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [   1502]    26  1502  1102400    22011         184320        0             0 postgres
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [   1503]    26  1503  1102400    18810         184320        0             0 postgres
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [   2210]  1001  2210  1702331   480221         184320   102400          -900 java
+Dec  7 23:41:55 kasir-db kernel: [90144.551350] [   2511]     0  2511    52011     6012         184320        0             0 rsyslogd
+Dec  7 23:41:55 kasir-db kernel: [90144.551400] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/postgresql.service,task=postgres,pid=1501,uid=26
+Dec  7 23:41:55 kasir-db kernel: [90144.551410] Out of memory: Killed process 1501 (postgres) total-vm:4409324kB, anon-rss:402112kB, file-rss:2012kB, shmem-rss:916324kB, UID:26 pgtables:3012kB oom_score_adj:0
+Dec  7 23:41:56 kasir-db systemd[1]: postgresql.service: A process of this unit has been killed by the OOM killer.

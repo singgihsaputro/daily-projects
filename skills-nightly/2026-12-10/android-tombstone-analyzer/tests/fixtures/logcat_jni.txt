@@ -1,0 +1,28 @@
+12-09 14:22:07.101 23011 23040 I ActivityTaskManager: Displayed id.contoh.kasir/.scan.ScanActivity: +412ms
+12-09 14:22:07.733 23011 23040 F id.contoh.kasir: java_vm_ext.cc:591] JNI DETECTED ERROR IN APPLICATION: use of deleted global reference 0x3a6e
+12-09 14:22:07.734 23011 23040 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 23040 (ScanWorker), pid 23011 (id.contoh.kasir)
+12-09 14:22:07.900 23011 23040 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-09 14:22:07.901 23011 23040 F DEBUG   : Build fingerprint: 'Redmi/sapphire_id/sapphire:13/TKQ1.221114.001/V14.0.10.0.TMGIDXM:user/release-keys'
+12-09 14:22:07.902 23011 23040 F DEBUG   : Revision: '0'
+12-09 14:22:07.903 23011 23040 F DEBUG   : ABI: 'arm64'
+12-09 14:22:07.904 23011 23040 F DEBUG   : Timestamp: 2026-12-09 14:22:07.902118344+0700
+12-09 14:22:07.905 23011 23040 F DEBUG   : Process uptime: 19s
+12-09 14:22:07.906 23011 23040 F DEBUG   : Cmdline: id.contoh.kasir
+12-09 14:22:07.907 23011 23040 F DEBUG   : pid: 23011, tid: 23040, name: ScanWorker  >>> id.contoh.kasir <<<
+12-09 14:22:07.908 23011 23040 F DEBUG   : uid: 10291
+12-09 14:22:07.909 23011 23040 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-09 14:22:07.910 23011 23040 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: use of deleted global reference 0x3a6e
+12-09 14:22:07.911 23011 23040 F DEBUG   :     in call to CallVoidMethodV
+12-09 14:22:07.912 23011 23040 F DEBUG   :     from void id.contoh.kasir.scan.NativeScanner.onFrame(byte[], int, int)'
+12-09 14:22:07.913 23011 23040 F DEBUG   :     x0  0000000000000000  x1  00000000000059e0  x2  0000000000000006  x3  0000007b2c1d8f60
+12-09 14:22:07.914 23011 23040 F DEBUG   : backtrace:
+12-09 14:22:07.915 23011 23040 F DEBUG   :       #00 pc 0000000000056a0c  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 5a0d720732600c94ad8354a1188e9f52)
+12-09 14:22:07.916 23011 23040 F DEBUG   :       #01 pc 000000000076f1b8  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+904) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+12-09 14:22:07.917 23011 23040 F DEBUG   :       #02 pc 0000000000016ec4  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80)
+12-09 14:22:07.918 23011 23040 F DEBUG   :       #03 pc 00000000000164ac  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+352)
+12-09 14:22:07.919 23011 23040 F DEBUG   :       #04 pc 00000000004f3b44  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1588) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+12-09 14:22:07.920 23011 23040 F DEBUG   :       #05 pc 00000000003a7f10  /apex/com.android.art/lib64/libart.so (art::(anonymous namespace)::CheckJNI::CallMethodV(char const*, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, std::__va_list, art::Primitive::Type, art::InvokeType)+716) (BuildId: 9b6c7a1e3f0d2c4b8a5e6f7d1c2b3a49)
+12-09 14:22:07.921 23011 23040 F DEBUG   :       #06 pc 0000000000011e70  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libscanbarcode.so (_JNIEnv::CallVoidMethod(_jobject*, _jmethodID*, ...)+124) (BuildId: 4d2c1b0a9f8e7d6c5b4a39281706f5e4)
+12-09 14:22:07.922 23011 23040 F DEBUG   :       #07 pc 0000000000012a34  /data/app/~~Qm3vXk2aT8rLw9pZc1yHnA==/id.contoh.kasir-7dK2pLmQx0RvB4sYt6WjEg==/lib/arm64/libscanbarcode.so (scan::Worker::deliver(scan::Result const&)+212) (BuildId: 4d2c1b0a9f8e7d6c5b4a39281706f5e4)
+12-09 14:22:07.923 23011 23040 F DEBUG   :       #08 pc 00000000000f2a6c  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+204) (BuildId: 5a0d720732600c94ad8354a1188e9f52)
+12-09 14:22:07.998 23011 23040 I ActivityManager: Process id.contoh.kasir (pid 23011) has died: fg  TOP 

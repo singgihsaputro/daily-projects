@@ -1,0 +1,121 @@
+Dec 10 09:00:03 mail postfix/pickup[1031]: F4399CD46D6: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:00:03 mail postfix/cleanup[5172]: F4399CD46D6: message-id=<20261210090003.f4399cd46d6@toko-sinar.example>
+Dec 10 09:00:03 mail postfix/qmgr[1812]: F4399CD46D6: from=<noreply@toko-sinar.example>, size=17834, nrcpt=1 (queue active)
+Dec 10 09:00:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:00:33 mail postfix/smtp[4368]: F4399CD46D6: to=<budi.santoso@gmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:05:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:05:33 mail postfix/smtp[4368]: F4399CD46D6: to=<budi.santoso@gmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:07:03 mail postfix/pickup[1031]: 6A4FB4298B9: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:07:03 mail postfix/cleanup[5172]: 6A4FB4298B9: message-id=<20261210090703.6a4fb4298b9@toko-sinar.example>
+Dec 10 09:07:03 mail postfix/qmgr[1812]: 6A4FB4298B9: from=<noreply@toko-sinar.example>, size=3553, nrcpt=1 (queue active)
+Dec 10 09:07:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:07:33 mail postfix/smtp[4368]: 6A4FB4298B9: to=<rina.wulandari@gmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:10:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:10:33 mail postfix/smtp[4368]: F4399CD46D6: to=<budi.santoso@gmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:12:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:12:33 mail postfix/smtp[4368]: 6A4FB4298B9: to=<rina.wulandari@gmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:14:03 mail postfix/pickup[1031]: B8954659FFB: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:14:03 mail postfix/cleanup[5172]: B8954659FFB: message-id=<20261210091403.b8954659ffb@toko-sinar.example>
+Dec 10 09:14:03 mail postfix/qmgr[1812]: B8954659FFB: from=<noreply@toko-sinar.example>, size=16314, nrcpt=1 (queue active)
+Dec 10 09:14:33 mail postfix/smtp[4368]: B8954659FFB: to=<andi.pratama@yahoo.co.id>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:17:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:17:33 mail postfix/smtp[4368]: 6A4FB4298B9: to=<rina.wulandari@gmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:19:33 mail postfix/smtp[4368]: B8954659FFB: to=<andi.pratama@yahoo.co.id>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:20:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:20:33 mail postfix/smtp[4368]: F4399CD46D6: to=<budi.santoso@gmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:21:03 mail postfix/pickup[1031]: CF6CA29F77F: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:21:03 mail postfix/cleanup[5172]: CF6CA29F77F: message-id=<20261210092103.cf6ca29f77f@toko-sinar.example>
+Dec 10 09:21:03 mail postfix/qmgr[1812]: CF6CA29F77F: from=<noreply@toko-sinar.example>, size=12991, nrcpt=1 (queue active)
+Dec 10 09:21:33 mail postfix/smtp[4368]: CF6CA29F77F: to=<dewi.lestari@outlook.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 09:24:33 mail postfix/smtp[4368]: B8954659FFB: to=<andi.pratama@yahoo.co.id>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:26:33 mail postfix/smtp[4368]: CF6CA29F77F: to=<dewi.lestari@outlook.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 09:27:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:27:33 mail postfix/smtp[4368]: 6A4FB4298B9: to=<rina.wulandari@gmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:28:03 mail postfix/pickup[1031]: 829B607E9CA: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:28:03 mail postfix/cleanup[5172]: 829B607E9CA: message-id=<20261210092803.829b607e9ca@toko-sinar.example>
+Dec 10 09:28:03 mail postfix/qmgr[1812]: 829B607E9CA: from=<noreply@toko-sinar.example>, size=15401, nrcpt=1 (queue active)
+Dec 10 09:28:33 mail postfix/smtp[4368]: 829B607E9CA: to=<purchasing@cv-maju-jaya.example>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+Dec 10 09:31:33 mail postfix/smtp[4368]: CF6CA29F77F: to=<dewi.lestari@outlook.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 09:33:33 mail postfix/smtp[4368]: 829B607E9CA: to=<purchasing@cv-maju-jaya.example>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+Dec 10 09:34:33 mail postfix/smtp[4368]: B8954659FFB: to=<andi.pratama@yahoo.co.id>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:35:03 mail postfix/pickup[1031]: 6E4D252898E: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:35:03 mail postfix/cleanup[5172]: 6E4D252898E: message-id=<20261210093503.6e4d252898e@toko-sinar.example>
+Dec 10 09:35:03 mail postfix/qmgr[1812]: 6E4D252898E: from=<noreply@toko-sinar.example>, size=24934, nrcpt=1 (queue active)
+Dec 10 09:35:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:35:33 mail postfix/smtp[4368]: 6E4D252898E: to=<agus.salim@gmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:38:33 mail postfix/smtp[4368]: 829B607E9CA: to=<purchasing@cv-maju-jaya.example>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+Dec 10 09:40:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:40:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:40:33 mail postfix/smtp[4368]: F4399CD46D6: to=<budi.santoso@gmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:40:33 mail postfix/smtp[4368]: 6E4D252898E: to=<agus.salim@gmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:41:33 mail postfix/smtp[4368]: CF6CA29F77F: to=<dewi.lestari@outlook.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 09:42:03 mail postfix/pickup[1031]: 787107DC66A: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:42:03 mail postfix/cleanup[5172]: 787107DC66A: message-id=<20261210094203.787107dc66a@toko-sinar.example>
+Dec 10 09:42:03 mail postfix/qmgr[1812]: 787107DC66A: from=<noreply@toko-sinar.example>, size=2174, nrcpt=1 (queue active)
+Dec 10 09:42:33 mail postfix/smtp[4368]: 787107DC66A: to=<maya.sari@yahoo.co.id>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:45:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:45:33 mail postfix/smtp[4368]: 6E4D252898E: to=<agus.salim@gmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:47:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:47:33 mail postfix/smtp[4368]: 6A4FB4298B9: to=<rina.wulandari@gmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:47:33 mail postfix/smtp[4368]: 787107DC66A: to=<maya.sari@yahoo.co.id>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:48:33 mail postfix/smtp[4368]: 829B607E9CA: to=<purchasing@cv-maju-jaya.example>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+Dec 10 09:49:03 mail postfix/pickup[1031]: 7872BE8BDB9: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:49:03 mail postfix/cleanup[5172]: 7872BE8BDB9: message-id=<20261210094903.7872be8bdb9@toko-sinar.example>
+Dec 10 09:49:03 mail postfix/qmgr[1812]: 7872BE8BDB9: from=<noreply@toko-sinar.example>, size=24516, nrcpt=1 (queue active)
+Dec 10 09:49:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:49:33 mail postfix/smtp[4368]: 7872BE8BDB9: to=<fajar.nugroho@gmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:52:33 mail postfix/smtp[4368]: 787107DC66A: to=<maya.sari@yahoo.co.id>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:54:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:54:33 mail postfix/smtp[4368]: B8954659FFB: to=<andi.pratama@yahoo.co.id>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 09:54:33 mail postfix/smtp[4368]: 7872BE8BDB9: to=<fajar.nugroho@gmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:55:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:55:33 mail postfix/smtp[4368]: 6E4D252898E: to=<agus.salim@gmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 09:56:03 mail postfix/pickup[1031]: 921C9C24CBF: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 09:56:03 mail postfix/cleanup[5172]: 921C9C24CBF: message-id=<20261210095603.921c9c24cbf@toko-sinar.example>
+Dec 10 09:56:03 mail postfix/qmgr[1812]: 921C9C24CBF: from=<noreply@toko-sinar.example>, size=5420, nrcpt=1 (queue active)
+Dec 10 09:56:33 mail postfix/smtp[4368]: 921C9C24CBF: to=<admin@pt-sumber-rejeki.example>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+Dec 10 09:59:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 09:59:33 mail postfix/smtp[4368]: 7872BE8BDB9: to=<fajar.nugroho@gmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:01:33 mail postfix/smtp[4368]: CF6CA29F77F: to=<dewi.lestari@outlook.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 10:01:33 mail postfix/smtp[4368]: 921C9C24CBF: to=<admin@pt-sumber-rejeki.example>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+Dec 10 10:02:33 mail postfix/smtp[4368]: 787107DC66A: to=<maya.sari@yahoo.co.id>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 10:03:03 mail postfix/pickup[1031]: 6716310A801: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 10:03:03 mail postfix/cleanup[5172]: 6716310A801: message-id=<20261210100303.6716310a801@toko-sinar.example>
+Dec 10 10:03:03 mail postfix/qmgr[1812]: 6716310A801: from=<noreply@toko-sinar.example>, size=7965, nrcpt=1 (queue active)
+Dec 10 10:03:33 mail postfix/smtp[4368]: 6716310A801: to=<siti.rahma@hotmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+Dec 10 10:06:33 mail postfix/smtp[4368]: 921C9C24CBF: to=<admin@pt-sumber-rejeki.example>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+Dec 10 10:08:33 mail postfix/smtp[4368]: 829B607E9CA: to=<purchasing@cv-maju-jaya.example>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+Dec 10 10:08:33 mail postfix/smtp[4368]: 6716310A801: to=<siti.rahma@hotmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+Dec 10 10:09:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:09:33 mail postfix/smtp[4368]: 7872BE8BDB9: to=<fajar.nugroho@gmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:10:03 mail postfix/pickup[1031]: 7FE770B4A34: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 10:10:03 mail postfix/cleanup[5172]: 7FE770B4A34: message-id=<20261210101003.7fe770b4a34@toko-sinar.example>
+Dec 10 10:10:03 mail postfix/qmgr[1812]: 7FE770B4A34: from=<noreply@toko-sinar.example>, size=28751, nrcpt=1 (queue active)
+Dec 10 10:10:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:10:33 mail postfix/smtp[4368]: 7FE770B4A34: to=<eko.prasetyo@gmail.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:13:33 mail postfix/smtp[4368]: 6716310A801: to=<siti.rahma@hotmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+Dec 10 10:15:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:15:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:15:33 mail postfix/smtp[4368]: 6E4D252898E: to=<agus.salim@gmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:15:33 mail postfix/smtp[4368]: 7FE770B4A34: to=<eko.prasetyo@gmail.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:16:33 mail postfix/smtp[4368]: 921C9C24CBF: to=<admin@pt-sumber-rejeki.example>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+Dec 10 10:17:03 mail postfix/pickup[1031]: DF90079F78B: uid=33 from=<noreply@toko-sinar.example>
+Dec 10 10:17:03 mail postfix/cleanup[5172]: DF90079F78B: message-id=<20261210101703.df90079f78b@toko-sinar.example>
+Dec 10 10:17:03 mail postfix/qmgr[1812]: DF90079F78B: from=<noreply@toko-sinar.example>, size=27689, nrcpt=1 (queue active)
+Dec 10 10:17:33 mail postfix/smtp[4368]: DF90079F78B: to=<lina.marlina@outlook.com>, relay=none, delay=30, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 10:20:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:20:33 mail postfix/smtp[4368]: 7FE770B4A34: to=<eko.prasetyo@gmail.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:22:33 mail postfix/smtp[4368]: 787107DC66A: to=<maya.sari@yahoo.co.id>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+Dec 10 10:22:33 mail postfix/smtp[4368]: DF90079F78B: to=<lina.marlina@outlook.com>, relay=none, delay=330, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 10:23:33 mail postfix/smtp[4368]: 6716310A801: to=<siti.rahma@hotmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+Dec 10 10:27:33 mail postfix/smtp[4368]: DF90079F78B: to=<lina.marlina@outlook.com>, relay=none, delay=630, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 10:29:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:29:33 mail postfix/smtp[4368]: 7872BE8BDB9: to=<fajar.nugroho@gmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:30:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:30:33 mail postfix/smtp[4368]: 7FE770B4A34: to=<eko.prasetyo@gmail.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:36:33 mail postfix/smtp[4368]: 921C9C24CBF: to=<admin@pt-sumber-rejeki.example>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+Dec 10 10:37:33 mail postfix/smtp[4368]: DF90079F78B: to=<lina.marlina@outlook.com>, relay=none, delay=1230, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+Dec 10 10:43:33 mail postfix/smtp[4368]: 6716310A801: to=<siti.rahma@hotmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+Dec 10 10:50:13 mail postfix/smtp[4368]: connect to gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25: Network is unreachable
+Dec 10 10:50:33 mail postfix/smtp[4368]: 7FE770B4A34: to=<eko.prasetyo@gmail.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+Dec 10 10:57:33 mail postfix/smtp[4368]: DF90079F78B: to=<lina.marlina@outlook.com>, relay=none, delay=2430, delays=0.03/0/30/0, dsn=4.4.1, status=deferred (connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)

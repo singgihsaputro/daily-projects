@@ -1,0 +1,3 @@
+java.lang.IllegalStateException: Room cannot verify the data integrity. Looks like you've changed schema but forgot to update the version number. You can simply fix this by increasing the version number. Expected identity hash: e4a1b7c2d9f04e6b8a3c5d7f9e1b2c4d, found: 0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f
+	at androidx.room.RoomOpenHelper.checkIdentity(RoomOpenHelper.kt:146)
+	at androidx.room.RoomOpenHelper.onOpen(RoomOpenHelper.kt:127)

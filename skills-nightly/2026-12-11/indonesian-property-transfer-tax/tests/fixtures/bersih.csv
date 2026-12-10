@@ -1,0 +1,4 @@
+# contoh: dua transaksi tanpa masalah, pemisah titik koma
+id;jenis;harga;njop;nilai_pasar;hubungan_keluarga;pembeli;tanggal_ajb;bphtb_dibayar;pph_dibayar;biaya_ppat
+A-01;jual beli;Rp 850.000.000;600.000.000;;;Rina Wulandari;10/03/2026;38.500.000;21.250.000;8.500.000
+A-02;waris;;900.000.000;1,2 miliar;anak;Dewi Lestari;20/04/2026;45.000.000;;

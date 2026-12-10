@@ -1,0 +1,959 @@
+Dec  9 19:00:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:03:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:06:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:09:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:12:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:15:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:18:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:21:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:24:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:27:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:30:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:33:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:36:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:39:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:42:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:45:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:48:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:51:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:54:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 19:57:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 20:00:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 20:03:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 20:06:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 20:09:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 20:12:00 mail postfix/submission/smtpd[1826]: warning: unknown[198.51.100.233]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec  9 22:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec  9 22:00:00 mail postfix/submission/smtpd[1826]: B578E6FC765: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec  9 22:00:00 mail postfix/cleanup[5172]: B578E6FC765: message-id=<20261209220000.b578e6fc765@toko-sinar.example>
+Dec  9 22:00:00 mail postfix/qmgr[1812]: B578E6FC765: from=<sari@toko-sinar.example>, size=22392, nrcpt=1 (queue active)
+Dec  9 22:00:01 mail postfix/smtp[4368]: B578E6FC765: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cb578)
+Dec  9 22:00:02 mail postfix/qmgr[1812]: B578E6FC765: removed
+Dec  9 22:02:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:02:00 mail postfix/submission/smtpd[1826]: 2D119B41F02: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:02:00 mail postfix/cleanup[5172]: 2D119B41F02: message-id=<20261209220200.2d119b41f02@toko-sinar.example>
+Dec  9 22:02:00 mail postfix/qmgr[1812]: 2D119B41F02: from=<kasir2@toko-sinar.example>, size=28245, nrcpt=1 (queue active)
+Dec  9 22:02:01 mail postfix/smtp[4368]: 2D119B41F02: to=<user000@mail43.example>, relay=mx.mail43.example[198.51.100.52]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:02:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:02:40 mail postfix/submission/smtpd[1826]: 44281404AB3: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:02:40 mail postfix/cleanup[5172]: 44281404AB3: message-id=<20261209220240.44281404ab3@toko-sinar.example>
+Dec  9 22:02:40 mail postfix/qmgr[1812]: 44281404AB3: from=<kasir2@toko-sinar.example>, size=4509, nrcpt=1 (queue active)
+Dec  9 22:02:41 mail postfix/smtp[4368]: 44281404AB3: to=<user001@mail22.example>, relay=mx.mail22.example[198.51.100.181]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=5.1.1, status=bounced (host mx.mail22.example[198.51.100.9] said: 550 5.1.1 <user001@mail22.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:02:42 mail postfix/qmgr[1812]: 44281404AB3: removed
+Dec  9 22:03:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:03:20 mail postfix/submission/smtpd[1826]: 2BB90F0096C: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:03:20 mail postfix/cleanup[5172]: 2BB90F0096C: message-id=<20261209220320.2bb90f0096c@toko-sinar.example>
+Dec  9 22:03:20 mail postfix/qmgr[1812]: 2BB90F0096C: from=<kasir2@toko-sinar.example>, size=23103, nrcpt=1 (queue active)
+Dec  9 22:03:21 mail postfix/smtp[4368]: 2BB90F0096C: to=<user002@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[192.0.2.111]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=5.1.1, status=bounced (host mx.hotmail.com[198.51.100.9] said: 550 5.1.1 <user002@hotmail.com>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:03:22 mail postfix/qmgr[1812]: 2BB90F0096C: removed
+Dec  9 22:04:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:04:00 mail postfix/submission/smtpd[1826]: E39022ADF09: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:04:00 mail postfix/cleanup[5172]: E39022ADF09: message-id=<20261209220400.e39022adf09@toko-sinar.example>
+Dec  9 22:04:00 mail postfix/qmgr[1812]: E39022ADF09: from=<kasir2@toko-sinar.example>, size=6491, nrcpt=1 (queue active)
+Dec  9 22:04:01 mail postfix/smtp[4368]: E39022ADF09: to=<user003@mail8.example>, relay=mx.mail8.example[198.51.100.92]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host mx.mail8.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:04:02 mail postfix/qmgr[1812]: E39022ADF09: removed
+Dec  9 22:04:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:04:40 mail postfix/submission/smtpd[1826]: 442D54AA6AC: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:04:40 mail postfix/cleanup[5172]: 442D54AA6AC: message-id=<20261209220440.442d54aa6ac@toko-sinar.example>
+Dec  9 22:04:40 mail postfix/qmgr[1812]: 442D54AA6AC: from=<kasir2@toko-sinar.example>, size=19705, nrcpt=1 (queue active)
+Dec  9 22:04:41 mail postfix/smtp[4368]: 442D54AA6AC: to=<user004@mail13.example>, relay=mx.mail13.example[198.51.100.3]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=5.7.1, status=bounced (host mx.mail13.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:04:42 mail postfix/qmgr[1812]: 442D54AA6AC: removed
+Dec  9 22:05:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:05:20 mail postfix/submission/smtpd[1826]: 704DCDB380A: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:05:20 mail postfix/cleanup[5172]: 704DCDB380A: message-id=<20261209220520.704dcdb380a@toko-sinar.example>
+Dec  9 22:05:20 mail postfix/qmgr[1812]: 704DCDB380A: from=<kasir2@toko-sinar.example>, size=25486, nrcpt=1 (queue active)
+Dec  9 22:05:21 mail postfix/smtp[4368]: 704DCDB380A: to=<user005@mail29.example>, relay=mx.mail29.example[198.51.100.108]:25, delay=3.5, delays=0.05/0.01/1.8/1.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as F620E8218CB)
+Dec  9 22:05:22 mail postfix/qmgr[1812]: 704DCDB380A: removed
+Dec  9 22:06:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:06:00 mail postfix/submission/smtpd[1826]: 4FF3BEBE886: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:06:00 mail postfix/cleanup[5172]: 4FF3BEBE886: message-id=<20261209220600.4ff3bebe886@toko-sinar.example>
+Dec  9 22:06:00 mail postfix/qmgr[1812]: 4FF3BEBE886: from=<kasir2@toko-sinar.example>, size=22688, nrcpt=1 (queue active)
+Dec  9 22:06:01 mail postfix/smtp[4368]: 4FF3BEBE886: to=<user006@mail31.example>, relay=mx.mail31.example[198.51.100.218]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=5.1.1, status=bounced (host mx.mail31.example[198.51.100.9] said: 550 5.1.1 <user006@mail31.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:06:02 mail postfix/qmgr[1812]: 4FF3BEBE886: removed
+Dec  9 22:06:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:06:40 mail postfix/submission/smtpd[1826]: 37EA7D8001F: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:06:40 mail postfix/cleanup[5172]: 37EA7D8001F: message-id=<20261209220640.37ea7d8001f@toko-sinar.example>
+Dec  9 22:06:40 mail postfix/qmgr[1812]: 37EA7D8001F: from=<kasir2@toko-sinar.example>, size=27219, nrcpt=1 (queue active)
+Dec  9 22:06:41 mail postfix/smtp[4368]: 37EA7D8001F: to=<user007@mail39.example>, relay=mx.mail39.example[198.51.100.113]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as C2512086A31)
+Dec  9 22:06:42 mail postfix/qmgr[1812]: 37EA7D8001F: removed
+Dec  9 22:07:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:07:20 mail postfix/submission/smtpd[1826]: 0C50D8E9FF3: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:07:20 mail postfix/cleanup[5172]: 0C50D8E9FF3: message-id=<20261209220720.0c50d8e9ff3@toko-sinar.example>
+Dec  9 22:07:20 mail postfix/qmgr[1812]: 0C50D8E9FF3: from=<kasir2@toko-sinar.example>, size=13807, nrcpt=1 (queue active)
+Dec  9 22:07:21 mail postfix/smtp[4368]: 0C50D8E9FF3: to=<user008@mail36.example>, relay=mx.mail36.example[198.51.100.56]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=5.7.1, status=bounced (host mx.mail36.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:07:22 mail postfix/qmgr[1812]: 0C50D8E9FF3: removed
+Dec  9 22:08:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:08:00 mail postfix/submission/smtpd[1826]: A41D18A71B0: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:08:00 mail postfix/cleanup[5172]: A41D18A71B0: message-id=<20261209220800.a41d18a71b0@toko-sinar.example>
+Dec  9 22:08:00 mail postfix/qmgr[1812]: A41D18A71B0: from=<kasir2@toko-sinar.example>, size=21305, nrcpt=1 (queue active)
+Dec  9 22:08:01 mail postfix/smtp[4368]: A41D18A71B0: to=<user009@mail2.example>, relay=mx.mail2.example[198.51.100.120]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 33565CD6B75)
+Dec  9 22:08:02 mail postfix/qmgr[1812]: A41D18A71B0: removed
+Dec  9 22:08:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:08:40 mail postfix/submission/smtpd[1826]: F6A7B49FCAC: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:08:40 mail postfix/cleanup[5172]: F6A7B49FCAC: message-id=<20261209220840.f6a7b49fcac@toko-sinar.example>
+Dec  9 22:08:40 mail postfix/qmgr[1812]: F6A7B49FCAC: from=<kasir2@toko-sinar.example>, size=28185, nrcpt=1 (queue active)
+Dec  9 22:08:41 mail postfix/smtp[4368]: F6A7B49FCAC: to=<user010@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[192.0.2.111]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 04E4CF9D56A)
+Dec  9 22:08:42 mail postfix/qmgr[1812]: F6A7B49FCAC: removed
+Dec  9 22:09:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:09:20 mail postfix/submission/smtpd[1826]: 3C9554153BD: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:09:20 mail postfix/cleanup[5172]: 3C9554153BD: message-id=<20261209220920.3c9554153bd@toko-sinar.example>
+Dec  9 22:09:20 mail postfix/qmgr[1812]: 3C9554153BD: from=<kasir2@toko-sinar.example>, size=18488, nrcpt=1 (queue active)
+Dec  9 22:09:21 mail postfix/smtp[4368]: 3C9554153BD: to=<user011@mail2.example>, relay=mx.mail2.example[198.51.100.233]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as EA126064EAE)
+Dec  9 22:09:22 mail postfix/qmgr[1812]: 3C9554153BD: removed
+Dec  9 22:10:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:10:00 mail postfix/submission/smtpd[1826]: 405FCF9A927: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:10:00 mail postfix/cleanup[5172]: 405FCF9A927: message-id=<20261209221000.405fcf9a927@toko-sinar.example>
+Dec  9 22:10:00 mail postfix/qmgr[1812]: 405FCF9A927: from=<kasir2@toko-sinar.example>, size=20426, nrcpt=1 (queue active)
+Dec  9 22:10:01 mail postfix/smtp[4368]: 405FCF9A927: to=<user012@mail34.example>, relay=mx.mail34.example[198.51.100.35]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:10:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:10:40 mail postfix/submission/smtpd[1826]: 9980987177E: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:10:40 mail postfix/cleanup[5172]: 9980987177E: message-id=<20261209221040.9980987177e@toko-sinar.example>
+Dec  9 22:10:40 mail postfix/qmgr[1812]: 9980987177E: from=<kasir2@toko-sinar.example>, size=10475, nrcpt=1 (queue active)
+Dec  9 22:10:41 mail postfix/smtp[4368]: 9980987177E: to=<user013@mail42.example>, relay=mx.mail42.example[198.51.100.155]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=5.7.1, status=bounced (host mx.mail42.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:10:42 mail postfix/qmgr[1812]: 9980987177E: removed
+Dec  9 22:11:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:11:20 mail postfix/submission/smtpd[1826]: A983095FE35: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:11:20 mail postfix/cleanup[5172]: A983095FE35: message-id=<20261209221120.a983095fe35@toko-sinar.example>
+Dec  9 22:11:20 mail postfix/qmgr[1812]: A983095FE35: from=<kasir2@toko-sinar.example>, size=2086, nrcpt=1 (queue active)
+Dec  9 22:11:21 mail postfix/smtp[4368]: A983095FE35: to=<user014@mail34.example>, relay=mx.mail34.example[198.51.100.219]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4E856AE0A50)
+Dec  9 22:11:22 mail postfix/qmgr[1812]: A983095FE35: removed
+Dec  9 22:12:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:12:00 mail postfix/submission/smtpd[1826]: C023841A249: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:12:00 mail postfix/cleanup[5172]: C023841A249: message-id=<20261209221200.c023841a249@toko-sinar.example>
+Dec  9 22:12:00 mail postfix/qmgr[1812]: C023841A249: from=<kasir2@toko-sinar.example>, size=14955, nrcpt=1 (queue active)
+Dec  9 22:12:01 mail postfix/smtp[4368]: C023841A249: to=<user015@mail21.example>, relay=mx.mail21.example[198.51.100.232]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5DFFE8DD122)
+Dec  9 22:12:02 mail postfix/qmgr[1812]: C023841A249: removed
+Dec  9 22:12:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:12:40 mail postfix/submission/smtpd[1826]: 07A42EC4E5F: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:12:40 mail postfix/cleanup[5172]: 07A42EC4E5F: message-id=<20261209221240.07a42ec4e5f@toko-sinar.example>
+Dec  9 22:12:40 mail postfix/qmgr[1812]: 07A42EC4E5F: from=<kasir2@toko-sinar.example>, size=8848, nrcpt=1 (queue active)
+Dec  9 22:12:41 mail postfix/smtp[4368]: 07A42EC4E5F: to=<user016@mail2.example>, relay=mx.mail2.example[198.51.100.247]:25, delay=2.7, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as E3F5140304A)
+Dec  9 22:12:42 mail postfix/qmgr[1812]: 07A42EC4E5F: removed
+Dec  9 22:13:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:13:20 mail postfix/submission/smtpd[1826]: 26713202B62: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:13:20 mail postfix/cleanup[5172]: 26713202B62: message-id=<20261209221320.26713202b62@toko-sinar.example>
+Dec  9 22:13:20 mail postfix/qmgr[1812]: 26713202B62: from=<kasir2@toko-sinar.example>, size=19888, nrcpt=1 (queue active)
+Dec  9 22:13:21 mail postfix/smtp[4368]: 26713202B62: to=<user017@mail39.example>, relay=mx.mail39.example[198.51.100.227]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=5.7.1, status=bounced (host mx.mail39.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:13:22 mail postfix/qmgr[1812]: 26713202B62: removed
+Dec  9 22:14:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:14:00 mail postfix/submission/smtpd[1826]: A31355628E5: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:14:00 mail postfix/cleanup[5172]: A31355628E5: message-id=<20261209221400.a31355628e5@toko-sinar.example>
+Dec  9 22:14:00 mail postfix/qmgr[1812]: A31355628E5: from=<kasir2@toko-sinar.example>, size=26968, nrcpt=1 (queue active)
+Dec  9 22:14:01 mail postfix/smtp[4368]: A31355628E5: to=<user018@mail29.example>, relay=mx.mail29.example[198.51.100.166]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user018@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:14:02 mail postfix/qmgr[1812]: A31355628E5: removed
+Dec  9 22:14:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:14:40 mail postfix/submission/smtpd[1826]: A5ED083BBCE: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:14:40 mail postfix/cleanup[5172]: A5ED083BBCE: message-id=<20261209221440.a5ed083bbce@toko-sinar.example>
+Dec  9 22:14:40 mail postfix/qmgr[1812]: A5ED083BBCE: from=<kasir2@toko-sinar.example>, size=19479, nrcpt=1 (queue active)
+Dec  9 22:14:41 mail postfix/smtp[4368]: A5ED083BBCE: to=<user019@mail41.example>, relay=mx.mail41.example[198.51.100.193]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as F67DD9B005C)
+Dec  9 22:14:42 mail postfix/qmgr[1812]: A5ED083BBCE: removed
+Dec  9 22:15:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:15:20 mail postfix/submission/smtpd[1826]: ED986530DA6: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:15:20 mail postfix/cleanup[5172]: ED986530DA6: message-id=<20261209221520.ed986530da6@toko-sinar.example>
+Dec  9 22:15:20 mail postfix/qmgr[1812]: ED986530DA6: from=<kasir2@toko-sinar.example>, size=11271, nrcpt=1 (queue active)
+Dec  9 22:15:21 mail postfix/smtp[4368]: ED986530DA6: to=<user020@mail36.example>, relay=mx.mail36.example[198.51.100.12]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 3627D21CA77)
+Dec  9 22:15:22 mail postfix/qmgr[1812]: ED986530DA6: removed
+Dec  9 22:16:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:16:00 mail postfix/submission/smtpd[1826]: 02B1601211E: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:16:00 mail postfix/cleanup[5172]: 02B1601211E: message-id=<20261209221600.02b1601211e@toko-sinar.example>
+Dec  9 22:16:00 mail postfix/qmgr[1812]: 02B1601211E: from=<kasir2@toko-sinar.example>, size=25574, nrcpt=1 (queue active)
+Dec  9 22:16:01 mail postfix/smtp[4368]: 02B1601211E: to=<user021@mail3.example>, relay=mx.mail3.example[198.51.100.165]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=5.1.1, status=bounced (host mx.mail3.example[198.51.100.9] said: 550 5.1.1 <user021@mail3.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:16:02 mail postfix/qmgr[1812]: 02B1601211E: removed
+Dec  9 22:16:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:16:40 mail postfix/submission/smtpd[1826]: F1D3B8327AE: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:16:40 mail postfix/cleanup[5172]: F1D3B8327AE: message-id=<20261209221640.f1d3b8327ae@toko-sinar.example>
+Dec  9 22:16:40 mail postfix/qmgr[1812]: F1D3B8327AE: from=<kasir2@toko-sinar.example>, size=5453, nrcpt=1 (queue active)
+Dec  9 22:16:41 mail postfix/smtp[4368]: F1D3B8327AE: to=<user022@mail27.example>, relay=mx.mail27.example[198.51.100.224]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host mx.mail27.example[198.51.100.9] said: 550 5.1.1 <user022@mail27.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:16:42 mail postfix/qmgr[1812]: F1D3B8327AE: removed
+Dec  9 22:17:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:17:20 mail postfix/submission/smtpd[1826]: D6057C00133: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:17:20 mail postfix/cleanup[5172]: D6057C00133: message-id=<20261209221720.d6057c00133@toko-sinar.example>
+Dec  9 22:17:20 mail postfix/qmgr[1812]: D6057C00133: from=<kasir2@toko-sinar.example>, size=20692, nrcpt=1 (queue active)
+Dec  9 22:17:21 mail postfix/smtp[4368]: D6057C00133: to=<user023@mail15.example>, relay=mx.mail15.example[198.51.100.148]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as FF023159438)
+Dec  9 22:17:22 mail postfix/qmgr[1812]: D6057C00133: removed
+Dec  9 22:18:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 22:18:00 mail postfix/submission/smtpd[1826]: 32F7CD89E0E: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:18:00 mail postfix/cleanup[5172]: 32F7CD89E0E: message-id=<20261209221800.32f7cd89e0e@toko-sinar.example>
+Dec  9 22:18:00 mail postfix/qmgr[1812]: 32F7CD89E0E: from=<kasir2@toko-sinar.example>, size=28942, nrcpt=1 (queue active)
+Dec  9 22:18:01 mail postfix/smtp[4368]: 32F7CD89E0E: to=<user024@mail21.example>, relay=mx.mail21.example[198.51.100.45]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5223779FE8C)
+Dec  9 22:18:02 mail postfix/qmgr[1812]: 32F7CD89E0E: removed
+Dec  9 22:18:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:18:40 mail postfix/submission/smtpd[1826]: 8412263ACD0: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:18:40 mail postfix/cleanup[5172]: 8412263ACD0: message-id=<20261209221840.8412263acd0@toko-sinar.example>
+Dec  9 22:18:40 mail postfix/qmgr[1812]: 8412263ACD0: from=<kasir2@toko-sinar.example>, size=19959, nrcpt=1 (queue active)
+Dec  9 22:18:41 mail postfix/smtp[4368]: 8412263ACD0: to=<user025@mail4.example>, relay=mx.mail4.example[198.51.100.62]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=5.1.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 550 5.1.1 <user025@mail4.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:18:42 mail postfix/qmgr[1812]: 8412263ACD0: removed
+Dec  9 22:19:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:19:20 mail postfix/submission/smtpd[1826]: CEDE0248830: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:19:20 mail postfix/cleanup[5172]: CEDE0248830: message-id=<20261209221920.cede0248830@toko-sinar.example>
+Dec  9 22:19:20 mail postfix/qmgr[1812]: CEDE0248830: from=<kasir2@toko-sinar.example>, size=23189, nrcpt=1 (queue active)
+Dec  9 22:19:21 mail postfix/smtp[4368]: CEDE0248830: to=<user026@mail13.example>, relay=mx.mail13.example[198.51.100.189]:25, delay=3.5, delays=0.05/0.01/1.8/1.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 664F6BE1521)
+Dec  9 22:19:22 mail postfix/qmgr[1812]: CEDE0248830: removed
+Dec  9 22:20:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:20:00 mail postfix/submission/smtpd[1826]: E5893033873: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:20:00 mail postfix/cleanup[5172]: E5893033873: message-id=<20261209222000.e5893033873@toko-sinar.example>
+Dec  9 22:20:00 mail postfix/qmgr[1812]: E5893033873: from=<kasir2@toko-sinar.example>, size=12530, nrcpt=1 (queue active)
+Dec  9 22:20:01 mail postfix/smtp[4368]: E5893033873: to=<user027@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:20:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 22:20:40 mail postfix/submission/smtpd[1826]: 454DE911771: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:20:40 mail postfix/cleanup[5172]: 454DE911771: message-id=<20261209222040.454de911771@toko-sinar.example>
+Dec  9 22:20:40 mail postfix/qmgr[1812]: 454DE911771: from=<kasir2@toko-sinar.example>, size=17253, nrcpt=1 (queue active)
+Dec  9 22:20:41 mail postfix/smtp[4368]: 454DE911771: to=<user028@mail4.example>, relay=mx.mail4.example[198.51.100.117]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:20:42 mail postfix/qmgr[1812]: 454DE911771: removed
+Dec  9 22:21:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:21:20 mail postfix/submission/smtpd[1826]: 232A11786FB: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:21:20 mail postfix/cleanup[5172]: 232A11786FB: message-id=<20261209222120.232a11786fb@toko-sinar.example>
+Dec  9 22:21:20 mail postfix/qmgr[1812]: 232A11786FB: from=<kasir2@toko-sinar.example>, size=24117, nrcpt=1 (queue active)
+Dec  9 22:21:21 mail postfix/smtp[4368]: 232A11786FB: to=<user029@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host mx.yahoo.com[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:21:22 mail postfix/qmgr[1812]: 232A11786FB: removed
+Dec  9 22:22:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:22:00 mail postfix/submission/smtpd[1826]: 95CE636BBE8: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:22:00 mail postfix/cleanup[5172]: 95CE636BBE8: message-id=<20261209222200.95ce636bbe8@toko-sinar.example>
+Dec  9 22:22:00 mail postfix/qmgr[1812]: 95CE636BBE8: from=<kasir2@toko-sinar.example>, size=19838, nrcpt=1 (queue active)
+Dec  9 22:22:01 mail postfix/smtp[4368]: 95CE636BBE8: to=<user030@mail8.example>, relay=mx.mail8.example[198.51.100.159]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=5.7.1, status=bounced (host mx.mail8.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:22:02 mail postfix/qmgr[1812]: 95CE636BBE8: removed
+Dec  9 22:22:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:22:40 mail postfix/submission/smtpd[1826]: 4971E79B166: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:22:40 mail postfix/cleanup[5172]: 4971E79B166: message-id=<20261209222240.4971e79b166@toko-sinar.example>
+Dec  9 22:22:40 mail postfix/qmgr[1812]: 4971E79B166: from=<kasir2@toko-sinar.example>, size=8300, nrcpt=1 (queue active)
+Dec  9 22:22:41 mail postfix/smtp[4368]: 4971E79B166: to=<user031@mail8.example>, relay=mx.mail8.example[198.51.100.97]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:23:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:23:20 mail postfix/submission/smtpd[1826]: E515DAC2CC2: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:23:20 mail postfix/cleanup[5172]: E515DAC2CC2: message-id=<20261209222320.e515dac2cc2@toko-sinar.example>
+Dec  9 22:23:20 mail postfix/qmgr[1812]: E515DAC2CC2: from=<kasir2@toko-sinar.example>, size=6020, nrcpt=1 (queue active)
+Dec  9 22:23:21 mail postfix/smtp[4368]: E515DAC2CC2: to=<user032@mail5.example>, relay=mx.mail5.example[198.51.100.181]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=5.7.1, status=bounced (host mx.mail5.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:23:22 mail postfix/qmgr[1812]: E515DAC2CC2: removed
+Dec  9 22:24:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:24:00 mail postfix/submission/smtpd[1826]: 095B9C154FE: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:24:00 mail postfix/cleanup[5172]: 095B9C154FE: message-id=<20261209222400.095b9c154fe@toko-sinar.example>
+Dec  9 22:24:00 mail postfix/qmgr[1812]: 095B9C154FE: from=<kasir2@toko-sinar.example>, size=21249, nrcpt=1 (queue active)
+Dec  9 22:24:01 mail postfix/smtp[4368]: 095B9C154FE: to=<user033@mail9.example>, relay=mx.mail9.example[198.51.100.175]:25, delay=3.5, delays=0.05/0.01/1.8/1.8, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:24:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:24:40 mail postfix/submission/smtpd[1826]: 916B27ACC62: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:24:40 mail postfix/cleanup[5172]: 916B27ACC62: message-id=<20261209222440.916b27acc62@toko-sinar.example>
+Dec  9 22:24:40 mail postfix/qmgr[1812]: 916B27ACC62: from=<kasir2@toko-sinar.example>, size=14868, nrcpt=1 (queue active)
+Dec  9 22:24:41 mail postfix/smtp[4368]: 916B27ACC62: to=<user034@mail45.example>, relay=mx.mail45.example[198.51.100.122]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 6E90A3DCC11)
+Dec  9 22:24:42 mail postfix/qmgr[1812]: 916B27ACC62: removed
+Dec  9 22:25:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:25:20 mail postfix/submission/smtpd[1826]: 5115B3A32C7: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:25:20 mail postfix/cleanup[5172]: 5115B3A32C7: message-id=<20261209222520.5115b3a32c7@toko-sinar.example>
+Dec  9 22:25:20 mail postfix/qmgr[1812]: 5115B3A32C7: from=<kasir2@toko-sinar.example>, size=5819, nrcpt=1 (queue active)
+Dec  9 22:25:21 mail postfix/smtp[4368]: 5115B3A32C7: to=<user035@mail16.example>, relay=mx.mail16.example[198.51.100.125]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4D664E51971)
+Dec  9 22:25:22 mail postfix/qmgr[1812]: 5115B3A32C7: removed
+Dec  9 22:26:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:26:00 mail postfix/submission/smtpd[1826]: 3F25DCFF175: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:26:00 mail postfix/cleanup[5172]: 3F25DCFF175: message-id=<20261209222600.3f25dcff175@toko-sinar.example>
+Dec  9 22:26:00 mail postfix/qmgr[1812]: 3F25DCFF175: from=<kasir2@toko-sinar.example>, size=29119, nrcpt=1 (queue active)
+Dec  9 22:26:01 mail postfix/smtp[4368]: 3F25DCFF175: to=<user036@mail37.example>, relay=mx.mail37.example[198.51.100.175]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=5.7.1, status=bounced (host mx.mail37.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:26:02 mail postfix/qmgr[1812]: 3F25DCFF175: removed
+Dec  9 22:26:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 22:26:40 mail postfix/submission/smtpd[1826]: 02EE47AD820: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:26:40 mail postfix/cleanup[5172]: 02EE47AD820: message-id=<20261209222640.02ee47ad820@toko-sinar.example>
+Dec  9 22:26:40 mail postfix/qmgr[1812]: 02EE47AD820: from=<kasir2@toko-sinar.example>, size=20726, nrcpt=1 (queue active)
+Dec  9 22:26:41 mail postfix/smtp[4368]: 02EE47AD820: to=<user037@mail5.example>, relay=mx.mail5.example[198.51.100.76]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host mx.mail5.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:26:42 mail postfix/qmgr[1812]: 02EE47AD820: removed
+Dec  9 22:27:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:27:20 mail postfix/submission/smtpd[1826]: AEA3C25E45F: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:27:20 mail postfix/cleanup[5172]: AEA3C25E45F: message-id=<20261209222720.aea3c25e45f@toko-sinar.example>
+Dec  9 22:27:20 mail postfix/qmgr[1812]: AEA3C25E45F: from=<kasir2@toko-sinar.example>, size=19845, nrcpt=1 (queue active)
+Dec  9 22:27:21 mail postfix/smtp[4368]: AEA3C25E45F: to=<user038@mail16.example>, relay=mx.mail16.example[198.51.100.69]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=5.7.1, status=bounced (host mx.mail16.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:27:22 mail postfix/qmgr[1812]: AEA3C25E45F: removed
+Dec  9 22:28:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:28:00 mail postfix/submission/smtpd[1826]: EF829F90CCC: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:28:00 mail postfix/cleanup[5172]: EF829F90CCC: message-id=<20261209222800.ef829f90ccc@toko-sinar.example>
+Dec  9 22:28:00 mail postfix/qmgr[1812]: EF829F90CCC: from=<kasir2@toko-sinar.example>, size=9090, nrcpt=1 (queue active)
+Dec  9 22:28:01 mail postfix/smtp[4368]: EF829F90CCC: to=<user039@mail30.example>, relay=mx.mail30.example[198.51.100.52]:25, delay=0.8, delays=0.05/0.01/0.4/0.4, dsn=5.1.1, status=bounced (host mx.mail30.example[198.51.100.9] said: 550 5.1.1 <user039@mail30.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:28:02 mail postfix/qmgr[1812]: EF829F90CCC: removed
+Dec  9 22:28:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:28:40 mail postfix/submission/smtpd[1826]: EB1B5C11B99: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:28:40 mail postfix/cleanup[5172]: EB1B5C11B99: message-id=<20261209222840.eb1b5c11b99@toko-sinar.example>
+Dec  9 22:28:40 mail postfix/qmgr[1812]: EB1B5C11B99: from=<kasir2@toko-sinar.example>, size=14543, nrcpt=1 (queue active)
+Dec  9 22:28:41 mail postfix/smtp[4368]: EB1B5C11B99: to=<user040@mail22.example>, relay=mx.mail22.example[198.51.100.99]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as F9AE8F800FD)
+Dec  9 22:28:42 mail postfix/qmgr[1812]: EB1B5C11B99: removed
+Dec  9 22:29:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:29:20 mail postfix/submission/smtpd[1826]: F8F2600A6D1: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:29:20 mail postfix/cleanup[5172]: F8F2600A6D1: message-id=<20261209222920.f8f2600a6d1@toko-sinar.example>
+Dec  9 22:29:20 mail postfix/qmgr[1812]: F8F2600A6D1: from=<kasir2@toko-sinar.example>, size=21888, nrcpt=1 (queue active)
+Dec  9 22:29:21 mail postfix/smtp[4368]: F8F2600A6D1: to=<user041@mail44.example>, relay=mx.mail44.example[198.51.100.162]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as ED31CB83D3F)
+Dec  9 22:29:22 mail postfix/qmgr[1812]: F8F2600A6D1: removed
+Dec  9 22:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec  9 22:30:00 mail postfix/submission/smtpd[1826]: E9F237088AA: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec  9 22:30:00 mail postfix/cleanup[5172]: E9F237088AA: message-id=<20261209223000.e9f237088aa@toko-sinar.example>
+Dec  9 22:30:00 mail postfix/qmgr[1812]: E9F237088AA: from=<sari@toko-sinar.example>, size=25356, nrcpt=1 (queue active)
+Dec  9 22:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:30:00 mail postfix/submission/smtpd[1826]: B7E47C05228: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:30:00 mail postfix/cleanup[5172]: B7E47C05228: message-id=<20261209223000.b7e47c05228@toko-sinar.example>
+Dec  9 22:30:00 mail postfix/qmgr[1812]: B7E47C05228: from=<kasir2@toko-sinar.example>, size=29656, nrcpt=1 (queue active)
+Dec  9 22:30:01 mail postfix/smtp[4368]: E9F237088AA: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A30A64B6B29)
+Dec  9 22:30:01 mail postfix/smtp[4368]: B7E47C05228: to=<user042@mail3.example>, relay=mx.mail3.example[198.51.100.235]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as B4E216F8374)
+Dec  9 22:30:02 mail postfix/qmgr[1812]: E9F237088AA: removed
+Dec  9 22:30:02 mail postfix/qmgr[1812]: B7E47C05228: removed
+Dec  9 22:30:40 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:30:40 mail postfix/submission/smtpd[1826]: D3333E16875: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:30:40 mail postfix/cleanup[5172]: D3333E16875: message-id=<20261209223040.d3333e16875@toko-sinar.example>
+Dec  9 22:30:40 mail postfix/qmgr[1812]: D3333E16875: from=<kasir2@toko-sinar.example>, size=8684, nrcpt=1 (queue active)
+Dec  9 22:30:41 mail postfix/smtp[4368]: D3333E16875: to=<user043@mail11.example>, relay=mx.mail11.example[198.51.100.10]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as EA56BC5BF22)
+Dec  9 22:30:42 mail postfix/qmgr[1812]: D3333E16875: removed
+Dec  9 22:31:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:31:20 mail postfix/submission/smtpd[1826]: 415F9C0A83F: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:31:20 mail postfix/cleanup[5172]: 415F9C0A83F: message-id=<20261209223120.415f9c0a83f@toko-sinar.example>
+Dec  9 22:31:20 mail postfix/qmgr[1812]: 415F9C0A83F: from=<kasir2@toko-sinar.example>, size=26577, nrcpt=1 (queue active)
+Dec  9 22:31:21 mail postfix/smtp[4368]: 415F9C0A83F: to=<user044@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c415f)
+Dec  9 22:31:22 mail postfix/qmgr[1812]: 415F9C0A83F: removed
+Dec  9 22:32:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:32:00 mail postfix/submission/smtpd[1826]: 80F55ECD46F: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:32:00 mail postfix/cleanup[5172]: 80F55ECD46F: message-id=<20261209223200.80f55ecd46f@toko-sinar.example>
+Dec  9 22:32:00 mail postfix/qmgr[1812]: 80F55ECD46F: from=<kasir2@toko-sinar.example>, size=28961, nrcpt=1 (queue active)
+Dec  9 22:32:01 mail postfix/smtp[4368]: 80F55ECD46F: to=<user045@mail42.example>, relay=mx.mail42.example[198.51.100.3]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=5.7.1, status=bounced (host mx.mail42.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:32:02 mail postfix/qmgr[1812]: 80F55ECD46F: removed
+Dec  9 22:32:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:32:40 mail postfix/submission/smtpd[1826]: 81B247CDD0D: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:32:40 mail postfix/cleanup[5172]: 81B247CDD0D: message-id=<20261209223240.81b247cdd0d@toko-sinar.example>
+Dec  9 22:32:40 mail postfix/qmgr[1812]: 81B247CDD0D: from=<kasir2@toko-sinar.example>, size=7008, nrcpt=1 (queue active)
+Dec  9 22:32:41 mail postfix/smtp[4368]: 81B247CDD0D: to=<user046@mail31.example>, relay=mx.mail31.example[198.51.100.121]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5CCFF5A3E31)
+Dec  9 22:32:42 mail postfix/qmgr[1812]: 81B247CDD0D: removed
+Dec  9 22:33:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:33:20 mail postfix/submission/smtpd[1826]: CB273F57534: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:33:20 mail postfix/cleanup[5172]: CB273F57534: message-id=<20261209223320.cb273f57534@toko-sinar.example>
+Dec  9 22:33:20 mail postfix/qmgr[1812]: CB273F57534: from=<kasir2@toko-sinar.example>, size=8987, nrcpt=1 (queue active)
+Dec  9 22:33:21 mail postfix/smtp[4368]: CB273F57534: to=<user047@mail36.example>, relay=mx.mail36.example[198.51.100.13]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as CB3A92E5E64)
+Dec  9 22:33:22 mail postfix/qmgr[1812]: CB273F57534: removed
+Dec  9 22:34:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:34:00 mail postfix/submission/smtpd[1826]: 162DF7EF282: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:34:00 mail postfix/cleanup[5172]: 162DF7EF282: message-id=<20261209223400.162df7ef282@toko-sinar.example>
+Dec  9 22:34:00 mail postfix/qmgr[1812]: 162DF7EF282: from=<kasir2@toko-sinar.example>, size=16524, nrcpt=1 (queue active)
+Dec  9 22:34:01 mail postfix/smtp[4368]: 162DF7EF282: to=<user048@mail24.example>, relay=mx.mail24.example[198.51.100.112]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.1.1, status=bounced (host mx.mail24.example[198.51.100.9] said: 550 5.1.1 <user048@mail24.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:34:02 mail postfix/qmgr[1812]: 162DF7EF282: removed
+Dec  9 22:34:40 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:34:40 mail postfix/submission/smtpd[1826]: 9EA6DF25836: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:34:40 mail postfix/cleanup[5172]: 9EA6DF25836: message-id=<20261209223440.9ea6df25836@toko-sinar.example>
+Dec  9 22:34:40 mail postfix/qmgr[1812]: 9EA6DF25836: from=<kasir2@toko-sinar.example>, size=28048, nrcpt=1 (queue active)
+Dec  9 22:34:41 mail postfix/smtp[4368]: 9EA6DF25836: to=<user049@mail29.example>, relay=mx.mail29.example[198.51.100.212]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as B83496813A6)
+Dec  9 22:34:42 mail postfix/qmgr[1812]: 9EA6DF25836: removed
+Dec  9 22:35:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:35:20 mail postfix/submission/smtpd[1826]: 468A9CAC934: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:35:20 mail postfix/cleanup[5172]: 468A9CAC934: message-id=<20261209223520.468a9cac934@toko-sinar.example>
+Dec  9 22:35:20 mail postfix/qmgr[1812]: 468A9CAC934: from=<kasir2@toko-sinar.example>, size=20103, nrcpt=1 (queue active)
+Dec  9 22:35:21 mail postfix/smtp[4368]: 468A9CAC934: to=<user050@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[192.0.2.111]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=5.7.1, status=bounced (host mx.hotmail.com[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:35:22 mail postfix/qmgr[1812]: 468A9CAC934: removed
+Dec  9 22:36:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:36:00 mail postfix/submission/smtpd[1826]: D808D26B00E: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:36:00 mail postfix/cleanup[5172]: D808D26B00E: message-id=<20261209223600.d808d26b00e@toko-sinar.example>
+Dec  9 22:36:00 mail postfix/qmgr[1812]: D808D26B00E: from=<kasir2@toko-sinar.example>, size=12944, nrcpt=1 (queue active)
+Dec  9 22:36:01 mail postfix/smtp[4368]: D808D26B00E: to=<user051@mail33.example>, relay=mx.mail33.example[198.51.100.111]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 2346021C1EF)
+Dec  9 22:36:02 mail postfix/qmgr[1812]: D808D26B00E: removed
+Dec  9 22:36:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:36:40 mail postfix/submission/smtpd[1826]: EAB2D1B3B56: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:36:40 mail postfix/cleanup[5172]: EAB2D1B3B56: message-id=<20261209223640.eab2d1b3b56@toko-sinar.example>
+Dec  9 22:36:40 mail postfix/qmgr[1812]: EAB2D1B3B56: from=<kasir2@toko-sinar.example>, size=27944, nrcpt=1 (queue active)
+Dec  9 22:36:41 mail postfix/smtp[4368]: EAB2D1B3B56: to=<user052@mail25.example>, relay=mx.mail25.example[198.51.100.135]:25, delay=3.1, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 8BFCA590979)
+Dec  9 22:36:42 mail postfix/qmgr[1812]: EAB2D1B3B56: removed
+Dec  9 22:37:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:37:20 mail postfix/submission/smtpd[1826]: B3E2A79B856: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:37:20 mail postfix/cleanup[5172]: B3E2A79B856: message-id=<20261209223720.b3e2a79b856@toko-sinar.example>
+Dec  9 22:37:20 mail postfix/qmgr[1812]: B3E2A79B856: from=<kasir2@toko-sinar.example>, size=28615, nrcpt=1 (queue active)
+Dec  9 22:37:21 mail postfix/smtp[4368]: B3E2A79B856: to=<user053@mail27.example>, relay=mx.mail27.example[198.51.100.196]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as D8385845469)
+Dec  9 22:37:22 mail postfix/qmgr[1812]: B3E2A79B856: removed
+Dec  9 22:38:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:38:00 mail postfix/submission/smtpd[1826]: 36C29954D51: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:38:00 mail postfix/cleanup[5172]: 36C29954D51: message-id=<20261209223800.36c29954d51@toko-sinar.example>
+Dec  9 22:38:00 mail postfix/qmgr[1812]: 36C29954D51: from=<kasir2@toko-sinar.example>, size=11910, nrcpt=1 (queue active)
+Dec  9 22:38:01 mail postfix/smtp[4368]: 36C29954D51: to=<user054@mail26.example>, relay=mx.mail26.example[198.51.100.201]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=5.1.1, status=bounced (host mx.mail26.example[198.51.100.9] said: 550 5.1.1 <user054@mail26.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:38:02 mail postfix/qmgr[1812]: 36C29954D51: removed
+Dec  9 22:38:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:38:40 mail postfix/submission/smtpd[1826]: 688D2159C4E: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:38:40 mail postfix/cleanup[5172]: 688D2159C4E: message-id=<20261209223840.688d2159c4e@toko-sinar.example>
+Dec  9 22:38:40 mail postfix/qmgr[1812]: 688D2159C4E: from=<kasir2@toko-sinar.example>, size=26615, nrcpt=1 (queue active)
+Dec  9 22:38:41 mail postfix/smtp[4368]: 688D2159C4E: to=<user055@mail19.example>, relay=mx.mail19.example[198.51.100.192]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host mx.mail19.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:38:42 mail postfix/qmgr[1812]: 688D2159C4E: removed
+Dec  9 22:39:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:39:20 mail postfix/submission/smtpd[1826]: FD422F6F8F0: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:39:20 mail postfix/cleanup[5172]: FD422F6F8F0: message-id=<20261209223920.fd422f6f8f0@toko-sinar.example>
+Dec  9 22:39:20 mail postfix/qmgr[1812]: FD422F6F8F0: from=<kasir2@toko-sinar.example>, size=2254, nrcpt=1 (queue active)
+Dec  9 22:39:21 mail postfix/smtp[4368]: FD422F6F8F0: to=<user056@mail27.example>, relay=mx.mail27.example[198.51.100.38]:25, delay=0.4, delays=0.05/0.01/0.2/0.2, dsn=5.7.1, status=bounced (host mx.mail27.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:39:22 mail postfix/qmgr[1812]: FD422F6F8F0: removed
+Dec  9 22:40:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:40:00 mail postfix/submission/smtpd[1826]: 1D25EF6547C: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:40:00 mail postfix/cleanup[5172]: 1D25EF6547C: message-id=<20261209224000.1d25ef6547c@toko-sinar.example>
+Dec  9 22:40:00 mail postfix/qmgr[1812]: 1D25EF6547C: from=<kasir2@toko-sinar.example>, size=10972, nrcpt=1 (queue active)
+Dec  9 22:40:01 mail postfix/smtp[4368]: 1D25EF6547C: to=<user057@mail31.example>, relay=mx.mail31.example[198.51.100.237]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host mx.mail31.example[198.51.100.9] said: 550 5.1.1 <user057@mail31.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:40:02 mail postfix/qmgr[1812]: 1D25EF6547C: removed
+Dec  9 22:40:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:40:40 mail postfix/submission/smtpd[1826]: 0D57B50F25D: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:40:40 mail postfix/cleanup[5172]: 0D57B50F25D: message-id=<20261209224040.0d57b50f25d@toko-sinar.example>
+Dec  9 22:40:40 mail postfix/qmgr[1812]: 0D57B50F25D: from=<kasir2@toko-sinar.example>, size=13281, nrcpt=1 (queue active)
+Dec  9 22:40:41 mail postfix/smtp[4368]: 0D57B50F25D: to=<user058@mail10.example>, relay=mx.mail10.example[198.51.100.170]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=5.7.1, status=bounced (host mx.mail10.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:40:42 mail postfix/qmgr[1812]: 0D57B50F25D: removed
+Dec  9 22:41:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:41:20 mail postfix/submission/smtpd[1826]: D90D868D3AF: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:41:20 mail postfix/cleanup[5172]: D90D868D3AF: message-id=<20261209224120.d90d868d3af@toko-sinar.example>
+Dec  9 22:41:20 mail postfix/qmgr[1812]: D90D868D3AF: from=<kasir2@toko-sinar.example>, size=13585, nrcpt=1 (queue active)
+Dec  9 22:41:21 mail postfix/smtp[4368]: D90D868D3AF: to=<user059@mail12.example>, relay=mx.mail12.example[198.51.100.102]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=5.7.1, status=bounced (host mx.mail12.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:41:22 mail postfix/qmgr[1812]: D90D868D3AF: removed
+Dec  9 22:42:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:42:00 mail postfix/submission/smtpd[1826]: 833A1E95D98: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:42:00 mail postfix/cleanup[5172]: 833A1E95D98: message-id=<20261209224200.833a1e95d98@toko-sinar.example>
+Dec  9 22:42:00 mail postfix/qmgr[1812]: 833A1E95D98: from=<kasir2@toko-sinar.example>, size=26970, nrcpt=1 (queue active)
+Dec  9 22:42:01 mail postfix/smtp[4368]: 833A1E95D98: to=<user060@mail41.example>, relay=mx.mail41.example[198.51.100.35]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=5.7.1, status=bounced (host mx.mail41.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:42:02 mail postfix/qmgr[1812]: 833A1E95D98: removed
+Dec  9 22:42:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:42:40 mail postfix/submission/smtpd[1826]: CBCE5C5D99C: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:42:40 mail postfix/cleanup[5172]: CBCE5C5D99C: message-id=<20261209224240.cbce5c5d99c@toko-sinar.example>
+Dec  9 22:42:40 mail postfix/qmgr[1812]: CBCE5C5D99C: from=<kasir2@toko-sinar.example>, size=5124, nrcpt=1 (queue active)
+Dec  9 22:42:41 mail postfix/smtp[4368]: CBCE5C5D99C: to=<user061@mail12.example>, relay=mx.mail12.example[198.51.100.74]:25, delay=3.1, delays=0.05/0.01/1.6/1.6, dsn=5.7.1, status=bounced (host mx.mail12.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:42:42 mail postfix/qmgr[1812]: CBCE5C5D99C: removed
+Dec  9 22:43:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:43:20 mail postfix/submission/smtpd[1826]: 92D641FDFD3: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:43:20 mail postfix/cleanup[5172]: 92D641FDFD3: message-id=<20261209224320.92d641fdfd3@toko-sinar.example>
+Dec  9 22:43:20 mail postfix/qmgr[1812]: 92D641FDFD3: from=<kasir2@toko-sinar.example>, size=11937, nrcpt=1 (queue active)
+Dec  9 22:43:21 mail postfix/smtp[4368]: 92D641FDFD3: to=<user062@mail36.example>, relay=mx.mail36.example[198.51.100.178]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.1.1, status=bounced (host mx.mail36.example[198.51.100.9] said: 550 5.1.1 <user062@mail36.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:43:22 mail postfix/qmgr[1812]: 92D641FDFD3: removed
+Dec  9 22:44:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 22:44:00 mail postfix/submission/smtpd[1826]: CAF37641FDD: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:44:00 mail postfix/cleanup[5172]: CAF37641FDD: message-id=<20261209224400.caf37641fdd@toko-sinar.example>
+Dec  9 22:44:00 mail postfix/qmgr[1812]: CAF37641FDD: from=<kasir2@toko-sinar.example>, size=4649, nrcpt=1 (queue active)
+Dec  9 22:44:01 mail postfix/smtp[4368]: CAF37641FDD: to=<user063@mail20.example>, relay=mx.mail20.example[198.51.100.200]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 1467E2DF6CB)
+Dec  9 22:44:02 mail postfix/qmgr[1812]: CAF37641FDD: removed
+Dec  9 22:44:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:44:40 mail postfix/submission/smtpd[1826]: 36F15B090D1: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:44:40 mail postfix/cleanup[5172]: 36F15B090D1: message-id=<20261209224440.36f15b090d1@toko-sinar.example>
+Dec  9 22:44:40 mail postfix/qmgr[1812]: 36F15B090D1: from=<kasir2@toko-sinar.example>, size=27971, nrcpt=1 (queue active)
+Dec  9 22:44:41 mail postfix/smtp[4368]: 36F15B090D1: to=<user064@mail9.example>, relay=mx.mail9.example[198.51.100.216]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=5.7.1, status=bounced (host mx.mail9.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:44:42 mail postfix/qmgr[1812]: 36F15B090D1: removed
+Dec  9 22:45:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:45:20 mail postfix/submission/smtpd[1826]: 378769473A3: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:45:20 mail postfix/cleanup[5172]: 378769473A3: message-id=<20261209224520.378769473a3@toko-sinar.example>
+Dec  9 22:45:20 mail postfix/qmgr[1812]: 378769473A3: from=<kasir2@toko-sinar.example>, size=28437, nrcpt=1 (queue active)
+Dec  9 22:45:21 mail postfix/smtp[4368]: 378769473A3: to=<user065@mail29.example>, relay=mx.mail29.example[198.51.100.104]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user065@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:45:22 mail postfix/qmgr[1812]: 378769473A3: removed
+Dec  9 22:46:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:46:00 mail postfix/submission/smtpd[1826]: 33427697F19: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:46:00 mail postfix/cleanup[5172]: 33427697F19: message-id=<20261209224600.33427697f19@toko-sinar.example>
+Dec  9 22:46:00 mail postfix/qmgr[1812]: 33427697F19: from=<kasir2@toko-sinar.example>, size=22252, nrcpt=1 (queue active)
+Dec  9 22:46:01 mail postfix/smtp[4368]: 33427697F19: to=<user066@mail45.example>, relay=mx.mail45.example[198.51.100.194]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:46:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 22:46:40 mail postfix/submission/smtpd[1826]: C427499ED27: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:46:40 mail postfix/cleanup[5172]: C427499ED27: message-id=<20261209224640.c427499ed27@toko-sinar.example>
+Dec  9 22:46:40 mail postfix/qmgr[1812]: C427499ED27: from=<kasir2@toko-sinar.example>, size=2363, nrcpt=1 (queue active)
+Dec  9 22:46:41 mail postfix/smtp[4368]: C427499ED27: to=<user067@mail40.example>, relay=mx.mail40.example[198.51.100.50]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=5.7.1, status=bounced (host mx.mail40.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:46:42 mail postfix/qmgr[1812]: C427499ED27: removed
+Dec  9 22:47:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 22:47:20 mail postfix/submission/smtpd[1826]: D5EC87BA838: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:47:20 mail postfix/cleanup[5172]: D5EC87BA838: message-id=<20261209224720.d5ec87ba838@toko-sinar.example>
+Dec  9 22:47:20 mail postfix/qmgr[1812]: D5EC87BA838: from=<kasir2@toko-sinar.example>, size=20631, nrcpt=1 (queue active)
+Dec  9 22:47:21 mail postfix/smtp[4368]: D5EC87BA838: to=<user068@mail36.example>, relay=mx.mail36.example[198.51.100.138]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A7D374852FF)
+Dec  9 22:47:22 mail postfix/qmgr[1812]: D5EC87BA838: removed
+Dec  9 22:48:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:48:00 mail postfix/submission/smtpd[1826]: 7B5D098D252: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:48:00 mail postfix/cleanup[5172]: 7B5D098D252: message-id=<20261209224800.7b5d098d252@toko-sinar.example>
+Dec  9 22:48:00 mail postfix/qmgr[1812]: 7B5D098D252: from=<kasir2@toko-sinar.example>, size=7905, nrcpt=1 (queue active)
+Dec  9 22:48:01 mail postfix/smtp[4368]: 7B5D098D252: to=<user069@mail16.example>, relay=mx.mail16.example[198.51.100.205]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=5.1.1, status=bounced (host mx.mail16.example[198.51.100.9] said: 550 5.1.1 <user069@mail16.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:48:02 mail postfix/qmgr[1812]: 7B5D098D252: removed
+Dec  9 22:48:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:48:40 mail postfix/submission/smtpd[1826]: E0621E1392F: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:48:40 mail postfix/cleanup[5172]: E0621E1392F: message-id=<20261209224840.e0621e1392f@toko-sinar.example>
+Dec  9 22:48:40 mail postfix/qmgr[1812]: E0621E1392F: from=<kasir2@toko-sinar.example>, size=23606, nrcpt=1 (queue active)
+Dec  9 22:48:41 mail postfix/smtp[4368]: E0621E1392F: to=<user070@mail13.example>, relay=mx.mail13.example[198.51.100.241]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=5.1.1, status=bounced (host mx.mail13.example[198.51.100.9] said: 550 5.1.1 <user070@mail13.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 22:48:42 mail postfix/qmgr[1812]: E0621E1392F: removed
+Dec  9 22:49:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:49:20 mail postfix/submission/smtpd[1826]: 062F1A9A8B6: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:49:20 mail postfix/cleanup[5172]: 062F1A9A8B6: message-id=<20261209224920.062f1a9a8b6@toko-sinar.example>
+Dec  9 22:49:20 mail postfix/qmgr[1812]: 062F1A9A8B6: from=<kasir2@toko-sinar.example>, size=16009, nrcpt=1 (queue active)
+Dec  9 22:49:21 mail postfix/smtp[4368]: 062F1A9A8B6: to=<user071@mail38.example>, relay=mx.mail38.example[198.51.100.211]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 22:50:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:50:00 mail postfix/submission/smtpd[1826]: 838FA98B4F2: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:50:00 mail postfix/cleanup[5172]: 838FA98B4F2: message-id=<20261209225000.838fa98b4f2@toko-sinar.example>
+Dec  9 22:50:00 mail postfix/qmgr[1812]: 838FA98B4F2: from=<kasir2@toko-sinar.example>, size=13100, nrcpt=1 (queue active)
+Dec  9 22:50:01 mail postfix/smtp[4368]: 838FA98B4F2: to=<user072@mail11.example>, relay=mx.mail11.example[198.51.100.108]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as BB19AB0A45E)
+Dec  9 22:50:02 mail postfix/qmgr[1812]: 838FA98B4F2: removed
+Dec  9 22:50:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 22:50:40 mail postfix/submission/smtpd[1826]: AC3DEBE9F32: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:50:40 mail postfix/cleanup[5172]: AC3DEBE9F32: message-id=<20261209225040.ac3debe9f32@toko-sinar.example>
+Dec  9 22:50:40 mail postfix/qmgr[1812]: AC3DEBE9F32: from=<kasir2@toko-sinar.example>, size=10467, nrcpt=1 (queue active)
+Dec  9 22:50:41 mail postfix/smtp[4368]: AC3DEBE9F32: to=<user073@mail44.example>, relay=mx.mail44.example[198.51.100.123]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 9576191CC29)
+Dec  9 22:50:42 mail postfix/qmgr[1812]: AC3DEBE9F32: removed
+Dec  9 22:51:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:51:20 mail postfix/submission/smtpd[1826]: 4D042104D17: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:51:20 mail postfix/cleanup[5172]: 4D042104D17: message-id=<20261209225120.4d042104d17@toko-sinar.example>
+Dec  9 22:51:20 mail postfix/qmgr[1812]: 4D042104D17: from=<kasir2@toko-sinar.example>, size=28287, nrcpt=1 (queue active)
+Dec  9 22:51:21 mail postfix/smtp[4368]: 4D042104D17: to=<user074@mail36.example>, relay=mx.mail36.example[198.51.100.226]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as BB32551F613)
+Dec  9 22:51:22 mail postfix/qmgr[1812]: 4D042104D17: removed
+Dec  9 22:52:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:52:00 mail postfix/submission/smtpd[1826]: A985E4F6EF7: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:52:00 mail postfix/cleanup[5172]: A985E4F6EF7: message-id=<20261209225200.a985e4f6ef7@toko-sinar.example>
+Dec  9 22:52:00 mail postfix/qmgr[1812]: A985E4F6EF7: from=<kasir2@toko-sinar.example>, size=24920, nrcpt=1 (queue active)
+Dec  9 22:52:01 mail postfix/smtp[4368]: A985E4F6EF7: to=<user075@mail25.example>, relay=mx.mail25.example[198.51.100.166]:25, delay=2.7, delays=0.05/0.01/1.4/1.4, dsn=5.7.1, status=bounced (host mx.mail25.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:52:02 mail postfix/qmgr[1812]: A985E4F6EF7: removed
+Dec  9 22:52:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:52:40 mail postfix/submission/smtpd[1826]: F21E44C9FDE: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:52:40 mail postfix/cleanup[5172]: F21E44C9FDE: message-id=<20261209225240.f21e44c9fde@toko-sinar.example>
+Dec  9 22:52:40 mail postfix/qmgr[1812]: F21E44C9FDE: from=<kasir2@toko-sinar.example>, size=18919, nrcpt=1 (queue active)
+Dec  9 22:52:41 mail postfix/smtp[4368]: F21E44C9FDE: to=<user076@mail9.example>, relay=mx.mail9.example[198.51.100.144]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=5.7.1, status=bounced (host mx.mail9.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:52:42 mail postfix/qmgr[1812]: F21E44C9FDE: removed
+Dec  9 22:53:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:53:20 mail postfix/submission/smtpd[1826]: 93FA8BD4CCA: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:53:20 mail postfix/cleanup[5172]: 93FA8BD4CCA: message-id=<20261209225320.93fa8bd4cca@toko-sinar.example>
+Dec  9 22:53:20 mail postfix/qmgr[1812]: 93FA8BD4CCA: from=<kasir2@toko-sinar.example>, size=27293, nrcpt=1 (queue active)
+Dec  9 22:53:21 mail postfix/smtp[4368]: 93FA8BD4CCA: to=<user077@mail33.example>, relay=mx.mail33.example[198.51.100.78]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=5.7.1, status=bounced (host mx.mail33.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:53:22 mail postfix/qmgr[1812]: 93FA8BD4CCA: removed
+Dec  9 22:54:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 22:54:00 mail postfix/submission/smtpd[1826]: C0E7D780AFE: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:54:00 mail postfix/cleanup[5172]: C0E7D780AFE: message-id=<20261209225400.c0e7d780afe@toko-sinar.example>
+Dec  9 22:54:00 mail postfix/qmgr[1812]: C0E7D780AFE: from=<kasir2@toko-sinar.example>, size=4586, nrcpt=1 (queue active)
+Dec  9 22:54:01 mail postfix/smtp[4368]: C0E7D780AFE: to=<user078@mail36.example>, relay=mx.mail36.example[198.51.100.210]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 55292E5D176)
+Dec  9 22:54:02 mail postfix/qmgr[1812]: C0E7D780AFE: removed
+Dec  9 22:54:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:54:40 mail postfix/submission/smtpd[1826]: 371659E34B1: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:54:40 mail postfix/cleanup[5172]: 371659E34B1: message-id=<20261209225440.371659e34b1@toko-sinar.example>
+Dec  9 22:54:40 mail postfix/qmgr[1812]: 371659E34B1: from=<kasir2@toko-sinar.example>, size=12884, nrcpt=1 (queue active)
+Dec  9 22:54:41 mail postfix/smtp[4368]: 371659E34B1: to=<user079@mail11.example>, relay=mx.mail11.example[198.51.100.183]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 1E433947DA6)
+Dec  9 22:54:42 mail postfix/qmgr[1812]: 371659E34B1: removed
+Dec  9 22:55:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:55:20 mail postfix/submission/smtpd[1826]: 6142D95AA61: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:55:20 mail postfix/cleanup[5172]: 6142D95AA61: message-id=<20261209225520.6142d95aa61@toko-sinar.example>
+Dec  9 22:55:20 mail postfix/qmgr[1812]: 6142D95AA61: from=<kasir2@toko-sinar.example>, size=16132, nrcpt=1 (queue active)
+Dec  9 22:55:21 mail postfix/smtp[4368]: 6142D95AA61: to=<user080@mail7.example>, relay=mx.mail7.example[198.51.100.9]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 7D987EEC7E7)
+Dec  9 22:55:22 mail postfix/qmgr[1812]: 6142D95AA61: removed
+Dec  9 22:56:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:56:00 mail postfix/submission/smtpd[1826]: 0BB037C76BC: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:56:00 mail postfix/cleanup[5172]: 0BB037C76BC: message-id=<20261209225600.0bb037c76bc@toko-sinar.example>
+Dec  9 22:56:00 mail postfix/qmgr[1812]: 0BB037C76BC: from=<kasir2@toko-sinar.example>, size=17121, nrcpt=1 (queue active)
+Dec  9 22:56:01 mail postfix/smtp[4368]: 0BB037C76BC: to=<user081@mail26.example>, relay=mx.mail26.example[198.51.100.145]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as BDB9F3B47D4)
+Dec  9 22:56:02 mail postfix/qmgr[1812]: 0BB037C76BC: removed
+Dec  9 22:56:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 22:56:40 mail postfix/submission/smtpd[1826]: 725AC3AEEAD: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:56:40 mail postfix/cleanup[5172]: 725AC3AEEAD: message-id=<20261209225640.725ac3aeead@toko-sinar.example>
+Dec  9 22:56:40 mail postfix/qmgr[1812]: 725AC3AEEAD: from=<kasir2@toko-sinar.example>, size=10396, nrcpt=1 (queue active)
+Dec  9 22:56:41 mail postfix/smtp[4368]: 725AC3AEEAD: to=<user082@mail4.example>, relay=mx.mail4.example[198.51.100.14]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=5.7.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:56:42 mail postfix/qmgr[1812]: 725AC3AEEAD: removed
+Dec  9 22:57:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 22:57:20 mail postfix/submission/smtpd[1826]: BCF554FCA14: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:57:20 mail postfix/cleanup[5172]: BCF554FCA14: message-id=<20261209225720.bcf554fca14@toko-sinar.example>
+Dec  9 22:57:20 mail postfix/qmgr[1812]: BCF554FCA14: from=<kasir2@toko-sinar.example>, size=24937, nrcpt=1 (queue active)
+Dec  9 22:57:21 mail postfix/smtp[4368]: BCF554FCA14: to=<user083@mail23.example>, relay=mx.mail23.example[198.51.100.2]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=5.7.1, status=bounced (host mx.mail23.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:57:22 mail postfix/qmgr[1812]: BCF554FCA14: removed
+Dec  9 22:58:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 22:58:00 mail postfix/submission/smtpd[1826]: 00380B31778: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:58:00 mail postfix/cleanup[5172]: 00380B31778: message-id=<20261209225800.00380b31778@toko-sinar.example>
+Dec  9 22:58:00 mail postfix/qmgr[1812]: 00380B31778: from=<kasir2@toko-sinar.example>, size=19837, nrcpt=1 (queue active)
+Dec  9 22:58:01 mail postfix/smtp[4368]: 00380B31778: to=<user084@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=5.7.1, status=bounced (host mx.yahoo.com[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:58:02 mail postfix/qmgr[1812]: 00380B31778: removed
+Dec  9 22:58:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:58:40 mail postfix/submission/smtpd[1826]: F991A890EA1: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:58:40 mail postfix/cleanup[5172]: F991A890EA1: message-id=<20261209225840.f991a890ea1@toko-sinar.example>
+Dec  9 22:58:40 mail postfix/qmgr[1812]: F991A890EA1: from=<kasir2@toko-sinar.example>, size=12581, nrcpt=1 (queue active)
+Dec  9 22:58:41 mail postfix/smtp[4368]: F991A890EA1: to=<user085@mail8.example>, relay=mx.mail8.example[198.51.100.60]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as CFF51C6BABD)
+Dec  9 22:58:42 mail postfix/qmgr[1812]: F991A890EA1: removed
+Dec  9 22:59:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 22:59:20 mail postfix/submission/smtpd[1826]: E06C24BB8CB: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 22:59:20 mail postfix/cleanup[5172]: E06C24BB8CB: message-id=<20261209225920.e06c24bb8cb@toko-sinar.example>
+Dec  9 22:59:20 mail postfix/qmgr[1812]: E06C24BB8CB: from=<kasir2@toko-sinar.example>, size=11536, nrcpt=1 (queue active)
+Dec  9 22:59:21 mail postfix/smtp[4368]: E06C24BB8CB: to=<user086@mail21.example>, relay=mx.mail21.example[198.51.100.233]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=5.7.1, status=bounced (host mx.mail21.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 22:59:22 mail postfix/qmgr[1812]: E06C24BB8CB: removed
+Dec  9 23:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec  9 23:00:00 mail postfix/submission/smtpd[1826]: 3B987719AF5: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec  9 23:00:00 mail postfix/cleanup[5172]: 3B987719AF5: message-id=<20261209230000.3b987719af5@toko-sinar.example>
+Dec  9 23:00:00 mail postfix/qmgr[1812]: 3B987719AF5: from=<sari@toko-sinar.example>, size=14369, nrcpt=1 (queue active)
+Dec  9 23:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:00:00 mail postfix/submission/smtpd[1826]: EBD8820C45E: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:00:00 mail postfix/cleanup[5172]: EBD8820C45E: message-id=<20261209230000.ebd8820c45e@toko-sinar.example>
+Dec  9 23:00:00 mail postfix/qmgr[1812]: EBD8820C45E: from=<kasir2@toko-sinar.example>, size=22622, nrcpt=1 (queue active)
+Dec  9 23:00:01 mail postfix/smtp[4368]: 3B987719AF5: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 24C1B2AC853)
+Dec  9 23:00:01 mail postfix/smtp[4368]: EBD8820C45E: to=<user087@mail20.example>, relay=mx.mail20.example[198.51.100.118]:25, delay=3.1, delays=0.05/0.01/1.6/1.6, dsn=5.1.1, status=bounced (host mx.mail20.example[198.51.100.9] said: 550 5.1.1 <user087@mail20.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:00:02 mail postfix/qmgr[1812]: 3B987719AF5: removed
+Dec  9 23:00:02 mail postfix/qmgr[1812]: EBD8820C45E: removed
+Dec  9 23:00:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:00:40 mail postfix/submission/smtpd[1826]: 911FDAF7439: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:00:40 mail postfix/cleanup[5172]: 911FDAF7439: message-id=<20261209230040.911fdaf7439@toko-sinar.example>
+Dec  9 23:00:40 mail postfix/qmgr[1812]: 911FDAF7439: from=<kasir2@toko-sinar.example>, size=27855, nrcpt=1 (queue active)
+Dec  9 23:00:41 mail postfix/smtp[4368]: 911FDAF7439: to=<user088@mail45.example>, relay=mx.mail45.example[198.51.100.30]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=5.7.1, status=bounced (host mx.mail45.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:00:42 mail postfix/qmgr[1812]: 911FDAF7439: removed
+Dec  9 23:01:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 23:01:20 mail postfix/submission/smtpd[1826]: 5E1AE3348C7: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:01:20 mail postfix/cleanup[5172]: 5E1AE3348C7: message-id=<20261209230120.5e1ae3348c7@toko-sinar.example>
+Dec  9 23:01:20 mail postfix/qmgr[1812]: 5E1AE3348C7: from=<kasir2@toko-sinar.example>, size=19434, nrcpt=1 (queue active)
+Dec  9 23:01:21 mail postfix/smtp[4368]: 5E1AE3348C7: to=<user089@mail23.example>, relay=mx.mail23.example[198.51.100.49]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.7.1, status=bounced (host mx.mail23.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:01:22 mail postfix/qmgr[1812]: 5E1AE3348C7: removed
+Dec  9 23:02:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:02:00 mail postfix/submission/smtpd[1826]: 41093A5C122: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:02:00 mail postfix/cleanup[5172]: 41093A5C122: message-id=<20261209230200.41093a5c122@toko-sinar.example>
+Dec  9 23:02:00 mail postfix/qmgr[1812]: 41093A5C122: from=<kasir2@toko-sinar.example>, size=17507, nrcpt=1 (queue active)
+Dec  9 23:02:01 mail postfix/smtp[4368]: 41093A5C122: to=<user090@mail4.example>, relay=mx.mail4.example[198.51.100.150]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=5.1.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 550 5.1.1 <user090@mail4.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:02:02 mail postfix/qmgr[1812]: 41093A5C122: removed
+Dec  9 23:02:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 23:02:40 mail postfix/submission/smtpd[1826]: 988F9F6C52F: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:02:40 mail postfix/cleanup[5172]: 988F9F6C52F: message-id=<20261209230240.988f9f6c52f@toko-sinar.example>
+Dec  9 23:02:40 mail postfix/qmgr[1812]: 988F9F6C52F: from=<kasir2@toko-sinar.example>, size=8783, nrcpt=1 (queue active)
+Dec  9 23:02:41 mail postfix/smtp[4368]: 988F9F6C52F: to=<user091@mail1.example>, relay=mx.mail1.example[198.51.100.85]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=5.1.1, status=bounced (host mx.mail1.example[198.51.100.9] said: 550 5.1.1 <user091@mail1.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:02:42 mail postfix/qmgr[1812]: 988F9F6C52F: removed
+Dec  9 23:03:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:03:20 mail postfix/submission/smtpd[1826]: AA17D2599D3: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:03:20 mail postfix/cleanup[5172]: AA17D2599D3: message-id=<20261209230320.aa17d2599d3@toko-sinar.example>
+Dec  9 23:03:20 mail postfix/qmgr[1812]: AA17D2599D3: from=<kasir2@toko-sinar.example>, size=12172, nrcpt=1 (queue active)
+Dec  9 23:03:21 mail postfix/smtp[4368]: AA17D2599D3: to=<user092@mail24.example>, relay=mx.mail24.example[198.51.100.239]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=5.7.1, status=bounced (host mx.mail24.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:03:22 mail postfix/qmgr[1812]: AA17D2599D3: removed
+Dec  9 23:04:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:04:00 mail postfix/submission/smtpd[1826]: D0AA384CC49: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:04:00 mail postfix/cleanup[5172]: D0AA384CC49: message-id=<20261209230400.d0aa384cc49@toko-sinar.example>
+Dec  9 23:04:00 mail postfix/qmgr[1812]: D0AA384CC49: from=<kasir2@toko-sinar.example>, size=21066, nrcpt=1 (queue active)
+Dec  9 23:04:01 mail postfix/smtp[4368]: D0AA384CC49: to=<user093@mail26.example>, relay=mx.mail26.example[198.51.100.209]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=5.7.1, status=bounced (host mx.mail26.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:04:02 mail postfix/qmgr[1812]: D0AA384CC49: removed
+Dec  9 23:04:40 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:04:40 mail postfix/submission/smtpd[1826]: D0F764916F8: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:04:40 mail postfix/cleanup[5172]: D0F764916F8: message-id=<20261209230440.d0f764916f8@toko-sinar.example>
+Dec  9 23:04:40 mail postfix/qmgr[1812]: D0F764916F8: from=<kasir2@toko-sinar.example>, size=9902, nrcpt=1 (queue active)
+Dec  9 23:04:41 mail postfix/smtp[4368]: D0F764916F8: to=<user094@mail29.example>, relay=mx.mail29.example[198.51.100.26]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user094@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:04:42 mail postfix/qmgr[1812]: D0F764916F8: removed
+Dec  9 23:05:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 23:05:20 mail postfix/submission/smtpd[1826]: B96F413BBCB: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:05:20 mail postfix/cleanup[5172]: B96F413BBCB: message-id=<20261209230520.b96f413bbcb@toko-sinar.example>
+Dec  9 23:05:20 mail postfix/qmgr[1812]: B96F413BBCB: from=<kasir2@toko-sinar.example>, size=4431, nrcpt=1 (queue active)
+Dec  9 23:05:21 mail postfix/smtp[4368]: B96F413BBCB: to=<user095@mail29.example>, relay=mx.mail29.example[198.51.100.173]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user095@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:05:22 mail postfix/qmgr[1812]: B96F413BBCB: removed
+Dec  9 23:06:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:06:00 mail postfix/submission/smtpd[1826]: D3E7EFAFD69: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:06:00 mail postfix/cleanup[5172]: D3E7EFAFD69: message-id=<20261209230600.d3e7efafd69@toko-sinar.example>
+Dec  9 23:06:00 mail postfix/qmgr[1812]: D3E7EFAFD69: from=<kasir2@toko-sinar.example>, size=29370, nrcpt=1 (queue active)
+Dec  9 23:06:01 mail postfix/smtp[4368]: D3E7EFAFD69: to=<user096@mail12.example>, relay=mx.mail12.example[198.51.100.177]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=5.7.1, status=bounced (host mx.mail12.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:06:02 mail postfix/qmgr[1812]: D3E7EFAFD69: removed
+Dec  9 23:06:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:06:40 mail postfix/submission/smtpd[1826]: FC4ED7A35EB: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:06:40 mail postfix/cleanup[5172]: FC4ED7A35EB: message-id=<20261209230640.fc4ed7a35eb@toko-sinar.example>
+Dec  9 23:06:40 mail postfix/qmgr[1812]: FC4ED7A35EB: from=<kasir2@toko-sinar.example>, size=22716, nrcpt=1 (queue active)
+Dec  9 23:06:41 mail postfix/smtp[4368]: FC4ED7A35EB: to=<user097@mail39.example>, relay=mx.mail39.example[198.51.100.67]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.1.1, status=bounced (host mx.mail39.example[198.51.100.9] said: 550 5.1.1 <user097@mail39.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:06:42 mail postfix/qmgr[1812]: FC4ED7A35EB: removed
+Dec  9 23:07:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:07:20 mail postfix/submission/smtpd[1826]: 8FA717693EC: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:07:20 mail postfix/cleanup[5172]: 8FA717693EC: message-id=<20261209230720.8fa717693ec@toko-sinar.example>
+Dec  9 23:07:20 mail postfix/qmgr[1812]: 8FA717693EC: from=<kasir2@toko-sinar.example>, size=19093, nrcpt=1 (queue active)
+Dec  9 23:07:21 mail postfix/smtp[4368]: 8FA717693EC: to=<user098@mail40.example>, relay=mx.mail40.example[198.51.100.157]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as AD35BDD4D32)
+Dec  9 23:07:22 mail postfix/qmgr[1812]: 8FA717693EC: removed
+Dec  9 23:08:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 23:08:00 mail postfix/submission/smtpd[1826]: 56B46F5533D: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:08:00 mail postfix/cleanup[5172]: 56B46F5533D: message-id=<20261209230800.56b46f5533d@toko-sinar.example>
+Dec  9 23:08:00 mail postfix/qmgr[1812]: 56B46F5533D: from=<kasir2@toko-sinar.example>, size=28235, nrcpt=1 (queue active)
+Dec  9 23:08:01 mail postfix/smtp[4368]: 56B46F5533D: to=<user099@mail4.example>, relay=mx.mail4.example[198.51.100.246]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 550 5.1.1 <user099@mail4.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:08:02 mail postfix/qmgr[1812]: 56B46F5533D: removed
+Dec  9 23:08:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:08:40 mail postfix/submission/smtpd[1826]: E498C0E23EA: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:08:40 mail postfix/cleanup[5172]: E498C0E23EA: message-id=<20261209230840.e498c0e23ea@toko-sinar.example>
+Dec  9 23:08:40 mail postfix/qmgr[1812]: E498C0E23EA: from=<kasir2@toko-sinar.example>, size=9802, nrcpt=1 (queue active)
+Dec  9 23:08:41 mail postfix/smtp[4368]: E498C0E23EA: to=<user100@mail45.example>, relay=mx.mail45.example[198.51.100.222]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 872212028F0)
+Dec  9 23:08:42 mail postfix/qmgr[1812]: E498C0E23EA: removed
+Dec  9 23:09:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:09:20 mail postfix/submission/smtpd[1826]: F3E58B00A15: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:09:20 mail postfix/cleanup[5172]: F3E58B00A15: message-id=<20261209230920.f3e58b00a15@toko-sinar.example>
+Dec  9 23:09:20 mail postfix/qmgr[1812]: F3E58B00A15: from=<kasir2@toko-sinar.example>, size=27949, nrcpt=1 (queue active)
+Dec  9 23:09:21 mail postfix/smtp[4368]: F3E58B00A15: to=<user101@mail11.example>, relay=mx.mail11.example[198.51.100.2]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:10:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 23:10:00 mail postfix/submission/smtpd[1826]: A2F3499D06A: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:10:00 mail postfix/cleanup[5172]: A2F3499D06A: message-id=<20261209231000.a2f3499d06a@toko-sinar.example>
+Dec  9 23:10:00 mail postfix/qmgr[1812]: A2F3499D06A: from=<kasir2@toko-sinar.example>, size=2288, nrcpt=1 (queue active)
+Dec  9 23:10:01 mail postfix/smtp[4368]: A2F3499D06A: to=<user102@mail10.example>, relay=mx.mail10.example[198.51.100.76]:25, delay=0.8, delays=0.05/0.01/0.4/0.4, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:10:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:10:40 mail postfix/submission/smtpd[1826]: D1BC7D970C3: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:10:40 mail postfix/cleanup[5172]: D1BC7D970C3: message-id=<20261209231040.d1bc7d970c3@toko-sinar.example>
+Dec  9 23:10:40 mail postfix/qmgr[1812]: D1BC7D970C3: from=<kasir2@toko-sinar.example>, size=28212, nrcpt=1 (queue active)
+Dec  9 23:10:41 mail postfix/smtp[4368]: D1BC7D970C3: to=<user103@mail36.example>, relay=mx.mail36.example[198.51.100.178]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 3AEAC9B1453)
+Dec  9 23:10:42 mail postfix/qmgr[1812]: D1BC7D970C3: removed
+Dec  9 23:11:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 23:11:20 mail postfix/submission/smtpd[1826]: C7F3D6072DB: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:11:20 mail postfix/cleanup[5172]: C7F3D6072DB: message-id=<20261209231120.c7f3d6072db@toko-sinar.example>
+Dec  9 23:11:20 mail postfix/qmgr[1812]: C7F3D6072DB: from=<kasir2@toko-sinar.example>, size=14780, nrcpt=1 (queue active)
+Dec  9 23:11:21 mail postfix/smtp[4368]: C7F3D6072DB: to=<user104@mail11.example>, relay=mx.mail11.example[198.51.100.66]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host mx.mail11.example[198.51.100.9] said: 550 5.1.1 <user104@mail11.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:11:22 mail postfix/qmgr[1812]: C7F3D6072DB: removed
+Dec  9 23:12:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:12:00 mail postfix/submission/smtpd[1826]: BCDC72E20E2: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:12:00 mail postfix/cleanup[5172]: BCDC72E20E2: message-id=<20261209231200.bcdc72e20e2@toko-sinar.example>
+Dec  9 23:12:00 mail postfix/qmgr[1812]: BCDC72E20E2: from=<kasir2@toko-sinar.example>, size=7848, nrcpt=1 (queue active)
+Dec  9 23:12:01 mail postfix/smtp[4368]: BCDC72E20E2: to=<user105@mail5.example>, relay=mx.mail5.example[198.51.100.58]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 8DD25578C79)
+Dec  9 23:12:02 mail postfix/qmgr[1812]: BCDC72E20E2: removed
+Dec  9 23:12:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 23:12:40 mail postfix/submission/smtpd[1826]: 2981D9B7C38: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:12:40 mail postfix/cleanup[5172]: 2981D9B7C38: message-id=<20261209231240.2981d9b7c38@toko-sinar.example>
+Dec  9 23:12:40 mail postfix/qmgr[1812]: 2981D9B7C38: from=<kasir2@toko-sinar.example>, size=4883, nrcpt=1 (queue active)
+Dec  9 23:12:41 mail postfix/smtp[4368]: 2981D9B7C38: to=<user106@mail3.example>, relay=mx.mail3.example[198.51.100.138]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=5.7.1, status=bounced (host mx.mail3.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:12:42 mail postfix/qmgr[1812]: 2981D9B7C38: removed
+Dec  9 23:13:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:13:20 mail postfix/submission/smtpd[1826]: EE7AE906B3B: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:13:20 mail postfix/cleanup[5172]: EE7AE906B3B: message-id=<20261209231320.ee7ae906b3b@toko-sinar.example>
+Dec  9 23:13:20 mail postfix/qmgr[1812]: EE7AE906B3B: from=<kasir2@toko-sinar.example>, size=21729, nrcpt=1 (queue active)
+Dec  9 23:13:21 mail postfix/smtp[4368]: EE7AE906B3B: to=<user107@mail22.example>, relay=mx.mail22.example[198.51.100.232]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A419F53D491)
+Dec  9 23:13:22 mail postfix/qmgr[1812]: EE7AE906B3B: removed
+Dec  9 23:14:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:14:00 mail postfix/submission/smtpd[1826]: C571E275A1C: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:14:00 mail postfix/cleanup[5172]: C571E275A1C: message-id=<20261209231400.c571e275a1c@toko-sinar.example>
+Dec  9 23:14:00 mail postfix/qmgr[1812]: C571E275A1C: from=<kasir2@toko-sinar.example>, size=3336, nrcpt=1 (queue active)
+Dec  9 23:14:01 mail postfix/smtp[4368]: C571E275A1C: to=<user108@mail18.example>, relay=mx.mail18.example[198.51.100.227]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=5.7.1, status=bounced (host mx.mail18.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:14:02 mail postfix/qmgr[1812]: C571E275A1C: removed
+Dec  9 23:14:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:14:40 mail postfix/submission/smtpd[1826]: 76A8BDF1C86: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:14:40 mail postfix/cleanup[5172]: 76A8BDF1C86: message-id=<20261209231440.76a8bdf1c86@toko-sinar.example>
+Dec  9 23:14:40 mail postfix/qmgr[1812]: 76A8BDF1C86: from=<kasir2@toko-sinar.example>, size=28117, nrcpt=1 (queue active)
+Dec  9 23:14:41 mail postfix/smtp[4368]: 76A8BDF1C86: to=<user109@mail40.example>, relay=mx.mail40.example[198.51.100.176]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=5.1.1, status=bounced (host mx.mail40.example[198.51.100.9] said: 550 5.1.1 <user109@mail40.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:14:42 mail postfix/qmgr[1812]: 76A8BDF1C86: removed
+Dec  9 23:15:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:15:20 mail postfix/submission/smtpd[1826]: 5CAAD608296: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:15:20 mail postfix/cleanup[5172]: 5CAAD608296: message-id=<20261209231520.5caad608296@toko-sinar.example>
+Dec  9 23:15:20 mail postfix/qmgr[1812]: 5CAAD608296: from=<kasir2@toko-sinar.example>, size=13073, nrcpt=1 (queue active)
+Dec  9 23:15:21 mail postfix/smtp[4368]: 5CAAD608296: to=<user110@mail29.example>, relay=mx.mail29.example[198.51.100.154]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user110@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:15:22 mail postfix/qmgr[1812]: 5CAAD608296: removed
+Dec  9 23:16:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:16:00 mail postfix/submission/smtpd[1826]: B1121CEE2D9: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:16:00 mail postfix/cleanup[5172]: B1121CEE2D9: message-id=<20261209231600.b1121cee2d9@toko-sinar.example>
+Dec  9 23:16:00 mail postfix/qmgr[1812]: B1121CEE2D9: from=<kasir2@toko-sinar.example>, size=27005, nrcpt=1 (queue active)
+Dec  9 23:16:01 mail postfix/smtp[4368]: B1121CEE2D9: to=<user111@mail10.example>, relay=mx.mail10.example[198.51.100.246]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=5.1.1, status=bounced (host mx.mail10.example[198.51.100.9] said: 550 5.1.1 <user111@mail10.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:16:02 mail postfix/qmgr[1812]: B1121CEE2D9: removed
+Dec  9 23:16:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:16:40 mail postfix/submission/smtpd[1826]: 710B5EAEB2A: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:16:40 mail postfix/cleanup[5172]: 710B5EAEB2A: message-id=<20261209231640.710b5eaeb2a@toko-sinar.example>
+Dec  9 23:16:40 mail postfix/qmgr[1812]: 710B5EAEB2A: from=<kasir2@toko-sinar.example>, size=23446, nrcpt=1 (queue active)
+Dec  9 23:16:41 mail postfix/smtp[4368]: 710B5EAEB2A: to=<user112@mail38.example>, relay=mx.mail38.example[198.51.100.242]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 026084F5912)
+Dec  9 23:16:42 mail postfix/qmgr[1812]: 710B5EAEB2A: removed
+Dec  9 23:17:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:17:20 mail postfix/submission/smtpd[1826]: D8028F3AB51: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:17:20 mail postfix/cleanup[5172]: D8028F3AB51: message-id=<20261209231720.d8028f3ab51@toko-sinar.example>
+Dec  9 23:17:20 mail postfix/qmgr[1812]: D8028F3AB51: from=<kasir2@toko-sinar.example>, size=11960, nrcpt=1 (queue active)
+Dec  9 23:17:21 mail postfix/smtp[4368]: D8028F3AB51: to=<user113@mail5.example>, relay=mx.mail5.example[198.51.100.127]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:18:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:18:00 mail postfix/submission/smtpd[1826]: CAF0F81703B: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:18:00 mail postfix/cleanup[5172]: CAF0F81703B: message-id=<20261209231800.caf0f81703b@toko-sinar.example>
+Dec  9 23:18:00 mail postfix/qmgr[1812]: CAF0F81703B: from=<kasir2@toko-sinar.example>, size=29759, nrcpt=1 (queue active)
+Dec  9 23:18:01 mail postfix/smtp[4368]: CAF0F81703B: to=<user114@mail44.example>, relay=mx.mail44.example[198.51.100.232]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=5.7.1, status=bounced (host mx.mail44.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:18:02 mail postfix/qmgr[1812]: CAF0F81703B: removed
+Dec  9 23:18:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:18:40 mail postfix/submission/smtpd[1826]: 13661FE9C88: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:18:40 mail postfix/cleanup[5172]: 13661FE9C88: message-id=<20261209231840.13661fe9c88@toko-sinar.example>
+Dec  9 23:18:40 mail postfix/qmgr[1812]: 13661FE9C88: from=<kasir2@toko-sinar.example>, size=6218, nrcpt=1 (queue active)
+Dec  9 23:18:41 mail postfix/smtp[4368]: 13661FE9C88: to=<user115@mail41.example>, relay=mx.mail41.example[198.51.100.114]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=5.1.1, status=bounced (host mx.mail41.example[198.51.100.9] said: 550 5.1.1 <user115@mail41.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:18:42 mail postfix/qmgr[1812]: 13661FE9C88: removed
+Dec  9 23:19:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:19:20 mail postfix/submission/smtpd[1826]: 7509C2EFD99: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:19:20 mail postfix/cleanup[5172]: 7509C2EFD99: message-id=<20261209231920.7509c2efd99@toko-sinar.example>
+Dec  9 23:19:20 mail postfix/qmgr[1812]: 7509C2EFD99: from=<kasir2@toko-sinar.example>, size=26896, nrcpt=1 (queue active)
+Dec  9 23:19:21 mail postfix/smtp[4368]: 7509C2EFD99: to=<user116@mail23.example>, relay=mx.mail23.example[198.51.100.180]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 44D0085CFF0)
+Dec  9 23:19:22 mail postfix/qmgr[1812]: 7509C2EFD99: removed
+Dec  9 23:20:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:20:00 mail postfix/submission/smtpd[1826]: 0EC59B067CC: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:20:00 mail postfix/cleanup[5172]: 0EC59B067CC: message-id=<20261209232000.0ec59b067cc@toko-sinar.example>
+Dec  9 23:20:00 mail postfix/qmgr[1812]: 0EC59B067CC: from=<kasir2@toko-sinar.example>, size=28263, nrcpt=1 (queue active)
+Dec  9 23:20:01 mail postfix/smtp[4368]: 0EC59B067CC: to=<user117@mail28.example>, relay=mx.mail28.example[198.51.100.216]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=5.1.1, status=bounced (host mx.mail28.example[198.51.100.9] said: 550 5.1.1 <user117@mail28.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:20:02 mail postfix/qmgr[1812]: 0EC59B067CC: removed
+Dec  9 23:20:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.141]
+Dec  9 23:20:40 mail postfix/submission/smtpd[1826]: 2CB49FE4A62: client=unknown[203.0.113.141], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:20:40 mail postfix/cleanup[5172]: 2CB49FE4A62: message-id=<20261209232040.2cb49fe4a62@toko-sinar.example>
+Dec  9 23:20:40 mail postfix/qmgr[1812]: 2CB49FE4A62: from=<kasir2@toko-sinar.example>, size=2552, nrcpt=1 (queue active)
+Dec  9 23:20:41 mail postfix/smtp[4368]: 2CB49FE4A62: to=<user118@mail1.example>, relay=mx.mail1.example[198.51.100.137]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=5.1.1, status=bounced (host mx.mail1.example[198.51.100.9] said: 550 5.1.1 <user118@mail1.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:20:42 mail postfix/qmgr[1812]: 2CB49FE4A62: removed
+Dec  9 23:21:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:21:20 mail postfix/submission/smtpd[1826]: C890052D578: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:21:20 mail postfix/cleanup[5172]: C890052D578: message-id=<20261209232120.c890052d578@toko-sinar.example>
+Dec  9 23:21:20 mail postfix/qmgr[1812]: C890052D578: from=<kasir2@toko-sinar.example>, size=13433, nrcpt=1 (queue active)
+Dec  9 23:21:21 mail postfix/smtp[4368]: C890052D578: to=<user119@mail25.example>, relay=mx.mail25.example[198.51.100.97]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=5.1.1, status=bounced (host mx.mail25.example[198.51.100.9] said: 550 5.1.1 <user119@mail25.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:21:22 mail postfix/qmgr[1812]: C890052D578: removed
+Dec  9 23:22:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:22:00 mail postfix/submission/smtpd[1826]: 3332BE09238: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:22:00 mail postfix/cleanup[5172]: 3332BE09238: message-id=<20261209232200.3332be09238@toko-sinar.example>
+Dec  9 23:22:00 mail postfix/qmgr[1812]: 3332BE09238: from=<kasir2@toko-sinar.example>, size=9616, nrcpt=1 (queue active)
+Dec  9 23:22:01 mail postfix/smtp[4368]: 3332BE09238: to=<user120@mail44.example>, relay=mx.mail44.example[198.51.100.5]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=5.1.1, status=bounced (host mx.mail44.example[198.51.100.9] said: 550 5.1.1 <user120@mail44.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:22:02 mail postfix/qmgr[1812]: 3332BE09238: removed
+Dec  9 23:22:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:22:40 mail postfix/submission/smtpd[1826]: 2B0B10771C7: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:22:40 mail postfix/cleanup[5172]: 2B0B10771C7: message-id=<20261209232240.2b0b10771c7@toko-sinar.example>
+Dec  9 23:22:40 mail postfix/qmgr[1812]: 2B0B10771C7: from=<kasir2@toko-sinar.example>, size=9008, nrcpt=1 (queue active)
+Dec  9 23:22:41 mail postfix/smtp[4368]: 2B0B10771C7: to=<user121@mail40.example>, relay=mx.mail40.example[198.51.100.128]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:23:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:23:20 mail postfix/submission/smtpd[1826]: EF4CF445D9D: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:23:20 mail postfix/cleanup[5172]: EF4CF445D9D: message-id=<20261209232320.ef4cf445d9d@toko-sinar.example>
+Dec  9 23:23:20 mail postfix/qmgr[1812]: EF4CF445D9D: from=<kasir2@toko-sinar.example>, size=25062, nrcpt=1 (queue active)
+Dec  9 23:23:21 mail postfix/smtp[4368]: EF4CF445D9D: to=<user122@mail23.example>, relay=mx.mail23.example[198.51.100.164]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 8E18BF061EE)
+Dec  9 23:23:22 mail postfix/qmgr[1812]: EF4CF445D9D: removed
+Dec  9 23:24:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:24:00 mail postfix/submission/smtpd[1826]: EC1D00B14BD: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:24:00 mail postfix/cleanup[5172]: EC1D00B14BD: message-id=<20261209232400.ec1d00b14bd@toko-sinar.example>
+Dec  9 23:24:00 mail postfix/qmgr[1812]: EC1D00B14BD: from=<kasir2@toko-sinar.example>, size=6832, nrcpt=1 (queue active)
+Dec  9 23:24:01 mail postfix/smtp[4368]: EC1D00B14BD: to=<user123@mail15.example>, relay=mx.mail15.example[198.51.100.136]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5AA9F38CBCB)
+Dec  9 23:24:02 mail postfix/qmgr[1812]: EC1D00B14BD: removed
+Dec  9 23:24:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:24:40 mail postfix/submission/smtpd[1826]: 557B251F0E8: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:24:40 mail postfix/cleanup[5172]: 557B251F0E8: message-id=<20261209232440.557b251f0e8@toko-sinar.example>
+Dec  9 23:24:40 mail postfix/qmgr[1812]: 557B251F0E8: from=<kasir2@toko-sinar.example>, size=14423, nrcpt=1 (queue active)
+Dec  9 23:24:41 mail postfix/smtp[4368]: 557B251F0E8: to=<user124@mail39.example>, relay=mx.mail39.example[198.51.100.77]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 0E093DF5049)
+Dec  9 23:24:42 mail postfix/qmgr[1812]: 557B251F0E8: removed
+Dec  9 23:25:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:25:20 mail postfix/submission/smtpd[1826]: 1DB1E241B48: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:25:20 mail postfix/cleanup[5172]: 1DB1E241B48: message-id=<20261209232520.1db1e241b48@toko-sinar.example>
+Dec  9 23:25:20 mail postfix/qmgr[1812]: 1DB1E241B48: from=<kasir2@toko-sinar.example>, size=5737, nrcpt=1 (queue active)
+Dec  9 23:25:21 mail postfix/smtp[4368]: 1DB1E241B48: to=<user125@mail19.example>, relay=mx.mail19.example[198.51.100.244]:25, delay=0.8, delays=0.05/0.01/0.4/0.4, dsn=5.7.1, status=bounced (host mx.mail19.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:25:22 mail postfix/qmgr[1812]: 1DB1E241B48: removed
+Dec  9 23:26:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:26:00 mail postfix/submission/smtpd[1826]: C02C5F72848: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:26:00 mail postfix/cleanup[5172]: C02C5F72848: message-id=<20261209232600.c02c5f72848@toko-sinar.example>
+Dec  9 23:26:00 mail postfix/qmgr[1812]: C02C5F72848: from=<kasir2@toko-sinar.example>, size=16151, nrcpt=1 (queue active)
+Dec  9 23:26:01 mail postfix/smtp[4368]: C02C5F72848: to=<user126@mail22.example>, relay=mx.mail22.example[198.51.100.135]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 841787FE720)
+Dec  9 23:26:02 mail postfix/qmgr[1812]: C02C5F72848: removed
+Dec  9 23:26:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:26:40 mail postfix/submission/smtpd[1826]: 63E4064623C: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:26:40 mail postfix/cleanup[5172]: 63E4064623C: message-id=<20261209232640.63e4064623c@toko-sinar.example>
+Dec  9 23:26:40 mail postfix/qmgr[1812]: 63E4064623C: from=<kasir2@toko-sinar.example>, size=4203, nrcpt=1 (queue active)
+Dec  9 23:26:41 mail postfix/smtp[4368]: 63E4064623C: to=<user127@mail7.example>, relay=mx.mail7.example[198.51.100.68]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=5.7.1, status=bounced (host mx.mail7.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:26:42 mail postfix/qmgr[1812]: 63E4064623C: removed
+Dec  9 23:27:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:27:20 mail postfix/submission/smtpd[1826]: CD46DDFBC71: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:27:20 mail postfix/cleanup[5172]: CD46DDFBC71: message-id=<20261209232720.cd46ddfbc71@toko-sinar.example>
+Dec  9 23:27:20 mail postfix/qmgr[1812]: CD46DDFBC71: from=<kasir2@toko-sinar.example>, size=19983, nrcpt=1 (queue active)
+Dec  9 23:27:21 mail postfix/smtp[4368]: CD46DDFBC71: to=<user128@mail14.example>, relay=mx.mail14.example[198.51.100.209]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=5.7.1, status=bounced (host mx.mail14.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:27:22 mail postfix/qmgr[1812]: CD46DDFBC71: removed
+Dec  9 23:28:00 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:28:00 mail postfix/submission/smtpd[1826]: A3EE225E7B4: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:28:00 mail postfix/cleanup[5172]: A3EE225E7B4: message-id=<20261209232800.a3ee225e7b4@toko-sinar.example>
+Dec  9 23:28:00 mail postfix/qmgr[1812]: A3EE225E7B4: from=<kasir2@toko-sinar.example>, size=15322, nrcpt=1 (queue active)
+Dec  9 23:28:01 mail postfix/smtp[4368]: A3EE225E7B4: to=<user129@mail27.example>, relay=mx.mail27.example[198.51.100.92]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 0DEFB29300A)
+Dec  9 23:28:02 mail postfix/qmgr[1812]: A3EE225E7B4: removed
+Dec  9 23:28:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:28:40 mail postfix/submission/smtpd[1826]: ADA80F44833: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:28:40 mail postfix/cleanup[5172]: ADA80F44833: message-id=<20261209232840.ada80f44833@toko-sinar.example>
+Dec  9 23:28:40 mail postfix/qmgr[1812]: ADA80F44833: from=<kasir2@toko-sinar.example>, size=28333, nrcpt=1 (queue active)
+Dec  9 23:28:41 mail postfix/smtp[4368]: ADA80F44833: to=<user130@mail26.example>, relay=mx.mail26.example[198.51.100.173]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=5.7.1, status=bounced (host mx.mail26.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:28:42 mail postfix/qmgr[1812]: ADA80F44833: removed
+Dec  9 23:29:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:29:20 mail postfix/submission/smtpd[1826]: 9789B8B4D03: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:29:20 mail postfix/cleanup[5172]: 9789B8B4D03: message-id=<20261209232920.9789b8b4d03@toko-sinar.example>
+Dec  9 23:29:20 mail postfix/qmgr[1812]: 9789B8B4D03: from=<kasir2@toko-sinar.example>, size=14434, nrcpt=1 (queue active)
+Dec  9 23:29:21 mail postfix/smtp[4368]: 9789B8B4D03: to=<user131@mail12.example>, relay=mx.mail12.example[198.51.100.72]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A2D90FB66BA)
+Dec  9 23:29:22 mail postfix/qmgr[1812]: 9789B8B4D03: removed
+Dec  9 23:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec  9 23:30:00 mail postfix/submission/smtpd[1826]: 5916264AD1C: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec  9 23:30:00 mail postfix/cleanup[5172]: 5916264AD1C: message-id=<20261209233000.5916264ad1c@toko-sinar.example>
+Dec  9 23:30:00 mail postfix/qmgr[1812]: 5916264AD1C: from=<sari@toko-sinar.example>, size=26116, nrcpt=1 (queue active)
+Dec  9 23:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:30:00 mail postfix/submission/smtpd[1826]: DB502C8C3F1: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:30:00 mail postfix/cleanup[5172]: DB502C8C3F1: message-id=<20261209233000.db502c8c3f1@toko-sinar.example>
+Dec  9 23:30:00 mail postfix/qmgr[1812]: DB502C8C3F1: from=<kasir2@toko-sinar.example>, size=4437, nrcpt=1 (queue active)
+Dec  9 23:30:01 mail postfix/smtp[4368]: 5916264AD1C: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 114FA7F21CE)
+Dec  9 23:30:01 mail postfix/smtp[4368]: DB502C8C3F1: to=<user132@mail29.example>, relay=mx.mail29.example[198.51.100.178]:25, delay=2.7, delays=0.05/0.01/1.4/1.4, dsn=5.1.1, status=bounced (host mx.mail29.example[198.51.100.9] said: 550 5.1.1 <user132@mail29.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:30:02 mail postfix/qmgr[1812]: 5916264AD1C: removed
+Dec  9 23:30:02 mail postfix/qmgr[1812]: DB502C8C3F1: removed
+Dec  9 23:30:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:30:40 mail postfix/submission/smtpd[1826]: 609CEF7B97B: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:30:40 mail postfix/cleanup[5172]: 609CEF7B97B: message-id=<20261209233040.609cef7b97b@toko-sinar.example>
+Dec  9 23:30:40 mail postfix/qmgr[1812]: 609CEF7B97B: from=<kasir2@toko-sinar.example>, size=28984, nrcpt=1 (queue active)
+Dec  9 23:30:41 mail postfix/smtp[4368]: 609CEF7B97B: to=<user133@mail9.example>, relay=mx.mail9.example[198.51.100.75]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:31:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:31:20 mail postfix/submission/smtpd[1826]: E4A5FB3A572: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:31:20 mail postfix/cleanup[5172]: E4A5FB3A572: message-id=<20261209233120.e4a5fb3a572@toko-sinar.example>
+Dec  9 23:31:20 mail postfix/qmgr[1812]: E4A5FB3A572: from=<kasir2@toko-sinar.example>, size=28645, nrcpt=1 (queue active)
+Dec  9 23:31:21 mail postfix/smtp[4368]: E4A5FB3A572: to=<user134@mail7.example>, relay=mx.mail7.example[198.51.100.86]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=5.1.1, status=bounced (host mx.mail7.example[198.51.100.9] said: 550 5.1.1 <user134@mail7.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:31:22 mail postfix/qmgr[1812]: E4A5FB3A572: removed
+Dec  9 23:32:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:32:00 mail postfix/submission/smtpd[1826]: 345967C799B: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:32:00 mail postfix/cleanup[5172]: 345967C799B: message-id=<20261209233200.345967c799b@toko-sinar.example>
+Dec  9 23:32:00 mail postfix/qmgr[1812]: 345967C799B: from=<kasir2@toko-sinar.example>, size=21096, nrcpt=1 (queue active)
+Dec  9 23:32:01 mail postfix/smtp[4368]: 345967C799B: to=<user135@mail35.example>, relay=mx.mail35.example[198.51.100.115]:25, delay=2.0, delays=0.05/0.01/1.0/1.0, dsn=5.7.1, status=bounced (host mx.mail35.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:32:02 mail postfix/qmgr[1812]: 345967C799B: removed
+Dec  9 23:32:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:32:40 mail postfix/submission/smtpd[1826]: 5DFE1BCEE5C: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:32:40 mail postfix/cleanup[5172]: 5DFE1BCEE5C: message-id=<20261209233240.5dfe1bcee5c@toko-sinar.example>
+Dec  9 23:32:40 mail postfix/qmgr[1812]: 5DFE1BCEE5C: from=<kasir2@toko-sinar.example>, size=8906, nrcpt=1 (queue active)
+Dec  9 23:32:41 mail postfix/smtp[4368]: 5DFE1BCEE5C: to=<user136@mail21.example>, relay=mx.mail21.example[198.51.100.58]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=5.1.1, status=bounced (host mx.mail21.example[198.51.100.9] said: 550 5.1.1 <user136@mail21.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:32:42 mail postfix/qmgr[1812]: 5DFE1BCEE5C: removed
+Dec  9 23:33:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:33:20 mail postfix/submission/smtpd[1826]: 677FDEC8092: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:33:20 mail postfix/cleanup[5172]: 677FDEC8092: message-id=<20261209233320.677fdec8092@toko-sinar.example>
+Dec  9 23:33:20 mail postfix/qmgr[1812]: 677FDEC8092: from=<kasir2@toko-sinar.example>, size=10957, nrcpt=1 (queue active)
+Dec  9 23:33:21 mail postfix/smtp[4368]: 677FDEC8092: to=<user137@mail7.example>, relay=mx.mail7.example[198.51.100.6]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as C751E0E3946)
+Dec  9 23:33:22 mail postfix/qmgr[1812]: 677FDEC8092: removed
+Dec  9 23:34:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:34:00 mail postfix/submission/smtpd[1826]: A02E727EB82: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:34:00 mail postfix/cleanup[5172]: A02E727EB82: message-id=<20261209233400.a02e727eb82@toko-sinar.example>
+Dec  9 23:34:00 mail postfix/qmgr[1812]: A02E727EB82: from=<kasir2@toko-sinar.example>, size=23511, nrcpt=1 (queue active)
+Dec  9 23:34:01 mail postfix/smtp[4368]: A02E727EB82: to=<user138@mail12.example>, relay=mx.mail12.example[198.51.100.20]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 938F9B54D7F)
+Dec  9 23:34:02 mail postfix/qmgr[1812]: A02E727EB82: removed
+Dec  9 23:34:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:34:40 mail postfix/submission/smtpd[1826]: 7637C3B6532: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:34:40 mail postfix/cleanup[5172]: 7637C3B6532: message-id=<20261209233440.7637c3b6532@toko-sinar.example>
+Dec  9 23:34:40 mail postfix/qmgr[1812]: 7637C3B6532: from=<kasir2@toko-sinar.example>, size=11388, nrcpt=1 (queue active)
+Dec  9 23:34:41 mail postfix/smtp[4368]: 7637C3B6532: to=<user139@mail4.example>, relay=mx.mail4.example[198.51.100.65]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=5.1.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 550 5.1.1 <user139@mail4.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:34:42 mail postfix/qmgr[1812]: 7637C3B6532: removed
+Dec  9 23:35:20 mail postfix/submission/smtpd[1826]: connect from unknown[198.51.100.233]
+Dec  9 23:35:20 mail postfix/submission/smtpd[1826]: 752F7E7B3BD: client=unknown[198.51.100.233], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:35:20 mail postfix/cleanup[5172]: 752F7E7B3BD: message-id=<20261209233520.752f7e7b3bd@toko-sinar.example>
+Dec  9 23:35:20 mail postfix/qmgr[1812]: 752F7E7B3BD: from=<kasir2@toko-sinar.example>, size=27436, nrcpt=1 (queue active)
+Dec  9 23:35:21 mail postfix/smtp[4368]: 752F7E7B3BD: to=<user140@mail45.example>, relay=mx.mail45.example[198.51.100.164]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 66E677EB423)
+Dec  9 23:35:22 mail postfix/qmgr[1812]: 752F7E7B3BD: removed
+Dec  9 23:36:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:36:00 mail postfix/submission/smtpd[1826]: F957257665B: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:36:00 mail postfix/cleanup[5172]: F957257665B: message-id=<20261209233600.f957257665b@toko-sinar.example>
+Dec  9 23:36:00 mail postfix/qmgr[1812]: F957257665B: from=<kasir2@toko-sinar.example>, size=16881, nrcpt=1 (queue active)
+Dec  9 23:36:01 mail postfix/smtp[4368]: F957257665B: to=<user141@mail37.example>, relay=mx.mail37.example[198.51.100.82]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as CE9EE9B01B3)
+Dec  9 23:36:02 mail postfix/qmgr[1812]: F957257665B: removed
+Dec  9 23:36:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.140]
+Dec  9 23:36:40 mail postfix/submission/smtpd[1826]: 04983E9D05A: client=unknown[203.0.113.140], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:36:40 mail postfix/cleanup[5172]: 04983E9D05A: message-id=<20261209233640.04983e9d05a@toko-sinar.example>
+Dec  9 23:36:40 mail postfix/qmgr[1812]: 04983E9D05A: from=<kasir2@toko-sinar.example>, size=4145, nrcpt=1 (queue active)
+Dec  9 23:36:41 mail postfix/smtp[4368]: 04983E9D05A: to=<user142@mail27.example>, relay=mx.mail27.example[198.51.100.57]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=5.7.1, status=bounced (host mx.mail27.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:36:42 mail postfix/qmgr[1812]: 04983E9D05A: removed
+Dec  9 23:37:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:37:20 mail postfix/submission/smtpd[1826]: 6FB95A731B5: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:37:20 mail postfix/cleanup[5172]: 6FB95A731B5: message-id=<20261209233720.6fb95a731b5@toko-sinar.example>
+Dec  9 23:37:20 mail postfix/qmgr[1812]: 6FB95A731B5: from=<kasir2@toko-sinar.example>, size=23201, nrcpt=1 (queue active)
+Dec  9 23:37:21 mail postfix/smtp[4368]: 6FB95A731B5: to=<user143@mail20.example>, relay=mx.mail20.example[198.51.100.231]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 8215563DD2B)
+Dec  9 23:37:22 mail postfix/qmgr[1812]: 6FB95A731B5: removed
+Dec  9 23:38:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.102]
+Dec  9 23:38:00 mail postfix/submission/smtpd[1826]: 8659B3DC733: client=unknown[203.0.113.102], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:38:00 mail postfix/cleanup[5172]: 8659B3DC733: message-id=<20261209233800.8659b3dc733@toko-sinar.example>
+Dec  9 23:38:00 mail postfix/qmgr[1812]: 8659B3DC733: from=<kasir2@toko-sinar.example>, size=26067, nrcpt=1 (queue active)
+Dec  9 23:38:01 mail postfix/smtp[4368]: 8659B3DC733: to=<user144@mail21.example>, relay=mx.mail21.example[198.51.100.42]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=5.7.1, status=bounced (host mx.mail21.example[198.51.100.9] said: 554 5.7.1 Service unavailable; Client host [198.51.100.20] blocked using zen.spamhaus.org (in reply to RCPT TO command))
+Dec  9 23:38:02 mail postfix/qmgr[1812]: 8659B3DC733: removed
+Dec  9 23:38:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.190]
+Dec  9 23:38:40 mail postfix/submission/smtpd[1826]: AB36304DA83: client=unknown[203.0.113.190], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:38:40 mail postfix/cleanup[5172]: AB36304DA83: message-id=<20261209233840.ab36304da83@toko-sinar.example>
+Dec  9 23:38:40 mail postfix/qmgr[1812]: AB36304DA83: from=<kasir2@toko-sinar.example>, size=15690, nrcpt=1 (queue active)
+Dec  9 23:38:41 mail postfix/smtp[4368]: AB36304DA83: to=<user145@mail42.example>, relay=mx.mail42.example[198.51.100.3]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:39:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 23:39:20 mail postfix/submission/smtpd[1826]: 0080AEDC860: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:39:20 mail postfix/cleanup[5172]: 0080AEDC860: message-id=<20261209233920.0080aedc860@toko-sinar.example>
+Dec  9 23:39:20 mail postfix/qmgr[1812]: 0080AEDC860: from=<kasir2@toko-sinar.example>, size=18756, nrcpt=1 (queue active)
+Dec  9 23:39:21 mail postfix/smtp[4368]: 0080AEDC860: to=<user146@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c0080)
+Dec  9 23:39:22 mail postfix/qmgr[1812]: 0080AEDC860: removed
+Dec  9 23:40:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.160]
+Dec  9 23:40:00 mail postfix/submission/smtpd[1826]: 88BA5E2536E: client=unknown[203.0.113.160], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:40:00 mail postfix/cleanup[5172]: 88BA5E2536E: message-id=<20261209234000.88ba5e2536e@toko-sinar.example>
+Dec  9 23:40:00 mail postfix/qmgr[1812]: 88BA5E2536E: from=<kasir2@toko-sinar.example>, size=29608, nrcpt=1 (queue active)
+Dec  9 23:40:01 mail postfix/smtp[4368]: 88BA5E2536E: to=<user147@mail31.example>, relay=mx.mail31.example[198.51.100.95]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=4.7.28, status=deferred (host gmail-smtp-in.l.google.com[192.0.2.26] said: 421-4.7.28 Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. - gsmtp (in reply to end of DATA command))
+Dec  9 23:40:40 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.101]
+Dec  9 23:40:40 mail postfix/submission/smtpd[1826]: EECA380432E: client=unknown[203.0.113.101], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:40:40 mail postfix/cleanup[5172]: EECA380432E: message-id=<20261209234040.eeca380432e@toko-sinar.example>
+Dec  9 23:40:40 mail postfix/qmgr[1812]: EECA380432E: from=<kasir2@toko-sinar.example>, size=26781, nrcpt=1 (queue active)
+Dec  9 23:40:41 mail postfix/smtp[4368]: EECA380432E: to=<user148@mail27.example>, relay=mx.mail27.example[198.51.100.200]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 15A4DA413A1)
+Dec  9 23:40:42 mail postfix/qmgr[1812]: EECA380432E: removed
+Dec  9 23:41:20 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.177]
+Dec  9 23:41:20 mail postfix/submission/smtpd[1826]: 9BC31C585A3: client=unknown[203.0.113.177], sasl_method=PLAIN, sasl_username=kasir2@toko-sinar.example
+Dec  9 23:41:20 mail postfix/cleanup[5172]: 9BC31C585A3: message-id=<20261209234120.9bc31c585a3@toko-sinar.example>
+Dec  9 23:41:20 mail postfix/qmgr[1812]: 9BC31C585A3: from=<kasir2@toko-sinar.example>, size=25530, nrcpt=1 (queue active)
+Dec  9 23:41:21 mail postfix/smtp[4368]: 9BC31C585A3: to=<user149@mail4.example>, relay=mx.mail4.example[198.51.100.104]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=5.1.1, status=bounced (host mx.mail4.example[198.51.100.9] said: 550 5.1.1 <user149@mail4.example>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec  9 23:41:22 mail postfix/qmgr[1812]: 9BC31C585A3: removed
+Dec 10 00:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 00:00:00 mail postfix/submission/smtpd[1826]: CCDB45094D2: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 00:00:00 mail postfix/cleanup[5172]: CCDB45094D2: message-id=<20261210000000.ccdb45094d2@toko-sinar.example>
+Dec 10 00:00:00 mail postfix/qmgr[1812]: CCDB45094D2: from=<sari@toko-sinar.example>, size=24963, nrcpt=1 (queue active)
+Dec 10 00:00:01 mail postfix/smtp[4368]: CCDB45094D2: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5C644D9B9A4)
+Dec 10 00:00:02 mail postfix/qmgr[1812]: CCDB45094D2: removed
+Dec 10 00:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 00:30:00 mail postfix/submission/smtpd[1826]: 8BBBF1B9CEC: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 00:30:00 mail postfix/cleanup[5172]: 8BBBF1B9CEC: message-id=<20261210003000.8bbbf1b9cec@toko-sinar.example>
+Dec 10 00:30:00 mail postfix/qmgr[1812]: 8BBBF1B9CEC: from=<sari@toko-sinar.example>, size=3128, nrcpt=1 (queue active)
+Dec 10 00:30:01 mail postfix/smtp[4368]: 8BBBF1B9CEC: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as B153216046B)
+Dec 10 00:30:02 mail postfix/qmgr[1812]: 8BBBF1B9CEC: removed
+Dec 10 01:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 01:00:00 mail postfix/submission/smtpd[1826]: 7ED1CB510E7: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 01:00:00 mail postfix/cleanup[5172]: 7ED1CB510E7: message-id=<20261210010000.7ed1cb510e7@toko-sinar.example>
+Dec 10 01:00:00 mail postfix/qmgr[1812]: 7ED1CB510E7: from=<sari@toko-sinar.example>, size=27448, nrcpt=1 (queue active)
+Dec 10 01:00:01 mail postfix/smtp[4368]: 7ED1CB510E7: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as FBFAA0AEBC8)
+Dec 10 01:00:02 mail postfix/qmgr[1812]: 7ED1CB510E7: removed
+Dec 10 01:30:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 01:30:00 mail postfix/submission/smtpd[1826]: D9EAA64D218: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 01:30:00 mail postfix/cleanup[5172]: D9EAA64D218: message-id=<20261210013000.d9eaa64d218@toko-sinar.example>
+Dec 10 01:30:00 mail postfix/qmgr[1812]: D9EAA64D218: from=<sari@toko-sinar.example>, size=2326, nrcpt=1 (queue active)
+Dec 10 01:30:01 mail postfix/smtp[4368]: D9EAA64D218: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cd9ea)
+Dec 10 01:30:02 mail postfix/qmgr[1812]: D9EAA64D218: removed

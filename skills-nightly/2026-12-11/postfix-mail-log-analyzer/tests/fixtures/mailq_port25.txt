@@ -1,0 +1,50 @@
+-Queue ID-  --Size-- ----Arrival Time---- -Sender/Recipient-------
+F4399CD46D6     4374 Thu Dec 10 09:00:03  noreply@toko-sinar.example
+(connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+                                         budi.santoso@gmail.com
+
+6A4FB4298B9     5352 Thu Dec 10 09:07:03  noreply@toko-sinar.example
+(connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+                                         rina.wulandari@gmail.com
+
+B8954659FFB     4231 Thu Dec 10 09:14:03  noreply@toko-sinar.example
+(connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+                                         andi.pratama@yahoo.co.id
+
+CF6CA29F77F     8366 Thu Dec 10 09:21:03  noreply@toko-sinar.example
+(connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+                                         dewi.lestari@outlook.com
+
+829B607E9CA     4229 Thu Dec 10 09:28:03  noreply@toko-sinar.example
+(connect to mx.cv-maju-jaya.example[198.51.100.44]:25: Connection timed out)
+                                         purchasing@cv-maju-jaya.example
+
+6E4D252898E     7174 Thu Dec 10 09:35:03  noreply@toko-sinar.example
+(connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+                                         agus.salim@gmail.com
+
+787107DC66A     6384 Thu Dec 10 09:42:03  noreply@toko-sinar.example
+(connect to mta5.am0.yahoodns.net[192.0.2.71]:25: Connection timed out)
+                                         maya.sari@yahoo.co.id
+
+7872BE8BDB9     7015 Thu Dec 10 09:49:03  noreply@toko-sinar.example
+(connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+                                         fajar.nugroho@gmail.com
+
+921C9C24CBF     8764 Thu Dec 10 09:56:03  noreply@toko-sinar.example
+(connect to mail.pt-sumber-rejeki.example[198.51.100.61]:25: Connection timed out)
+                                         admin@pt-sumber-rejeki.example
+
+6716310A801     6844 Thu Dec 10 10:03:03  noreply@toko-sinar.example
+(connect to hotmail-com.olc.protection.outlook.com[192.0.2.111]:25: Connection timed out)
+                                         siti.rahma@hotmail.com
+
+7FE770B4A34     8934 Thu Dec 10 10:10:03  noreply@toko-sinar.example
+(connect to gmail-smtp-in.l.google.com[192.0.2.26]:25: Connection timed out)
+                                         eko.prasetyo@gmail.com
+
+DF90079F78B     3844 Thu Dec 10 10:17:03  noreply@toko-sinar.example
+(connect to outlook-com.olc.protection.outlook.com[192.0.2.110]:25: Connection timed out)
+                                         lina.marlina@outlook.com
+
+-- 72 Kbytes in 12 Requests.

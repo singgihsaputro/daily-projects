@@ -1,0 +1,6 @@
+FATAL EXCEPTION: main
+Process: com.tokosinar.kasir, PID: 9921
+android.database.sqlite.SQLiteException: duplicate column name: discount_percent (code 1 SQLITE_ERROR): , while compiling: ALTER TABLE products ADD COLUMN discount_percent INTEGER NOT NULL DEFAULT 0
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at com.tokosinar.kasir.data.MigrationsKt$MIGRATION_2_3$1.migrate(Migrations.kt:14)
+	at androidx.room.RoomOpenHelper.onUpgrade(RoomOpenHelper.kt:93)

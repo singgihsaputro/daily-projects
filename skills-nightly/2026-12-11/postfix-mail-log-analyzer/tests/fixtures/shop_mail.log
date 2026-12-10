@@ -1,0 +1,556 @@
+2026-12-10T08:00:44.836135+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T08:00:44.342586+07:00 mail postfix/submission/smtpd[1826]: 4439241ECC7: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T08:00:44.305873+07:00 mail postfix/cleanup[5172]: 4439241ECC7: message-id=<20261210080044.4439241ecc7@toko-sinar.example>
+2026-12-10T08:00:44.637242+07:00 mail postfix/qmgr[1812]: 4439241ECC7: from=<gudang@toko-sinar.example>, size=29559, nrcpt=1 (queue active)
+2026-12-10T08:00:46.505796+07:00 mail postfix/smtp[4368]: 4439241ECC7: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c4439)
+2026-12-10T08:00:47.976242+07:00 mail postfix/qmgr[1812]: 4439241ECC7: removed
+2026-12-10T08:09:47.828586+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T08:09:47.352396+07:00 mail postfix/submission/smtpd[1826]: B28BC1046B8: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T08:09:47.989628+07:00 mail postfix/cleanup[5172]: B28BC1046B8: message-id=<20261210080947.b28bc1046b8@toko-sinar.example>
+2026-12-10T08:09:47.087318+07:00 mail postfix/qmgr[1812]: B28BC1046B8: from=<gudang@toko-sinar.example>, size=19428, nrcpt=1 (queue active)
+2026-12-10T08:09:49.790170+07:00 mail postfix/smtp[4368]: B28BC1046B8: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 005F4A234C1)
+2026-12-10T08:09:50.945038+07:00 mail postfix/qmgr[1812]: B28BC1046B8: removed
+2026-12-10T08:18:39.135548+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T08:18:39.378968+07:00 mail postfix/submission/smtpd[1826]: 734D5A34769: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T08:18:39.715935+07:00 mail postfix/cleanup[5172]: 734D5A34769: message-id=<20261210081839.734d5a34769@toko-sinar.example>
+2026-12-10T08:18:39.112362+07:00 mail postfix/qmgr[1812]: 734D5A34769: from=<sari@toko-sinar.example>, size=18081, nrcpt=1 (queue active)
+2026-12-10T08:18:41.176128+07:00 mail postfix/smtp[4368]: 734D5A34769: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as ED97AE97693)
+2026-12-10T08:18:42.626063+07:00 mail postfix/qmgr[1812]: 734D5A34769: removed
+2026-12-10T08:27:44.190536+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T08:27:44.901260+07:00 mail postfix/submission/smtpd[1826]: 50251BCD8B8: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T08:27:44.764045+07:00 mail postfix/cleanup[5172]: 50251BCD8B8: message-id=<20261210082744.50251bcd8b8@toko-sinar.example>
+2026-12-10T08:27:44.738907+07:00 mail postfix/qmgr[1812]: 50251BCD8B8: from=<budi@toko-sinar.example>, size=14510, nrcpt=1 (queue active)
+2026-12-10T08:27:46.295084+07:00 mail postfix/smtp[4368]: 50251BCD8B8: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c5025)
+2026-12-10T08:27:47.731661+07:00 mail postfix/qmgr[1812]: 50251BCD8B8: removed
+2026-12-10T08:30:00.398785+07:00 mail postfix/pickup[1031]: 84FA9BDCC4F: uid=33 from=<putri.ayu@gmail.com>
+2026-12-10T08:30:00.550568+07:00 mail postfix/cleanup[5172]: 84FA9BDCC4F: message-id=<20261210083000.84fa9bdcc4f@toko-sinar.example>
+2026-12-10T08:30:00.508385+07:00 mail postfix/qmgr[1812]: 84FA9BDCC4F: from=<putri.ayu@gmail.com>, size=18635, nrcpt=1 (queue active)
+2026-12-10T08:30:02.307901+07:00 mail postfix/smtp[4368]: 84FA9BDCC4F: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T08:30:03.728805+07:00 mail postfix/bounce[5679]: 84FA9BDCC4F: sender non-delivery notification: DA4CFD5A26A
+2026-12-10T08:30:03.530273+07:00 mail postfix/qmgr[1812]: 84FA9BDCC4F: removed
+2026-12-10T08:36:27.478919+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T08:36:27.053899+07:00 mail postfix/submission/smtpd[1826]: 45F01620AC5: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T08:36:27.934323+07:00 mail postfix/cleanup[5172]: 45F01620AC5: message-id=<20261210083627.45f01620ac5@toko-sinar.example>
+2026-12-10T08:36:27.662606+07:00 mail postfix/qmgr[1812]: 45F01620AC5: from=<sari@toko-sinar.example>, size=7110, nrcpt=1 (queue active)
+2026-12-10T08:36:29.437541+07:00 mail postfix/smtp[4368]: 45F01620AC5: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.4, delays=0.05/0.01/0.2/0.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 150D2FB4C9B)
+2026-12-10T08:36:30.148706+07:00 mail postfix/qmgr[1812]: 45F01620AC5: removed
+2026-12-10T08:45:00.968677+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T08:45:00.134108+07:00 mail postfix/submission/smtpd[1826]: 9D99353A326: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T08:45:00.588501+07:00 mail postfix/cleanup[5172]: 9D99353A326: message-id=<20261210084500.9d99353a326@toko-sinar.example>
+2026-12-10T08:45:00.929309+07:00 mail postfix/qmgr[1812]: 9D99353A326: from=<budi@toko-sinar.example>, size=16259, nrcpt=1 (queue active)
+2026-12-10T08:45:02.581923+07:00 mail postfix/smtp[4368]: 9D99353A326: to=<dian.pertiwi@gmail.com>, relay=gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=5.7.25, status=bounced (host gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a] said: 550-5.7.25 [2001:db8:a1::25] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records. - gsmtp (in reply to end of DATA command))
+2026-12-10T08:45:03.143348+07:00 mail postfix/qmgr[1812]: 9D99353A326: removed
+2026-12-10T08:45:09.880410+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T08:45:09.311859+07:00 mail postfix/submission/smtpd[1826]: 2B9404C75EA: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T08:45:09.881269+07:00 mail postfix/cleanup[5172]: 2B9404C75EA: message-id=<20261210084509.2b9404c75ea@toko-sinar.example>
+2026-12-10T08:45:09.293992+07:00 mail postfix/qmgr[1812]: 2B9404C75EA: from=<budi@toko-sinar.example>, size=27148, nrcpt=1 (queue active)
+2026-12-10T08:45:11.896529+07:00 mail postfix/smtp[4368]: 2B9404C75EA: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 7AAE2114F2C)
+2026-12-10T08:45:12.364063+07:00 mail postfix/qmgr[1812]: 2B9404C75EA: removed
+2026-12-10T08:50:00.594822+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[192.0.2.200]: 554 5.7.1 <spam0@victim.example>: Relay access denied; from=<promo@bulk-sender.example> to=<spam0@victim.example> proto=ESMTP helo=<ylmf-pc>
+2026-12-10T08:54:43.213542+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T08:54:43.677826+07:00 mail postfix/submission/smtpd[1826]: 4A5E3551288: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T08:54:43.279639+07:00 mail postfix/cleanup[5172]: 4A5E3551288: message-id=<20261210085443.4a5e3551288@toko-sinar.example>
+2026-12-10T08:54:43.767730+07:00 mail postfix/qmgr[1812]: 4A5E3551288: from=<gudang@toko-sinar.example>, size=13057, nrcpt=1 (queue active)
+2026-12-10T08:54:45.826808+07:00 mail postfix/smtp[4368]: 4A5E3551288: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5F635A75214)
+2026-12-10T08:54:46.023481+07:00 mail postfix/qmgr[1812]: 4A5E3551288: removed
+2026-12-10T09:00:00.735000+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T09:00:00.180463+07:00 mail postfix/submission/smtpd[1826]: 2A3267EE0BD: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T09:00:00.456429+07:00 mail postfix/cleanup[5172]: 2A3267EE0BD: message-id=<20261210090000.2a3267ee0bd@toko-sinar.example>
+2026-12-10T09:00:00.023459+07:00 mail postfix/qmgr[1812]: 2A3267EE0BD: from=<sari@toko-sinar.example>, size=29960, nrcpt=1 (queue active)
+2026-12-10T09:00:02.141686+07:00 mail postfix/smtp[4368]: 2A3267EE0BD: to=<dewi.lestari@outlook.com>, relay=outlook-com.olc.protection.outlook.com[192.0.2.110]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.7.1, status=bounced (host outlook-com.olc.protection.outlook.com[192.0.2.110] said: 550 5.7.1 Unfortunately, messages from [198.51.100.20] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to the Microsoft sender support page. [BN1NAM02FT063.eop-nam02.prod.protection.outlook.com 2026-12-10T01:00:11.000Z 08DD2E5F] (in reply to MAIL FROM command))
+2026-12-10T09:00:03.189182+07:00 mail postfix/qmgr[1812]: 2A3267EE0BD: removed
+2026-12-10T09:03:24.328899+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T09:03:24.132192+07:00 mail postfix/submission/smtpd[1826]: F51BDD076C3: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T09:03:24.308866+07:00 mail postfix/cleanup[5172]: F51BDD076C3: message-id=<20261210090324.f51bdd076c3@toko-sinar.example>
+2026-12-10T09:03:24.780767+07:00 mail postfix/qmgr[1812]: F51BDD076C3: from=<budi@toko-sinar.example>, size=19672, nrcpt=1 (queue active)
+2026-12-10T09:03:26.053893+07:00 mail postfix/smtp[4368]: F51BDD076C3: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cf51b)
+2026-12-10T09:03:27.586500+07:00 mail postfix/qmgr[1812]: F51BDD076C3: removed
+2026-12-10T09:12:37.496095+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T09:12:37.336062+07:00 mail postfix/submission/smtpd[1826]: 05ADBF3D8AC: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T09:12:37.359434+07:00 mail postfix/cleanup[5172]: 05ADBF3D8AC: message-id=<20261210091237.05adbf3d8ac@toko-sinar.example>
+2026-12-10T09:12:37.272423+07:00 mail postfix/qmgr[1812]: 05ADBF3D8AC: from=<gudang@toko-sinar.example>, size=2344, nrcpt=1 (queue active)
+2026-12-10T09:12:39.238593+07:00 mail postfix/smtp[4368]: 05ADBF3D8AC: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as EEF3ADCFB55)
+2026-12-10T09:12:40.228109+07:00 mail postfix/qmgr[1812]: 05ADBF3D8AC: removed
+2026-12-10T09:15:00.333256+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[198.51.100.150]: 554 5.7.1 Service unavailable; Client host [198.51.100.150] blocked using zen.spamhaus.org; from=<x@bulk-sender.example> to=<sari@toko-sinar.example> proto=ESMTP helo=<bulk-sender.example>
+2026-12-10T09:21:33.329480+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T09:21:33.707439+07:00 mail postfix/submission/smtpd[1826]: 0850D304C63: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T09:21:33.343382+07:00 mail postfix/cleanup[5172]: 0850D304C63: message-id=<20261210092133.0850d304c63@toko-sinar.example>
+2026-12-10T09:21:33.045755+07:00 mail postfix/qmgr[1812]: 0850D304C63: from=<gudang@toko-sinar.example>, size=3458, nrcpt=1 (queue active)
+2026-12-10T09:21:35.290677+07:00 mail postfix/smtp[4368]: 0850D304C63: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c0850)
+2026-12-10T09:21:36.287492+07:00 mail postfix/qmgr[1812]: 0850D304C63: removed
+2026-12-10T09:30:18.448421+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T09:30:18.957387+07:00 mail postfix/submission/smtpd[1826]: AD75318CAF0: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T09:30:18.575712+07:00 mail postfix/cleanup[5172]: AD75318CAF0: message-id=<20261210093018.ad75318caf0@toko-sinar.example>
+2026-12-10T09:30:18.141866+07:00 mail postfix/qmgr[1812]: AD75318CAF0: from=<budi@toko-sinar.example>, size=7650, nrcpt=1 (queue active)
+2026-12-10T09:30:20.546285+07:00 mail postfix/smtp[4368]: AD75318CAF0: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 67EAAEE5045)
+2026-12-10T09:30:21.684064+07:00 mail postfix/qmgr[1812]: AD75318CAF0: removed
+2026-12-10T09:39:08.590390+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T09:39:08.724853+07:00 mail postfix/submission/smtpd[1826]: 4BCD6AA8E85: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T09:39:08.820354+07:00 mail postfix/cleanup[5172]: 4BCD6AA8E85: message-id=<20261210093908.4bcd6aa8e85@toko-sinar.example>
+2026-12-10T09:39:08.529462+07:00 mail postfix/qmgr[1812]: 4BCD6AA8E85: from=<budi@toko-sinar.example>, size=9449, nrcpt=1 (queue active)
+2026-12-10T09:39:10.085471+07:00 mail postfix/smtp[4368]: 4BCD6AA8E85: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as E30D640DBF3)
+2026-12-10T09:39:11.430367+07:00 mail postfix/qmgr[1812]: 4BCD6AA8E85: removed
+2026-12-10T09:40:00.410062+07:00 mail postfix/pickup[1031]: FDD8DCFF415: uid=33 from=<rudi.hartono@gmail.com>
+2026-12-10T09:40:00.481830+07:00 mail postfix/cleanup[5172]: FDD8DCFF415: message-id=<20261210094000.fdd8dcff415@toko-sinar.example>
+2026-12-10T09:40:00.320465+07:00 mail postfix/qmgr[1812]: FDD8DCFF415: from=<rudi.hartono@gmail.com>, size=22499, nrcpt=1 (queue active)
+2026-12-10T09:40:02.595472+07:00 mail postfix/smtp[4368]: FDD8DCFF415: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T09:40:03.280772+07:00 mail postfix/bounce[5679]: FDD8DCFF415: sender non-delivery notification: C4AE93F7258
+2026-12-10T09:40:03.860515+07:00 mail postfix/qmgr[1812]: FDD8DCFF415: removed
+2026-12-10T09:48:02.761656+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T09:48:02.475048+07:00 mail postfix/submission/smtpd[1826]: 91690F707FC: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T09:48:02.294633+07:00 mail postfix/cleanup[5172]: 91690F707FC: message-id=<20261210094802.91690f707fc@toko-sinar.example>
+2026-12-10T09:48:02.653149+07:00 mail postfix/qmgr[1812]: 91690F707FC: from=<sari@toko-sinar.example>, size=26642, nrcpt=1 (queue active)
+2026-12-10T09:48:04.808350+07:00 mail postfix/smtp[4368]: 91690F707FC: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as E5440BA577B)
+2026-12-10T09:48:05.222442+07:00 mail postfix/qmgr[1812]: 91690F707FC: removed
+2026-12-10T09:57:16.809829+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T09:57:16.739663+07:00 mail postfix/submission/smtpd[1826]: B04CA2DB879: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T09:57:16.879150+07:00 mail postfix/cleanup[5172]: B04CA2DB879: message-id=<20261210095716.b04ca2db879@toko-sinar.example>
+2026-12-10T09:57:16.043223+07:00 mail postfix/qmgr[1812]: B04CA2DB879: from=<budi@toko-sinar.example>, size=5476, nrcpt=1 (queue active)
+2026-12-10T09:57:18.383045+07:00 mail postfix/smtp[4368]: B04CA2DB879: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cb04c)
+2026-12-10T09:57:19.666941+07:00 mail postfix/qmgr[1812]: B04CA2DB879: removed
+2026-12-10T10:00:00.020727+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:00:00.905528+07:00 mail postfix/submission/smtpd[1826]: D04FA9A9FCD: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:00:00.330134+07:00 mail postfix/cleanup[5172]: D04FA9A9FCD: message-id=<20261210100000.d04fa9a9fcd@toko-sinar.example>
+2026-12-10T10:00:00.055493+07:00 mail postfix/qmgr[1812]: D04FA9A9FCD: from=<promo@toko-sinar.example>, size=4033, nrcpt=1 (queue active)
+2026-12-10T10:01:00.660335+07:00 mail postfix/smtp[4368]: D04FA9A9FCD: to=<andi.pratama@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=0.8, delays=0.05/0.01/0.4/0.4, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:03:00.828663+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:03:00.553895+07:00 mail postfix/submission/smtpd[1826]: 30447499573: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:03:00.448271+07:00 mail postfix/cleanup[5172]: 30447499573: message-id=<20261210100300.30447499573@toko-sinar.example>
+2026-12-10T10:03:00.734708+07:00 mail postfix/qmgr[1812]: 30447499573: from=<promo@toko-sinar.example>, size=14839, nrcpt=1 (queue active)
+2026-12-10T10:04:00.560961+07:00 mail postfix/smtp[4368]: 30447499573: to=<maya.sari@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:06:00.016912+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:06:00.619394+07:00 mail postfix/submission/smtpd[1826]: 5DC021326E5: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:06:00.666763+07:00 mail postfix/cleanup[5172]: 5DC021326E5: message-id=<20261210100600.5dc021326e5@toko-sinar.example>
+2026-12-10T10:06:00.091463+07:00 mail postfix/qmgr[1812]: 5DC021326E5: from=<promo@toko-sinar.example>, size=21955, nrcpt=1 (queue active)
+2026-12-10T10:06:00.895201+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T10:06:00.728489+07:00 mail postfix/submission/smtpd[1826]: DD87CD5528A: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T10:06:00.590789+07:00 mail postfix/cleanup[5172]: DD87CD5528A: message-id=<20261210100600.dd87cd5528a@toko-sinar.example>
+2026-12-10T10:06:00.294271+07:00 mail postfix/qmgr[1812]: DD87CD5528A: from=<gudang@toko-sinar.example>, size=22143, nrcpt=1 (queue active)
+2026-12-10T10:06:01.584307+07:00 mail postfix/smtp[4368]: DD87CD5528A: to=<lama@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=5.1.1, status=bounced (host mx.cv-maju-jaya.example[198.51.100.44] said: 550 5.1.1 <lama@cv-maju-jaya.example>: Recipient address rejected: User unknown in virtual mailbox table (in reply to RCPT TO command))
+2026-12-10T10:06:02.978711+07:00 mail postfix/qmgr[1812]: DD87CD5528A: removed
+2026-12-10T10:06:27.530187+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:06:27.225552+07:00 mail postfix/submission/smtpd[1826]: AF9C5B2EC0D: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T10:06:27.848705+07:00 mail postfix/cleanup[5172]: AF9C5B2EC0D: message-id=<20261210100627.af9c5b2ec0d@toko-sinar.example>
+2026-12-10T10:06:27.347949+07:00 mail postfix/qmgr[1812]: AF9C5B2EC0D: from=<budi@toko-sinar.example>, size=23669, nrcpt=1 (queue active)
+2026-12-10T10:06:29.256751+07:00 mail postfix/smtp[4368]: AF9C5B2EC0D: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 168232544AE)
+2026-12-10T10:06:30.936315+07:00 mail postfix/qmgr[1812]: AF9C5B2EC0D: removed
+2026-12-10T10:07:00.899447+07:00 mail postfix/smtp[4368]: 5DC021326E5: to=<rizki.fauzan@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:09:00.590525+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:09:00.325860+07:00 mail postfix/submission/smtpd[1826]: EEDFBFF2A92: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:09:00.075995+07:00 mail postfix/cleanup[5172]: EEDFBFF2A92: message-id=<20261210100900.eedfbff2a92@toko-sinar.example>
+2026-12-10T10:09:00.384468+07:00 mail postfix/qmgr[1812]: EEDFBFF2A92: from=<promo@toko-sinar.example>, size=22032, nrcpt=1 (queue active)
+2026-12-10T10:10:00.592847+07:00 mail postfix/smtp[4368]: EEDFBFF2A92: to=<tika.amelia@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:12:00.730880+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:12:00.578751+07:00 mail postfix/submission/smtpd[1826]: 7A205B44045: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:12:00.711637+07:00 mail postfix/cleanup[5172]: 7A205B44045: message-id=<20261210101200.7a205b44045@toko-sinar.example>
+2026-12-10T10:12:00.039687+07:00 mail postfix/qmgr[1812]: 7A205B44045: from=<promo@toko-sinar.example>, size=6326, nrcpt=1 (queue active)
+2026-12-10T10:13:00.010529+07:00 mail postfix/smtp[4368]: 7A205B44045: to=<wahyu.hidayat@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=3.1, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:15:00.980082+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:15:00.201933+07:00 mail postfix/submission/smtpd[1826]: 1FC27B27070: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:15:00.937370+07:00 mail postfix/cleanup[5172]: 1FC27B27070: message-id=<20261210101500.1fc27b27070@toko-sinar.example>
+2026-12-10T10:15:00.350968+07:00 mail postfix/qmgr[1812]: 1FC27B27070: from=<promo@toko-sinar.example>, size=8210, nrcpt=1 (queue active)
+2026-12-10T10:15:17.288138+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:15:17.967409+07:00 mail postfix/submission/smtpd[1826]: 5ADAF6B68AA: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T10:15:17.241626+07:00 mail postfix/cleanup[5172]: 5ADAF6B68AA: message-id=<20261210101517.5adaf6b68aa@toko-sinar.example>
+2026-12-10T10:15:17.653615+07:00 mail postfix/qmgr[1812]: 5ADAF6B68AA: from=<budi@toko-sinar.example>, size=6161, nrcpt=1 (queue active)
+2026-12-10T10:15:19.727625+07:00 mail postfix/smtp[4368]: 5ADAF6B68AA: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.7, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c5ada)
+2026-12-10T10:15:20.688727+07:00 mail postfix/qmgr[1812]: 5ADAF6B68AA: removed
+2026-12-10T10:16:00.682902+07:00 mail postfix/smtp[4368]: 1FC27B27070: to=<sinta.dewi@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:18:00.059685+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:18:00.628980+07:00 mail postfix/submission/smtpd[1826]: EAF831EE482: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:18:00.129380+07:00 mail postfix/cleanup[5172]: EAF831EE482: message-id=<20261210101800.eaf831ee482@toko-sinar.example>
+2026-12-10T10:18:00.006498+07:00 mail postfix/qmgr[1812]: EAF831EE482: from=<promo@toko-sinar.example>, size=27333, nrcpt=1 (queue active)
+2026-12-10T10:19:00.821522+07:00 mail postfix/smtp[4368]: EAF831EE482: to=<bambang.susanto@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:20:00.744284+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T10:20:00.181466+07:00 mail postfix/submission/smtpd[1826]: 2D407B5A118: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T10:20:00.785144+07:00 mail postfix/cleanup[5172]: 2D407B5A118: message-id=<20261210102000.2d407b5a118@toko-sinar.example>
+2026-12-10T10:20:00.316543+07:00 mail postfix/qmgr[1812]: 2D407B5A118: from=<budi@toko-sinar.example>, size=11837, nrcpt=1 (queue active)
+2026-12-10T10:20:00.495263+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:20:00.652105+07:00 mail postfix/submission/smtpd[1826]: D6E650F69C3: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:20:00.455094+07:00 mail postfix/cleanup[5172]: D6E650F69C3: message-id=<20261210102000.d6e650f69c3@toko-sinar.example>
+2026-12-10T10:20:00.484801+07:00 mail postfix/qmgr[1812]: D6E650F69C3: from=<sari@toko-sinar.example>, size=23096, nrcpt=1 (queue active)
+2026-12-10T10:20:02.478405+07:00 mail postfix/smtp[4368]: 2D407B5A118: to=<gilang.ramadhan@gmail.com>, relay=gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=5.7.25, status=bounced (host gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a] said: 550-5.7.25 [2001:db8:a1::25] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records. - gsmtp (in reply to end of DATA command))
+2026-12-10T10:20:02.343302+07:00 mail postfix/smtp[4368]: D6E650F69C3: to=<siti.rahma@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[192.0.2.111]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=5.7.1, status=bounced (host hotmail-com.olc.protection.outlook.com[192.0.2.111] said: 550 5.7.1 Unfortunately, messages from [198.51.100.20] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to the Microsoft sender support page. [BN1NAM02FT063.eop-nam02.prod.protection.outlook.com 2026-12-10T01:07:11.000Z 08DD2E5F] (in reply to MAIL FROM command))
+2026-12-10T10:20:03.402596+07:00 mail postfix/qmgr[1812]: 2D407B5A118: removed
+2026-12-10T10:20:03.042495+07:00 mail postfix/qmgr[1812]: D6E650F69C3: removed
+2026-12-10T10:21:00.220571+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:21:00.824441+07:00 mail postfix/submission/smtpd[1826]: 588F7B61EAB: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:21:00.869624+07:00 mail postfix/cleanup[5172]: 588F7B61EAB: message-id=<20261210102100.588f7b61eab@toko-sinar.example>
+2026-12-10T10:21:00.943772+07:00 mail postfix/qmgr[1812]: 588F7B61EAB: from=<promo@toko-sinar.example>, size=15115, nrcpt=1 (queue active)
+2026-12-10T10:22:00.997482+07:00 mail postfix/smtp[4368]: 588F7B61EAB: to=<yanti.puspita@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:24:10.103501+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:24:10.459702+07:00 mail postfix/submission/smtpd[1826]: 85683615EEF: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:24:10.500167+07:00 mail postfix/cleanup[5172]: 85683615EEF: message-id=<20261210102410.85683615eef@toko-sinar.example>
+2026-12-10T10:24:10.004224+07:00 mail postfix/qmgr[1812]: 85683615EEF: from=<sari@toko-sinar.example>, size=9460, nrcpt=1 (queue active)
+2026-12-10T10:24:12.522043+07:00 mail postfix/smtp[4368]: 85683615EEF: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c8568)
+2026-12-10T10:24:13.637184+07:00 mail postfix/qmgr[1812]: 85683615EEF: removed
+2026-12-10T10:26:00.953551+07:00 mail postfix/smtp[4368]: D04FA9A9FCD: to=<andi.pratama@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:29:00.003390+07:00 mail postfix/smtp[4368]: 30447499573: to=<maya.sari@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:31:00.756650+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T10:31:00.202683+07:00 mail postfix/submission/smtpd[1826]: BD7B5496699: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T10:31:00.026392+07:00 mail postfix/cleanup[5172]: BD7B5496699: message-id=<20261210103100.bd7b5496699@toko-sinar.example>
+2026-12-10T10:31:00.493400+07:00 mail postfix/qmgr[1812]: BD7B5496699: from=<budi@toko-sinar.example>, size=2002, nrcpt=1 (queue active)
+2026-12-10T10:31:01.462908+07:00 mail postfix/smtp[4368]: BD7B5496699: to=<rahmat.h@yaho.co.id>, relay=none, delay=0.4, delays=0.05/0.01/0.34/0, dsn=5.4.4, status=bounced (Host or domain name not found. Name service error for name=yaho.co.id type=AAAA: Host not found)
+2026-12-10T10:31:02.165506+07:00 mail postfix/qmgr[1812]: BD7B5496699: removed
+2026-12-10T10:32:00.286207+07:00 mail postfix/smtp[4368]: 5DC021326E5: to=<rizki.fauzan@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:33:13.069314+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T10:33:13.611041+07:00 mail postfix/submission/smtpd[1826]: 6AA7DF31A93: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T10:33:13.817113+07:00 mail postfix/cleanup[5172]: 6AA7DF31A93: message-id=<20261210103313.6aa7df31a93@toko-sinar.example>
+2026-12-10T10:33:13.893099+07:00 mail postfix/qmgr[1812]: 6AA7DF31A93: from=<gudang@toko-sinar.example>, size=27578, nrcpt=1 (queue active)
+2026-12-10T10:33:15.817515+07:00 mail postfix/smtp[4368]: 6AA7DF31A93: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 792A3578EAD)
+2026-12-10T10:33:16.322450+07:00 mail postfix/qmgr[1812]: 6AA7DF31A93: removed
+2026-12-10T10:35:00.882125+07:00 mail postfix/smtp[4368]: EEDFBFF2A92: to=<tika.amelia@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:38:00.672405+07:00 mail postfix/smtp[4368]: 7A205B44045: to=<wahyu.hidayat@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:41:00.727410+07:00 mail postfix/smtp[4368]: 1FC27B27070: to=<sinta.dewi@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:42:21.784267+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T10:42:21.112497+07:00 mail postfix/submission/smtpd[1826]: 107A6256AC9: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T10:42:21.310420+07:00 mail postfix/cleanup[5172]: 107A6256AC9: message-id=<20261210104221.107a6256ac9@toko-sinar.example>
+2026-12-10T10:42:21.423084+07:00 mail postfix/qmgr[1812]: 107A6256AC9: from=<gudang@toko-sinar.example>, size=12804, nrcpt=1 (queue active)
+2026-12-10T10:42:23.485282+07:00 mail postfix/smtp[4368]: 107A6256AC9: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5641B13C282)
+2026-12-10T10:42:24.435240+07:00 mail postfix/qmgr[1812]: 107A6256AC9: removed
+2026-12-10T10:44:00.568199+07:00 mail postfix/smtp[4368]: EAF831EE482: to=<bambang.susanto@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:47:00.329095+07:00 mail postfix/smtp[4368]: 588F7B61EAB: to=<yanti.puspita@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:50:00.128051+07:00 mail postfix/pickup[1031]: 2D2D1496E28: uid=33 from=<wati.kusuma@gmail.com>
+2026-12-10T10:50:00.953515+07:00 mail postfix/cleanup[5172]: 2D2D1496E28: message-id=<20261210105000.2d2d1496e28@toko-sinar.example>
+2026-12-10T10:50:00.609584+07:00 mail postfix/qmgr[1812]: 2D2D1496E28: from=<wati.kusuma@gmail.com>, size=3053, nrcpt=1 (queue active)
+2026-12-10T10:50:00.793870+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[192.0.2.201]: 554 5.7.1 <spam1@victim.example>: Relay access denied; from=<promo@bulk-sender.example> to=<spam1@victim.example> proto=ESMTP helo=<ylmf-pc>
+2026-12-10T10:50:02.961720+07:00 mail postfix/smtp[4368]: 2D2D1496E28: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T10:50:03.594970+07:00 mail postfix/bounce[5679]: 2D2D1496E28: sender non-delivery notification: 3893EC70E7F
+2026-12-10T10:50:03.932036+07:00 mail postfix/qmgr[1812]: 2D2D1496E28: removed
+2026-12-10T10:51:00.882832+07:00 mail postfix/smtp[4368]: D04FA9A9FCD: to=<andi.pratama@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:51:34.390149+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T10:51:34.816789+07:00 mail postfix/submission/smtpd[1826]: 473332503E7: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T10:51:34.365475+07:00 mail postfix/cleanup[5172]: 473332503E7: message-id=<20261210105134.473332503e7@toko-sinar.example>
+2026-12-10T10:51:34.509357+07:00 mail postfix/qmgr[1812]: 473332503E7: from=<sari@toko-sinar.example>, size=22446, nrcpt=1 (queue active)
+2026-12-10T10:51:36.004694+07:00 mail postfix/smtp[4368]: 473332503E7: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c4733)
+2026-12-10T10:51:37.365577+07:00 mail postfix/qmgr[1812]: 473332503E7: removed
+2026-12-10T10:54:00.961902+07:00 mail postfix/smtp[4368]: 30447499573: to=<maya.sari@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T10:57:00.486562+07:00 mail postfix/smtp[4368]: 5DC021326E5: to=<rizki.fauzan@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:00:00.025777+07:00 mail postfix/smtp[4368]: EEDFBFF2A92: to=<tika.amelia@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.5, delays=0.05/0.01/1.8/1.8, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:00:28.402151+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T11:00:28.694868+07:00 mail postfix/submission/smtpd[1826]: 76B8485722A: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T11:00:28.903046+07:00 mail postfix/cleanup[5172]: 76B8485722A: message-id=<20261210110028.76b8485722a@toko-sinar.example>
+2026-12-10T11:00:28.613154+07:00 mail postfix/qmgr[1812]: 76B8485722A: from=<budi@toko-sinar.example>, size=18889, nrcpt=1 (queue active)
+2026-12-10T11:00:30.566004+07:00 mail postfix/smtp[4368]: 76B8485722A: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.1, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4C4338D0346)
+2026-12-10T11:00:31.944853+07:00 mail postfix/qmgr[1812]: 76B8485722A: removed
+2026-12-10T11:03:00.533995+07:00 mail postfix/smtp[4368]: 7A205B44045: to=<wahyu.hidayat@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:06:00.415730+07:00 mail postfix/smtp[4368]: 1FC27B27070: to=<sinta.dewi@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:09:00.460015+07:00 mail postfix/smtp[4368]: EAF831EE482: to=<bambang.susanto@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=4.7.0, status=deferred (host mta6.am0.yahoodns.net[192.0.2.72] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:09:35.086214+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T11:09:35.844595+07:00 mail postfix/submission/smtpd[1826]: ED4C94708F5: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T11:09:35.721717+07:00 mail postfix/cleanup[5172]: ED4C94708F5: message-id=<20261210110935.ed4c94708f5@toko-sinar.example>
+2026-12-10T11:09:35.768576+07:00 mail postfix/qmgr[1812]: ED4C94708F5: from=<sari@toko-sinar.example>, size=12880, nrcpt=1 (queue active)
+2026-12-10T11:09:37.729948+07:00 mail postfix/smtp[4368]: ED4C94708F5: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=0.8, delays=0.05/0.01/0.4/0.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1ced4c)
+2026-12-10T11:09:38.127494+07:00 mail postfix/qmgr[1812]: ED4C94708F5: removed
+2026-12-10T11:12:00.265098+07:00 mail postfix/smtp[4368]: 588F7B61EAB: to=<yanti.puspita@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=4.7.0, status=deferred (host mta5.am0.yahoodns.net[192.0.2.71] said: 421 4.7.0 [TSS04] Messages from 198.51.100.20 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see the Yahoo sender hub (in reply to MAIL FROM command))
+2026-12-10T11:18:49.109874+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T11:18:49.877202+07:00 mail postfix/submission/smtpd[1826]: AE717075032: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T11:18:49.531499+07:00 mail postfix/cleanup[5172]: AE717075032: message-id=<20261210111849.ae717075032@toko-sinar.example>
+2026-12-10T11:18:49.427889+07:00 mail postfix/qmgr[1812]: AE717075032: from=<budi@toko-sinar.example>, size=3536, nrcpt=1 (queue active)
+2026-12-10T11:18:51.544831+07:00 mail postfix/smtp[4368]: AE717075032: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=2.6, delays=0.05/0.01/1.3/1.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 936295BA7E4)
+2026-12-10T11:18:52.499537+07:00 mail postfix/qmgr[1812]: AE717075032: removed
+2026-12-10T11:20:01.886148+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:20:14.907911+07:00 mail postfix/smtpd[1826]: warning: unknown[192.0.2.150]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:20:24.402528+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:22:04.314880+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:22:20.236262+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:22:51.361243+07:00 mail postfix/smtpd[1826]: warning: unknown[192.0.2.150]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:24:01.279286+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:24:21.105218+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:24:46.531851+07:00 mail postfix/smtpd[1826]: warning: unknown[192.0.2.150]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:26:02.998259+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:26:50.699152+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:27:34.671141+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T11:27:34.589087+07:00 mail postfix/submission/smtpd[1826]: E058C1A0E99: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T11:27:34.436123+07:00 mail postfix/cleanup[5172]: E058C1A0E99: message-id=<20261210112734.e058c1a0e99@toko-sinar.example>
+2026-12-10T11:27:34.780515+07:00 mail postfix/qmgr[1812]: E058C1A0E99: from=<gudang@toko-sinar.example>, size=14798, nrcpt=1 (queue active)
+2026-12-10T11:27:36.469681+07:00 mail postfix/smtp[4368]: E058C1A0E99: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as EB555228654)
+2026-12-10T11:27:37.262761+07:00 mail postfix/qmgr[1812]: E058C1A0E99: removed
+2026-12-10T11:28:22.289100+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:28:45.195772+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:30:00.970226+07:00 mail postfix/smtp[4368]: D04FA9A9FCD: to=<andi.pratama@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A888DC9F587)
+2026-12-10T11:30:01.870270+07:00 mail postfix/qmgr[1812]: D04FA9A9FCD: removed
+2026-12-10T11:30:03.676935+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:30:34.953728+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:32:36.789225+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:32:55.376431+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:33:00.356254+07:00 mail postfix/smtp[4368]: 30447499573: to=<maya.sari@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 238A1BB7AE4)
+2026-12-10T11:33:01.975838+07:00 mail postfix/qmgr[1812]: 30447499573: removed
+2026-12-10T11:34:26.551793+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:34:44.709920+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:35:00.204769+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[198.51.100.151]: 554 5.7.1 Service unavailable; Client host [198.51.100.151] blocked using zen.spamhaus.org; from=<x@bulk-sender.example> to=<sari@toko-sinar.example> proto=ESMTP helo=<bulk-sender.example>
+2026-12-10T11:36:00.305733+07:00 mail postfix/smtp[4368]: 5DC021326E5: to=<rizki.fauzan@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 09F28C62370)
+2026-12-10T11:36:01.620561+07:00 mail postfix/qmgr[1812]: 5DC021326E5: removed
+2026-12-10T11:36:11.385313+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:36:33.240577+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T11:36:33.010469+07:00 mail postfix/submission/smtpd[1826]: 9B31E71DEB8: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T11:36:33.320292+07:00 mail postfix/cleanup[5172]: 9B31E71DEB8: message-id=<20261210113633.9b31e71deb8@toko-sinar.example>
+2026-12-10T11:36:33.388941+07:00 mail postfix/qmgr[1812]: 9B31E71DEB8: from=<sari@toko-sinar.example>, size=10916, nrcpt=1 (queue active)
+2026-12-10T11:36:33.214015+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:36:35.091781+07:00 mail postfix/smtp[4368]: 9B31E71DEB8: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 0E994D74709)
+2026-12-10T11:36:36.020440+07:00 mail postfix/qmgr[1812]: 9B31E71DEB8: removed
+2026-12-10T11:38:25.052640+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:38:34.838733+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:39:00.858525+07:00 mail postfix/smtp[4368]: EEDFBFF2A92: to=<tika.amelia@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.5, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 9235F91F607)
+2026-12-10T11:39:01.600802+07:00 mail postfix/qmgr[1812]: EEDFBFF2A92: removed
+2026-12-10T11:40:00.402043+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T11:40:00.204576+07:00 mail postfix/submission/smtpd[1826]: 9DE927E536F: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T11:40:00.338034+07:00 mail postfix/cleanup[5172]: 9DE927E536F: message-id=<20261210114000.9de927e536f@toko-sinar.example>
+2026-12-10T11:40:00.463609+07:00 mail postfix/qmgr[1812]: 9DE927E536F: from=<sari@toko-sinar.example>, size=24053, nrcpt=1 (queue active)
+2026-12-10T11:40:02.557087+07:00 mail postfix/smtp[4368]: 9DE927E536F: to=<lina.marlina@outlook.com>, relay=outlook-com.olc.protection.outlook.com[192.0.2.110]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=5.7.1, status=bounced (host outlook-com.olc.protection.outlook.com[192.0.2.110] said: 550 5.7.1 Unfortunately, messages from [198.51.100.20] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to the Microsoft sender support page. [BN1NAM02FT063.eop-nam02.prod.protection.outlook.com 2026-12-10T01:14:11.000Z 08DD2E5F] (in reply to MAIL FROM command))
+2026-12-10T11:40:03.257077+07:00 mail postfix/qmgr[1812]: 9DE927E536F: removed
+2026-12-10T11:40:05.681508+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:40:09.186071+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:42:00.019675+07:00 mail postfix/smtp[4368]: 7A205B44045: to=<wahyu.hidayat@yahoo.com>, relay=mta6.am0.yahoodns.net[192.0.2.72]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 0D1BFA0648B)
+2026-12-10T11:42:01.202730+07:00 mail postfix/qmgr[1812]: 7A205B44045: removed
+2026-12-10T11:42:10.390322+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:42:19.121884+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:44:24.217264+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:44:55.439052+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:45:00.998471+07:00 mail postfix/smtp[4368]: 1FC27B27070: to=<sinta.dewi@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A20ECDB1787)
+2026-12-10T11:45:01.725808+07:00 mail postfix/qmgr[1812]: 1FC27B27070: removed
+2026-12-10T11:45:39.639206+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T11:45:39.533141+07:00 mail postfix/submission/smtpd[1826]: 4527B46C1C2: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T11:45:39.302010+07:00 mail postfix/cleanup[5172]: 4527B46C1C2: message-id=<20261210114539.4527b46c1c2@toko-sinar.example>
+2026-12-10T11:45:39.877388+07:00 mail postfix/qmgr[1812]: 4527B46C1C2: from=<budi@toko-sinar.example>, size=28355, nrcpt=1 (queue active)
+2026-12-10T11:45:41.765661+07:00 mail postfix/smtp[4368]: 4527B46C1C2: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c4527)
+2026-12-10T11:45:42.958929+07:00 mail postfix/qmgr[1812]: 4527B46C1C2: removed
+2026-12-10T11:46:14.234334+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:46:19.278423+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:48:27.700763+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:48:55.393010+07:00 mail postfix/smtpd[1826]: warning: unknown[198.51.100.200]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:50:44.820931+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:52:00.048521+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:54:26.005313+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:54:30.539852+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T11:54:30.076085+07:00 mail postfix/submission/smtpd[1826]: 4B5D17348A3: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T11:54:30.239258+07:00 mail postfix/cleanup[5172]: 4B5D17348A3: message-id=<20261210115430.4b5d17348a3@toko-sinar.example>
+2026-12-10T11:54:30.221656+07:00 mail postfix/qmgr[1812]: 4B5D17348A3: from=<budi@toko-sinar.example>, size=8722, nrcpt=1 (queue active)
+2026-12-10T11:54:32.504753+07:00 mail postfix/smtp[4368]: 4B5D17348A3: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as A4F5B02A941)
+2026-12-10T11:54:33.237846+07:00 mail postfix/qmgr[1812]: 4B5D17348A3: removed
+2026-12-10T11:55:00.572582+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T11:55:00.309789+07:00 mail postfix/submission/smtpd[1826]: 5BF9932D074: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T11:55:00.430748+07:00 mail postfix/cleanup[5172]: 5BF9932D074: message-id=<20261210115500.5bf9932d074@toko-sinar.example>
+2026-12-10T11:55:00.934904+07:00 mail postfix/qmgr[1812]: 5BF9932D074: from=<budi@toko-sinar.example>, size=23932, nrcpt=1 (queue active)
+2026-12-10T11:55:02.137029+07:00 mail postfix/smtp[4368]: 5BF9932D074: to=<hesti.anggraini@gmail.com>, relay=gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=5.7.25, status=bounced (host gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a] said: 550-5.7.25 [2001:db8:a1::25] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records. - gsmtp (in reply to end of DATA command))
+2026-12-10T11:55:03.904339+07:00 mail postfix/qmgr[1812]: 5BF9932D074: removed
+2026-12-10T11:56:50.322149+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T11:58:37.298988+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:00:00.523492+07:00 mail postfix/pickup[1031]: E77853BE6A4: uid=33 from=<yoga.permana@gmail.com>
+2026-12-10T12:00:00.943303+07:00 mail postfix/cleanup[5172]: E77853BE6A4: message-id=<20261210120000.e77853be6a4@toko-sinar.example>
+2026-12-10T12:00:00.302259+07:00 mail postfix/qmgr[1812]: E77853BE6A4: from=<yoga.permana@gmail.com>, size=10134, nrcpt=1 (queue active)
+2026-12-10T12:00:02.387532+07:00 mail postfix/smtp[4368]: E77853BE6A4: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.2, delays=0.05/0.01/1.6/1.6, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T12:00:03.634016+07:00 mail postfix/bounce[5679]: E77853BE6A4: sender non-delivery notification: 4287D2991BE
+2026-12-10T12:00:03.734003+07:00 mail postfix/qmgr[1812]: E77853BE6A4: removed
+2026-12-10T12:00:43.775726+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:02:28.979686+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:03:42.147568+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T12:03:42.049447+07:00 mail postfix/submission/smtpd[1826]: F322D51F83C: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T12:03:42.570264+07:00 mail postfix/cleanup[5172]: F322D51F83C: message-id=<20261210120342.f322d51f83c@toko-sinar.example>
+2026-12-10T12:03:42.933300+07:00 mail postfix/qmgr[1812]: F322D51F83C: from=<sari@toko-sinar.example>, size=20261, nrcpt=1 (queue active)
+2026-12-10T12:03:44.866033+07:00 mail postfix/smtp[4368]: F322D51F83C: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.7, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cf322)
+2026-12-10T12:03:45.244023+07:00 mail postfix/qmgr[1812]: F322D51F83C: removed
+2026-12-10T12:04:16.541919+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:06:50.817690+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:08:00.415387+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:10:20.940097+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:12:01.513815+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:12:23.926086+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T12:12:23.607814+07:00 mail postfix/submission/smtpd[1826]: 1F83469CBB2: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T12:12:23.167538+07:00 mail postfix/cleanup[5172]: 1F83469CBB2: message-id=<20261210121223.1f83469cbb2@toko-sinar.example>
+2026-12-10T12:12:23.968948+07:00 mail postfix/qmgr[1812]: 1F83469CBB2: from=<budi@toko-sinar.example>, size=29857, nrcpt=1 (queue active)
+2026-12-10T12:12:25.066855+07:00 mail postfix/smtp[4368]: 1F83469CBB2: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c1f83)
+2026-12-10T12:12:26.528728+07:00 mail postfix/qmgr[1812]: 1F83469CBB2: removed
+2026-12-10T12:14:44.622823+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:16:18.592470+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:18:41.243064+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:20:18.922717+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:21:01.158001+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T12:21:01.109577+07:00 mail postfix/submission/smtpd[1826]: 467725491A9: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T12:21:01.309293+07:00 mail postfix/cleanup[5172]: 467725491A9: message-id=<20261210122101.467725491a9@toko-sinar.example>
+2026-12-10T12:21:01.696992+07:00 mail postfix/qmgr[1812]: 467725491A9: from=<budi@toko-sinar.example>, size=22533, nrcpt=1 (queue active)
+2026-12-10T12:21:03.132912+07:00 mail postfix/smtp[4368]: 467725491A9: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5495B3F6275)
+2026-12-10T12:21:04.131308+07:00 mail postfix/qmgr[1812]: 467725491A9: removed
+2026-12-10T12:22:52.528239+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:24:07.887556+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:26:44.566893+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:28:11.067302+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:30:28.583003+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T12:30:28.138740+07:00 mail postfix/submission/smtpd[1826]: F8BF0A0D200: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T12:30:28.761519+07:00 mail postfix/cleanup[5172]: F8BF0A0D200: message-id=<20261210123028.f8bf0a0d200@toko-sinar.example>
+2026-12-10T12:30:28.949458+07:00 mail postfix/qmgr[1812]: F8BF0A0D200: from=<sari@toko-sinar.example>, size=15847, nrcpt=1 (queue active)
+2026-12-10T12:30:30.809749+07:00 mail postfix/smtp[4368]: F8BF0A0D200: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 3255AF67C57)
+2026-12-10T12:30:31.186674+07:00 mail postfix/qmgr[1812]: F8BF0A0D200: removed
+2026-12-10T12:30:59.643847+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:32:51.947020+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:34:44.099355+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:36:22.268997+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:38:08.959433+07:00 mail postfix/smtpd[1826]: warning: unknown[203.0.113.77]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+2026-12-10T12:39:13.308480+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T12:39:13.302406+07:00 mail postfix/submission/smtpd[1826]: 1221F3C6438: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T12:39:13.200182+07:00 mail postfix/cleanup[5172]: 1221F3C6438: message-id=<20261210123913.1221f3c6438@toko-sinar.example>
+2026-12-10T12:39:13.409969+07:00 mail postfix/qmgr[1812]: 1221F3C6438: from=<budi@toko-sinar.example>, size=25146, nrcpt=1 (queue active)
+2026-12-10T12:39:15.977197+07:00 mail postfix/smtp[4368]: 1221F3C6438: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 11ECF36848D)
+2026-12-10T12:39:16.478224+07:00 mail postfix/qmgr[1812]: 1221F3C6438: removed
+2026-12-10T12:48:35.066125+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T12:48:35.449777+07:00 mail postfix/submission/smtpd[1826]: 2D6A33B818F: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T12:48:35.970596+07:00 mail postfix/cleanup[5172]: 2D6A33B818F: message-id=<20261210124835.2d6a33b818f@toko-sinar.example>
+2026-12-10T12:48:35.107835+07:00 mail postfix/qmgr[1812]: 2D6A33B818F: from=<budi@toko-sinar.example>, size=17996, nrcpt=1 (queue active)
+2026-12-10T12:48:37.279536+07:00 mail postfix/smtp[4368]: 2D6A33B818F: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=1.0, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as AD99210C20C)
+2026-12-10T12:48:38.975230+07:00 mail postfix/qmgr[1812]: 2D6A33B818F: removed
+2026-12-10T12:50:00.317895+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[192.0.2.202]: 554 5.7.1 <spam2@victim.example>: Relay access denied; from=<promo@bulk-sender.example> to=<spam2@victim.example> proto=ESMTP helo=<ylmf-pc>
+2026-12-10T12:57:40.024889+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T12:57:40.583243+07:00 mail postfix/submission/smtpd[1826]: E7D21FD5CDB: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T12:57:40.731997+07:00 mail postfix/cleanup[5172]: E7D21FD5CDB: message-id=<20261210125740.e7d21fd5cdb@toko-sinar.example>
+2026-12-10T12:57:40.607161+07:00 mail postfix/qmgr[1812]: E7D21FD5CDB: from=<budi@toko-sinar.example>, size=2449, nrcpt=1 (queue active)
+2026-12-10T12:57:42.764698+07:00 mail postfix/smtp[4368]: E7D21FD5CDB: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as F10A9165A8A)
+2026-12-10T12:57:43.690374+07:00 mail postfix/qmgr[1812]: E7D21FD5CDB: removed
+2026-12-10T13:00:00.278590+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T13:00:00.297045+07:00 mail postfix/submission/smtpd[1826]: 16A2252019F: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T13:00:00.431438+07:00 mail postfix/cleanup[5172]: 16A2252019F: message-id=<20261210130000.16a2252019f@toko-sinar.example>
+2026-12-10T13:00:00.417719+07:00 mail postfix/qmgr[1812]: 16A2252019F: from=<sari@toko-sinar.example>, size=13660, nrcpt=1 (queue active)
+2026-12-10T13:00:02.758298+07:00 mail postfix/smtp[4368]: 16A2252019F: to=<joko.widodo.toko@hotmail.com>, relay=hotmail-com.olc.protection.outlook.com[192.0.2.111]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=5.7.1, status=bounced (host hotmail-com.olc.protection.outlook.com[192.0.2.111] said: 550 5.7.1 Unfortunately, messages from [198.51.100.20] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to the Microsoft sender support page. [BN1NAM02FT063.eop-nam02.prod.protection.outlook.com 2026-12-10T01:21:11.000Z 08DD2E5F] (in reply to MAIL FROM command))
+2026-12-10T13:00:03.611704+07:00 mail postfix/qmgr[1812]: 16A2252019F: removed
+2026-12-10T13:06:20.256251+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T13:06:20.580904+07:00 mail postfix/submission/smtpd[1826]: DB8739A84CB: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T13:06:20.229721+07:00 mail postfix/cleanup[5172]: DB8739A84CB: message-id=<20261210130620.db8739a84cb@toko-sinar.example>
+2026-12-10T13:06:20.408766+07:00 mail postfix/qmgr[1812]: DB8739A84CB: from=<gudang@toko-sinar.example>, size=16262, nrcpt=1 (queue active)
+2026-12-10T13:06:22.543722+07:00 mail postfix/smtp[4368]: DB8739A84CB: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.8, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as D6075C78A28)
+2026-12-10T13:06:23.456651+07:00 mail postfix/qmgr[1812]: DB8739A84CB: removed
+2026-12-10T13:10:00.797560+07:00 mail postfix/pickup[1031]: 831BCDE3C0D: uid=33 from=<intan.permata@gmail.com>
+2026-12-10T13:10:00.307079+07:00 mail postfix/cleanup[5172]: 831BCDE3C0D: message-id=<20261210131000.831bcde3c0d@toko-sinar.example>
+2026-12-10T13:10:00.109814+07:00 mail postfix/qmgr[1812]: 831BCDE3C0D: from=<intan.permata@gmail.com>, size=4710, nrcpt=1 (queue active)
+2026-12-10T13:10:02.916408+07:00 mail postfix/smtp[4368]: 831BCDE3C0D: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T13:10:03.723261+07:00 mail postfix/bounce[5679]: 831BCDE3C0D: sender non-delivery notification: 68C95E1DF2D
+2026-12-10T13:10:03.887185+07:00 mail postfix/qmgr[1812]: 831BCDE3C0D: removed
+2026-12-10T13:15:32.928261+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T13:15:32.027126+07:00 mail postfix/submission/smtpd[1826]: 5BB2FDC581B: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T13:15:32.320837+07:00 mail postfix/cleanup[5172]: 5BB2FDC581B: message-id=<20261210131532.5bb2fdc581b@toko-sinar.example>
+2026-12-10T13:15:32.072007+07:00 mail postfix/qmgr[1812]: 5BB2FDC581B: from=<budi@toko-sinar.example>, size=26667, nrcpt=1 (queue active)
+2026-12-10T13:15:34.699433+07:00 mail postfix/smtp[4368]: 5BB2FDC581B: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 5C463030C17)
+2026-12-10T13:15:35.302660+07:00 mail postfix/qmgr[1812]: 5BB2FDC581B: removed
+2026-12-10T13:24:39.720551+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T13:24:39.633737+07:00 mail postfix/submission/smtpd[1826]: AE9343D8982: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T13:24:39.088122+07:00 mail postfix/cleanup[5172]: AE9343D8982: message-id=<20261210132439.ae9343d8982@toko-sinar.example>
+2026-12-10T13:24:39.517647+07:00 mail postfix/qmgr[1812]: AE9343D8982: from=<gudang@toko-sinar.example>, size=5566, nrcpt=1 (queue active)
+2026-12-10T13:24:41.983767+07:00 mail postfix/smtp[4368]: AE9343D8982: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=0.9, delays=0.05/0.01/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cae93)
+2026-12-10T13:24:42.433630+07:00 mail postfix/qmgr[1812]: AE9343D8982: removed
+2026-12-10T13:30:00.139617+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T13:30:00.595593+07:00 mail postfix/submission/smtpd[1826]: C6FF3F778E7: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T13:30:00.826168+07:00 mail postfix/cleanup[5172]: C6FF3F778E7: message-id=<20261210133000.c6ff3f778e7@toko-sinar.example>
+2026-12-10T13:30:00.635677+07:00 mail postfix/qmgr[1812]: C6FF3F778E7: from=<budi@toko-sinar.example>, size=29735, nrcpt=1 (queue active)
+2026-12-10T13:30:02.780665+07:00 mail postfix/smtp[4368]: C6FF3F778E7: to=<irfan.hakim@gmail.com>, relay=gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=5.7.25, status=bounced (host gmail-smtp-in.l.google.com[2001:db8:4860:4864::1a] said: 550-5.7.25 [2001:db8:a1::25] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records. - gsmtp (in reply to end of DATA command))
+2026-12-10T13:30:03.699411+07:00 mail postfix/qmgr[1812]: C6FF3F778E7: removed
+2026-12-10T13:33:00.452399+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T13:33:00.327499+07:00 mail postfix/submission/smtpd[1826]: 3AB223E6E69: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T13:33:00.379316+07:00 mail postfix/cleanup[5172]: 3AB223E6E69: message-id=<20261210133300.3ab223e6e69@toko-sinar.example>
+2026-12-10T13:33:00.694181+07:00 mail postfix/qmgr[1812]: 3AB223E6E69: from=<sari@toko-sinar.example>, size=4253, nrcpt=1 (queue active)
+2026-12-10T13:33:01.074286+07:00 mail postfix/smtp[4368]: 3AB223E6E69: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=5.2.2, status=bounced (host mta5.am0.yahoodns.net[192.0.2.71] said: 552 5.2.2 Mailbox full (in reply to RCPT TO command))
+2026-12-10T13:33:02.502197+07:00 mail postfix/qmgr[1812]: 3AB223E6E69: removed
+2026-12-10T13:33:05.038189+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T13:33:05.849950+07:00 mail postfix/submission/smtpd[1826]: FAFF1CBFA93: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T13:33:05.017564+07:00 mail postfix/cleanup[5172]: FAFF1CBFA93: message-id=<20261210133305.faff1cbfa93@toko-sinar.example>
+2026-12-10T13:33:05.212621+07:00 mail postfix/qmgr[1812]: FAFF1CBFA93: from=<gudang@toko-sinar.example>, size=27281, nrcpt=1 (queue active)
+2026-12-10T13:33:07.011363+07:00 mail postfix/smtp[4368]: FAFF1CBFA93: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cfaff)
+2026-12-10T13:33:08.840354+07:00 mail postfix/qmgr[1812]: FAFF1CBFA93: removed
+2026-12-10T13:42:24.265865+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T13:42:24.530466+07:00 mail postfix/submission/smtpd[1826]: 84B95B194C0: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T13:42:24.431721+07:00 mail postfix/cleanup[5172]: 84B95B194C0: message-id=<20261210134224.84b95b194c0@toko-sinar.example>
+2026-12-10T13:42:24.401586+07:00 mail postfix/qmgr[1812]: 84B95B194C0: from=<gudang@toko-sinar.example>, size=13066, nrcpt=1 (queue active)
+2026-12-10T13:42:26.492439+07:00 mail postfix/smtp[4368]: 84B95B194C0: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c84b9)
+2026-12-10T13:42:27.537032+07:00 mail postfix/qmgr[1812]: 84B95B194C0: removed
+2026-12-10T13:51:45.837261+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T13:51:45.690822+07:00 mail postfix/submission/smtpd[1826]: 0DDE6ECFEE6: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T13:51:45.515255+07:00 mail postfix/cleanup[5172]: 0DDE6ECFEE6: message-id=<20261210135145.0dde6ecfee6@toko-sinar.example>
+2026-12-10T13:51:45.051229+07:00 mail postfix/qmgr[1812]: 0DDE6ECFEE6: from=<sari@toko-sinar.example>, size=18112, nrcpt=1 (queue active)
+2026-12-10T13:51:47.446102+07:00 mail postfix/smtp[4368]: 0DDE6ECFEE6: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 2E763081134)
+2026-12-10T13:51:48.814865+07:00 mail postfix/qmgr[1812]: 0DDE6ECFEE6: removed
+2026-12-10T13:55:00.923825+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[198.51.100.152]: 554 5.7.1 Service unavailable; Client host [198.51.100.152] blocked using zen.spamhaus.org; from=<x@bulk-sender.example> to=<sari@toko-sinar.example> proto=ESMTP helo=<bulk-sender.example>
+2026-12-10T14:00:20.744042+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T14:00:20.804737+07:00 mail postfix/submission/smtpd[1826]: C7B11308AE5: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T14:00:20.217598+07:00 mail postfix/cleanup[5172]: C7B11308AE5: message-id=<20261210140020.c7b11308ae5@toko-sinar.example>
+2026-12-10T14:00:20.617989+07:00 mail postfix/qmgr[1812]: C7B11308AE5: from=<gudang@toko-sinar.example>, size=5146, nrcpt=1 (queue active)
+2026-12-10T14:00:22.284757+07:00 mail postfix/smtp[4368]: C7B11308AE5: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cc7b1)
+2026-12-10T14:00:23.073650+07:00 mail postfix/qmgr[1812]: C7B11308AE5: removed
+2026-12-10T14:09:09.146214+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T14:09:09.108440+07:00 mail postfix/submission/smtpd[1826]: BFD8B4576FE: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T14:09:09.386912+07:00 mail postfix/cleanup[5172]: BFD8B4576FE: message-id=<20261210140909.bfd8b4576fe@toko-sinar.example>
+2026-12-10T14:09:09.404104+07:00 mail postfix/qmgr[1812]: BFD8B4576FE: from=<budi@toko-sinar.example>, size=29998, nrcpt=1 (queue active)
+2026-12-10T14:09:11.959630+07:00 mail postfix/smtp[4368]: BFD8B4576FE: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 2E97EB2823D)
+2026-12-10T14:09:12.528068+07:00 mail postfix/qmgr[1812]: BFD8B4576FE: removed
+2026-12-10T14:18:23.502299+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T14:18:23.193187+07:00 mail postfix/submission/smtpd[1826]: C62A0467218: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T14:18:23.170421+07:00 mail postfix/cleanup[5172]: C62A0467218: message-id=<20261210141823.c62a0467218@toko-sinar.example>
+2026-12-10T14:18:23.456241+07:00 mail postfix/qmgr[1812]: C62A0467218: from=<sari@toko-sinar.example>, size=27591, nrcpt=1 (queue active)
+2026-12-10T14:18:25.178468+07:00 mail postfix/smtp[4368]: C62A0467218: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as FC3645D3095)
+2026-12-10T14:18:26.386288+07:00 mail postfix/qmgr[1812]: C62A0467218: removed
+2026-12-10T14:20:00.288298+07:00 mail postfix/pickup[1031]: 5D02353A13B: uid=33 from=<bayu.aji@gmail.com>
+2026-12-10T14:20:00.468745+07:00 mail postfix/cleanup[5172]: 5D02353A13B: message-id=<20261210142000.5d02353a13b@toko-sinar.example>
+2026-12-10T14:20:00.095245+07:00 mail postfix/qmgr[1812]: 5D02353A13B: from=<bayu.aji@gmail.com>, size=14008, nrcpt=1 (queue active)
+2026-12-10T14:20:00.933088+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T14:20:00.228904+07:00 mail postfix/submission/smtpd[1826]: 98FB4C3ACC8: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T14:20:00.183828+07:00 mail postfix/cleanup[5172]: 98FB4C3ACC8: message-id=<20261210142000.98fb4c3acc8@toko-sinar.example>
+2026-12-10T14:20:00.676084+07:00 mail postfix/qmgr[1812]: 98FB4C3ACC8: from=<sari@toko-sinar.example>, size=3769, nrcpt=1 (queue active)
+2026-12-10T14:20:02.347514+07:00 mail postfix/smtp[4368]: 5D02353A13B: to=<sari.tokosinar@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=5.7.26, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.7.26 Unauthenticated email from gmail.com is not accepted due to domain's DMARC policy. Please contact the administrator of gmail.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to the Gmail help center. d2e1a72fcca58-7b8e2f1c - gsmtp (in reply to end of DATA command))
+2026-12-10T14:20:02.274004+07:00 mail postfix/smtp[4368]: 98FB4C3ACC8: to=<pembelian@outlook.com>, relay=outlook-com.olc.protection.outlook.com[192.0.2.110]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=5.7.1, status=bounced (host outlook-com.olc.protection.outlook.com[192.0.2.110] said: 550 5.7.1 Unfortunately, messages from [198.51.100.20] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to the Microsoft sender support page. [BN1NAM02FT063.eop-nam02.prod.protection.outlook.com 2026-12-10T01:28:11.000Z 08DD2E5F] (in reply to MAIL FROM command))
+2026-12-10T14:20:03.241980+07:00 mail postfix/bounce[5679]: 5D02353A13B: sender non-delivery notification: 036C7B1DBA1
+2026-12-10T14:20:03.124563+07:00 mail postfix/qmgr[1812]: 5D02353A13B: removed
+2026-12-10T14:20:03.612954+07:00 mail postfix/qmgr[1812]: 98FB4C3ACC8: removed
+2026-12-10T14:22:00.162462+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T14:22:00.560486+07:00 mail postfix/submission/smtpd[1826]: E53AEF3DDD7: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T14:22:00.780890+07:00 mail postfix/cleanup[5172]: E53AEF3DDD7: message-id=<20261210142200.e53aef3ddd7@toko-sinar.example>
+2026-12-10T14:22:00.424332+07:00 mail postfix/qmgr[1812]: E53AEF3DDD7: from=<budi@toko-sinar.example>, size=19976, nrcpt=1 (queue active)
+2026-12-10T14:22:01.373919+07:00 mail postfix/smtp[4368]: E53AEF3DDD7: to=<agus.salim@gmial.com>, relay=none, delay=0.4, delays=0.05/0.01/0.34/0, dsn=5.4.4, status=bounced (Host or domain name not found. Name service error for name=gmial.com type=AAAA: Host not found)
+2026-12-10T14:22:02.965445+07:00 mail postfix/qmgr[1812]: E53AEF3DDD7: removed
+2026-12-10T14:27:16.680427+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T14:27:16.192543+07:00 mail postfix/submission/smtpd[1826]: 0B3F7536C1C: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T14:27:16.010278+07:00 mail postfix/cleanup[5172]: 0B3F7536C1C: message-id=<20261210142716.0b3f7536c1c@toko-sinar.example>
+2026-12-10T14:27:16.849209+07:00 mail postfix/qmgr[1812]: 0B3F7536C1C: from=<gudang@toko-sinar.example>, size=14042, nrcpt=1 (queue active)
+2026-12-10T14:27:18.328591+07:00 mail postfix/smtp[4368]: 0B3F7536C1C: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.3, delays=0.05/0.01/1.6/1.6, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c0b3f)
+2026-12-10T14:27:19.798061+07:00 mail postfix/qmgr[1812]: 0B3F7536C1C: removed
+2026-12-10T14:36:30.477747+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T14:36:30.229686+07:00 mail postfix/submission/smtpd[1826]: FDEAA99B14F: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T14:36:30.270088+07:00 mail postfix/cleanup[5172]: FDEAA99B14F: message-id=<20261210143630.fdeaa99b14f@toko-sinar.example>
+2026-12-10T14:36:30.773329+07:00 mail postfix/qmgr[1812]: FDEAA99B14F: from=<gudang@toko-sinar.example>, size=17133, nrcpt=1 (queue active)
+2026-12-10T14:36:32.923939+07:00 mail postfix/smtp[4368]: FDEAA99B14F: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=3.0, delays=0.05/0.01/1.5/1.5, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cfdea)
+2026-12-10T14:36:33.267718+07:00 mail postfix/qmgr[1812]: FDEAA99B14F: removed
+2026-12-10T14:40:00.857849+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.11]
+2026-12-10T14:40:00.358172+07:00 mail postfix/submission/smtpd[1826]: 0A113DE141A: client=unknown[203.0.113.11], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+2026-12-10T14:40:00.508467+07:00 mail postfix/cleanup[5172]: 0A113DE141A: message-id=<20261210144000.0a113de141a@toko-sinar.example>
+2026-12-10T14:40:00.002360+07:00 mail postfix/qmgr[1812]: 0A113DE141A: from=<budi@toko-sinar.example>, size=27572, nrcpt=1 (queue active)
+2026-12-10T14:40:01.789460+07:00 mail postfix/smtp[4368]: 0A113DE141A: to=<direktur@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=3.4, delays=0.05/0.01/1.7/1.7, dsn=4.2.0, status=deferred (host mail.pt-sumber-rejeki.example[198.51.100.61] said: 450 4.2.0 <direktur@pt-sumber-rejeki.example>: Recipient address rejected: Greylisted, please try again in 300 seconds (in reply to RCPT TO command))
+2026-12-10T14:45:08.816694+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T14:45:08.326541+07:00 mail postfix/submission/smtpd[1826]: 669DA885AD5: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T14:45:08.265578+07:00 mail postfix/cleanup[5172]: 669DA885AD5: message-id=<20261210144508.669da885ad5@toko-sinar.example>
+2026-12-10T14:45:08.731727+07:00 mail postfix/qmgr[1812]: 669DA885AD5: from=<gudang@toko-sinar.example>, size=24524, nrcpt=1 (queue active)
+2026-12-10T14:45:10.110877+07:00 mail postfix/smtp[4368]: 669DA885AD5: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 1E75A0B8388)
+2026-12-10T14:45:11.118708+07:00 mail postfix/qmgr[1812]: 669DA885AD5: removed
+2026-12-10T14:46:00.233203+07:00 mail postfix/smtp[4368]: 0A113DE141A: to=<direktur@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 86709F46E38)
+2026-12-10T14:46:01.220611+07:00 mail postfix/qmgr[1812]: 0A113DE141A: removed
+2026-12-10T14:50:00.514193+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[192.0.2.203]: 554 5.7.1 <spam3@victim.example>: Relay access denied; from=<promo@bulk-sender.example> to=<spam3@victim.example> proto=ESMTP helo=<ylmf-pc>
+2026-12-10T14:54:00.481119+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T14:54:00.884475+07:00 mail postfix/submission/smtpd[1826]: EE3D4988074: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+2026-12-10T14:54:00.160688+07:00 mail postfix/cleanup[5172]: EE3D4988074: message-id=<20261210145400.ee3d4988074@toko-sinar.example>
+2026-12-10T14:54:00.224029+07:00 mail postfix/qmgr[1812]: EE3D4988074: from=<sari@toko-sinar.example>, size=18352, nrcpt=1 (queue active)
+2026-12-10T14:54:02.472261+07:00 mail postfix/smtp[4368]: EE3D4988074: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.4, delays=0.05/0.01/1.2/1.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 6FF746D4E8C)
+2026-12-10T14:54:03.132592+07:00 mail postfix/qmgr[1812]: EE3D4988074: removed
+2026-12-10T15:03:05.807445+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+2026-12-10T15:03:05.320985+07:00 mail postfix/submission/smtpd[1826]: 8DC76058C42: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T15:03:05.226730+07:00 mail postfix/cleanup[5172]: 8DC76058C42: message-id=<20261210150305.8dc76058c42@toko-sinar.example>
+2026-12-10T15:03:05.419252+07:00 mail postfix/qmgr[1812]: 8DC76058C42: from=<gudang@toko-sinar.example>, size=21217, nrcpt=1 (queue active)
+2026-12-10T15:03:07.160799+07:00 mail postfix/smtp[4368]: 8DC76058C42: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.9, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c8dc7)
+2026-12-10T15:03:08.822288+07:00 mail postfix/qmgr[1812]: 8DC76058C42: removed
+2026-12-10T16:15:00.378230+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[198.51.100.153]: 554 5.7.1 Service unavailable; Client host [198.51.100.153] blocked using zen.spamhaus.org; from=<x@bulk-sender.example> to=<sari@toko-sinar.example> proto=ESMTP helo=<bulk-sender.example>
+2026-12-10T16:26:00.650136+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T16:26:00.172507+07:00 mail postfix/submission/smtpd[1826]: 5135DDF927A: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T16:26:00.059445+07:00 mail postfix/cleanup[5172]: 5135DDF927A: message-id=<20261210162600.5135ddf927a@toko-sinar.example>
+2026-12-10T16:26:00.183936+07:00 mail postfix/qmgr[1812]: 5135DDF927A: from=<gudang@toko-sinar.example>, size=12882, nrcpt=1 (queue active)
+2026-12-10T16:26:01.888041+07:00 mail postfix/smtp[4368]: 5135DDF927A: to=<hendra.wijayaa@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.3, delays=0.05/0.01/0.7/0.7, dsn=5.1.1, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. - gsmtp (in reply to RCPT TO command))
+2026-12-10T16:26:02.093902+07:00 mail postfix/qmgr[1812]: 5135DDF927A: removed
+2026-12-10T16:50:00.860918+07:00 mail postfix/smtpd[1826]: NOQUEUE: reject: RCPT from unknown[192.0.2.204]: 554 5.7.1 <spam4@victim.example>: Relay access denied; from=<promo@bulk-sender.example> to=<spam4@victim.example> proto=ESMTP helo=<ylmf-pc>
+2026-12-10T16:54:00.957309+07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.12]
+2026-12-10T16:54:00.246695+07:00 mail postfix/submission/smtpd[1826]: AC472CEB94C: client=unknown[203.0.113.12], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+2026-12-10T16:54:00.219699+07:00 mail postfix/cleanup[5172]: AC472CEB94C: message-id=<20261210165400.ac472ceb94c@toko-sinar.example>
+2026-12-10T16:54:00.163942+07:00 mail postfix/qmgr[1812]: AC472CEB94C: from=<gudang@toko-sinar.example>, size=4094, nrcpt=1 (queue active)
+2026-12-10T16:54:01.659303+07:00 mail postfix/smtp[4368]: AC472CEB94C: to=<toni.s@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=5.1.1, status=bounced (host gmail-smtp-in.l.google.com[192.0.2.26] said: 550-5.1.1 The email account that you tried to reach does not exist. - gsmtp (in reply to RCPT TO command))
+2026-12-10T16:54:02.538694+07:00 mail postfix/qmgr[1812]: AC472CEB94C: removed

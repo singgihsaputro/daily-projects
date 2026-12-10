@@ -1,0 +1,7 @@
+E/AndroidRuntime(30122): FATAL EXCEPTION: main
+E/AndroidRuntime(30122): java.lang.IllegalStateException: Migration didn't properly handle: sales(com.tokosinar.kasir.data.Sale).
+E/AndroidRuntime(30122):  Expected:
+E/AndroidRuntime(30122): TableInfo{name='sales', columns={total=Column{name='total', type='INTEGER', affinity='3', notNull=true, primaryKeyPosition=0, defaultValue='null'}, customer_id=Column{name='customer_id', type='INTEGER', affinity='3', notNull=false, primaryKeyPosition=0, defaultValue='null'}, created_at=Column{name='created_at', type='INTEGER', affinity='3', notNull=true, primaryKeyPosition=0, defaultValue='null'}, id=Column{name='id', type='INTEGER', affinity='3', notNull=true, primaryKeyPosition=1, defaultValue='null'}}, foreignKeys=[ForeignKey{referenceTable='customers', onDelete='SET NULL', onUpdate='NO ACTION', columnNames=[customer_id], referenceColumnNames=[id]}], indices=[Index{name='index_sales_customer_id', unique=false, columns=[customer_id], orders=[ASC]'}]}
+E/AndroidRuntime(30122):  Found:
+E/AndroidRuntime(30122): TableInfo{name='sales', columns={}, foreignKeys=[], indices=[]}
+E/AndroidRuntime(30122): 	at androidx.room.RoomOpenHelper.onUpgrade(RoomOpenHelper.kt:103)

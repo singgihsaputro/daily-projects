@@ -1,0 +1,91 @@
+FATAL EXCEPTION: main
+Process: com.tokosinar.kasir, PID: 20411
+java.lang.IllegalStateException: Migration didn't properly handle: customers(com.tokosinar.kasir.data.Customer).
+ Expected:
+TableInfo {
+    name = 'customers',
+    columns = {
+        Column {
+           name = 'id',
+           type = 'INTEGER',
+           affinity = '3',
+           notNull = 'true',
+           primaryKeyPosition = '1',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'name',
+           type = 'TEXT',
+           affinity = '2',
+           notNull = 'true',
+           primaryKeyPosition = '0',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'phone_number',
+           type = 'TEXT',
+           affinity = '2',
+           notNull = 'false',
+           primaryKeyPosition = '0',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'loyalty_points',
+           type = 'INTEGER',
+           affinity = '3',
+           notNull = 'true',
+           primaryKeyPosition = '0',
+           defaultValue = '0'
+        }
+    },
+    foreignKeys = {
+    }
+    indices = {
+    }
+}
+ Found:
+TableInfo {
+    name = 'customers',
+    columns = {
+        Column {
+           name = 'id',
+           type = 'INTEGER',
+           affinity = '3',
+           notNull = 'true',
+           primaryKeyPosition = '1',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'name',
+           type = 'TEXT',
+           affinity = '2',
+           notNull = 'true',
+           primaryKeyPosition = '0',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'phone',
+           type = 'TEXT',
+           affinity = '2',
+           notNull = 'false',
+           primaryKeyPosition = '0',
+           defaultValue = 'undefined'
+        },
+        Column {
+           name = 'loyalty_points',
+           type = 'INTEGER',
+           affinity = '3',
+           notNull = 'true',
+           primaryKeyPosition = '0',
+           defaultValue = '0'
+        }
+    },
+    foreignKeys = {
+    }
+    indices = {
+    }
+}
+	at androidx.room.RoomOpenHelper.onUpgrade(RoomOpenHelper.android.kt:106)
+	at androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper.onUpgrade(FrameworkSQLiteOpenHelper.android.kt:257)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:493)
+	at com.tokosinar.kasir.data.CustomerRepository.search(CustomerRepository.kt:27)

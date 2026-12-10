@@ -1,0 +1,6 @@
+FATAL EXCEPTION: main
+Process: com.tokosinar.kasir, PID: 8812
+java.lang.IllegalStateException: A migration from 3 to 4 was required but not found. Please provide the necessary Migration path via RoomDatabase.Builder.addMigration(Migration ...) or allow for destructive migrations via one of the RoomDatabase.Builder.fallbackToDestructiveMigration* methods.
+	at androidx.room.RoomOpenHelper.onUpgrade(RoomOpenHelper.kt:117)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:493)
+	at com.tokosinar.kasir.data.SaleRepository.today(SaleRepository.kt:19)

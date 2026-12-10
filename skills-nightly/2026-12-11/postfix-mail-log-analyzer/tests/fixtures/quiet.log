@@ -1,0 +1,120 @@
+Dec 10 08:00:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 08:00:00 mail postfix/submission/smtpd[1826]: 8C61E163530: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+Dec 10 08:00:00 mail postfix/cleanup[5172]: 8C61E163530: message-id=<20261210080000.8c61e163530@toko-sinar.example>
+Dec 10 08:00:00 mail postfix/qmgr[1812]: 8C61E163530: from=<gudang@toko-sinar.example>, size=28632, nrcpt=1 (queue active)
+Dec 10 08:00:01 mail postfix/smtp[4368]: 8C61E163530: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=0.5, delays=0.05/0.01/0.2/0.2, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 61EDD8EA865)
+Dec 10 08:00:02 mail postfix/qmgr[1812]: 8C61E163530: removed
+Dec 10 08:17:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 08:17:00 mail postfix/submission/smtpd[1826]: AF78BC5230B: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+Dec 10 08:17:00 mail postfix/cleanup[5172]: AF78BC5230B: message-id=<20261210081700.af78bc5230b@toko-sinar.example>
+Dec 10 08:17:00 mail postfix/qmgr[1812]: AF78BC5230B: from=<gudang@toko-sinar.example>, size=13038, nrcpt=1 (queue active)
+Dec 10 08:17:01 mail postfix/smtp[4368]: AF78BC5230B: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 85F41AA9367)
+Dec 10 08:17:02 mail postfix/qmgr[1812]: AF78BC5230B: removed
+Dec 10 08:34:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 08:34:00 mail postfix/submission/smtpd[1826]: 48394A09E2A: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 08:34:00 mail postfix/cleanup[5172]: 48394A09E2A: message-id=<20261210083400.48394a09e2a@toko-sinar.example>
+Dec 10 08:34:00 mail postfix/qmgr[1812]: 48394A09E2A: from=<sari@toko-sinar.example>, size=14427, nrcpt=1 (queue active)
+Dec 10 08:34:01 mail postfix/smtp[4368]: 48394A09E2A: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 562099F84B7)
+Dec 10 08:34:02 mail postfix/qmgr[1812]: 48394A09E2A: removed
+Dec 10 08:51:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 08:51:00 mail postfix/submission/smtpd[1826]: 38451BC7DF9: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 08:51:00 mail postfix/cleanup[5172]: 38451BC7DF9: message-id=<20261210085100.38451bc7df9@toko-sinar.example>
+Dec 10 08:51:00 mail postfix/qmgr[1812]: 38451BC7DF9: from=<budi@toko-sinar.example>, size=24751, nrcpt=1 (queue active)
+Dec 10 08:51:01 mail postfix/smtp[4368]: 38451BC7DF9: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c3845)
+Dec 10 08:51:02 mail postfix/qmgr[1812]: 38451BC7DF9: removed
+Dec 10 09:08:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 09:08:00 mail postfix/submission/smtpd[1826]: B0E96C4B6E8: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+Dec 10 09:08:00 mail postfix/cleanup[5172]: B0E96C4B6E8: message-id=<20261210090800.b0e96c4b6e8@toko-sinar.example>
+Dec 10 09:08:00 mail postfix/qmgr[1812]: B0E96C4B6E8: from=<gudang@toko-sinar.example>, size=6464, nrcpt=1 (queue active)
+Dec 10 09:08:01 mail postfix/smtp[4368]: B0E96C4B6E8: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.3, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cb0e9)
+Dec 10 09:08:02 mail postfix/qmgr[1812]: B0E96C4B6E8: removed
+Dec 10 09:25:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 09:25:00 mail postfix/submission/smtpd[1826]: 744BA2471D3: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 09:25:00 mail postfix/cleanup[5172]: 744BA2471D3: message-id=<20261210092500.744ba2471d3@toko-sinar.example>
+Dec 10 09:25:00 mail postfix/qmgr[1812]: 744BA2471D3: from=<budi@toko-sinar.example>, size=17365, nrcpt=1 (queue active)
+Dec 10 09:25:01 mail postfix/smtp[4368]: 744BA2471D3: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.8, delays=0.05/0.01/1.4/1.4, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c744b)
+Dec 10 09:25:02 mail postfix/qmgr[1812]: 744BA2471D3: removed
+Dec 10 09:42:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 09:42:00 mail postfix/submission/smtpd[1826]: DB958B885D7: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 09:42:00 mail postfix/cleanup[5172]: DB958B885D7: message-id=<20261210094200.db958b885d7@toko-sinar.example>
+Dec 10 09:42:00 mail postfix/qmgr[1812]: DB958B885D7: from=<budi@toko-sinar.example>, size=4051, nrcpt=1 (queue active)
+Dec 10 09:42:01 mail postfix/smtp[4368]: DB958B885D7: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.6, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 3B74E305FB4)
+Dec 10 09:42:02 mail postfix/qmgr[1812]: DB958B885D7: removed
+Dec 10 09:59:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 09:59:00 mail postfix/submission/smtpd[1826]: 3266D0C69CA: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 09:59:00 mail postfix/cleanup[5172]: 3266D0C69CA: message-id=<20261210095900.3266d0c69ca@toko-sinar.example>
+Dec 10 09:59:00 mail postfix/qmgr[1812]: 3266D0C69CA: from=<sari@toko-sinar.example>, size=25290, nrcpt=1 (queue active)
+Dec 10 09:59:01 mail postfix/smtp[4368]: 3266D0C69CA: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.7, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c3266)
+Dec 10 09:59:02 mail postfix/qmgr[1812]: 3266D0C69CA: removed
+Dec 10 10:16:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 10:16:00 mail postfix/submission/smtpd[1826]: FDB1247E835: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 10:16:00 mail postfix/cleanup[5172]: FDB1247E835: message-id=<20261210101600.fdb1247e835@toko-sinar.example>
+Dec 10 10:16:00 mail postfix/qmgr[1812]: FDB1247E835: from=<budi@toko-sinar.example>, size=16793, nrcpt=1 (queue active)
+Dec 10 10:16:01 mail postfix/smtp[4368]: FDB1247E835: to=<nur.aini@yahoo.co.id>, relay=mta5.am0.yahoodns.net[192.0.2.71]:25, delay=2.2, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4F37AA9781D)
+Dec 10 10:16:02 mail postfix/qmgr[1812]: FDB1247E835: removed
+Dec 10 10:33:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 10:33:00 mail postfix/submission/smtpd[1826]: E2550E39E36: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 10:33:00 mail postfix/cleanup[5172]: E2550E39E36: message-id=<20261210103300.e2550e39e36@toko-sinar.example>
+Dec 10 10:33:00 mail postfix/qmgr[1812]: E2550E39E36: from=<sari@toko-sinar.example>, size=24945, nrcpt=1 (queue active)
+Dec 10 10:33:01 mail postfix/smtp[4368]: E2550E39E36: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1ce255)
+Dec 10 10:33:02 mail postfix/qmgr[1812]: E2550E39E36: removed
+Dec 10 10:50:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 10:50:00 mail postfix/submission/smtpd[1826]: B5DD579214E: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 10:50:00 mail postfix/cleanup[5172]: B5DD579214E: message-id=<20261210105000.b5dd579214e@toko-sinar.example>
+Dec 10 10:50:00 mail postfix/qmgr[1812]: B5DD579214E: from=<budi@toko-sinar.example>, size=15331, nrcpt=1 (queue active)
+Dec 10 10:50:01 mail postfix/smtp[4368]: B5DD579214E: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 2A8DF28351E)
+Dec 10 10:50:02 mail postfix/qmgr[1812]: B5DD579214E: removed
+Dec 10 11:07:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 11:07:00 mail postfix/submission/smtpd[1826]: C0CF93DD7E2: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=gudang@toko-sinar.example
+Dec 10 11:07:00 mail postfix/cleanup[5172]: C0CF93DD7E2: message-id=<20261210110700.c0cf93dd7e2@toko-sinar.example>
+Dec 10 11:07:00 mail postfix/qmgr[1812]: C0CF93DD7E2: from=<gudang@toko-sinar.example>, size=21321, nrcpt=1 (queue active)
+Dec 10 11:07:01 mail postfix/smtp[4368]: C0CF93DD7E2: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.2, delays=0.05/0.01/0.6/0.6, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1cc0cf)
+Dec 10 11:07:02 mail postfix/qmgr[1812]: C0CF93DD7E2: removed
+Dec 10 11:24:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 11:24:00 mail postfix/submission/smtpd[1826]: 136C2204D2A: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 11:24:00 mail postfix/cleanup[5172]: 136C2204D2A: message-id=<20261210112400.136c2204d2a@toko-sinar.example>
+Dec 10 11:24:00 mail postfix/qmgr[1812]: 136C2204D2A: from=<budi@toko-sinar.example>, size=18180, nrcpt=1 (queue active)
+Dec 10 11:24:01 mail postfix/smtp[4368]: 136C2204D2A: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.6, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 0994A9F3FF6)
+Dec 10 11:24:02 mail postfix/qmgr[1812]: 136C2204D2A: removed
+Dec 10 11:41:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 11:41:00 mail postfix/submission/smtpd[1826]: B0AD5165F09: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 11:41:00 mail postfix/cleanup[5172]: B0AD5165F09: message-id=<20261210114100.b0ad5165f09@toko-sinar.example>
+Dec 10 11:41:00 mail postfix/qmgr[1812]: B0AD5165F09: from=<budi@toko-sinar.example>, size=16812, nrcpt=1 (queue active)
+Dec 10 11:41:01 mail postfix/smtp[4368]: B0AD5165F09: to=<finance@pt-sumber-rejeki.example>, relay=mail.pt-sumber-rejeki.example[198.51.100.61]:25, delay=1.4, delays=0.05/0.01/0.7/0.7, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 93A6D79C470)
+Dec 10 11:41:02 mail postfix/qmgr[1812]: B0AD5165F09: removed
+Dec 10 11:58:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 11:58:00 mail postfix/submission/smtpd[1826]: 47E1D0E668D: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 11:58:00 mail postfix/cleanup[5172]: 47E1D0E668D: message-id=<20261210115800.47e1d0e668d@toko-sinar.example>
+Dec 10 11:58:00 mail postfix/qmgr[1812]: 47E1D0E668D: from=<sari@toko-sinar.example>, size=14899, nrcpt=1 (queue active)
+Dec 10 11:58:01 mail postfix/smtp[4368]: 47E1D0E668D: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c47e1)
+Dec 10 11:58:02 mail postfix/qmgr[1812]: 47E1D0E668D: removed
+Dec 10 12:15:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 12:15:00 mail postfix/submission/smtpd[1826]: 6453AB41F84: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 12:15:00 mail postfix/cleanup[5172]: 6453AB41F84: message-id=<20261210121500.6453ab41f84@toko-sinar.example>
+Dec 10 12:15:00 mail postfix/qmgr[1812]: 6453AB41F84: from=<budi@toko-sinar.example>, size=5059, nrcpt=1 (queue active)
+Dec 10 12:15:01 mail postfix/smtp[4368]: 6453AB41F84: to=<hendra.wijaya@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=1.5, delays=0.05/0.01/0.8/0.8, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c6453)
+Dec 10 12:15:02 mail postfix/qmgr[1812]: 6453AB41F84: removed
+Dec 10 12:32:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 12:32:00 mail postfix/submission/smtpd[1826]: 2E363D56731: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 12:32:00 mail postfix/cleanup[5172]: 2E363D56731: message-id=<20261210123200.2e363d56731@toko-sinar.example>
+Dec 10 12:32:00 mail postfix/qmgr[1812]: 2E363D56731: from=<budi@toko-sinar.example>, size=25917, nrcpt=1 (queue active)
+Dec 10 12:32:01 mail postfix/smtp[4368]: 2E363D56731: to=<purchasing@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=1.9, delays=0.05/0.01/0.9/0.9, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 17F5A3E40E3)
+Dec 10 12:32:02 mail postfix/qmgr[1812]: 2E363D56731: removed
+Dec 10 12:49:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 12:49:00 mail postfix/submission/smtpd[1826]: 6A33CED90AB: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=sari@toko-sinar.example
+Dec 10 12:49:00 mail postfix/cleanup[5172]: 6A33CED90AB: message-id=<20261210124900.6a33ced90ab@toko-sinar.example>
+Dec 10 12:49:00 mail postfix/qmgr[1812]: 6A33CED90AB: from=<sari@toko-sinar.example>, size=14841, nrcpt=1 (queue active)
+Dec 10 12:49:01 mail postfix/smtp[4368]: 6A33CED90AB: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c6a33)
+Dec 10 12:49:02 mail postfix/qmgr[1812]: 6A33CED90AB: removed
+Dec 10 13:06:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 13:06:00 mail postfix/submission/smtpd[1826]: E2C447D5F81: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 13:06:00 mail postfix/cleanup[5172]: E2C447D5F81: message-id=<20261210130600.e2c447d5f81@toko-sinar.example>
+Dec 10 13:06:00 mail postfix/qmgr[1812]: E2C447D5F81: from=<budi@toko-sinar.example>, size=24238, nrcpt=1 (queue active)
+Dec 10 13:06:01 mail postfix/smtp[4368]: E2C447D5F81: to=<order@cv-maju-jaya.example>, relay=mx.cv-maju-jaya.example[198.51.100.44]:25, delay=0.7, delays=0.05/0.01/0.3/0.3, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4A25DB42B32)
+Dec 10 13:06:02 mail postfix/qmgr[1812]: E2C447D5F81: removed
+Dec 10 13:23:00 mail postfix/submission/smtpd[1826]: connect from unknown[203.0.113.10]
+Dec 10 13:23:00 mail postfix/submission/smtpd[1826]: 7ABEF602A7E: client=unknown[203.0.113.10], sasl_method=PLAIN, sasl_username=budi@toko-sinar.example
+Dec 10 13:23:00 mail postfix/cleanup[5172]: 7ABEF602A7E: message-id=<20261210132300.7abef602a7e@toko-sinar.example>
+Dec 10 13:23:00 mail postfix/qmgr[1812]: 7ABEF602A7E: from=<budi@toko-sinar.example>, size=28867, nrcpt=1 (queue active)
+Dec 10 13:23:01 mail postfix/smtp[4368]: 7ABEF602A7E: to=<tono.susilo@gmail.com>, relay=gmail-smtp-in.l.google.com[192.0.2.26]:25, delay=2.1, delays=0.05/0.01/1.1/1.1, dsn=2.0.0, status=sent (250 2.0.0 OK  1765354503 d2e1a72fcca58-7b8e2f1c7abe)
+Dec 10 13:23:02 mail postfix/qmgr[1812]: 7ABEF602A7E: removed

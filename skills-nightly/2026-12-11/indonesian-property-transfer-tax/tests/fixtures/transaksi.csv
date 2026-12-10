@@ -1,0 +1,14 @@
+id,jenis,harga,njop,nilai_pasar,penjual,rumah_baru,rumah_sederhana,hubungan_keluarga,hubungan_istimewa,pembeli,pembeli_tipe,perolehan_pertama,tanggal_ajb,tanggal_bayar_bphtb,tanggal_bayar_pph,bphtb_dibayar,pph_dibayar,biaya_ppat
+RMH-001,jual_beli,850.000.000,600.000.000,,orang_pribadi,,,,,Rina Wulandari,,ya,2026-03-10,2026-03-09,2026-03-09,38.500.000,21.250.000,8.500.000
+RMH-002,jual_beli,500 juta,650.000.000,,orang_pribadi,,,,,Budi Santoso,,tidak,2026-04-02,2026-04-01,2026-04-01,21.000.000,12.500.000,
+RMH-003,waris,,900.000.000,"1,2 miliar",,,,satu_derajat,,Dewi Lestari,,,2026-04-20,,,,,
+RMH-004,hibah,,450.000.000,700 juta,orang_pribadi,,,saudara,,Hendra Wijaya,,ya,2026-05-05,,,,,
+PRM-101,jual_beli,1.500.000.000,1.100.000.000,,developer,ya,,,,Fajar Nugroho,,ya,2026-02-20,,,,,
+PRM-102,jual_beli,3.000.000.000,2.100.000.000,,developer,ya,,,,Maya Sari,,ya,2026-05-11,,,,,
+PRM-103,jual_beli,6.000.000.000,4.000.000.000,,developer,ya,,,,Agus Salim,,ya,2026-06-15,,,,,
+PRM-104,jual_beli,1.200.000.000,900.000.000,,developer,ya,,,,Fajar Nugroho,,ya,2026-06-01,,,,,
+PRM-105,jual_beli,185.000.000,120.000.000,,developer,ya,ya,,,Siti Rahma,,ya,2026-07-07,,,,,
+RMH-006,jual_beli,250.000.000,200.000.000,,orang_pribadi,,ya,,,Eko Prasetyo,,ya,2026-07-21,,,,,
+RMH-007,jual_beli,1.100.000.000,800.000.000,,orang_pribadi,,,,,Lina Marlina,,ya,2026-07-01,2026-06-30,2026-07-03,,,22.000.000
+TNH-008,pengadaan_kepentingan_umum,2.400.000.000,1.900.000.000,,orang_pribadi,,,,,Pemerintah Kabupaten Sukamaju,pemerintah,,2026-08-12,,,,,
+RMH-009,jual_beli,400.000.000,600.000.000,900.000.000,orang_pribadi,,,,ya,Yoga Permana,,ya,2026-09-01,,,,,

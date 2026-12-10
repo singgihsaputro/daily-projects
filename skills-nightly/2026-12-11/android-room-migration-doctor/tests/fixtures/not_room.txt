@@ -1,0 +1,5 @@
+FATAL EXCEPTION: main
+Process: com.tokosinar.kasir, PID: 4410
+java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.String.length()' on a null object reference
+	at com.tokosinar.kasir.ui.ReceiptPrinter.format(ReceiptPrinter.kt:88)
+	at com.tokosinar.kasir.ui.KasirFragment.onPrint(KasirFragment.kt:142)

@@ -1,0 +1,13 @@
+# Contoh kasus (nama dan angka rekaan)
+pewaris: Bapak Sutrisno Hadiwijoyo (laki-laki)
+hukum: faraid
+harta: 1.250.000.000
+harta_bersama: 900 juta
+biaya_jenazah: 12.500.000
+utang: 85 juta
+wasiat: 50 juta
+istri: Sri Wahyuningsih
+anak_laki: Agus Prasetyo, Dimas Aryo
+anak_perempuan: Ratna Kusumawati
+ibu: Suparmi
+saudara_laki_kandung: Bambang Hartono

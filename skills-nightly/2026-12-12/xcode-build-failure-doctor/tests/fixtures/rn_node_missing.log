@@ -1,0 +1,40 @@
+info Found Xcode workspace "MitraKurir.xcworkspace"
+info Building (using "xcodebuild -workspace MitraKurir.xcworkspace -configuration Debug -scheme MitraKurir -destination id=4F0C2B9E-61A7-4C0D-9E55-2B7A1D3C8E10")
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace MitraKurir.xcworkspace -configuration Debug -scheme MitraKurir -destination id=4F0C2B9E-61A7-4C0D-9E55-2B7A1D3C8E10
+
+User defaults from command line:
+    IDEPackageSupportUseBuiltinSCM = YES
+
+Prepare packages
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (74 targets)
+
+CompileC /Users/bayu/Library/Developer/Xcode/DerivedData/MitraKurir-dkqhzzkpmfwbcgaqjrvsnxoyduli/Build/Intermediates.noindex/MitraKurir.build/Debug-iphonesimulator/MitraKurir.build/Objects-normal/arm64/AppDelegate.o /Users/bayu/proyek/mitra-kurir/ios/MitraKurir/AppDelegate.mm normal arm64 objective-c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'MitraKurir' from project 'MitraKurir')
+    cd /Users/bayu/proyek/mitra-kurir/ios
+
+PhaseScriptExecution Bundle\ React\ Native\ code\ and\ images /Users/bayu/Library/Developer/Xcode/DerivedData/MitraKurir-dkqhzzkpmfwbcgaqjrvsnxoyduli/Build/Intermediates.noindex/MitraKurir.build/Debug-iphonesimulator/MitraKurir.build/Script-00DD1BFF1BD5951E006B06BC.sh (in target 'MitraKurir' from project 'MitraKurir')
+    cd /Users/bayu/proyek/mitra-kurir/ios
+    /bin/sh -c /Users/bayu/Library/Developer/Xcode/DerivedData/MitraKurir-dkqhzzkpmfwbcgaqjrvsnxoyduli/Build/Intermediates.noindex/MitraKurir.build/Debug-iphonesimulator/MitraKurir.build/Script-00DD1BFF1BD5951E006B06BC.sh
++ set -e
++ WITH_ENVIRONMENT=../node_modules/react-native/scripts/xcode/with-environment.sh
++ REACT_NATIVE_XCODE=../node_modules/react-native/scripts/react-native-xcode.sh
++ /bin/sh -c '../node_modules/react-native/scripts/xcode/with-environment.sh ../node_modules/react-native/scripts/react-native-xcode.sh'
++ source /Users/bayu/proyek/mitra-kurir/ios/.xcode.env
++ export NODE_BINARY=node
++ NODE_BINARY=node
++ '[' -f /Users/bayu/proyek/mitra-kurir/ios/.xcode.env.local ']'
+../node_modules/react-native/scripts/react-native-xcode.sh: line 81: node: command not found
+Command PhaseScriptExecution failed with a nonzero exit code
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	PhaseScriptExecution Bundle\ React\ Native\ code\ and\ images /Users/bayu/Library/Developer/Xcode/DerivedData/MitraKurir-dkqhzzkpmfwbcgaqjrvsnxoyduli/Build/Intermediates.noindex/MitraKurir.build/Debug-iphonesimulator/MitraKurir.build/Script-00DD1BFF1BD5951E006B06BC.sh (in target 'MitraKurir' from project 'MitraKurir')
+	Building workspace MitraKurir with scheme MitraKurir and configuration Debug
+(2 failures)
+
+error Failed to build ios project. "xcodebuild" exited with error code '65'. To debug build logs further, consider building your app with Xcode.app, by opening 'MitraKurir.xcworkspace'.

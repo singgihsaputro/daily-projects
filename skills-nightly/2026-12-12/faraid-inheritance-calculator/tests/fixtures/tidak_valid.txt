@@ -1,0 +1,3 @@
+suami: 1
+istri: 1
+harta: 500 juta

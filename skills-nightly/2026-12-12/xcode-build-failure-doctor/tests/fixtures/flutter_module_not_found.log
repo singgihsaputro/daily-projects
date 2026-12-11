@@ -1,0 +1,18 @@
+$ flutter build ios --release
+Resolving dependencies...
+Got dependencies!
+Building com.contoh.warungkita for device (ios-release)...
+Automatically signing iOS for device deployment using specified development team in Xcode project: K7Q2M4X9TP
+Running pod install...                                              2,418ms
+Running Xcode build...
+Xcode build done.                                           41.7s
+Failed to build iOS app
+Parse Issue (Xcode): Module 'mobile_scanner' not found
+/Users/dewi/proyek/warung_kita/ios/Runner/GeneratedPluginRegistrant.m:30:9
+
+Uncategorized (Xcode): Command CompileC failed with a nonzero exit code
+
+Warning (Xcode): 'UIApplicationExitsOnSuspend' is deprecated: first deprecated in iOS 13.0
+/Users/dewi/proyek/warung_kita/ios/Runner/Info.plist:0:0
+
+Encountered error while building for device.

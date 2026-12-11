@@ -1,0 +1,91 @@
+[09:12:01]: ------------------
+[09:12:01]: --- Step: gym ---
+[09:12:01]: ------------------
+[09:12:02]: $ xcodebuild -showBuildSettings -workspace Laundryku.xcworkspace -scheme Laundryku -configuration Release
+[09:12:05]: Detected provisioning profile mapping: {:"com.contoh.laundryku"=>"match AppStore com.contoh.laundryku"}
+
++---------------------------------------------------------------------------------+
+|                             Summary for gym 2.226.0                             |
++----------------------------------+----------------------------------------------+
+| workspace                        | Laundryku.xcworkspace                        |
+| scheme                           | Laundryku                                    |
+| configuration                    | Release                                      |
+| clean                            | true                                         |
+| output_name                      | Laundryku                                    |
+| export_method                    | app-store                                    |
+| build_path                       | /Users/runner/Library/Developer/Xcode/Archives/2026-12-11 |
+| result_bundle                    | false                                        |
+| buildlog_path                    | ~/Library/Logs/gym                           |
+| destination                      | generic/platform=iOS                         |
+| xcode_path                       | /Applications/Xcode_16.1.app                 |
++----------------------------------+----------------------------------------------+
+
+[09:12:05]: $ set -o pipefail && xcodebuild -workspace Laundryku.xcworkspace -scheme Laundryku -configuration Release -destination 'generic/platform=iOS' -archivePath /Users/runner/Library/Developer/Xcode/Archives/2026-12-11/Laundryku\ 2026-12-11\ 09.12.05.xcarchive clean archive | tee /Users/runner/Library/Logs/gym/Laundryku-Laundryku.log | xcpretty
+[09:12:08]: ▸ Clean Succeeded
+[09:12:21]: ▸ Processing Pods-Laundryku-Info.plist
+[09:12:22]: ▸ Copying FirebaseCore.framework
+[09:12:40]: ▸ Compiling FIRApp.m
+[09:13:02]: ▸ Compiling FIRMessaging.m
+[09:13:35]: ▸ Running script '[CP] Check Pods Manifest.lock'
+[09:13:36]: ▸ Compiling main.m
+[09:13:36]: ▸ Compiling AppDelegate.m
+[09:13:38]: ▸ Compiling PesananViewController.m
+[09:13:39]: ▸ ⚠️  /Users/runner/work/laundryku/laundryku/Laundryku/PesananViewController.m:88:27: 'UIActivityIndicatorViewStyleGray' is deprecated: first deprecated in iOS 13.0 [-Wdeprecated-declarations]
+[09:13:39]: ▸         self.spinner = [[UIActivityIndicatorView alloc] initWithActivityIndicatorStyle:UIActivityIndicatorViewStyleGray];
+[09:13:39]: ▸                                                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[09:13:41]: ▸ Compiling KeranjangCucian.swift
+[09:13:44]: ▸ Linking Laundryku
+[09:13:45]: ▸ ❌  Undefined symbols for architecture arm64
+[09:13:45]: ▸ > Symbol: _OBJC_CLASS_$_FIRApp
+[09:13:45]: ▸ > Referenced from: objc-class-ref in AppDelegate.o
+[09:13:45]: ▸ > Symbol: _OBJC_CLASS_$_FIRMessaging
+[09:13:45]: ▸ > Referenced from: objc-class-ref in AppDelegate.o
+[09:13:45]: ▸ ❌  ld: symbol(s) not found for architecture arm64
+[09:13:45]: ▸ ❌  clang: error: linker command failed with exit code 1 (use -v to see invocation)
+[09:13:46]: ▸ ** ARCHIVE FAILED **
+[09:13:46]: ▸ The following build commands failed:
+[09:13:46]: ▸ 	Ld /Users/runner/Library/Developer/Xcode/DerivedData/Laundryku-gqbkqzvhhxfwdtbuaqmshkxyzpwe/Build/Intermediates.noindex/ArchiveIntermediates/Laundryku/IntermediateBuildFilesPath/Laundryku.build/Release-iphoneos/Laundryku.build/Objects-normal/arm64/Binary/Laundryku normal arm64 (in target 'Laundryku' from project 'Laundryku')
+[09:13:46]: ▸ 	Archiving workspace Laundryku with scheme Laundryku
+[09:13:46]: ▸ (2 failures)
+[09:13:46]: Exit status: 65
+
++-----------------------------------------+
+|            Build environment            |
++---------------+-------------------------+
+| xcode_path    | /Applications/Xcode_16.1.app |
+| gym_version   | 2.226.0                 |
+| export_method | app-store               |
+| sdk           | iPhoneOS18.1.sdk        |
++---------------+-------------------------+
+
+[09:13:46]: ▸ Ld /Users/runner/Library/Developer/Xcode/DerivedData/Laundryku-gqbkqzvhhxfwdtbuaqmshkxyzpwe/Build/Intermediates.noindex/ArchiveIntermediates/Laundryku/IntermediateBuildFilesPath/Laundryku.build/Release-iphoneos/Laundryku.build/Objects-normal/arm64/Binary/Laundryku normal arm64 (in target 'Laundryku' from project 'Laundryku')
+[09:13:46]: ▸ 	Archiving workspace Laundryku with scheme Laundryku
+[09:13:46]: ▸ (2 failures)
+[09:13:46]: 
+[09:13:46]: ⬆️  Check out the few lines of raw `xcodebuild` output above for potential hints on how to solve this error
+[09:13:46]: 📋  For the complete and more detailed error log, check the full log at:
+[09:13:46]: 📋  /Users/runner/Library/Logs/gym/Laundryku-Laundryku.log
+[09:13:46]: 
+[09:13:46]: Looks like fastlane ran into a build/archive error with your project
+[09:13:46]: It's hard to tell what's causing the error, so we wrote some guides on how
+[09:13:46]: to troubleshoot build and signing issues: https://docs.fastlane.tools/codesigning/getting-started/
+[09:13:46]: Before submitting an issue on GitHub, please follow the guide above and make
+[09:13:46]: sure your project is set up correctly.
+[09:13:46]: fastlane uses `xcodebuild` commands to generate your binary, you can see the
+[09:13:46]: the full commands printed out in yellow in the above log.
+[09:13:46]: Make sure to inspect the output above, as usually you'll find more error information there
+[09:13:46]: 
++------+------------------+-------------+
+|           fastlane summary            |
++------+------------------+-------------+
+| Step | Action           | Time (in s) |
++------+------------------+-------------+
+| 1    | default_platform | 0           |
+| 2    | setup_ci         | 0           |
+| 3    | match            | 4           |
+| 💥   | gym              | 104         |
++------+------------------+-------------+
+
+[09:13:46]: fastlane finished with errors
+
+[!] Error building the application - see the log above

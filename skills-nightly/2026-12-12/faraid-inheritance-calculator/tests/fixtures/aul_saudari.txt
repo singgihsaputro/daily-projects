@@ -1,0 +1,5 @@
+pewaris: Ibu Wulan Sari (perempuan)
+harta: 700.000.000
+suami: Hendra Gunawan
+saudara_perempuan_kandung: Lina, Lani
+ibu: Komariah

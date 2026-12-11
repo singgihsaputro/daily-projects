@@ -1,0 +1,3 @@
+Dec 11 10:00:01 web01 nginx: 10.0.0.1 - - "GET / HTTP/1.1" 200 512
+Dec 11 10:00:02 web01 sshd[221]: Accepted publickey for deploy from 10.0.0.9
+random text

@@ -1,0 +1,3 @@
+Dec 11 10:00:01 lb-jkt-1 haproxy[2211]: Connect from 203.0.113.26:60431 to 10.10.0.5:443 (fe_https/HTTP)
+Dec 11 10:00:02 lb-jkt-1 haproxy[2211]: Connect from 192.0.2.49:50383 to 10.10.0.5:443 (fe_https/HTTP)
+Dec 11 10:00:04 lb-jkt-1 haproxy[2211]: Connect from 203.0.113.85:45663 to 10.10.0.5:443 (fe_https/HTTP)

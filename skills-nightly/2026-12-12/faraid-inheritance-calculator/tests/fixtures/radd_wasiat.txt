@@ -1,0 +1,7 @@
+pewaris: Bapak Yusuf Maulana
+harta: 960 juta
+utang: 60 juta
+wasiat: 400 juta
+istri: 1
+anak_perempuan: 2
+ibu: 1

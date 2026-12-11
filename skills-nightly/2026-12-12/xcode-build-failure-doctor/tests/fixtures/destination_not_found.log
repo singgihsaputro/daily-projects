@@ -1,0 +1,24 @@
+Command line invocation:
+    /Applications/Xcode_16.1.app/Contents/Developer/usr/bin/xcodebuild test -workspace KasirPintar.xcworkspace -scheme KasirPintar -destination "platform=iOS Simulator,name=iPhone 15,OS=17.5"
+
+User defaults from command line:
+    IDEPackageSupportUseBuiltinSCM = YES
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+2026-12-11 07:58:14.512 xcodebuild[2817:10392] Writing error result bundle to /var/folders/7k/qf1s0yk94dl2hv1yb0xg7r7m0000gn/T/ResultBundle_2026-11-12_07-58-0014.xcresult
+xcodebuild: error: Unable to find a destination matching the provided destination specifier:
+		{ platform:iOS Simulator, OS:17.5, name:iPhone 15 }
+
+	Available destinations for the "KasirPintar" scheme:
+		{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:00006001-001C2D3E0A12801E, name:My Mac }
+		{ platform:iOS Simulator, id:6E3F0A41-8C7B-4D2E-9F10-3A4B5C6D7E81, OS:18.1, name:iPad (10th generation) }
+		{ platform:iOS Simulator, id:1B2C3D4E-5F60-4718-8293-A4B5C6D7E8F9, OS:18.1, name:iPhone 16 }
+		{ platform:iOS Simulator, id:2C3D4E5F-6071-4829-93A4-B5C6D7E8F901, OS:18.1, name:iPhone 16 Plus }
+		{ platform:iOS Simulator, id:3D4E5F60-7182-4930-A4B5-C6D7E8F90112, OS:18.1, name:iPhone 16 Pro }
+
+	Ineligible destinations for the "KasirPintar" scheme:
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device, error:iOS 18.1 is not installed. To use with Xcode, first download and install the platform }
+		{ platform:visionOS, id:dvtdevice-DVTiOSDevicePlaceholder-xros:placeholder, name:Any visionOS Device, error:visionOS 2.1 is not installed. To use with Xcode, first download and install the platform }

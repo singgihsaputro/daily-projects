@@ -1,0 +1,10 @@
+# Anak laki-laki pertama wafat lebih dulu (nama rekaan)
+pewaris: Ibu Hj. Nurhayati Lubis (perempuan)
+hukum: khi
+harta: 2,4 miliar
+biaya_jenazah: 18 juta
+suami: H. Ridwan Siregar
+anak_laki: Fadli Siregar
+anak_perempuan: Maya Siregar
+anak_wafat: Arif Siregar (L) -> Raka (L), Salsa (P)
+anak_angkat: Tiara

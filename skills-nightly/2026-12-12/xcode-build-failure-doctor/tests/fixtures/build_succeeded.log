@@ -1,0 +1,21 @@
+Command line invocation:
+    /Applications/Xcode_16.1.app/Contents/Developer/usr/bin/xcodebuild -workspace KasirPintar.xcworkspace -scheme KasirPintar -configuration Debug -destination "platform=iOS Simulator,name=iPhone 16,OS=18.1" build
+
+SwiftCompile normal arm64 Compiling\ LaporanView.swift /Users/runner/work/kasir-pintar/kasir-pintar/KasirPintar/Laporan/LaporanView.swift (in target 'KasirPintar' from project 'KasirPintar')
+    cd /Users/runner/work/kasir-pintar/kasir-pintar
+/Users/runner/work/kasir-pintar/kasir-pintar/KasirPintar/Laporan/LaporanView.swift:40:10: warning: 'navigationBarTitle' is deprecated: first deprecated in iOS 100000.0 - Use navigationTitle(_:) with .toolbar(content:) instead.
+        .navigationBarTitle("Laporan Harian")
+         ^
+
+PhaseScriptExecution [CP]\ Check\ Pods\ Manifest.lock /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqh/Build/Intermediates.noindex/KasirPintar.build/Debug-iphonesimulator/KasirPintar.build/Script-6F2E1A9C2B7D4E0012A3C4D5.sh (in target 'KasirPintar' from project 'KasirPintar')
+    cd /Users/runner/work/kasir-pintar/kasir-pintar
+    /bin/sh -c /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqh/Build/Intermediates.noindex/KasirPintar.build/Debug-iphonesimulator/KasirPintar.build/Script-6F2E1A9C2B7D4E0012A3C4D5.sh
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqh/Build/Products/Debug-iphonesimulator/KasirPintar.app/KasirPintar normal (in target 'KasirPintar' from project 'KasirPintar')
+    cd /Users/runner/work/kasir-pintar/kasir-pintar
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqh/Build/Products/Debug-iphonesimulator/KasirPintar.app (in target 'KasirPintar' from project 'KasirPintar')
+    cd /Users/runner/work/kasir-pintar/kasir-pintar
+    Signing Identity:     "Sign to Run Locally"
+
+** BUILD SUCCEEDED **

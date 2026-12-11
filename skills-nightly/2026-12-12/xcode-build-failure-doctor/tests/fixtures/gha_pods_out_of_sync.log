@@ -1,0 +1,61 @@
+2026-12-11T07:41:03.2570000Z ##[group]Run set -o pipefail && xcodebuild -workspace KasirPintar.xcworkspace -scheme KasirPintar -configuration Release -destination generic/platform=iOS -archivePath build/KasirPintar.xcarchive archive | tee build.log
+2026-12-11T07:41:03.5310000Z ##[endgroup]
+2026-12-11T07:41:03.9420000Z Command line invocation:
+2026-12-11T07:41:04.4900000Z     /Applications/Xcode_16.1.app/Contents/Developer/usr/bin/xcodebuild -workspace KasirPintar.xcworkspace -scheme KasirPintar -configuration Release -destination generic/platform=iOS -archivePath build/KasirPintar.xcarchive archive
+2026-12-11T07:41:05.1750000Z 
+2026-12-11T07:41:05.3120000Z User defaults from command line:
+2026-12-11T07:41:05.5860000Z     IDEArchivePathOverride = /Users/runner/work/kasir-pintar/kasir-pintar/build/KasirPintar.xcarchive
+2026-12-11T07:41:05.9970000Z     IDEPackageSupportUseBuiltinSCM = YES
+2026-12-11T07:41:06.5450000Z 
+2026-12-11T07:41:07.2300000Z Prepare packages
+2026-12-11T07:41:07.3670000Z 
+2026-12-11T07:41:07.6410000Z ComputeTargetDependencyGraph
+2026-12-11T07:41:08.0520000Z note: Building targets in dependency order
+2026-12-11T07:41:08.6000000Z note: Target dependency graph (6 targets)
+2026-12-11T07:41:09.2850000Z     Target 'KasirPintar' in project 'KasirPintar'
+2026-12-11T07:41:09.4220000Z         ➜ Explicit dependency on target 'Pods-KasirPintar' in project 'Pods'
+2026-12-11T07:41:09.6960000Z     Target 'Pods-KasirPintar' in project 'Pods'
+2026-12-11T07:41:10.1070000Z         ➜ Explicit dependency on target 'Alamofire' in project 'Pods'
+2026-12-11T07:41:10.6550000Z         ➜ Explicit dependency on target 'SVProgressHUD' in project 'Pods'
+2026-12-11T07:41:11.3400000Z         ➜ Explicit dependency on target 'SnapKit' in project 'Pods'
+2026-12-11T07:41:11.4770000Z 
+2026-12-11T07:41:11.7510000Z GatherProvisioningInputs
+2026-12-11T07:41:12.1620000Z 
+2026-12-11T07:41:12.7100000Z CreateBuildDescription
+2026-12-11T07:41:13.3950000Z 
+2026-12-11T07:41:13.5320000Z ClangStatCache /Applications/Xcode_16.1.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.1.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.1-22B74-a5d9b3e1.sdkstatcache
+2026-12-11T07:41:13.8060000Z     cd /Users/runner/work/kasir-pintar/kasir-pintar/KasirPintar.xcodeproj
+2026-12-11T07:41:14.2170000Z     /Applications/Xcode_16.1.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.1.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos18.1-22B74-a5d9b3e1.sdkstatcache
+2026-12-11T07:41:14.7650000Z 
+2026-12-11T07:41:15.4500000Z /Users/runner/work/kasir-pintar/kasir-pintar/Pods/Pods.xcodeproj: warning: The iOS deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 10.0, but the range of supported deployment target versions is 12.0 to 18.1.99. (in target 'SVProgressHUD' from project 'Pods')
+2026-12-11T07:41:15.5870000Z /Users/runner/work/kasir-pintar/kasir-pintar/Pods/Pods.xcodeproj: warning: The iOS deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 11.0, but the range of supported deployment target versions is 12.0 to 18.1.99. (in target 'SnapKit' from project 'Pods')
+2026-12-11T07:41:15.8610000Z WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqhbcvdkxrnoaexyamjdbwzjxld/Build/Intermediates.noindex/ArchiveIntermediates/KasirPintar/IntermediateBuildFilesPath/Pods.build/Release-iphoneos/Alamofire.build/Alamofire.modulemap (in target 'Alamofire' from project 'Pods')
+2026-12-11T07:41:16.2720000Z     cd /Users/runner/work/kasir-pintar/kasir-pintar/Pods
+2026-12-11T07:41:16.8200000Z     write-file /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqhbcvdkxrnoaexyamjdbwzjxld/Build/Intermediates.noindex/ArchiveIntermediates/KasirPintar/IntermediateBuildFilesPath/Pods.build/Release-iphoneos/Alamofire.build/Alamofire.modulemap
+2026-12-11T07:41:17.5050000Z 
+2026-12-11T07:41:17.6420000Z PhaseScriptExecution [CP]\ Check\ Pods\ Manifest.lock /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqhbcvdkxrnoaexyamjdbwzjxld/Build/Intermediates.noindex/ArchiveIntermediates/KasirPintar/IntermediateBuildFilesPath/KasirPintar.build/Release-iphoneos/KasirPintar.build/Script-6F2E1A9C2B7D4E0012A3C4D5.sh (in target 'KasirPintar' from project 'KasirPintar')
+2026-12-11T07:41:17.9160000Z     cd /Users/runner/work/kasir-pintar/kasir-pintar
+2026-12-11T07:41:18.3270000Z     /bin/sh -c /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqhbcvdkxrnoaexyamjdbwzjxld/Build/Intermediates.noindex/ArchiveIntermediates/KasirPintar/IntermediateBuildFilesPath/KasirPintar.build/Release-iphoneos/KasirPintar.build/Script-6F2E1A9C2B7D4E0012A3C4D5.sh
+2026-12-11T07:41:18.8750000Z diff: /Users/runner/work/kasir-pintar/kasir-pintar/Podfile.lock: No such file or directory
+2026-12-11T07:41:19.5600000Z diff: /Users/runner/work/kasir-pintar/kasir-pintar/Pods/Manifest.lock: No such file or directory
+2026-12-11T07:41:19.6970000Z error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.
+2026-12-11T07:41:19.9710000Z Command PhaseScriptExecution failed with a nonzero exit code
+2026-12-11T07:41:20.3820000Z 
+2026-12-11T07:41:20.9300000Z SwiftDriver Alamofire normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Alamofire' from project 'Pods')
+2026-12-11T07:41:21.6150000Z     cd /Users/runner/work/kasir-pintar/kasir-pintar/Pods
+2026-12-11T07:41:21.7520000Z     builtin-SwiftDriver -- /Applications/Xcode_16.1.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Alamofire -O -enforce-exclusivity\=checked
+2026-12-11T07:41:22.0260000Z 
+2026-12-11T07:41:22.4370000Z SwiftCompile normal arm64 Compiling\ Session.swift,\ Request.swift /Users/runner/work/kasir-pintar/kasir-pintar/Pods/Alamofire/Source/Core/Session.swift /Users/runner/work/kasir-pintar/kasir-pintar/Pods/Alamofire/Source/Core/Request.swift (in target 'Alamofire' from project 'Pods')
+2026-12-11T07:41:22.9850000Z     cd /Users/runner/work/kasir-pintar/kasir-pintar/Pods
+2026-12-11T07:41:23.6700000Z 
+2026-12-11T07:41:23.8070000Z /Users/runner/work/kasir-pintar/kasir-pintar/Pods/SVProgressHUD/SVProgressHUD/SVProgressHUD.m:552:47: warning: 'keyWindow' is deprecated: first deprecated in iOS 13.0 - Should not be used for applications that support multiple scenes as it returns a key window across all connected scenes [-Wdeprecated-declarations]
+2026-12-11T07:41:24.0810000Z             UIWindow *keyWindow = [UIApplication sharedApplication].keyWindow;
+2026-12-11T07:41:24.4920000Z                                                                     ^
+2026-12-11T07:41:25.0400000Z ** ARCHIVE FAILED **
+2026-12-11T07:41:25.7250000Z 
+2026-12-11T07:41:25.8620000Z 
+2026-12-11T07:41:26.1360000Z The following build commands failed:
+2026-12-11T07:41:26.5470000Z 	PhaseScriptExecution [CP]\ Check\ Pods\ Manifest.lock /Users/runner/Library/Developer/Xcode/DerivedData/KasirPintar-fzqhbcvdkxrnoaexyamjdbwzjxld/Build/Intermediates.noindex/ArchiveIntermediates/KasirPintar/IntermediateBuildFilesPath/KasirPintar.build/Release-iphoneos/KasirPintar.build/Script-6F2E1A9C2B7D4E0012A3C4D5.sh (in target 'KasirPintar' from project 'KasirPintar')
+2026-12-11T07:41:27.0950000Z 	Archiving workspace KasirPintar with scheme KasirPintar
+2026-12-11T07:41:27.7800000Z (2 failures)
+2026-12-11T07:41:27.9170000Z ##[error]Process completed with exit code 65.

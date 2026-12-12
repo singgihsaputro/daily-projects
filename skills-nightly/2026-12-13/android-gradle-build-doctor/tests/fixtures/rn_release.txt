@@ -1,0 +1,33 @@
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:minifyReleaseWithR8 FAILED
+ERROR: Missing classes detected while running R8. Please add the missing classes or apply additional keep rules that are generated in /home/dimas/proyek/antarjemput/android/app/build/outputs/mapping/release/missing_rules.txt.
+ERROR: R8: Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.crypto.tink.KeysetHandle and 3 other contexts)
+Missing class javax.annotation.concurrent.GuardedBy (referenced from: com.google.crypto.tink.KeysetManager)
+
+> Task :app:packageRelease FAILED
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:minifyReleaseWithR8'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.R8Task$R8Runnable
+   > Compilation failed to complete
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:packageRelease'.
+> A failure occurred while executing com.android.build.gradle.tasks.PackageAndroidArtifact$IncrementalSplitterRunnable
+   > com.android.ide.common.signing.KeytoolException: Failed to read key antarjemput-upload from store "/home/dimas/proyek/antarjemput/android/app/antarjemput-upload.keystore": Keystore was tampered with, or password was incorrect
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+==============================================================================
+
+BUILD FAILED in 3m 41s

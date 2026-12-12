@@ -1,0 +1,25 @@
+> Task :app:mergeDebugResources
+> Task :app:checkDebugDuplicateClasses FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugDuplicateClasses'.
+> Could not resolve all files for configuration ':app:debugRuntimeClasspath'.
+   > Could not find com.github.tokokita:barcode-scanner:2.1.0.
+     Searched in the following locations:
+       - https://dl.google.com/dl/android/maven2/com/github/tokokita/barcode-scanner/2.1.0/barcode-scanner-2.1.0.pom
+       - https://repo.maven.apache.org/maven2/com/github/tokokita/barcode-scanner/2.1.0/barcode-scanner-2.1.0.pom
+     Required by:
+         project :app
+   > Could not resolve com.karumi:dexter:6.2.3.
+     Required by:
+         project :app
+      > Could not resolve com.karumi:dexter:6.2.3.
+         > Could not get resource 'https://jcenter.bintray.com/com/karumi/dexter/6.2.3/dexter-6.2.3.pom'.
+            > Could not GET 'https://jcenter.bintray.com/com/karumi/dexter/6.2.3/dexter-6.2.3.pom'. Received status code 502 from server: Bad Gateway
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+
+BUILD FAILED in 21s

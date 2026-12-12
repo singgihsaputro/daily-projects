@@ -1,0 +1,17 @@
+FAILURE: Build failed with an exception.
+
+* Where:
+Settings file '/home/ci/workspace/tokokita-pos/settings.gradle'
+
+* What went wrong:
+Could not open cp_settings generic class cache for settings file '/home/ci/workspace/tokokita-pos/settings.gradle' (/home/ci/.gradle/caches/7.5.1/scripts/9xk2m1q0d8v3z7c4b6n5a1s2d).
+> BUG! exception in phase 'semantic analysis' in source unit '_BuildScript_' Unsupported class file major version 65
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 2s

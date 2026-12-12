@@ -1,0 +1,57 @@
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Processing /etc/letsencrypt/renewal/tokosinar.example.com.conf
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Renewing an existing certificate for tokosinar.example.com and www.tokosinar.example.com
+
+Certbot failed to authenticate some domains (authenticator: webroot). The Certificate Authority reported these problems:
+  Domain: tokosinar.example.com
+  Type:   unauthorized
+  Detail: 203.0.113.10: Invalid response from http://tokosinar.example.com/.well-known/acme-challenge/kQ3v8XyW1nB7tR2mZ0pLcD5eF9gH4jK6sU8wA1bC3dE: 404
+
+  Domain: www.tokosinar.example.com
+  Type:   unauthorized
+  Detail: 203.0.113.10: Invalid response from http://www.tokosinar.example.com/.well-known/acme-challenge/Yt7Rk2Pm9Qx4Ln6Bv1Cz8Ds3Fw5Gh0Jj2Kk4Ll6Mm8N: 404
+
+Hint: The Certificate Authority failed to download the temporary challenge files created by Certbot. Ensure that the listed domains serve their content from the provided --webroot-path/-w and that files created there can be downloaded from the internet.
+
+Failed to renew certificate tokosinar.example.com with error: Some challenges have failed.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Processing /etc/letsencrypt/renewal/api.tokosinar.example.com.conf
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Renewing an existing certificate for api.tokosinar.example.com
+
+Certbot failed to authenticate some domains (authenticator: standalone). The Certificate Authority reported these problems:
+  Domain: api.tokosinar.example.com
+  Type:   connection
+  Detail: 198.51.100.24: Fetching http://api.tokosinar.example.com/.well-known/acme-challenge/Pq1Wz7Xc4Vb9Nm2As5Df8Gh3Jk6Lq0Rt1Yu4Io7Pe2Ka: Timeout during connect (likely firewall problem)
+
+Hint: The Certificate Authority failed to download the challenge files from the temporary standalone webserver started by Certbot on port 80. Ensure that the listed domains point to this machine and that it can accept inbound connections from the internet.
+
+Failed to renew certificate api.tokosinar.example.com with error: Some challenges have failed.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Processing /etc/letsencrypt/renewal/gudang.tokosinar.example.com.conf
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Certificate not yet due for renewal
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Processing /etc/letsencrypt/renewal/kasir.tokosinar.example.com.conf
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Renewing an existing certificate for kasir.tokosinar.example.com
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+The following certificates are not due for renewal yet:
+  /etc/letsencrypt/live/gudang.tokosinar.example.com/fullchain.pem expires on 2027-02-20 (skipped)
+The following renewals succeeded:
+  /etc/letsencrypt/live/kasir.tokosinar.example.com/fullchain.pem (success)
+
+The following renewals failed:
+  /etc/letsencrypt/live/tokosinar.example.com/fullchain.pem (failure)
+  /etc/letsencrypt/live/api.tokosinar.example.com/fullchain.pem (failure)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+2 renew failure(s), 0 parse failure(s)
+Ask for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details.

@@ -1,0 +1,31 @@
+> Task :app:mergeExtDexDebug FAILED
+ERROR:D8: Cannot fit requested classes in a single dex file (# methods: 72417 > 65536)
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives:
+The number of method references in a .dex file cannot exceed 64K.
+
+> Task :app:kaptGenerateStubsDebugKotlin
+Exception in thread "Daemon worker" java.lang.OutOfMemoryError: Metaspace
+Expiring Daemon because JVM heap space is exhausted
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:mergeExtDexDebug'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.DexMergingTaskDelegate
+   > There was a failure while executing work items
+      > A failure occurred while executing com.android.build.gradle.internal.tasks.DexMergingWorkAction
+         > com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives:
+           The number of method references in a .dex file cannot exceed 64K.
+
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+==============================================================================
+
+BUILD FAILED in 2m 3s

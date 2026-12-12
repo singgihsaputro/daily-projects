@@ -1,0 +1,38 @@
+Tgl;No;Akun;Keterangan;Debet;Kredit
+05/01/2026;J-01;Pembelian;Kulakan pupuk dan benih;15.000.000;
+;J-01;Bank;Kulakan pupuk dan benih;;15.000.000
+10/01/2026;J-02;Bank;Pencairan KUR;25.000.000;
+;J-02;Pendapatan Lain-lain;Pencairan KUR;;25.000.000
+15/01/2026;J-03;Kas;Penjualan tunai Januari;14.500.000;
+;J-03;Penjualan;Penjualan tunai Januari;;14.500.000
+20/01/2026;J-04;Beban Perlengkapan;Beli etalase kaca untuk toko;3.600.000;
+;J-04;Kas;Beli etalase kaca untuk toko;;3.600.000
+31/01/2026;J-05;Beban Gaji;Gaji karyawan Januari;3.000.000;
+;J-05;Kas;Gaji karyawan Januari;;3.000.000
+05/02/2026;J-06;Beban Lain-lain;Belanja dapur rumah dan uang sekolah anak;1.750.000;
+;J-06;Kas;Belanja dapur rumah dan uang sekolah anak;;1.750.000
+10/02/2026;J-07;Beban Bunga;Angsuran KUR Februari;2.150.000;
+;J-07;Bank;Angsuran KUR Februari;;2.150.000
+15/02/2026;J-08;Kas;Penjualan Februari;9.000.000;
+;J-08;Piutang Usaha;Penjualan Februari (tempo);4.000.000;
+;J-08;Penjualan;Penjualan Februari;;13.000.000
+20/02/2026;J-09;Utang Usaha;Bayar utang ke pemasok pupuk;3.000.000;
+;J-09;Bank;Bayar utang ke pemasok pupuk;;3.000.000
+28/02/2026;J-10;Beban Gaji;Gaji karyawan Februari;3.000.000;
+;J-10;Kas;Gaji karyawan Februari;;3.000.000
+05/03/2026;J-11;Pembelian;Kulakan pupuk dan obat tanaman;9.000.000;
+;J-11;Bank;Kulakan pupuk dan obat tanaman;;9.000.000
+06/03/2026;J-12;Ongkos Angkut Pembelian;Ongkos truk kulakan;400.000;
+;J-12;Kas;Ongkos truk kulakan;;400.000
+10/03/2026;J-13;Beban Bunga;Angsuran KUR Maret;2.150.000;
+;J-13;Bank;Angsuran KUR Maret;;2.150.000
+15/03/2026;J-14;Kas;Penjualan Maret;16.000.000;
+;J-14;Penjualan;Penjualan Maret;;16.000.000
+20/03/2026;J-15;Beban Listrik;Listrik dan air toko;600.000;
+;J-15;Kas;Listrik dan air toko;;600.000
+25/03/2026;J-16;Bank;Terima pelunasan piutang Kelompok Tani Sido Rukun;4.000.000;
+;J-16;Piutang Usaha;Terima pelunasan piutang Kelompok Tani Sido Rukun;;3.500.000
+31/03/2026;J-17;Beban Gaji;Gaji karyawan Maret;3.000.000;
+;J-17;Kas;Gaji karyawan Maret;;3.000.000
+31/03/2026;J-18;Beban Lain-lain;Belanja keluarga ke pasar;650.000;
+;J-18;Kas;Belanja keluarga ke pasar;;650.000

@@ -1,0 +1,47 @@
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Found the following certs:
+  Certificate Name: api.tokosinar.example.com
+    Serial Number: 3f9a1c0d7e2b4a6f8091a2b3c4d5e6f7a8b
+    Key Type: ECDSA
+    Domains: api.tokosinar.example.com
+    Expiry Date: 2026-12-17 02:11:40+00:00 (VALID: 4 days)
+    Certificate Path: /etc/letsencrypt/live/api.tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/api.tokosinar.example.com/privkey.pem
+  Certificate Name: gudang.tokosinar.example.com
+    Serial Number: 4b07d2e9a1c3f5081726354a6b7c8d9e0f1
+    Key Type: ECDSA
+    Domains: gudang.tokosinar.example.com
+    Expiry Date: 2027-02-20 06:30:12+00:00 (VALID: 69 days)
+    Certificate Path: /etc/letsencrypt/live/gudang.tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/gudang.tokosinar.example.com/privkey.pem
+  Certificate Name: kasir.tokosinar.example.com
+    Serial Number: 5c18e3fa0b2d4e6f708192a3b4c5d6e7f80
+    Key Type: ECDSA
+    Domains: kasir.tokosinar.example.com
+    Expiry Date: 2027-03-13 01:05:44+00:00 (VALID: 89 days)
+    Certificate Path: /etc/letsencrypt/live/kasir.tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/kasir.tokosinar.example.com/privkey.pem
+  Certificate Name: promo.tokosinar.example.com
+    Serial Number: 6d29f40b1c3e5f708a9b0c1d2e3f4a5b6c7
+    Key Type: RSA
+    Domains: promo.tokosinar.example.com
+    Expiry Date: 2026-11-30 09:14:03+00:00 (INVALID: EXPIRED)
+    Certificate Path: /etc/letsencrypt/live/promo.tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/promo.tokosinar.example.com/privkey.pem
+  Certificate Name: tokosinar.example.com
+    Serial Number: 7e3a051c2d4f6081a2b3c4d5e6f708192a3
+    Key Type: ECDSA
+    Domains: tokosinar.example.com www.tokosinar.example.com
+    Expiry Date: 2026-12-21 04:47:29+00:00 (VALID: 8 days)
+    Certificate Path: /etc/letsencrypt/live/tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/tokosinar.example.com/privkey.pem
+  Certificate Name: uji-coba.tokosinar.example.com
+    Serial Number: fa0b1c2d3e4f5061728394a5b6c7d8e9f00
+    Key Type: ECDSA
+    Domains: uji-coba.tokosinar.example.com
+    Expiry Date: 2027-01-30 11:20:00+00:00 (INVALID: TEST_CERT)
+    Certificate Path: /etc/letsencrypt/live/uji-coba.tokosinar.example.com/fullchain.pem
+    Private Key Path: /etc/letsencrypt/live/uji-coba.tokosinar.example.com/privkey.pem
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -

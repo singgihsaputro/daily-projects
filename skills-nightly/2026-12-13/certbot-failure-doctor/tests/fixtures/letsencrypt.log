@@ -1,0 +1,70 @@
+2026-12-13 01:02:11,402:DEBUG:certbot._internal.main:certbot version: 3.0.1
+2026-12-13 01:02:11,403:DEBUG:certbot._internal.main:Location of certbot entry point: /snap/certbot/4325/bin/certbot
+2026-12-13 01:02:11,403:DEBUG:certbot._internal.main:Arguments: ['--dns-cloudflare', '--dns-cloudflare-credentials', '/root/.secrets/cloudflare.ini', '-d', 'klinikmedika.example.org', '-d', '*.klinikmedika.example.org']
+2026-12-13 01:02:11,404:DEBUG:certbot._internal.main:Discovered plugins: PluginsRegistry(PluginEntryPoint#apache,PluginEntryPoint#dns-cloudflare,PluginEntryPoint#manual,PluginEntryPoint#nginx,PluginEntryPoint#null,PluginEntryPoint#standalone,PluginEntryPoint#webroot)
+2026-12-13 01:02:11,420:DEBUG:certbot._internal.log:Root logging level set at 30
+2026-12-13 01:02:11,421:DEBUG:certbot._internal.plugins.selection:Requested authenticator dns-cloudflare and installer None
+2026-12-13 01:02:11,433:DEBUG:certbot._internal.plugins.selection:Selected authenticator <certbot_dns_cloudflare._internal.dns_cloudflare.Authenticator object at 0x7f1c2c0d5e50> and installer None
+2026-12-13 01:02:11,433:INFO:certbot._internal.plugins.selection:Plugins selected: Authenticator dns-cloudflare, Installer None
+2026-12-13 01:02:11,590:DEBUG:acme.client:Sending GET request to https://acme-v02.api.letsencrypt.org/directory.
+2026-12-13 01:02:12,101:DEBUG:certbot._internal.display.obj:Notifying user: Requesting a certificate for klinikmedika.example.org and *.klinikmedika.example.org
+2026-12-13 01:02:13,550:INFO:certbot._internal.auth_handler:Performing the following challenges:
+2026-12-13 01:02:13,550:INFO:certbot._internal.auth_handler:dns-01 challenge for klinikmedika.example.org
+2026-12-13 01:02:13,550:INFO:certbot._internal.auth_handler:dns-01 challenge for klinikmedika.example.org
+2026-12-13 01:02:16,880:INFO:certbot_dns_common.dns_common:Waiting 10 seconds for DNS changes to propagate
+2026-12-13 01:02:27,012:INFO:certbot._internal.auth_handler:Waiting for verification...
+2026-12-13 01:02:27,013:DEBUG:acme.client:JWS payload:
+b'{}'
+2026-12-13 01:02:28,330:DEBUG:acme.client:Received response:
+HTTP 200
+Server: nginx
+Date: Sun, 13 Dec 2026 01:02:28 GMT
+Content-Type: application/json
+Content-Length: 1031
+
+{
+  "identifier": {
+    "type": "dns",
+    "value": "klinikmedika.example.org"
+  },
+  "status": "invalid",
+  "expires": "2026-12-20T01:02:12Z",
+  "challenges": [
+    {
+      "type": "dns-01",
+      "url": "https://acme-v02.api.letsencrypt.org/acme/chall/1847211/9930152711/wPq2Lg",
+      "status": "invalid",
+      "validated": "2026-12-13T01:02:27Z",
+      "error": {
+        "type": "urn:ietf:params:acme:error:unauthorized",
+        "detail": "Incorrect TXT record \"q8FvT2mN5bX1cR7kL0pW3sY6dH9gJ4zA2eU8iO5uQ1w\" found at _acme-challenge.klinikmedika.example.org",
+        "status": 403
+      },
+      "token": "Zk3Lm6No9Pq2Rs5Tu8Vw1Xy4Za7Bc0De3Fg6Hi9Jk2L"
+    }
+  ],
+  "wildcard": true
+}
+2026-12-13 01:02:28,612:INFO:certbot._internal.auth_handler:Challenge failed for domain klinikmedika.example.org
+2026-12-13 01:02:28,613:INFO:certbot._internal.auth_handler:dns-01 challenge for klinikmedika.example.org
+2026-12-13 01:02:28,613:DEBUG:certbot._internal.display.obj:Notifying user: 
+Certbot failed to authenticate some domains (authenticator: dns-cloudflare). The Certificate Authority reported these problems:
+  Domain: klinikmedika.example.org
+  Type:   unauthorized
+  Detail: Incorrect TXT record "q8FvT2mN5bX1cR7kL0pW3sY6dH9gJ4zA2eU8iO5uQ1w" found at _acme-challenge.klinikmedika.example.org
+
+Hint: The Certificate Authority failed to verify the DNS TXT records created by --dns-cloudflare. Ensure the above domains are hosted by this DNS provider, or try increasing --dns-cloudflare-propagation-seconds (currently 10 seconds).
+
+2026-12-13 01:02:28,614:DEBUG:certbot._internal.error_handler:Encountered exception:
+Traceback (most recent call last):
+  File "/snap/certbot/4325/lib/python3.12/site-packages/certbot/_internal/auth_handler.py", line 108, in handle_authorizations
+    raise errors.AuthorizationError('Some challenges have failed.')
+certbot.errors.AuthorizationError: Some challenges have failed.
+
+2026-12-13 01:02:28,615:DEBUG:certbot._internal.error_handler:Calling registered functions
+2026-12-13 01:02:28,615:INFO:certbot._internal.auth_handler:Cleaning up challenges
+2026-12-13 01:02:31,207:DEBUG:certbot._internal.log:Exiting abnormally:
+Traceback (most recent call last):
+  File "/snap/certbot/4325/bin/certbot", line 8, in <module>
+    sys.exit(main())
+certbot.errors.AuthorizationError: Some challenges have failed.

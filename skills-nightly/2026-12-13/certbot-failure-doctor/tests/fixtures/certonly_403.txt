@@ -1,0 +1,16 @@
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+Requesting a certificate for klinikmedika.example.org and booking.klinikmedika.example.org
+
+Certbot failed to authenticate some domains (authenticator: webroot). The Certificate Authority reported these problems:
+  Domain: klinikmedika.example.org
+  Type:   unauthorized
+  Detail: 2001:db8:5::12: Invalid response from http://klinikmedika.example.org/.well-known/acme-challenge/Hc5Jd8Kf1Lg4Mh7Nj0Pk3Ql6Rm9Sn2Tp5Uq8Vr1Ws4X: 403
+
+  Domain: booking.klinikmedika.example.org
+  Type:   unauthorized
+  Detail: 104.21.48.7: Invalid response from https://booking.klinikmedika.example.org/.well-known/acme-challenge/Ab3Cd6Ef9Gh2Ij5Kl8Mn1Op4Qr7St0Uv3Wx6Yz9Ab2C: 522
+
+Hint: The Certificate Authority failed to download the temporary challenge files created by Certbot. Ensure that the listed domains serve their content from the provided --webroot-path/-w and that files created there can be downloaded from the internet.
+
+Some challenges have failed.
+Ask for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details.

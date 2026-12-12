@@ -1,0 +1,5 @@
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+Requesting a certificate for promo.tokosinar.example.com
+An unexpected error occurred:
+too many certificates (5) already issued for this exact set of identifiers in the last 168h0m0s, retry after 2026-12-14 08:41:09 UTC: see https://letsencrypt.org/docs/rate-limits/#new-certificates-per-exact-set-of-identifiers
+Ask for help or search for solutions at https://community.letsencrypt.org. See the logfile /var/log/letsencrypt/letsencrypt.log or re-run Certbot with -v for more details.

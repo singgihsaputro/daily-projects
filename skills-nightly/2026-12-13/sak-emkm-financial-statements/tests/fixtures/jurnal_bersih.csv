@@ -1,0 +1,49 @@
+Tanggal,No Bukti,Kode Akun,Nama Akun,Keterangan,Debit,Kredit
+2026-01-01,JU-001,1-1100,Kas,Setoran modal awal,15000000,0
+2026-01-01,JU-001,1-2100,Peralatan,Mesin espresso dan grinder dari pemilik,12000000,0
+2026-01-01,JU-001,3-1000,Modal Pemilik,Setoran modal awal,0,27000000
+2026-01-03,JU-002,1-1400,Persediaan Bahan Baku,Beli biji kopi dan susu,4000000,0
+2026-01-03,JU-002,1-1100,Kas,Beli biji kopi dan susu,0,4000000
+2026-01-31,JU-003,1-1100,Kas,Penjualan Januari,9500000,0
+2026-01-31,JU-003,4-1000,Penjualan,Penjualan Januari,0,9500000
+2026-01-31,JU-004,5-1000,Harga Pokok Penjualan,Pemakaian bahan Januari,3100000,0
+2026-01-31,JU-004,1-1400,Persediaan Bahan Baku,Pemakaian bahan Januari,0,3100000
+2026-01-31,JU-005,6-1000,Beban Gaji,Gaji barista Januari,2400000,0
+2026-01-31,JU-005,1-1100,Kas,Gaji barista Januari,0,2400000
+2026-01-31,JU-006,6-1100,Beban Sewa,Sewa kios Januari,1500000,0
+2026-01-31,JU-006,1-1100,Kas,Sewa kios Januari,0,1500000
+2026-01-31,JU-007,6-1500,Beban Penyusutan,Penyusutan peralatan Januari,250000,0
+2026-01-31,JU-007,1-2900,Akumulasi Penyusutan Peralatan,Penyusutan peralatan Januari,0,250000
+2026-02-02,JU-008,1-1400,Persediaan Bahan Baku,Beli biji kopi dan susu,3500000,0
+2026-02-02,JU-008,1-1100,Kas,Beli biji kopi dan susu,0,3500000
+2026-02-28,JU-009,1-1100,Kas,Penjualan Februari,10200000,0
+2026-02-28,JU-009,4-1000,Penjualan,Penjualan Februari,0,10200000
+2026-02-28,JU-010,5-1000,Harga Pokok Penjualan,Pemakaian bahan Februari,3300000,0
+2026-02-28,JU-010,1-1400,Persediaan Bahan Baku,Pemakaian bahan Februari,0,3300000
+2026-02-28,JU-011,6-1000,Beban Gaji,Gaji barista Februari,2400000,0
+2026-02-28,JU-011,1-1100,Kas,Gaji barista Februari,0,2400000
+2026-02-28,JU-012,6-1100,Beban Sewa,Sewa kios Februari,1500000,0
+2026-02-28,JU-012,1-1100,Kas,Sewa kios Februari,0,1500000
+2026-02-28,JU-013,6-1200,Beban Listrik dan Air,Listrik dan air Februari,450000,0
+2026-02-28,JU-013,1-1100,Kas,Listrik dan air Februari,0,450000
+2026-02-28,JU-014,6-1500,Beban Penyusutan,Penyusutan peralatan Februari,250000,0
+2026-02-28,JU-014,1-2900,Akumulasi Penyusutan Peralatan,Penyusutan peralatan Februari,0,250000
+2026-03-02,JU-015,1-1400,Persediaan Bahan Baku,Beli biji kopi dan susu,3800000,0
+2026-03-02,JU-015,1-1100,Kas,Beli biji kopi dan susu,0,3800000
+2026-03-31,JU-016,1-1100,Kas,Penjualan Maret,8000000,0
+2026-03-31,JU-016,1-1300,Piutang Usaha,Pesanan katering kantor (tempo 30 hari),3000000,0
+2026-03-31,JU-016,4-1000,Penjualan,Penjualan Maret,0,11000000
+2026-03-31,JU-017,5-1000,Harga Pokok Penjualan,Pemakaian bahan Maret,3600000,0
+2026-03-31,JU-017,1-1400,Persediaan Bahan Baku,Pemakaian bahan Maret,0,3600000
+2026-03-31,JU-018,6-1000,Beban Gaji,Gaji barista Maret,2400000,0
+2026-03-31,JU-018,1-1100,Kas,Gaji barista Maret,0,2400000
+2026-03-31,JU-019,6-1100,Beban Sewa,Sewa kios Maret,1500000,0
+2026-03-31,JU-019,1-1100,Kas,Sewa kios Maret,0,1500000
+2026-03-31,JU-020,6-1200,Beban Listrik dan Air,Listrik dan air Maret,480000,0
+2026-03-31,JU-020,1-1100,Kas,Listrik dan air Maret,0,480000
+2026-03-31,JU-021,6-1500,Beban Penyusutan,Penyusutan peralatan Maret,250000,0
+2026-03-31,JU-021,1-2900,Akumulasi Penyusutan Peralatan,Penyusutan peralatan Maret,0,250000
+2026-03-31,JU-022,1-1100,Kas,Bunga tabungan usaha,12000,0
+2026-03-31,JU-022,7-1000,Pendapatan Bunga,Bunga tabungan usaha,0,12000
+2026-03-31,JU-023,3-2000,Prive,Pengambilan pemilik,1000000,0
+2026-03-31,JU-023,1-1100,Kas,Pengambilan pemilik,0,1000000

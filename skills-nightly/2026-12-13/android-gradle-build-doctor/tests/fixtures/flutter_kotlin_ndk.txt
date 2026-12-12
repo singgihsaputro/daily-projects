@@ -1,0 +1,44 @@
+$ flutter build apk --release
+Running Gradle task 'assembleRelease'...
+Your project is configured with Android NDK 26.3.11579264, but the following plugin(s) depend on a different Android NDK version:
+- mobile_scanner requires Android NDK 27.0.12077973
+- path_provider_android requires Android NDK 27.0.12077973
+- sqflite_android requires Android NDK 27.0.12077973
+Fix this issue by using the highest Android NDK version (they are backward compatible).
+Add the following to /Users/rina/kasir_warung/android/app/build.gradle:
+
+    android {
+        ndkVersion = "27.0.12077973"
+        ...
+    }
+
+e: /Users/rina/.gradle/caches/transforms-4/5b1d0f7c2a8e4e7d9f3c1a2b6e8d0c4f/transformed/jetified-kotlin-stdlib-2.1.0.jar!/META-INF/kotlin-stdlib.kotlin_module: Module was compiled with an incompatible version of Kotlin. The binary version of its metadata is 2.1.0, expected version is 1.8.0.
+e: /Users/rina/.gradle/caches/transforms-4/7a2e9c1d4b6f8e0a3c5d7f9b1e2a4c6d/transformed/jetified-kotlin-stdlib-jdk7-2.1.0.jar!/META-INF/kotlin-stdlib-jdk7.kotlin_module: Module was compiled with an incompatible version of Kotlin. The binary version of its metadata is 2.1.0, expected version is 1.8.0.
+e: /Users/rina/kasir_warung/android/app/src/main/kotlin/id/warungmakmur/kasir/MainActivity.kt:3:8 Unresolved reference: io
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileReleaseKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 12s
+
++- Flutter Fix ----------------------------------------------------------------------------+
+| [!] Your project requires a newer version of the Kotlin Gradle plugin.                   |
+| Find the latest version on https://kotlinlang.org/docs/releases.html#release-details,    |
+| then update the version number of the plugin with id "org.jetbrains.kotlin.android" in   |
+| the plugins block of /Users/rina/kasir_warung/android/settings.gradle.                   |
+|                                                                                          |
+| Alternatively (if your project was created before Flutter 3.19), update                  |
+| /Users/rina/kasir_warung/android/build.gradle                                            |
+| ext.kotlin_version = '<latest-version>'                                                  |
++------------------------------------------------------------------------------------------+
+Gradle task assembleRelease failed with exit code 1

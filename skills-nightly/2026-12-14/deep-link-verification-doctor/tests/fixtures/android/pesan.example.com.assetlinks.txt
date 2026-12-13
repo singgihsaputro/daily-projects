@@ -1,0 +1,6 @@
+HTTP/2 200
+content-type: text/html; charset=utf-8
+cache-control: no-cache
+x-powered-by: Express
+
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Toko Bunga Melati</title><script type="module" src="/assets/index-4f2a9c.js"></script></head><body><div id="root"></div></body></html>

@@ -1,0 +1,10 @@
+Dec 13 21:06:11 app sshd[2206]: Server listening on 0.0.0.0 port 22.
+Dec 13 21:06:12 app sshd[2206]: Connection from 198.51.100.7 port 40644 on 10.0.0.5 port 22 rdomain ""
+Dec 13 21:06:13 app sshd[2206]: Accepted key ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4 found at /home/deploy/.ssh/authorized_keys:1
+Dec 13 21:06:14 app sshd[2206]: Postponed publickey for deploy from 198.51.100.7 port 40644 ssh2 [preauth]
+Dec 13 21:06:15 app sshd[2206]: Accepted key ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4 found at /home/deploy/.ssh/authorized_keys:1
+Dec 13 21:06:16 app sshd[2206]: Accepted publickey for deploy from 198.51.100.7 port 40644 ssh2: ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4
+Dec 13 21:06:17 app sshd[2206]: User child is on pid 1347
+Dec 13 21:06:18 app sshd[2206]: Starting session: command for deploy from 198.51.100.7 port 40644 id 0
+Dec 13 21:06:19 app sshd[2206]: Received disconnect from 198.51.100.7 port 40644:11: disconnected by user
+Dec 13 21:06:20 app sshd[2206]: Disconnected from user deploy 198.51.100.7 port 40644

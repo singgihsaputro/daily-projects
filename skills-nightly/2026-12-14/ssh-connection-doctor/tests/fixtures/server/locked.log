@@ -1,0 +1,4 @@
+Dec 13 21:12:11 app sshd[2212]: Server listening on 0.0.0.0 port 22.
+Dec 13 21:12:12 app sshd[2212]: Connection from 198.51.100.7 port 40634 on 10.0.0.5 port 22 rdomain ""
+Dec 13 21:12:13 app sshd[2212]: User deploy not allowed because account is locked
+Dec 13 21:12:14 app sshd[2212]: Connection closed by invalid user deploy 198.51.100.7 port 40634 [preauth]

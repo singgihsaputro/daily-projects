@@ -1,0 +1,9 @@
+Dec 13 21:14:11 app sshd[2214]: Server listening on 0.0.0.0 port 22.
+Dec 13 21:14:12 app sshd[2214]: Connection from 198.51.100.7 port 51362 on 10.0.0.5 port 22 rdomain ""
+Dec 13 21:14:13 app sshd[2214]: Accepted key ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4 found at /root/.ssh/authorized_keys:1
+Dec 13 21:14:14 app sshd[2214]: Postponed publickey for root from 198.51.100.7 port 51362 ssh2 [preauth]
+Dec 13 21:14:15 app sshd[2214]: Accepted key ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4 found at /root/.ssh/authorized_keys:1
+Dec 13 21:14:16 app sshd[2214]: ROOT LOGIN REFUSED FROM 198.51.100.7 port 51362
+Dec 13 21:14:17 app sshd[2214]: Failed publickey for root from 198.51.100.7 port 51362 ssh2: ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4
+Dec 13 21:14:18 app sshd[2214]: ROOT LOGIN REFUSED FROM 198.51.100.7 port 51362 [preauth]
+Dec 13 21:14:19 app sshd[2214]: Connection closed by authenticating user root 198.51.100.7 port 51362 [preauth]

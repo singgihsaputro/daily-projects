@@ -1,0 +1,11 @@
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024
+debug1: Reading configuration data /home/budi/.ssh/config
+debug2: resolve_canonicalize: hostname 203.0.113.10 is address
+debug3: expanded UserKnownHostsFile '~/.ssh/known_hosts' -> '/home/budi/.ssh/known_hosts'
+debug3: expanded UserKnownHostsFile '~/.ssh/known_hosts2' -> '/home/budi/.ssh/known_hosts2'
+debug3: channel_clear_timeouts: clearing
+debug3: ssh_connect_direct: entering
+debug1: Connecting to 203.0.113.10 [203.0.113.10] port 2222.
+debug3: set_sock_tos: set socket 3 IP_TOS 0x10
+debug1: connect to address 203.0.113.10 port 2222: Connection refused
+ssh: connect to host 203.0.113.10 port 2222: Connection refused

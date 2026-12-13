@@ -1,0 +1,39 @@
+HTTP/2 200
+content-type: application/json
+content-length: 653
+last-modified: Thu, 10 Dec 2026 09:00:00 GMT
+
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "AB12CD34EF.com.contoh.tokobunga"
+        ],
+        "components": [
+          {
+            "/": "/akun/*",
+            "exclude": true,
+            "comment": "account pages stay on the web"
+          },
+          {
+            "/": "/produk/*",
+            "comment": "product pages"
+          },
+          {
+            "/": "/promo/*",
+            "?": {
+              "kode": "?*"
+            },
+            "comment": "promo links with a code"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "AB12CD34EF.com.contoh.tokobunga"
+    ]
+  }
+}

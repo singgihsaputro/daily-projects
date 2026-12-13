@@ -4,6 +4,21 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-14
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [deep-link-verification-doctor](2026-12-14/deep-link-verification-doctor/) | Why Android App Links or iOS Universal Links open the browser instead of the app, per URL and per platform, from assetlinks.json and apple-app-site-association (saved with curl, and Apple's CDN copy), AndroidManifest.xml, signingReport or keytool fingerprints, adb shell pm get-app-links output and the iOS entitlements: the Play App Signing key missing from assetlinks.json, SHA-1 instead of SHA-256, wrong package or team ID, redirects, HTML served by a single-page-app rewrite, wrong Content-Type, missing autoVerify, BROWSABLE or DEFAULT, custom schemes mixed into web intent filters, wildcard hosts, malformed Associated Domains entries, components or paths that exclude the URL, a stale file on Apple's CDN, and device verification states such as legacy_failure or 1024 | Deep Link Doctor: Android App Links & iOS Universal Links ($1, live) |
+| [ssh-connection-doctor](2026-12-14/ssh-connection-doctor/) | Why ssh, scp, sftp, rsync or git over SSH fails, from ssh -v/-vvv output, the server's auth.log, secure or journalctl lines, sshd_config or sshd -T, ~/.ssh/config, authorized_keys and .pub files and namei -l or ls -la listings: the stage that failed (name lookup, TCP, handshake, host key, login, session), key fingerprints matched across client, authorized_keys and server log, Permission denied (publickey) from StrictModes ownership and modes, a key missing or wrapped in authorized_keys, AllowUsers, locked accounts and root refusals, Too many authentication failures, RSA SHA-1 and old-algorithm mismatches, changed or unknown host keys in CI, unreadable private keys (CRLF, libcrypto, permissions), refused, timed-out and reset connections, MaxStartups, Received message too long in sftp, nologin shells and refused port forwards | SSH Connection Doctor: Fix Permission Denied & Login Errors ($1, live) |
+| [pph-badan-fiscal-reconciliation](2026-12-14/pph-badan-fiscal-reconciliation/) | The rekonsiliasi fiskal PPh Badan for one tax year from a laba rugi or neraca saldo CSV: koreksi fiskal positif and negatif per account with the legal basis (sumbangan and the PP 93/2010 limit, entertainment and promosi without a daftar nominatif, PPh and tax penalties, cadangan and PSAK 24 provisions, natura before 2022, gaji sekutu in a CV, the KEP-220 50% rule for phones and sedans, income already taxed as final, dividends, commercial vs fiscal depreciation), five-year loss compensation with expiring losses flagged, PKP, PPh terutang at the Pasal 17 rate with the Pasal 31E facility, kredit PPh 22/23/24/25, PPh 29 or 28A, next year's PPh 25, the PP 55/2022 period and estimate, accounts that need a second look (rent or interest income that may be final, contract penalties, write-offs, CSR, gifts) and totals in the file that do not match the accounts | PPh Badan Calculator: Rekonsiliasi & Koreksi Fiskal ($1, pending review) |
+
+Rejected ideas: a Composer dependency conflict doctor (a Drupal Composer skill exists
+and resolver skills for npm, Flutter and CocoaPods were built on earlier nights),
+trending video, script and design skills (the market is saturated), a TLA+ helper (too
+broad) and a zero-cost growth review request (not deterministic). The PPh Badan skill
+drafts the reconciliation from the company's own statement and says it is a
+calculation aid, not tax advice, to be checked against current regulations.
+
 ## 2026-12-13
 
 | Skill | Catches | Agensi |

@@ -1,0 +1,32 @@
+Kode,Nama Akun,2025,2024
+,PENDAPATAN USAHA,,
+4-1000,Penjualan,"9.850.000.000","8.912.000.000"
+4-1100,Retur penjualan,"(150.000.000)","(98.000.000)"
+,HARGA POKOK PENJUALAN,,
+5-1000,Harga pokok penjualan,"6.420.000.000","5.870.000.000"
+,Laba kotor,"3.280.000.000","2.944.000.000"
+,BEBAN USAHA,,
+6-1010,Gaji dan tunjangan karyawan,"1.180.000.000","1.045.000.000"
+6-1020,Tunjangan PPh 21 karyawan,"42.000.000","38.500.000"
+6-1030,Natura dan kenikmatan karyawan,"36.000.000","30.000.000"
+6-1040,Beban imbalan pasca kerja,"55.000.000","48.000.000"
+6-1100,Sewa gudang,"240.000.000","240.000.000"
+6-1200,Listrik dan air,"96.500.000","88.200.000"
+6-1300,Beban penyusutan aset tetap,"210.000.000","198.000.000"
+6-1400,Beban entertainment relasi,"48.750.000","41.000.000"
+6-1500,Biaya promosi dan pameran,"62.000.000","55.500.000"
+6-1600,Sumbangan,"25.000.000","10.000.000"
+6-1700,Penyisihan piutang tak tertagih,"33.400.000","21.000.000"
+6-1800,Pulsa telepon seluler direksi,"12.000.000","12.000.000"
+6-1900,Biaya administrasi dan umum,"118.250.000","104.300.000"
+,PENDAPATAN DAN BEBAN LAIN-LAIN,,
+7-1000,Pendapatan bunga deposito,"18.600.000","15.100.000"
+7-1100,Pendapatan sewa ruko,"120.000.000","120.000.000"
+7-1200,Pendapatan dividen PT Mitra Kemuning Lestari,"40.000.000","25.000.000"
+7-1300,Laba selisih kurs,"7.300.000","2.150.000"
+8-1000,Beban administrasi bank,"4.150.350","3.900.000"
+8-1100,Denda pajak (STP),"3.200.000",
+8-1200,Bunga pinjaman bank,"88.000.000","96.000.000"
+,Laba sebelum pajak,"1.211.649.650","1.111.350.000"
+9-1000,Beban pajak penghasilan,"250.000.000","231.000.000"
+,Laba bersih,"961.649.650","880.350.000"

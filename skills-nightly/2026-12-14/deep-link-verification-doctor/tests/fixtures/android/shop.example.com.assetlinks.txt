@@ -1,0 +1,19 @@
+HTTP/2 200
+content-type: application/json
+content-length: 340
+date: Fri, 11 Dec 2026 03:12:40 GMT
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.contoh.tokobunga",
+      "sha256_cert_fingerprints": [
+        "38:17:17:3B:E6:4C:38:8E:0B:4F:AD:88:1E:C7:E6:B3:CF:6E:96:26:BF:19:A2:8E:1D:AA:40:34:C2:CB:D7:20"
+      ]
+    }
+  }
+]

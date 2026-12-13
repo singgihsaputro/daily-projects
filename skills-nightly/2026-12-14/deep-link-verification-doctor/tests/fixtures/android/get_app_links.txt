@@ -1,0 +1,6 @@
+  com.contoh.tokobunga:
+    ID: 3f6c1b2e-8a41-4d1e-9c55-0b7a2e4f9d10
+    Signatures: [99:26:94:EF:05:B1:03:D6:12:C0:16:80:C9:55:65:E7:CB:64:ED:73:29:35:A0:C8:EC:E9:41:A2:16:5B:28:39]
+    Domain verification state:
+      shop.example.com: 1024
+      pesan.example.com: legacy_failure

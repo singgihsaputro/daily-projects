@@ -1,0 +1,29 @@
+HTTP/2 200
+content-type: application/json
+apple-origin-format: json
+
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "AB12CD34EF.com.contoh.tokobunga"
+        ],
+        "components": [
+          {
+            "/": "/promo/*",
+            "?": {
+              "kode": "?*"
+            },
+            "comment": "promo links with a code"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "AB12CD34EF.com.contoh.tokobunga"
+    ]
+  }
+}

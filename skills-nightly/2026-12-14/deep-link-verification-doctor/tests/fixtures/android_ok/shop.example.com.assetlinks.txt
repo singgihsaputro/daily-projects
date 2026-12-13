@@ -1,0 +1,19 @@
+HTTP/2 200
+content-type: application/json
+content-length: 447
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.contoh.tokobunga",
+      "sha256_cert_fingerprints": [
+        "99:26:94:EF:05:B1:03:D6:12:C0:16:80:C9:55:65:E7:CB:64:ED:73:29:35:A0:C8:EC:E9:41:A2:16:5B:28:39",
+        "38:17:17:3B:E6:4C:38:8E:0B:4F:AD:88:1E:C7:E6:B3:CF:6E:96:26:BF:19:A2:8E:1D:AA:40:34:C2:CB:D7:20"
+      ]
+    }
+  }
+]

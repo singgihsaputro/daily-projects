@@ -1,0 +1,37 @@
+HTTP/2 200
+content-type: application/json
+
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "AB12CD34EF.com.contoh.tokobunga"
+        ],
+        "components": [
+          {
+            "/": "/akun/*",
+            "exclude": true,
+            "comment": "account pages stay on the web"
+          },
+          {
+            "/": "/produk/*",
+            "comment": "product pages"
+          },
+          {
+            "/": "/promo/*",
+            "?": {
+              "kode": "?*"
+            },
+            "comment": "promo links with a code"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "AB12CD34EF.com.contoh.tokobunga"
+    ]
+  }
+}

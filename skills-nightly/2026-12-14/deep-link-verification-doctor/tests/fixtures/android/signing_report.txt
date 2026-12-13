@@ -1,0 +1,23 @@
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: /home/dev/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: 82:7A:B9:40:8F:AC:48:2F:91:E4:59:63:77:A0:21:82
+SHA1: FF:9B:50:EC:7B:5D:5C:6C:91:DC:E7:02:7F:DD:F0:BE:2C:A0:C8:98
+SHA-256: 04:B9:B8:D8:A3:43:3F:F2:AB:65:EE:2D:92:C0:CD:10:CE:E4:65:70:AE:CA:18:AE:5E:F8:1E:E1:8E:CF:EC:41
+Valid until: Tuesday, 1 June 2055
+----------
+Variant: release
+Config: release
+Store: /home/dev/keys/tokobunga-upload.jks
+Alias: upload
+MD5: 87:E1:FF:16:D3:FC:96:C2:C0:2A:EA:4E:0A:07:EF:4E
+SHA1: 7F:29:17:B4:45:1F:CB:B7:DD:BD:09:5A:12:62:F3:8C:48:6E:73:37
+SHA-256: 38:17:17:3B:E6:4C:38:8E:0B:4F:AD:88:1E:C7:E6:B3:CF:6E:96:26:BF:19:A2:8E:1D:AA:40:34:C2:CB:D7:20
+Valid until: Tuesday, 1 June 2055
+----------
+
+BUILD SUCCESSFUL in 2s
+1 actionable task: 1 executed

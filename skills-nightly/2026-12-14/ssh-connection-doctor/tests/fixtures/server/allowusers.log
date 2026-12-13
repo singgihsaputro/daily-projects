@@ -1,0 +1,4 @@
+Dec 13 21:13:11 app sshd[2213]: Server listening on 0.0.0.0 port 22.
+Dec 13 21:13:12 app sshd[2213]: Connection from 198.51.100.7 port 51358 on 10.0.0.5 port 22 rdomain ""
+Dec 13 21:13:13 app sshd[2213]: User deploy from 198.51.100.7 not allowed because not listed in AllowUsers
+Dec 13 21:13:14 app sshd[2213]: Connection closed by invalid user deploy 198.51.100.7 port 51358 [preauth]

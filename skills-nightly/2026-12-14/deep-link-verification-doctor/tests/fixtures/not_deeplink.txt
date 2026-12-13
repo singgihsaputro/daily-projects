@@ -1,0 +1,2 @@
+2026-12-11 10:02:11 INFO Started server on port 8080
+2026-12-11 10:02:12 INFO Connected to database

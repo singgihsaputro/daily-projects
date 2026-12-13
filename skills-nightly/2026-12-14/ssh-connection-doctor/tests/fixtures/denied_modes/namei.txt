@@ -1,0 +1,6 @@
+f: /home/deploy/.ssh/authorized_keys
+drwxr-xr-x root   root     /
+drwxr-xr-x root   root     home
+drwxrwxr-x deploy www-data deploy
+drwx------ deploy deploy   .ssh
+-rw-r--r-- deploy deploy   authorized_keys

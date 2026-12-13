@@ -1,0 +1,7 @@
+Dec 13 21:04:11 app sshd[2204]: Server listening on 0.0.0.0 port 22.
+Dec 13 21:04:12 app sshd[2204]: Connection from 198.51.100.7 port 40640 on 10.0.0.5 port 22 rdomain ""
+Dec 13 21:04:13 app sshd[2204]: Authentication refused: bad ownership or modes for directory /home/deploy
+Dec 13 21:04:14 app sshd[2204]: Failed publickey for deploy from 198.51.100.7 port 40640 ssh2: RSA SHA256:BUCFg9yxH2JQ4Rjsn3sIyZJJhrKPt/eFAsGn0xakkAs
+Dec 13 21:04:15 app sshd[2204]: Authentication refused: bad ownership or modes for directory /home/deploy
+Dec 13 21:04:16 app sshd[2204]: Failed publickey for deploy from 198.51.100.7 port 40640 ssh2: ED25519 SHA256:Ouw5+adXdQfgIO4+SyXa0NvRylyN6ImQukBKp2QOcZ4
+Dec 13 21:04:17 app sshd[2204]: Connection closed by authenticating user deploy 198.51.100.7 port 40640 [preauth]

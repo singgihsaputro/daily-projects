@@ -1,0 +1,67 @@
+Tanggal,No Bukti,Keterangan,Dana,Kategori,Masuk,Keluar,Saldo
+01/02/2026,KT-001,Saldo awal kas tunai,Infak Umum,Saldo Awal,1.500.000,,1.500.000
+01/02/2026,KT-002,Saldo awal kas tunai,Santunan Yatim,Saldo Awal,2.000.000,,3.500.000
+05/02/2026,KT-003,Token listrik PLN masjid,Infak Umum,Listrik,,850.000,2.650.000
+06/02/2026,KT-004,Kotak infak Jumat (berita acara 1),Infak Umum,Infak Kotak Jumat,2.150.000,,4.800.000
+06/02/2026,KT-005,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,850.000,,5.650.000
+06/02/2026,KT-006,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,5.250.000
+07/02/2026,KT-007,Tagihan air PDAM,Infak Umum,Air,,160.000,5.090.000
+13/02/2026,KT-008,Kotak infak Jumat (berita acara 2),Infak Umum,Infak Kotak Jumat,1.980.000,,7.070.000
+13/02/2026,KT-008,Kotak infak Jumat (berita acara 2),Infak Umum,Infak Kotak Jumat,1.980.000,,9.050.000
+13/02/2026,KT-010,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,920.000,,9.970.000
+13/02/2026,KT-011,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,9.570.000
+20/02/2026,KT-012,Kotak infak Jumat (berita acara 3),Infak Umum,Infak Kotak Jumat,2.420.000,,11.990.000
+20/02/2026,KT-013,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,1.100.000,,13.090.000
+20/02/2026,KT-014,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,12.690.000
+20/02/2026,KT-015,"Sabun, pel, pewangi karpet",Infak Umum,Kebersihan,,235.000,12.455.000
+25/02/2026,KT-016,Honor marbot bulan ini,Infak Umum,Honor Marbot,,1.500.000,10.955.000
+27/02/2026,KT-017,Kotak infak Jumat (berita acara 4),Infak Umum,Infak Kotak Jumat,2.310.000,,13.265.000
+27/02/2026,KT-018,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,780.000,,14.045.000
+27/02/2026,KT-019,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,13.645.000
+27/02/2026,KT-020,Setor tunai kotak pembangunan ke BSI,Infak Pembangunan,Setor Tunai,,3.650.000,9.995.000
+02/03/2026,KT-021,Servis sound system dan mikrofon,Infak Umum,Peralatan,,2.650.000,7.345.000
+04/03/2026,KT-022,Honor imam tarawih (Ustaz Fauzan dan Ustaz Hilmi),Infak Umum,Honor Imam dan Khatib,,3.000.000,4.345.000
+04/03/2026,KT-023,Konsumsi tadarus dan kultum,Infak Umum,Konsumsi,,1.100.000,3.245.000
+05/03/2026,KT-024,Token listrik PLN masjid,Infak Umum,Listrik,,1.250.000,1.995.000
+06/03/2026,KT-025,Kotak infak Jumat (berita acara 5),Infak Umum,Infak Kotak Jumat,2.650.000,,4.645.000
+06/03/2026,KT-026,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,1.250.000,,5.895.000
+06/03/2026,KT-027,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,5.495.000
+07/03/2026,KT-028,Tagihan air PDAM,Infak Umum,Air,,160.000,5.335.000
+10/03/2026,KT-029,Bayar tagihan listrik Maret,Infak Pembangunan,Listrik,,500.000,4.835.000
+13/03/2026,KT-030,Kotak infak Jumat (berita acara 6),Infak Umum,Infak Kotak Jumat,2.890.000,,7.725.000
+13/03/2026,KT-031,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,1.400.000,,9.125.000
+13/03/2026,KT-032,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,8.725.000
+14/03/2026,KT-033,Penerimaan zakat fitrah (daftar muzaki),Zakat Fitrah,Penerimaan Zakat Fitrah,3.125.000,,11.850.000
+15/03/2026,KT-034,Penerimaan zakat fitrah (daftar muzaki),Zakat Fitrah,Penerimaan Zakat Fitrah,4.687.500,,16.537.500
+16/03/2026,KT-035,Penerimaan zakat fitrah (daftar muzaki),Zakat Fitrah,Penerimaan Zakat Fitrah,5.000.000,,21.537.500
+17/03/2026,KT-036,Penerimaan zakat fitrah (daftar muzaki),Zakat Fitrah,Penerimaan Zakat Fitrah,3.750.000,,25.287.500
+18/03/2026,KT-037,Penerimaan zakat fitrah (daftar muzaki),Zakat Fitrah,Penerimaan Zakat Fitrah,2.187.500,,27.475.000
+18/03/2026,KT-038,Penyaluran zakat fitrah ke 120 fakir miskin RW 05-07,Zakat Fitrah,Penyaluran Zakat,,15.000.000,12.475.000
+18/03/2026,KT-039,Hak amil panitia zakat fitrah,Zakat Fitrah,Amil,,2.812.500,9.662.500
+20/03/2026,KT-040,Kotak infak Jumat (berita acara 7),Infak Umum,Infak Kotak Jumat,3.120.000,,12.782.500
+20/03/2026,KT-041,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,1.650.000,,14.432.500
+20/03/2026,KT-042,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,14.032.500
+20/03/2026,KT-043,"Sabun, pel, pewangi karpet",Infak Umum,Kebersihan,,235.000,13.797.500
+20/03/2026,KT-044,Tarik tunai untuk santunan yatim,Santunan Yatim,Tarik Tunai,4.000.000,,17.797.500
+21/03/2026,KT-045,Santunan anak yatim 20 anak (amplop Idulfitri),Santunan Yatim,Santunan,,5.000.000,12.797.500
+25/03/2026,KT-046,Honor marbot bulan ini,Infak Umum,Honor Marbot,,1.500.000,11.297.500
+27/03/2026,KT-047,Kotak infak Jumat (berita acara 8),Infak Umum,Infak Kotak Jumat,2.270.000,,13.567.500
+27/03/2026,KT-048,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,900.000,,14.467.500
+27/03/2026,KT-049,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,14.067.500
+31/03/2026,KT-050,Setor tunai kotak pembangunan ke BSI,Infak Pembangunan,Setor Tunai,,5.200.000,8.867.500
+03/04/2026,KT-051,Kotak infak Jumat (berita acara 9),Infak Umum,Infak Kotak Jumat,2.050.000,,10.917.500
+03/04/2026,KT-052,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,870.000,,11.787.500
+03/04/2026,KT-053,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,11.387.500
+05/04/2026,KT-054,Token listrik PLN masjid,Infak Umum,Listrik,,850.000,10.537.500
+07/04/2026,KT-055,Tagihan air PDAM,Infak Umum,Air,,160.000,10.377.500
+10/04/2026,KT-056,Kotak infak Jumat (berita acara 10),Infak Umum,Infak Kotak Jumat,1.990.000,,12.367.500
+10/04/2026,KT-057,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,820.000,,13.187.500
+10/04/2026,KT-058,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,12.787.500
+17/04/2026,KT-059,Kotak infak Jumat (berita acara 11),Infak Umum,Infak Kotak Jumat,2.180.000,,14.967.500
+17/04/2026,KT-060,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,960.000,,15.927.500
+17/04/2026,KT-061,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,15.527.500
+20/04/2026,KT-062,"Sabun, pel, pewangi karpet",Infak Umum,Kebersihan,,235.000,15.292.500
+24/04/2026,KT-063,Kotak infak Jumat (berita acara 12),Infak Umum,Infak Kotak Jumat,2.240.000,,17.532.500
+24/04/2026,KT-064,Kotak infak pembangunan Jumat,Infak Pembangunan,Infak Kotak Pembangunan,1.010.000,,18.542.500
+24/04/2026,KT-065,Honor khatib Jumat,Infak Umum,Honor Imam dan Khatib,,400.000,18.142.500
+25/04/2026,KT-066,Honor marbot bulan ini,Infak Umum,Honor Marbot,,1.500.000,16.642.500

@@ -1,0 +1,8 @@
+2026-12-13 07:00:01.120 WIB [700] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-13 07:00:01.121 WIB [700] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-13 07:00:01.140 WIB [700] LOG:  database system is ready to accept connections
+2026-12-13 07:05:12.300 WIB [7101] LOG:  connection received: host=10.20.0.21 port=50110
+2026-12-13 07:05:12.310 WIB [7101] app_kasir@sinarjaya LOG:  connection authorized: user=app_kasir database=sinarjaya application_name=kasir-api SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-12-13 07:35:00.010 WIB [705] LOG:  checkpoint starting: time
+2026-12-13 07:35:04.212 WIB [705] LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added, 0 removed, 1 recycled
+2026-12-13 08:05:12.900 WIB [7101] app_kasir@sinarjaya LOG:  disconnection: session time: 1:00:00.590 user=app_kasir database=sinarjaya host=10.20.0.21 port=50110

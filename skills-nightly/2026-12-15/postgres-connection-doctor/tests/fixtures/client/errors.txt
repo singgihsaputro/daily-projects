@@ -1,0 +1,13 @@
+$ psql "host=db-utama.sinarjaya.lan user=app_kasir dbname=sinarjaya"
+psql: error: connection to server at "db-utama.sinarjaya.lan" (10.20.0.5), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+# laporan-lama (cron job on the old reporting box)
+Traceback (most recent call last):
+  File "/opt/laporan-lama/rekap.py", line 14, in <module>
+    conn = psycopg2.connect(DSN)
+psycopg2.OperationalError: SCRAM authentication requires libpq version 10 or above
+
+# kasir-node
+Error: connect ECONNREFUSED 10.20.0.5:5432
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1606:16)

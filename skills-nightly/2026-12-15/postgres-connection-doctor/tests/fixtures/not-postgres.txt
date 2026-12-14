@@ -1,0 +1,2 @@
+10.20.0.21 - - [13/Dec/2026:07:05:12 +0700] "GET /api/produk?page=2 HTTP/1.1" 200 5120 "-" "kasir-web/2.4"
+10.20.0.22 - - [13/Dec/2026:07:05:13 +0700] "POST /api/penjualan HTTP/1.1" 201 312 "-" "kasir-web/2.4"

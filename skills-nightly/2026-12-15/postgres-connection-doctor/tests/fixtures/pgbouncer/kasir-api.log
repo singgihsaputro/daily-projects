@@ -1,0 +1,2 @@
+2026-12-12 19:45:12.334 ERROR 1 --- [http-nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: prepared statement "S_3" does not exist
+2026-12-12 19:45:13.101 ERROR 1 --- [http-nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: prepared statement "S_1" already exists

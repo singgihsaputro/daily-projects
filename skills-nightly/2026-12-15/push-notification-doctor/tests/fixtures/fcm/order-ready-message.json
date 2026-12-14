@@ -1,0 +1,23 @@
+{
+  "message": {
+    "token": "Tp_IQrDiHlKfFn09t5QKih:APA91byG7Xs4Ul1ECExOk3--o9jtSIhHl_M7e0qh0PJw4KTANl6fKr43UnwYa3gABF8uXR7mkXtSdGHtX19SzT5bkwmdfI69qYa5S-iGCQjmwLpHiOTWNQXj4yyePvdgwvikqQ5PEL6V",
+    "data": {
+      "order_id": 1042,
+      "from": "kasir",
+      "status": "siap"
+    },
+    "android": {
+      "ttl": "3600"
+    },
+    "apns": {
+      "headers": {
+        "apns-priority": "10"
+      },
+      "payload": {
+        "aps": {
+          "content-available": 1
+        }
+      }
+    }
+  }
+}

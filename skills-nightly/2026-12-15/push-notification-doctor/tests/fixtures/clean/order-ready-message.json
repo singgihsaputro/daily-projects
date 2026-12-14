@@ -1,0 +1,33 @@
+{
+  "message": {
+    "token": "hz7FtKznbC5EwfEeEXtlxS:APA91b2HYUtOCtUnFusbM7edkYrj-B66q9s_GD0Yh00oXPRzYHGi8utSwy6pn5mGnyOge4NS79OIlp_wqf7dW-Jw9wo3pDus3ECt8EA4HfMQkAyo3dRm2_CZD7V-NpIecu6osfFxVa1K",
+    "notification": {
+      "title": "Pesanan siap",
+      "body": "Kopi susu gula aren 2x siap diambil di kasir",
+      "image": "https://cdn.kopisenja.example/menu/kopi-susu.jpg"
+    },
+    "data": {
+      "order_id": "1043",
+      "screen": "order_detail"
+    },
+    "android": {
+      "priority": "high",
+      "ttl": "1800s",
+      "notification": {
+        "channel_id": "pesanan"
+      }
+    },
+    "apns": {
+      "headers": {
+        "apns-priority": "10",
+        "apns-push-type": "alert"
+      },
+      "payload": {
+        "aps": {
+          "mutable-content": 1,
+          "sound": "default"
+        }
+      }
+    }
+  }
+}

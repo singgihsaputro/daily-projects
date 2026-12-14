@@ -1,0 +1,28 @@
+2026-12-13 02:11:03.551 WIB [61002] LOG:  connection received: host=203.0.113.47 port=50212
+2026-12-13 02:11:03.640 WIB [61002] postgres@postgres FATAL:  password authentication failed for user "postgres"
+2026-12-13 02:11:03.640 WIB [61002] postgres@postgres DETAIL:  Password does not match for user "postgres".
+	Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 25: "host    all             all             0.0.0.0/0               scram-sha-256"
+2026-12-13 02:11:04.102 WIB [61005] LOG:  connection received: host=203.0.113.47 port=50230
+2026-12-13 02:11:04.190 WIB [61005] postgres@postgres FATAL:  password authentication failed for user "postgres"
+2026-12-13 02:11:04.190 WIB [61005] postgres@postgres DETAIL:  Password does not match for user "postgres".
+	Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 25: "host    all             all             0.0.0.0/0               scram-sha-256"
+2026-12-13 02:40:19.330 WIB [61190] LOG:  connection received: host=198.51.100.23 port=41002
+2026-12-13 02:40:19.411 WIB [61190] admin@postgres FATAL:  password authentication failed for user "admin"
+2026-12-13 02:40:19.411 WIB [61190] admin@postgres DETAIL:  Role "admin" does not exist.
+	Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 25: "host    all             all             0.0.0.0/0               scram-sha-256"
+2026-12-13 02:40:20.018 WIB [61193] LOG:  connection received: host=198.51.100.23 port=41010
+2026-12-13 02:40:20.090 WIB [61193] admin@postgres FATAL:  password authentication failed for user "admin"
+2026-12-13 02:40:20.090 WIB [61193] admin@postgres DETAIL:  Role "admin" does not exist.
+2026-12-13 03:05:51.774 WIB [61377] LOG:  connection received: host=203.0.113.200 port=60112
+2026-12-13 03:05:51.850 WIB [61377] postgres@postgres FATAL:  password authentication failed for user "postgres"
+2026-12-13 03:05:51.850 WIB [61377] postgres@postgres DETAIL:  Password does not match for user "postgres".
+2026-12-13 03:05:52.303 WIB [61380] LOG:  connection received: host=203.0.113.200 port=60130
+2026-12-13 03:05:52.390 WIB [61380] postgres@postgres FATAL:  password authentication failed for user "postgres"
+2026-12-13 03:05:52.390 WIB [61380] postgres@postgres DETAIL:  Password does not match for user "postgres".
+2026-12-13 03:52:08.006 WIB [61502] LOG:  connection received: host=192.0.2.88 port=33440
+2026-12-13 03:52:08.088 WIB [61502] root@root FATAL:  password authentication failed for user "root"
+2026-12-13 03:52:08.088 WIB [61502] root@root DETAIL:  Role "root" does not exist.
+2026-12-13 03:52:09.511 WIB [61505] LOG:  connection received: host=192.0.2.88 port=33452
+2026-12-13 03:52:09.590 WIB [61505] postgres@postgres FATAL:  password authentication failed for user "postgres"
+2026-12-13 03:52:09.590 WIB [61505] postgres@postgres DETAIL:  Password does not match for user "postgres".
+2026-12-13 04:15:40.220 WIB [61600] LOG:  incomplete startup packet

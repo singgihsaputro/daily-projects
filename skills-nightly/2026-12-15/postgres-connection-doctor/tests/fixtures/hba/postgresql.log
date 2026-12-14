@@ -1,0 +1,24 @@
+2026-12-10 08:00:01.512 WIB [812] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-10 08:00:01.512 WIB [812] LOG:  listening on IPv6 address "::", port 5432
+2026-12-10 08:00:01.530 WIB [812] LOG:  database system is ready to accept connections
+2026-12-10 08:15:02.114 WIB [41822] LOG:  connection received: host=172.18.0.5 port=40112
+2026-12-10 08:15:02.116 WIB [41822] app_gudang@sinarjaya FATAL:  no pg_hba.conf entry for host "172.18.0.5", user "app_gudang", database "sinarjaya", no encryption
+2026-12-10 08:15:07.240 WIB [41830] LOG:  connection received: host=172.18.0.5 port=40118
+2026-12-10 08:15:07.241 WIB [41830] app_gudang@sinarjaya FATAL:  no pg_hba.conf entry for host "172.18.0.5", user "app_gudang", database "sinarjaya", no encryption
+2026-12-10 08:15:12.377 WIB [41836] LOG:  connection received: host=172.18.0.5 port=40124
+2026-12-10 08:15:12.378 WIB [41836] app_gudang@sinarjaya FATAL:  no pg_hba.conf entry for host "172.18.0.5", user "app_gudang", database "sinarjaya", no encryption
+2026-12-10 08:31:40.902 WIB [42010] LOG:  connection received: host=::1 port=51834
+2026-12-10 08:31:40.903 WIB [42010] app_kasir@sinarjaya FATAL:  no pg_hba.conf entry for host "::1", user "app_kasir", database "sinarjaya", no encryption
+2026-12-10 09:02:15.660 WIB [42155] LOG:  connection received: host=10.20.0.31 port=38220
+2026-12-10 09:02:15.668 WIB [42155] app_laporan@sinarjaya FATAL:  password authentication failed for user "app_laporan"
+2026-12-10 09:02:15.668 WIB [42155] app_laporan@sinarjaya DETAIL:  User "app_laporan" does not have a valid SCRAM secret.
+	Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 19: "host    sinarjaya       app_laporan     10.20.0.0/24            scram-sha-256"
+2026-12-10 09:07:15.702 WIB [42190] LOG:  connection received: host=10.20.0.31 port=38262
+2026-12-10 09:07:15.709 WIB [42190] app_laporan@sinarjaya FATAL:  password authentication failed for user "app_laporan"
+2026-12-10 09:07:15.709 WIB [42190] app_laporan@sinarjaya DETAIL:  User "app_laporan" does not have a valid SCRAM secret.
+	Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 19: "host    sinarjaya       app_laporan     10.20.0.0/24            scram-sha-256"
+2026-12-10 09:20:44.018 WIB [42301] LOG:  connection received: host=10.20.0.22 port=51002
+2026-12-10 09:20:44.020 WIB [42301] app_kasir@sinarjaya_prod FATAL:  database "sinarjaya_prod" does not exist
+2026-12-10 09:41:09.300 WIB [42390] LOG:  connection received: host=[local]
+2026-12-10 09:41:09.301 WIB [42390] postgres@postgres FATAL:  Peer authentication failed for user "postgres"
+2026-12-10 09:41:09.301 WIB [42390] postgres@postgres DETAIL:  Connection matched file "/etc/postgresql/16/main/pg_hba.conf" line 7: "local   all             postgres                                peer"

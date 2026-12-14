@@ -1,0 +1,7 @@
+2026-12-12 19:30:01.004 WIB [1187] LOG C-0x5581f2a3c0: sinarjaya/app_kasir@10.20.0.21:50112 login attempt: db=sinarjaya user=app_kasir tls=no
+2026-12-12 19:41:17.882 WIB [1187] WARNING C-0x5581f2b100: sinarjaya/app_kasir@10.20.0.23:50990 pooler error: no more connections allowed (max_client_conn)
+2026-12-12 19:41:18.011 WIB [1187] WARNING C-0x5581f2b140: sinarjaya/app_kasir@10.20.0.23:50994 pooler error: no more connections allowed (max_client_conn)
+2026-12-12 19:41:18.420 WIB [1187] WARNING C-0x5581f2b180: sinarjaya/app_kasir@10.20.0.22:61022 pooler error: no more connections allowed (max_client_conn)
+2026-12-12 19:42:05.120 WIB [1187] WARNING C-0x5581f2b8e0: sinarjaya/app_laporan@10.20.0.31:41220 pooler error: query_wait_timeout
+2026-12-12 19:44:30.611 WIB [1187] ERROR S-0x5581f2c010: sinarjaya_arsip/app_arsip@10.20.0.5:5432 server login failed: FATAL password authentication failed for user "app_arsip"
+2026-12-12 19:50:00.000 WIB [1187] LOG stats: 412 xacts/s, 1630 queries/s, in 210333 B/s, out 1488211 B/s, xact 2341 us, query 590 us, wait 401220 us

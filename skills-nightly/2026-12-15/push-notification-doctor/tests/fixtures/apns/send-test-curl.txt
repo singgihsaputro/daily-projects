@@ -1,0 +1,13 @@
+$ curl -v --http2 \
+  -H "apns-topic: com.kopisenja.app.staging" \
+  -H "apns-push-type: alert" \
+  -H "authorization: bearer eyJhbGciOiJFUzI1NiIsImtpZCI6IkFCMTJDRDM0RUYifQ.eyJpc3MiOiJLUzlURUFNMTIzIiwiaWF0IjoxNzY1MzUzNjAwfQ.aiKNPs44jT52BSvq_UOTV-H-l3HGpKzSsM-lKmZXKYiPwGpR3zQPM-SP2qC38s_UWO9ykWGOBp9oC7BJCx0dOQ" \
+  -d '{"aps":{"alert":{"title":"Pesanan siap","body":"Kopi susu gula aren 2x siap diambil di kasir"},"badge":"1","sound":"default"}}' \
+  https://api.push.apple.com/3/device/4ffd389aac84fa39ace3dedb8219143387d21f85c0bd3438fe41a151153fcc58
+* Connected to api.push.apple.com (17.188.180.207) port 443
+* using HTTP/2
+> POST /3/device/4ffd389aac84fa39ace3dedb8219143387d21f85c0bd3438fe41a151153fcc58 HTTP/2
+< HTTP/2 400
+< apns-id: 7A1C2E0B-4F55-4C1B-9E8A-0D6B2C3E4F51
+<
+{"reason":"BadDeviceToken"}

@@ -1,0 +1,100 @@
+now,pid,datname,usename,application_name,client_addr,backend_start,xact_start,state_change,state,backend_type,query
+2026-12-11 12:05:00.000+07,61001,,,,,2026-12-11 07:00:02.100+07,,,,autovacuum launcher,
+2026-12-11 12:05:00.000+07,61002,,,,,2026-12-11 07:00:02.100+07,,,,logical replication launcher,
+2026-12-11 12:05:00.000+07,61003,,,,,2026-12-11 07:00:02.100+07,,,,background writer,
+2026-12-11 12:05:00.000+07,61004,,,,,2026-12-11 07:00:02.100+07,,,,checkpointer,
+2026-12-11 12:05:00.000+07,61005,,,,,2026-12-11 07:00:02.100+07,,,,walwriter,
+2026-12-11 12:05:00.000+07,61006,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61007,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61008,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61009,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61010,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61011,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61012,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61013,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61014,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61015,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61016,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:10.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61017,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:11.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61018,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:12.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61019,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61020,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61021,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61022,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61023,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61024,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61025,sinarjaya,app_kasir,kasir-api,10.20.0.21,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61026,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61027,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61028,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61029,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61030,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61031,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61032,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61033,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61034,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61035,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61036,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:10.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61037,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:11.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61038,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:12.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61039,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61040,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61041,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61042,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61043,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61044,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61045,sinarjaya,app_kasir,kasir-api,10.20.0.22,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61046,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61047,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61048,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,2026-12-11 12:04:59.810+07,2026-12-11 12:04:59.810+07,active,client backend,"SELECT p.id, p.nama, s.qty_milli FROM produk p JOIN stok s ON s.produk_id = p.id WHERE p.sku = $1"
+2026-12-11 12:05:00.000+07,61049,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61050,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61051,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61052,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61053,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61054,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61055,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61056,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:10.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61057,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:11.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61058,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:12.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61059,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:13.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61060,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:14.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61061,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:15.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61062,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:00:16.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61063,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:01:17.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61064,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:02:18.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61065,sinarjaya,app_kasir,kasir-api,10.20.0.23,2026-12-11 07:00:02.100+07,,2026-12-11 12:03:19.000+07,idle,client backend,COMMIT
+2026-12-11 12:05:00.000+07,61066,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,2026-12-11 09:58:10.000+07,2026-12-11 09:58:10.400+07,idle in transaction,client backend,SELECT * FROM penjualan WHERE tanggal >= $1 FOR UPDATE
+2026-12-11 12:05:00.000+07,61067,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,2026-12-11 09:58:11.000+07,2026-12-11 09:58:11.400+07,idle in transaction,client backend,SELECT * FROM penjualan WHERE tanggal >= $1 FOR UPDATE
+2026-12-11 12:05:00.000+07,61068,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,2026-12-11 09:58:12.000+07,2026-12-11 09:58:12.400+07,idle in transaction,client backend,SELECT * FROM penjualan WHERE tanggal >= $1 FOR UPDATE
+2026-12-11 12:05:00.000+07,61069,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:43:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61070,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:44:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61071,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:45:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61072,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:46:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61073,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:47:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61074,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:48:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61075,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:49:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61076,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:40:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61077,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:41:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61078,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:42:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61079,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:43:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61080,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:44:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61081,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:45:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61082,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:46:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61083,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:47:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61084,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:48:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61085,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:49:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61086,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:40:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61087,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:41:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61088,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:42:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61089,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:43:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61090,sinarjaya,app_laporan,laporan-worker,10.20.0.31,2026-12-11 07:00:02.100+07,,2026-12-11 11:44:00.000+07,idle,client backend,ROLLBACK
+2026-12-11 12:05:00.000+07,61091,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:00.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61092,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:01.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61093,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:02.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61094,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:03.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61095,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:04.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61096,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:05.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61097,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:06.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61098,sinarjaya,app_gudang,cron-stok,10.20.0.40,2026-12-11 07:00:02.100+07,,2026-12-11 11:00:07.000+07,idle,client backend,UPDATE stok_ringkas SET dihitung_pada = now()
+2026-12-11 12:05:00.000+07,61099,postgres,postgres,psql,,2026-12-11 07:00:02.100+07,2026-12-11 12:05:00.000+07,2026-12-11 12:05:00.000+07,active,client backend,"SELECT now(), * FROM pg_stat_activity"

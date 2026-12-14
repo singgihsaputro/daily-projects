@@ -1,0 +1,17 @@
+{
+  "multicast_id": 6782339717028231855,
+  "success": 1,
+  "failure": 2,
+  "canonical_ids": 0,
+  "results": [
+    {
+      "message_id": "0:1765353601123456%31bd1c9531bd1c95"
+    },
+    {
+      "error": "NotRegistered"
+    },
+    {
+      "error": "MismatchSenderId"
+    }
+  ]
+}

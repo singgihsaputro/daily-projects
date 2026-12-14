@@ -1,0 +1,4 @@
+[2026-12-12T10:00:00.000Z] info: sendEachForMulticast promo-akhir-tahun: 1 sent, 3 failed
+[2026-12-12T10:00:00.001Z] warn: token dYKiviylkNBC0XHp-e3YaC:APA91bwBr3bQKbGG-_Fr_GjTOEkFSMO1CXwObBkHKkvSX3QkZf8dyffIcxph4H-k0OEN8mBp1e0zzk9RKMbbEclQjXte3kblvDMktm5lfYcicvHSwv-7kelNSJZvwfcpLlrLY8YriMGs failed: messaging/registration-token-not-registered Requested entity was not found.
+[2026-12-12T10:00:00.002Z] warn: token euRjhTd7qYWaiPSf7EXfII:APA91bvh0RYxGNCaZ8P2WVPAgeqSI1Eb9s20joxkq05wdghopMdEROuOJHMXmkBE1V3gETQ5oUSvbN0WqDOVtGFfVQWefGYAX5YTqwS1BG1jwtU6BjQMBA7PAsws1YoRpIyG0GcvIJOW failed: messaging/mismatched-credential SenderId mismatch
+[2026-12-12T10:00:00.003Z] warn: token YjWT0VB3YKdAhxX3fsNT61:APA91byaXSUNgHeerkX45QPw8APUq7i0iNb4NQlnlw_pWioLStGL8D_S0Fn5qqPMGoqnouxVXvg00EtO4CIZswXSx__bYpqBABQBVd3lL2EPfV7oAPxR_pvt4rzjBfGLoWKndSMLTAVi failed: messaging/third-party-auth-error Auth error from APNS or Web Push Service

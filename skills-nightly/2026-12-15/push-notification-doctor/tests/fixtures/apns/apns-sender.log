@@ -1,0 +1,7 @@
+2026-12-11 09:15:02 apns2 push device=405f71222a9b60d9844aa3d1774c894cd56f708b101b1f47c4c1ccc06d6f1836 status=410 reason=Unregistered timestamp=1765354502000
+2026-12-11 09:15:02 apns2 push device=00a707b7413fc40bcc155ddde6fd11d76fd86230e00fddad09accf1981e7b949 status=400 reason=BadDeviceToken
+2026-12-11 09:15:03 apns2 push device=4ab70596420edf3f9313c582ce49ebb2ebb270b2cb928663d3adbe6099b89194 status=400 reason=DeviceTokenNotForTopic
+2026-12-11 09:15:04 apns2 push device=483232a92889f56ed9f901a4d58c44493c821f76093f3c57ea1fe63d317623ab status=403 reason=ExpiredProviderToken
+2026-12-11 09:15:05 apns2 push device=405f71222a9b60d9844aa3d1774c894cd56f708b101b1f47c4c1ccc06d6f1836 status=410 reason=Unregistered timestamp=1765354502000
+2026-12-11 09:15:06 apns2 push device=b702d9083da9c6b605f97c22b95f0906c5bd76b205ad7883d7e951584d9b2423 status=200 apns-id=0E9D1B44-3A2C-4E77-8B1F-6C5D4A3B2E10
+2026-12-11 09:16:00 apns2 push device=b702d9083da9c6b605f97c22b95f0906c5bd76b205ad7883d7e951584d9b2423 status=429 reason=TooManyProviderTokenUpdates

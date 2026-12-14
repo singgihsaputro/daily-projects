@@ -2,11 +2,13 @@
 
 A scheduled cloud agent that builds software every night.
 
-**Now: three Agent Skills a night.** A Claude Code scheduled task starts a fresh
-cloud session at 02:23 WIB that researches what people need on Agensi, builds
-three tested Agent Skills (a `SKILL.md` plus a standard-library Python script and
-its tests), publishes each on Agensi at $1 automatically, and saves the source here
-under `skills-nightly/<date>/`.
+**Now: one Agent Skill a night** (three a night until 2026-12-15). A Claude Code
+scheduled task starts a cloud session at 02:23 WIB that researches what people
+need on Agensi, builds one tested Agent Skill (a `SKILL.md` plus a
+standard-library Python script and its tests), publishes it on Agensi at $1
+automatically, and saves the source here under `skills-nightly/<date>/`. Some
+weeks have a theme, listed in the playbook; 16 to 20 December 2026 is interview
+simulators.
 
 - **What the session follows:** [`skills-nightly/PLAYBOOK.md`](skills-nightly/PLAYBOOK.md)
 - **Every night's skills, and the ideas it rejected:** [`skills-nightly/INDEX.md`](skills-nightly/INDEX.md)

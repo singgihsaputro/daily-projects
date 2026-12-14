@@ -1,7 +1,7 @@
 # Nightly Agent Skills — playbook
 
 Every night a Claude Code scheduled task starts a fresh cloud session that follows
-this file. It builds **three new, tested Agent Skills**, **publishes each one on
+this file. It builds **one new, tested Agent Skill**, **publishes it on
 Agensi at $1 without asking anyone**, and keeps their source in this repository
 under `skills-nightly/<night>/`. The session runs unattended: nobody answers
 questions, so decide, and write down what you decided. Publishing is always
@@ -13,13 +13,16 @@ Call it `NIGHT` below.
 ## 0. Already done tonight?
 
 Read [`INDEX.md`](INDEX.md) and call Agensi `my_skills`. If `INDEX.md` already has a
-section for `NIGHT` listing three published skills, stop and reply "Tonight's
-skills are already published". If an earlier run tonight got part of the way
-(skills in `my_skills` created today but not in `INDEX.md`, or a folder
+section for `NIGHT` listing a published skill, stop and reply "Tonight's
+skill is already published". If an earlier run tonight got part of the way
+(a skill in `my_skills` created today but not in `INDEX.md`, or a folder
 `skills-nightly/NIGHT/` without its index section), finish the missing steps
 instead of starting over, and never publish the same skill twice.
 
-## 1. Pick three problems people actually have
+## 1. Pick one problem people actually have
+
+First check the theme table below. When it lists `NIGHT`, tonight's skill comes
+from that theme.
 
 Use the Agensi connector:
 
@@ -36,14 +39,56 @@ log, a trace, a config, a CSV export, a folder of files) and wants a diagnosis o
 fix. A deterministic script does the parsing and checking; `SKILL.md` tells the
 agent how to turn the report into the fix. Mix the areas across nights (mobile,
 backend, DevOps, data, finance and operations for small businesses, Indonesian
-business formats), and make at most two of the three from the same area.
+business formats), and don't take the same area two nights running, except
+during a theme week.
 
 Keep a line per idea you rejected and why, for the index.
 
-## 2. Build each skill
+## Theme weeks
 
-Work in `skills-nightly/NIGHT/` in a clone of this repository, one folder per skill,
-named in kebab-case:
+| Nights | Theme |
+|---|---|
+| 2026-12-16 to 2026-12-20 | Interview simulators |
+
+**Interview simulators (2026-12-16 to 2026-12-20).** Singgih asked for this
+week's skills to be mostly interview simulators: at least four of these five
+nights build one. Take a different kind each night, and before choosing, check
+`INDEX.md` for the ones earlier nights of the week already built. Only when
+`search_skills` shows that every remaining kind is already well covered on
+Agensi, build another interview-preparation skill that night instead (a CV
+checked against a job ad, an offer comparison), and say why in the index.
+
+The fit with step 1: the user's artifact is the job ad, their CV, or the
+transcript of their answers. The script does the deterministic part. It builds
+the question plan from the job ad and a question bank shipped with the skill,
+scores the answers against a rubric (structure such as STAR, length and
+speaking time, filler words, numbers and results, coverage of what the job ad
+asks for) and writes the report. `SKILL.md` tells the agent how to play the
+interviewer: one question at a time, follow-up questions, no feedback until
+the end unless asked, then the scored report and a practice plan. Kinds to
+choose from, most specific first:
+
+- Indonesian job interviews (wawancara kerja) in Bahasa Indonesia: fresh
+  graduates, BUMN and CPNS rounds, with their usual questions and values.
+- English interview practice for Indonesian speakers: answer clarity, filler
+  words, answer length.
+- Behavioral (STAR) interviews built from a job ad.
+- Technical coding interviews: the script runs the candidate's solution
+  against the problem's test cases.
+- System design interviews: the write-up checked for requirements, capacity
+  estimates (with the arithmetic checked), bottlenecks and trade-offs.
+- Case interviews: market sizing with the arithmetic checked.
+- Salary negotiation: offers compared on take-home pay.
+- The interviewer's side for small businesses: a structured interview kit and
+  scorecard for one role.
+
+Simulators keep every candidate made up in fixtures and examples, and never
+promise a job or a pass.
+
+## 2. Build the skill
+
+Work in `skills-nightly/NIGHT/` in a clone of this repository, in one folder
+named in kebab-case after the skill:
 
 ```
 <skill-name>/
@@ -76,7 +121,7 @@ no writes outside stdout unless the user passes an output path. Markdown report 
 default, `--json` for machines, a non-zero exit code when problems are found so it
 works in CI, and a clear message (not a traceback) for input it doesn't recognise.
 
-**Tests:** at least six per skill, on realistic fixtures (made-up companies and
+**Tests:** at least six, on realistic fixtures (made-up companies and
 people, never real ones): the main verdicts, the business rule that matters most,
 an input with nothing to find, and the CLI exit code. Run them on the oldest and
 newest Python available, and fix until both pass:
@@ -92,7 +137,7 @@ placeholder text anywhere. Delete `__pycache__` folders when done.
 
 ## 3. Publish on Agensi — automatically
 
-For each skill, call `submit_skill` with:
+Call `submit_skill` with:
 
 - `files`: `SKILL.md`, everything in `scripts/` and `references/` (not the tests),
   with each file's content exactly as it is on disk.
@@ -115,9 +160,9 @@ Agensi auto-writes `description`, `features`, `audiences` and `technical_details
 from SKILL.md when you leave them out. Read them in the preview: they tend to
 overclaim ("fixes every error", an upload step that doesn't exist). Pass corrected
 fields next to `draft_id`, in the same call that confirms.
-Review takes 24–48 hours, so the status is "pending" tonight. If a submission is
+Review takes 24–48 hours, so the status is "pending" tonight. If the submission is
 refused, fix what the refusal names and try once more; if it fails again, record
-the reason and carry on with the next skill.
+the reason in `INDEX.md` and in the reply.
 
 Never buy anything on Agensi, never spend credit, never ask for credentials.
 
@@ -125,17 +170,17 @@ Never buy anything on Agensi, never spend credit, never ask for credentials.
 
 1. Add tonight's section to the top of `INDEX.md`, under the intro (format below).
 2. Commit `skills-nightly/NIGHT/` and `INDEX.md` together as
-   `Skills night NIGHT: <skill>, <skill>, <skill>`, with the attribution lines from
+   `Skills night NIGHT: <skill>`, with the attribution lines from
    the session's instructions, and push `main` (retry up to 4 times on network
    errors; if `main` moved, `git pull --rebase` first).
 3. `.github/workflows/skills-tests.yml` runs every skill's tests on Python 3.8 and
    3.13 after the push.
 
-If the push fails for good, the skills are still published: say so in the reply,
+If the push fails for good, the skill is still published: say so in the reply,
 with the error.
 
-Finish with a short reply: the three skills (one line each), each Agensi listing's
-status and link, the commit, and anything that failed.
+Finish with a short reply: the skill (one line), its Agensi listing's status and
+link, the commit, and anything that failed.
 
 ## INDEX.md format
 

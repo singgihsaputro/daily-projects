@@ -4,6 +4,19 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-16
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [wawancara-kerja-simulator](2026-12-16/wawancara-kerja-simulator/) | A mock job interview in Bahasa Indonesia (interview-simulator week, night 1: Indonesian wawancara kerja) for umum, fresh-graduate, BUMN (AKHLAK) and CPNS (BerAKHLAK) rounds: builds the question plan from the job ad and a 25-question bank with follow-ups, then scores the transcript of the answers per question: STAR structure, speaking time, filler words, numbers and results, job-ad term match, informal words, badmouthing a former boss, "terserah" on salary, clichéd weaknesses and no closing question, with a practice plan and exit code 1 for weak sessions | Wawancara Kerja Simulator: Indonesian Job Interview Practice ($1, pending review) |
+
+Rejected ideas: none needed beyond the theme. A search for Indonesian-language
+interview skills found no results (the English ones, such as Interview Simulator and
+Get Hired, are $5-$9). Kinds left for the rest of the week: English interview practice
+for Indonesian speakers, behavioral STAR from a job ad, technical coding, system
+design, case interviews, salary negotiation, and the interviewer's kit for small
+businesses. The score is a word-pattern heuristic and says so in the report.
+
 ## 2026-12-15
 
 | Skill | Catches | Agensi |

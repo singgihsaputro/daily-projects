@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-17
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [english-interview-coach-for-indonesians](2026-12-17/english-interview-coach-for-indonesians/) | A mock job interview in English for Indonesian speakers (interview-simulator week, night 2: English practice for Indonesian speakers): builds the question plan from the job ad and a 20-question bank (general, fresh-graduate, remote, tech) with sentence starters and follow-ups, then scores the transcript per answer: STAR structure, speaking time, English fillers, translation pauses ("how to say"), Indonesian words and particles, 20+ grammar patterns carried over from Bahasa Indonesia ("I am agree", "2 years experience", "discuss about", "I am graduated", present tense in a past story), numbers and results, job-ad term match, casual words, hedges, apologising for English, badmouthing, "anything is fine" on salary, clichéd weaknesses and no closing question, with a recurring-grammar table, a practice plan and exit code 1 for weak sessions | English Interview Coach for Indonesian Speakers: Mock Interview ($1, pending review) |
+
+Rejected ideas: none needed beyond the theme. A search found generic English mock interview skills ($3-$20) and a filler-word counter ($5.90), but none aimed at Indonesian speakers' grammar transfer. Kinds left for the rest of the week: behavioral STAR from a job ad, technical coding, system design, case interviews, salary negotiation, and the interviewer's kit for small businesses. The grammar check is a fixed pattern list and the score is a word-pattern heuristic; the report says so.
+
 ## 2026-12-16
 
 | Skill | Catches | Agensi |

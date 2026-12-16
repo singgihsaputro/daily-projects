@@ -1,0 +1,12 @@
+Q: Please tell me a little about yourself.
+A: I am Dewi Anggraini, a recent graduate in Information Systems. During my six-month internship at a small online shop, I answered about 40 customer chats a day and wrote ten help articles for the knowledge base. What I am most proud of is that our average reply time dropped from 12 to 7 minutes. I want this customer support role because it combines clear writing with solving real problems.
+Q: Why do you want to work at Harbor Lane Software as a Customer Support Specialist?
+A: I was drawn to Harbor Lane Software because you help small shops, and that is the kind of customer I supported during my internship. The part of the role that fits me best is writing help articles and escalating bugs with clear steps, because I did both and reduced repeat tickets by 15 percent.
+Q: Tell me about a time you disagreed with a teammate. What did you do?
+A: Last year, during my internship, my teammate and I disagreed about how to answer refund requests. My task was to cut the waiting time for customers. First, I asked him to explain his reason, then I proposed that we test both templates on 30 tickets each. As a result, his template had fewer follow-up questions, so we used it and the waiting time fell by two hours. I learned that a small test is better than a long argument.
+Q: What is one weakness you are working on?
+A: I used to spend too long on a single difficult ticket. Now I use a timer, and after 20 minutes I ask a teammate or escalate, so my queue stays under control.
+Q: What are your salary expectations?
+A: Based on my research for this role in Jakarta, I am looking for 6 to 7 million rupiah per month. I am open to discussing the full package.
+Q: Do you have any questions for us?
+A: Yes, how would you measure success in the first three months? And what does a typical week look like for the support team?

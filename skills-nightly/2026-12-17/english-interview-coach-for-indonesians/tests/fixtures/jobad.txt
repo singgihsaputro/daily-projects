@@ -1,0 +1,16 @@
+Company: Harbor Lane Software
+Role: Customer Support Specialist
+
+About the job
+We help small shops run their online stores. You will answer customers in English every day.
+
+Responsibilities
+- Answer customer tickets and live chat within agreed response times
+- Write clear help articles and update the knowledge base
+- Escalate bugs to engineers with clear reproduction steps
+- Track ticket metrics in a spreadsheet and report weekly
+
+Requirements
+- Strong written English and customer communication
+- Experience with ticket tools and spreadsheets
+- Calm under pressure; works well with a remote team

@@ -1,0 +1,6 @@
+Interviewer: Here is the problem: given nums and a target, return the indices of two numbers that add up to the target.
+Candidate: OK let me code it.
+Candidate: ```def two_sum(nums, target): ...```
+Candidate: Done. It is O(n).
+Interviewer: Here is a hint: what happens when the array is large?
+Interviewer: Another hint: think about a dictionary.

@@ -1,0 +1,5 @@
+Company: Kopi Kilat Logistics (made up)
+Role: Backend Engineer, mid level
+We build the routing and scheduling platform that plans delivery shifts for 2,000 couriers.
+You will design APIs, work with Redis caching, model dependencies between microservices and keep latency low.
+Requirements: Python or Go, PostgreSQL, 3+ years of backend experience.

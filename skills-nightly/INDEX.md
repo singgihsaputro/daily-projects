@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-18
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [coding-interview-simulator](2026-12-18/coding-interview-simulator/) | A mock technical coding interview where the candidate's code is actually run (interview-simulator week, night 3: technical coding): plans 1-3 problems from a 12-problem bank by level and job-ad topics, gives the agent interviewer notes (clarification answers, three-step hints, follow-ups), then runs the Python solution in a separate process against the examples and hidden edge-case tests (empty input, duplicates, zeros, index reuse, touching intervals, greedy coin traps, a sliding-window left edge that moves back, 3,000-deep recursion) with infinite loops caught as timeouts, times it on generated inputs up to 128,000 (1,048,576 for binary search) to fit the growth exponent and flag brute forces, linear scans where O(log n) is required and RecursionError at scale, checks answers on the generated inputs against a reference, compares the claimed complexity with the measurement, and reads the transcript for clarifying questions, approach before code, edge cases, tracing and hints; score out of 100, a practice plan and exit code 1 when anything fails | Coding Interview Simulator: Mock Interview That Runs Your Code ($1, pending review) |
+
+Rejected ideas: system design (two listings at $5 and $9 already run mock rounds with scorecards), case interviews (a $5 consulting case coach and two market-sizing checkers exist), behavioral STAR from a job ad (at least four listings), salary negotiation (six listings, $2-$50) and the small-business interviewer kit (six listings, $5-$10). Coding interview listings exist ($3-$10), but none runs the candidate's code against hidden tests or measures how it scales. Kinds left for the last two nights: system design, case interviews, salary negotiation, the interviewer's kit. The timing exponent is measured on the buyer's machine and can move a little between runs; thresholds were set so the reference solutions sit well inside the linear class.
+
 ## 2026-12-17
 
 | Skill | Catches | Agensi |

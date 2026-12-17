@@ -1,0 +1,12 @@
+Interviewer: Here is the problem: given nums and a target, return the indices of two numbers that add up to the target.
+Candidate: Can I use the same element twice? And can there be duplicates in the array?
+Interviewer: No reuse, and yes, values can repeat.
+Candidate: Is the input sorted?
+Interviewer: No.
+Candidate: OK. The brute force is two loops, checking every pair, which is O(n^2). The better idea is a hash map from value to index: for each number I check whether target minus it is already in the map.
+Interviewer: Sounds good, go ahead.
+Candidate: Let me write the code.
+Candidate: ```def two_sum(nums, target): ...```
+Candidate: Let me trace it with the example [3, 2, 4] and target 6. At index 0 the map is empty, I store 3. At index 1 I look for 4, not there, store 2. At index 2 I look for 2, found at index 1, return [1, 2].
+Candidate: Edge cases: duplicates like [3, 3] work because I check before inserting, and negatives and zeros need nothing special.
+Candidate: Time is O(n) and space is O(n).

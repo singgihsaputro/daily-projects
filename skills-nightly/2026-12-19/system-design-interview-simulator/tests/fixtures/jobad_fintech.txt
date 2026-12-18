@@ -1,0 +1,5 @@
+Senior Backend Engineer - PT Dompet Nusantara Digital (fictional)
+
+We build an e-wallet used for QRIS payments, transfers and bill payments across Indonesia.
+You will design payment and ledger services that handle payday peaks, work with bank partners and
+reconciliation, and keep transactions consistent. Experience with PostgreSQL, Kafka and fintech is a plus.

@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-19
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [system-design-interview-simulator](2026-12-19/system-design-interview-simulator/) | A mock system design interview whose capacity estimates are actually checked (interview-simulator week, night 4: system design): plans one of 10 problems (URL shortener, rate limiter, chat, news feed, notifications, file sync, ride-hailing dispatch, web crawler, payments ledger, autocomplete) by level and job-ad words, gives the agent interviewer notes (fixed answers to clarifying questions, the figures they imply, deep-dive points, follow-ups per level), then recomputes every `expression = result` in the candidate's notes with K/M/B, bytes-to-PB, KiB and "20% of" handled and `requests/day` read as a unit, names the likely slip (86,400x per-day vs per-second, 1,000x suffix, 8x bits vs bytes, 10x lost zero, days/months applied twice), compares the candidate's QPS, peak, storage and server counts with the interviewer's numbers, and scores requirements, estimates, API, data model, design, problem-specific deep-dive points, bottlenecks, trade-offs and failures, flagging technologies named without a reason and design before requirements; score out of 100, a practice plan and exit code 1 for a weak write-up or a wrong calculation | System Design Interview Simulator with Estimate Checker ($1, pending review) |
+
+Rejected ideas: none needed beyond the theme. Agensi has system design mock interviews ($5 and $9, plus two free ones), but they are prompt-only and none recomputes the candidate's estimates; that check is the reason for this one. Case interviews (a $5 case coach and a market-sizing checker), salary negotiation (seven listings, $3-$50) and the small-business interviewer kit (six listings) stay covered. Kinds left for the last theme night: case interviews, salary negotiation, the interviewer's kit, or a CV-against-job-ad check. Scoring is keyword-based and says so; key figures are matched from lines with words like QPS, peak or storage, so unusual wording shows as missing.
+
 ## 2026-12-18
 
 | Skill | Catches | Agensi |

@@ -1,0 +1,373 @@
+{
+  "phases": [
+    ["Requirements and scope", 5],
+    ["Capacity estimates", 5],
+    ["API", 5],
+    ["Data model", 5],
+    ["High-level design", 10],
+    ["Deep dive", 10],
+    ["Bottlenecks, failures and wrap-up", 5]
+  ],
+  "problems": [
+    {
+      "id": "url-shortener",
+      "title": "URL shortener",
+      "levels": ["mid", "senior"],
+      "tags": ["web", "cache", "redirect", "marketing", "links", "analytics", "key-value", "e-commerce"],
+      "prompt": "Design a service that turns long URLs into short links (like sho.rt/aZ3kQ9x) and redirects visitors to the original URL.",
+      "clarifications": [
+        ["How many new links?", "100 million new short links per month."],
+        ["Read to write ratio?", "About 100 redirects for every link created."],
+        ["How long do we keep links?", "5 years."],
+        ["How big is one record?", "About 500 bytes with the long URL and metadata."],
+        ["Custom aliases? Expiry?", "Custom aliases yes, optional expiry date yes."],
+        ["Analytics?", "Click counts per link, can be a few minutes late."],
+        ["Latency and availability?", "Redirect under 100 ms at p99; redirects must stay up even if link creation is down."]
+      ],
+      "anchors": [
+        {"label": "Link creation rate", "all": ["writ|creat|new (short )?(link|url)|shorten"], "none": ["read|redirect"], "rate": true, "kind": "rate", "value": 38.6},
+        {"label": "Redirect rate", "all": ["read|redirect"], "rate": true, "kind": "rate", "value": 3858},
+        {"label": "Storage for 5 years", "all": ["storage|disk|total|5 ?y|five years"], "kind": "bytes", "value": 3.0e12}
+      ],
+      "concepts": [
+        ["Short key generation (base62, counter or hash)", "base ?62|base ?58|counter|hash(ing)?|snowflake|key generation|id generat|range of ids|ticket server"],
+        ["Collision handling for keys and custom aliases", "collision|already (taken|exists)|unique (constraint|index)|conditional (put|insert)"],
+        ["Key length checked against total links", "(6|7|8)[- ]char|62 ?\\^ ?[678]|62\\*\\*[678]|key length|characters long"],
+        ["Cache for hot links", "cache|redis|memcache|cdn"],
+        ["301 vs 302 redirect choice", "301|302|permanent redirect|temporary redirect"],
+        ["Click analytics off the redirect path", "async|queue|kafka|stream|batch|log(s|ging)? (pipeline|shipping)|counter service"],
+        ["Expiry and cleanup of old links", "expir|ttl|clean ?up|purge|lazy delet"],
+        ["Abuse: spam or malicious URLs, rate limits", "abuse|spam|malicious|phishing|blocklist|rate limit"]
+      ],
+      "followups": {
+        "mid": ["What happens if two users shorten the same long URL?", "Where does a redirect read from on a cache miss?"],
+        "senior": ["How do you generate keys across several app servers without collisions?", "A celebrity tweets one link: 50,000 redirects a second to one key. What breaks?"],
+        "staff": ["Run it in two regions: how do keys stay unique and how fast does a new link work in the other region?", "How would you migrate the 6 billion links to a new database without downtime?"]
+      }
+    },
+    {
+      "id": "rate-limiter",
+      "title": "API rate limiter",
+      "levels": ["mid", "senior"],
+      "tags": ["api", "gateway", "platform", "backend", "security", "infrastructure", "redis", "microservices"],
+      "prompt": "Design a rate limiter for a public API gateway that limits each user or API key to N requests per window.",
+      "clarifications": [
+        ["Traffic?", "1 billion requests per day through the gateway; peaks are 3 times the average."],
+        ["How many users?", "10 million active users or API keys a day."],
+        ["Rules?", "Per key, per endpoint; for example 100 requests per minute. Rules change without a deploy."],
+        ["Counter size?", "Count about 100 bytes of memory per key for counters and metadata."],
+        ["What happens when limited?", "HTTP 429 with a Retry-After header."],
+        ["Distributed?", "The gateway runs on many nodes in one region; the limit is global per key, small overshoot is acceptable."],
+        ["Latency budget?", "The check may add at most a few milliseconds."]
+      ],
+      "anchors": [
+        {"label": "Average request rate", "all": ["avg|average|mean"], "rate": true, "kind": "rate", "value": 11574},
+        {"label": "Peak request rate", "all": ["peak|max"], "rate": true, "kind": "rate", "value": 34722},
+        {"label": "Counter memory", "all": ["memory|ram|counter|storage|redis"], "kind": "bytes", "value": 1.0e9}
+      ],
+      "concepts": [
+        ["An algorithm chosen and compared (token bucket, sliding window, fixed window)", "token bucket|leaky bucket|sliding window|fixed window|sliding log|gcra"],
+        ["Shared counter store", "redis|memcache|shared (store|counter)|central(ised|ized)? (store|counter)"],
+        ["Atomic increment or script, race conditions", "atomic|incr|lua|race|compare.and.(set|swap)|cas\\b"],
+        ["429 and Retry-After or rate-limit headers", "429|retry-after|x-ratelimit|ratelimit-remaining"],
+        ["Behaviour when the limiter store is down (fail open or closed)", "fail[- ]open|fail[- ]closed|fallback|degrad"],
+        ["Local counters or batching to cut latency", "local (cache|counter|bucket)|in-memory|batch|sync (every|periodically)|approximate"],
+        ["Rules configuration without deploys", "config|rules? (store|service|table)|hot reload|dynamic"],
+        ["Hot keys and sharding of counters", "shard|consistent hash|hot key|partition"]
+      ],
+      "followups": {
+        "mid": ["Why does a fixed window let a user send twice the limit? How do you fix it?", "Where in the request path does the check run?"],
+        "senior": ["Redis is down. Do you let all traffic through or block it, and for which endpoints?", "How do you keep the added latency under 2 ms with 35K requests a second?"],
+        "staff": ["Make the limit global across three regions. What accuracy do you give up?", "How do you roll out a rule change that accidentally blocks a big customer?"]
+      }
+    },
+    {
+      "id": "chat",
+      "title": "One-to-one and group chat",
+      "levels": ["senior", "staff"],
+      "tags": ["real-time", "realtime", "messaging", "chat", "websocket", "mobile", "social", "consumer"],
+      "prompt": "Design a chat service for a mobile app: one-to-one and small group chats, delivered in real time, with history on every device.",
+      "clarifications": [
+        ["Users?", "50 million daily active users."],
+        ["Messages?", "Each user sends 40 messages a day on average; text only, about 100 bytes each."],
+        ["History?", "Kept 1 year on the server."],
+        ["Online at peak?", "20% of daily users are connected at the same moment at peak."],
+        ["Connections per server?", "One gateway server holds about 100,000 open connections."],
+        ["Groups?", "Up to 100 members."],
+        ["Guarantees?", "No lost messages, order kept within a chat, sent/delivered/read status."]
+      ],
+      "anchors": [
+        {"label": "Messages per second", "all": ["messag|msg|write"], "rate": true, "kind": "rate", "value": 23148},
+        {"label": "Storage per year", "all": ["storage|disk|year|annual|365"], "none": ["per day|daily|/ ?day"], "kind": "bytes", "value": 7.3e13},
+        {"label": "Concurrent connections", "all": ["concurrent|connect|online|websocket"], "none": ["server|machine|node|host"], "kind": "count", "value": 1.0e7},
+        {"label": "Gateway servers", "all": ["server|machine|node|host|box"], "kind": "count", "value": 100}
+      ],
+      "concepts": [
+        ["Persistent connections (WebSocket or similar) and a gateway tier", "websocket|long[- ]poll|persistent connection|mqtt|socket"],
+        ["Session registry: which gateway holds which user", "session (service|registry|store)|presence|which (server|gateway)|user.{0,20}(mapped|mapping)"],
+        ["Message ordering per chat (sequence numbers)", "sequence|seq(uence)? (number|id)|monoton|order(ing)?|lamport|per-chat counter"],
+        ["Delivery guarantees: ack, retry, dedupe with message IDs", "\\back|acknowledg|retry|dedup|idempot|client.{0,10}id|at.least.once"],
+        ["Offline users: store and push notification", "offline|push notification|apns|fcm|inbox|undelivered"],
+        ["Message store partitioned by chat", "partition|shard|cassandra|hbase|wide.column|chat_id|conversation_id"],
+        ["Group fan-out", "fan[- ]?out|group (members|delivery)|per.member"],
+        ["Read receipts and multi-device sync", "read receipt|delivered|multi.device|sync|cursor|last read"]
+      ],
+      "followups": {
+        "mid": ["How does a message reach a user who is offline?", "How do you show the last 50 messages when the app opens?"],
+        "senior": ["A gateway server dies with 100,000 users on it. What do clients and the server do?", "How do you keep order when two members send at the same moment?"],
+        "staff": ["Add end-to-end encryption. What can the server no longer do?", "Users in Jakarta and Frankfurt chat: one region or two, and what happens during a region outage?"]
+      }
+    },
+    {
+      "id": "news-feed",
+      "title": "Social news feed",
+      "levels": ["senior", "staff"],
+      "tags": ["social", "feed", "timeline", "consumer", "ranking", "content", "media"],
+      "prompt": "Design the home feed of a social app: users follow others and see their recent posts, newest or ranked first.",
+      "clarifications": [
+        ["Users?", "200 million daily active users."],
+        ["Feed opens?", "Each user opens the feed 5 times a day."],
+        ["Posts?", "On average 1 in 10 users posts once a day."],
+        ["Followers?", "200 followers on average; a few accounts have over 10 million."],
+        ["Freshness?", "A new post should appear in followers' feeds within a few seconds; minutes is acceptable for huge accounts."],
+        ["Feed latency?", "Under 200 ms at p99 for the first page."],
+        ["Media?", "Images and video are stored elsewhere; posts carry links to them."]
+      ],
+      "anchors": [
+        {"label": "Feed reads per second", "all": ["feed|read|open|timeline"], "none": ["fan|post rate|write"], "rate": true, "kind": "rate", "value": 11574},
+        {"label": "New posts per second", "all": ["post|write|creat"], "none": ["fan|feed read"], "rate": true, "kind": "rate", "value": 231},
+        {"label": "Fan-out writes per second", "all": ["fan|follower|insert|deliver"], "rate": true, "kind": "rate", "value": 46296}
+      ],
+      "concepts": [
+        ["Fan-out on write vs fan-out on read, chosen with reasons", "fan[- ]?out on (write|read)|push model|pull model|precompute|on.read|on.write"],
+        ["Hybrid for celebrity accounts", "celebrit|hybrid|large accounts|high.follower|hot (user|account)"],
+        ["Feed cache per user (list of post IDs)", "feed cache|timeline cache|redis|cache|list of post ids|sorted set"],
+        ["Pagination with cursors", "cursor|pagination|page token|since_id|max_id|offset"],
+        ["Ranking or ordering step", "rank|score|chronolog|ordering|relevance"],
+        ["Async fan-out workers with a queue", "queue|kafka|worker|async|background"],
+        ["Post and social graph storage", "graph|follow(er)?s? table|followee|social graph|edges"],
+        ["Deletes, edits and privacy in precomputed feeds", "delet|edit|privacy|block|unfollow|tombstone"]
+      ],
+      "followups": {
+        "mid": ["Push or pull for a normal user with 200 followers? Why?", "How does the app load the next page?"],
+        "senior": ["An account with 30 million followers posts. Walk through what happens.", "A user unfollows someone: what happens to posts already in their feed cache?"],
+        "staff": ["Ranking now needs a model that takes 50 ms per candidate. How do you keep the feed under 200 ms?", "How do you backfill feeds after a fan-out outage of 30 minutes?"]
+      }
+    },
+    {
+      "id": "notification-system",
+      "title": "Notification system (push, email, SMS)",
+      "levels": ["mid", "senior"],
+      "tags": ["notifications", "push", "email", "sms", "marketing", "mobile", "e-commerce", "crm", "whatsapp"],
+      "prompt": "Design a service other teams call to send notifications by mobile push, email and SMS, including marketing campaigns.",
+      "clarifications": [
+        ["Volume?", "30 million notifications a day across all channels."],
+        ["Peaks?", "Campaigns create peaks of 10 times the average rate."],
+        ["Log?", "Keep a 1 KB delivery record per notification for 90 days."],
+        ["Providers?", "FCM and APNs for push, an email provider and an SMS gateway, each with its own rate limits."],
+        ["User preferences?", "Users can opt out per channel and per category; quiet hours at night."],
+        ["Guarantees?", "No duplicates for transactional messages such as OTPs; marketing may drop under load."],
+        ["Latency?", "OTPs within 5 seconds; campaigns can take an hour."]
+      ],
+      "anchors": [
+        {"label": "Average send rate", "all": ["avg|average|mean|normal"], "rate": true, "kind": "rate", "value": 347},
+        {"label": "Peak send rate", "all": ["peak|campaign|max|burst"], "rate": true, "kind": "rate", "value": 3472},
+        {"label": "Delivery log storage", "all": ["storage|log|record|disk|90"], "kind": "bytes", "value": 2.7e12}
+      ],
+      "concepts": [
+        ["Queue per channel or priority", "queue|kafka|sqs|rabbit|topic"],
+        ["Priority: OTPs separate from campaigns", "priorit|otp|transactional|separate (queue|lane|topic)"],
+        ["Idempotency keys and dedupe", "idempot|dedup|duplicate|unique key"],
+        ["Retries with backoff and dead-letter queue", "retr(y|ies)|backoff|dead.letter|dlq"],
+        ["Provider rate limits and throttling", "rate limit|throttl|provider limit|quota"],
+        ["User preferences, opt-out, quiet hours", "preference|opt.?out|unsubscrib|quiet hours|consent"],
+        ["Templates and localisation", "template|locali[sz]|i18n|language"],
+        ["Delivery tracking and bad tokens", "delivery (status|receipt|report)|bounce|invalid token|unregistered|webhook|callback"]
+      ],
+      "followups": {
+        "mid": ["The SMS provider times out. Did the message go out? What do you do?", "Where do you check the user's opt-out?"],
+        "senior": ["A campaign of 20 million pushes starts while OTPs must still arrive in 5 seconds. How?", "How do you avoid sending the same OTP twice after a worker crash?"],
+        "staff": ["Add a second SMS provider and switch automatically on failure. What state do you keep?", "Legal asks for proof a user got a message 80 days ago. What do you store?"]
+      }
+    },
+    {
+      "id": "file-sync",
+      "title": "File storage and sync",
+      "levels": ["senior", "staff"],
+      "tags": ["storage", "files", "sync", "cloud", "documents", "s3", "object storage", "collaboration"],
+      "prompt": "Design a file storage service with desktop and mobile clients that keeps a folder in sync across a user's devices.",
+      "clarifications": [
+        ["Users?", "50 million users, 10 million active each day."],
+        ["Uploads?", "Each active user uploads or changes 2 files a day, 1 MB on average."],
+        ["File size limit?", "Up to 10 GB per file."],
+        ["Versions?", "Keep old versions for 30 days."],
+        ["Sharing?", "Folders can be shared with other users."],
+        ["Conflicts?", "Two devices may edit the same file offline."],
+        ["Durability?", "Never lose a file that was confirmed as uploaded."]
+      ],
+      "anchors": [
+        {"label": "Uploads per second", "all": ["upload|write|change"], "rate": true, "kind": "rate", "value": 231},
+        {"label": "New storage per day", "all": ["day|daily"], "none": ["year"], "kind": "bytes", "value": 2.0e13},
+        {"label": "New storage per year", "all": ["year|annual|365"], "kind": "bytes", "value": 7.3e15}
+      ],
+      "concepts": [
+        ["Chunking files (blocks of a few MB)", "chunk|block|split|part"],
+        ["Content hashing and deduplication", "hash|sha|dedup|content.address"],
+        ["Metadata store separate from blob storage", "metadata|object (storage|store)|blob|s3|gcs"],
+        ["Resumable or direct uploads (pre-signed URLs)", "resum|pre-?signed|multipart|direct upload"],
+        ["Change notifications to devices", "notif|long[- ]poll|websocket|push|change (log|feed|journal)"],
+        ["Conflict handling (conflicted copies, versions)", "conflict|version|vector clock|last.write"],
+        ["Delta sync (only changed chunks)", "delta|changed (chunks|blocks)|rsync|diff"],
+        ["Durability: replication or erasure coding", "replicat|erasure|durab|backup|cross.region"]
+      ],
+      "followups": {
+        "mid": ["How does the client know which files changed since it was last online?", "Where do the file bytes go and where does the file list go?"],
+        "senior": ["A user edits 1 byte in a 2 GB file. What is uploaded?", "Two laptops edit the same file offline. What does each user see after sync?"],
+        "staff": ["Storage grows by petabytes a year. How do you cut cost without losing durability?", "How do you delete a user's data everywhere, including versions and backups?"]
+      }
+    },
+    {
+      "id": "ride-matching",
+      "title": "Ride-hailing dispatch",
+      "levels": ["senior", "staff"],
+      "tags": ["location", "geo", "maps", "mobility", "logistics", "delivery", "ride", "ojek", "real-time", "marketplace"],
+      "prompt": "Design the dispatch part of a ride-hailing or motorbike-taxi app: drivers report their location and riders get matched with a nearby driver.",
+      "clarifications": [
+        ["Drivers online?", "1 million drivers online at peak."],
+        ["Location updates?", "Every driver sends a location every 4 seconds; about 100 bytes each."],
+        ["Rides?", "10 million rides a day."],
+        ["Match time?", "A rider should get a driver within 10 seconds."],
+        ["Accuracy?", "Locations a few seconds old are fine."],
+        ["Region?", "One country, several big cities."],
+        ["Double booking?", "A driver must never get two rides at once."]
+      ],
+      "anchors": [
+        {"label": "Location updates per second", "all": ["location|gps|update|ping|heartbeat"], "rate": true, "kind": "rate", "value": 250000},
+        {"label": "Ride requests per second", "all": ["ride|request|trip|match|booking"], "none": ["location|gps|ping"], "rate": true, "kind": "rate", "value": 115.7},
+        {"label": "Location ingest bandwidth", "all": ["bandwidth|ingest|throughput|/ ?s|per sec"], "kind": "bytes", "value": 2.5e7}
+      ],
+      "concepts": [
+        ["Geospatial index (geohash, quadtree, S2 or H3 cells)", "geohash|quad ?tree|\\bs2\\b|\\bh3\\b|grid|cell|r-?tree|geo ?index|geospatial"],
+        ["Latest location in memory, not every point in a database", "in.memory|redis|latest location|overwrite|ephemeral|cache"],
+        ["Matching that offers a ride to one driver at a time with timeout", "offer|accept|timeout|one driver at a time|dispatch (queue|loop)|batch(ed)? match"],
+        ["Locking to stop double booking", "lock|atomic|compare.and|transaction|reserve|state machine"],
+        ["Partitioning by city or region", "partition|shard|by city|per city|region"],
+        ["Location stream for trips and analytics", "kafka|stream|queue|kinesis|pub.?sub"],
+        ["Handling stale or offline drivers", "stale|ttl|expire|heartbeat|offline"],
+        ["Surge or supply/demand balancing", "surge|supply|demand|pricing"]
+      ],
+      "followups": {
+        "mid": ["Where do you store the latest location of each driver?", "How do you find drivers within 2 km?"],
+        "senior": ["Two dispatchers pick the same driver at the same moment. What stops a double booking?", "One city's partition is overloaded on New Year's Eve. What do you do?"],
+        "staff": ["Matching should optimise total pickup time across many riders, not first come first served. How?", "The location service is down for 2 minutes. What do drivers and riders see?"]
+      }
+    },
+    {
+      "id": "web-crawler",
+      "title": "Web crawler",
+      "levels": ["senior", "staff"],
+      "tags": ["search", "crawler", "scraping", "data", "indexing", "seo", "pipeline", "big data"],
+      "prompt": "Design a web crawler that downloads pages from the public web for a search index and keeps them fresh.",
+      "clarifications": [
+        ["Volume?", "1 billion pages a month."],
+        ["Page size?", "500 KB on average including HTML only."],
+        ["Storage?", "Keep the latest copy of each page; count one month of downloads."],
+        ["Politeness?", "Respect robots.txt and at most one request per second per host."],
+        ["Freshness?", "News sites daily, the rest monthly."],
+        ["Content types?", "HTML only."],
+        ["Duplicates?", "Many URLs point to the same content."]
+      ],
+      "anchors": [
+        {"label": "Pages per second", "all": ["page|fetch|crawl|download"], "rate": true, "kind": "rate", "value": 385.8},
+        {"label": "Download bandwidth", "all": ["bandwidth|throughput|network|/ ?s|per sec"], "kind": "bytes", "value": 1.929e8},
+        {"label": "Storage per month", "all": ["storage|month|disk|total"], "kind": "bytes", "value": 5.0e14}
+      ],
+      "concepts": [
+        ["URL frontier with priorities", "frontier|priority queue|url queue|scheduler"],
+        ["Politeness per host and robots.txt", "robots|polite|per.host|crawl.delay|host queue"],
+        ["URL dedupe (seen set, Bloom filter)", "bloom|seen (set|urls)|visited|dedup"],
+        ["Content dedupe (checksums, simhash)", "checksum|simhash|minhash|fingerprint|content hash|duplicate content"],
+        ["DNS caching", "dns"],
+        ["Distributed workers partitioned by host", "partition|shard|consistent hash|by host|worker"],
+        ["Recrawl scheduling for freshness", "recrawl|refresh|fresh|revisit|change rate"],
+        ["Traps and bad pages (infinite calendars, spam)", "trap|infinite|depth limit|max depth|spam|calendar"]
+      ],
+      "followups": {
+        "mid": ["How do you avoid fetching the same URL twice?", "What stops you from hammering a small website?"],
+        "senior": ["A site generates endless calendar pages. How do you notice and stop?", "How do workers share the frontier without one becoming a bottleneck?"],
+        "staff": ["News pages must be fresh within an hour while the rest stays monthly. How do you schedule it?", "How do you rebuild after losing the seen-URL set?"]
+      }
+    },
+    {
+      "id": "payment-ledger",
+      "title": "Payments and ledger",
+      "levels": ["senior", "staff"],
+      "tags": ["payments", "fintech", "ledger", "wallet", "bank", "transactions", "e-wallet", "qris", "accounting", "finance"],
+      "prompt": "Design the payment service and ledger for an e-wallet: top-ups, payments to merchants and transfers between users, with correct balances.",
+      "clarifications": [
+        ["Volume?", "5 million transactions a day."],
+        ["Peaks?", "Paydays and sales events reach 10 times the average rate."],
+        ["Record size?", "About 1 KB per transaction including ledger entries."],
+        ["Retention?", "Keep records 10 years for audits."],
+        ["External parties?", "Banks and a payment gateway that sometimes time out or answer late."],
+        ["Consistency?", "Balances must never go negative or be double-spent; reports must reconcile with the banks every day."],
+        ["Latency?", "A payment answers within 2 seconds."]
+      ],
+      "anchors": [
+        {"label": "Average transactions per second", "all": ["avg|average|mean|normal"], "rate": true, "kind": "rate", "value": 57.9},
+        {"label": "Peak transactions per second", "all": ["peak|max|payday|burst"], "rate": true, "kind": "rate", "value": 579},
+        {"label": "Storage for 10 years", "all": ["storage|disk|10 ?y|ten years|total|retention"], "kind": "bytes", "value": 1.825e13}
+      ],
+      "concepts": [
+        ["Double-entry ledger (debit and credit entries that sum to zero)", "double.entry|debit|credit|journal|ledger entr"],
+        ["Idempotency keys on payment requests", "idempot|request.id|dedup|exactly.once"],
+        ["Strong consistency: ACID transactions or row locks for balances", "acid|transaction|row lock|select .*for update|serializ|optimistic|version column"],
+        ["Payment state machine (pending, succeeded, failed)", "state machine|pending|succeeded|status|states?"],
+        ["Unknown outcomes from banks: retry, query status, timeouts", "timeout|unknown|query (the )?status|retry|callback|webhook"],
+        ["Daily reconciliation with bank statements", "reconcil|settlement|statement"],
+        ["Outbox or saga for cross-service steps", "outbox|saga|compensat|two.phase|2pc|event"],
+        ["Audit trail and immutable records", "audit|immutable|append.only|never (update|delete)"]
+      ],
+      "followups": {
+        "mid": ["The user taps Pay twice. What stops a double charge?", "How do you store a balance so it cannot go negative?"],
+        "senior": ["The bank times out after you sent the debit. Did the money move? What does your system do next?", "How do you find a mismatch between your ledger and the bank's statement?"],
+        "staff": ["One wallet (a big merchant) receives 2,000 payments a second. Its balance row is now hot. What do you do?", "Move the ledger to a new database without stopping payments or breaking audit history."]
+      }
+    },
+    {
+      "id": "typeahead",
+      "title": "Search autocomplete (typeahead)",
+      "levels": ["mid", "senior"],
+      "tags": ["search", "autocomplete", "e-commerce", "suggestions", "ranking", "low latency", "trie"],
+      "prompt": "Design search-box autocomplete: as the user types, show the top 10 completions for the prefix.",
+      "clarifications": [
+        ["Users?", "100 million daily active users."],
+        ["Searches?", "Each user searches 10 times a day, about 6 keystrokes that each send a request."],
+        ["Latency?", "Suggestions within 100 ms of a keystroke."],
+        ["Data size?", "About 10 million prefixes with their top suggestions, 100 bytes each."],
+        ["Freshness?", "Popularity updated daily is fine; trending terms within an hour is a bonus."],
+        ["Personalisation?", "Not in the first version."],
+        ["Filtering?", "Remove offensive suggestions."]
+      ],
+      "anchors": [
+        {"label": "Suggestion requests per second", "all": ["request|keystroke|qps|query|search"], "rate": true, "kind": "rate", "value": 69444},
+        {"label": "Index memory", "all": ["memory|ram|trie|index|storage|size"], "kind": "bytes", "value": 1.0e9}
+      ],
+      "concepts": [
+        ["Trie or prefix index with precomputed top-k per node", "trie|prefix (tree|index|table)|top.?k|top 10 (per|at each)"],
+        ["Offline build from search logs", "log|aggregat|batch|offline|mapreduce|spark|daily build"],
+        ["Cache in the browser or CDN for short prefixes", "cdn|browser cache|client cache|cache"],
+        ["Debounce on the client", "debounc|throttl|wait \\d+ ?ms"],
+        ["Sharding or replication of the index", "shard|replica|partition|replicat"],
+        ["Filtering offensive or blocked terms", "filter|blocklist|offensive|profan|moderat"],
+        ["Trending updates between rebuilds", "trend|real.time|stream|incremental|hourly"],
+        ["Ranking by frequency or recency", "frequen|popular|count|rank|recency|decay"]
+      ],
+      "followups": {
+        "mid": ["Where do the counts for each completion come from?", "What does the client do to avoid one request per keystroke?"],
+        "senior": ["How do you swap in a new trie built overnight without a latency spike?", "A news event makes a new term popular. How fast can it show up?"],
+        "staff": ["Add personalisation for 100 million users within the 100 ms budget.", "Support Bahasa Indonesia and English in one box, including typos."]
+      }
+    }
+  ]
+}

@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-20
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [salary-negotiation-simulator-indonesia](2026-12-20/salary-negotiation-simulator-indonesia/) | Salary negotiation practice for Indonesian job offers (interview-simulator week, night 5: salary negotiation): compares offers from a CSV on real take-home pay (BPJS employee share with the Kesehatan and JP caps, PPh 21 by the annual Pasal 17 method with PTKP, biaya jabatan and employee JHT/JP, THR and bonus after the marginal tax they add, employer-paid tax, commute), shows the raise against current pay in take-home and gross, turns a wanted take-home into the gross to ask for, and flags gaji pokok under 75% of upah, tunjangan tidak tetap of 20% or more, probation on a PKWT or over 3 months, no BPJS, upah below UMK, THR under one month and non-guaranteed bonuses; then gives the agent hidden HRD notes (ceiling, step size, five pushbacks, levers) and scores the candidate's side of the transcript in Indonesian or English: instant acceptance, no gross/nett question, no counter or an anchor below target, no value reason, personal-need reasons, revealing current salary, "terserah", hedges, base-only talk, concessions without conditions, no written offer, ultimatums and accepting below walk-away, with the outcome in take-home rupiah, a practice plan and exit code 1 for a weak round | Salary Negotiation Simulator for Indonesia: Take-Home & HRD ($1, pending review) |
+
+Rejected ideas: case interviews (a $5 consulting case coach and a market-sizing checker exist), the small-business interviewer kit (six listings) and a CV-against-job-ad check (outside the simulator kinds while one was still open). Salary negotiation has eight or more listings ($2-$50), but all are generic or US-style total-comp plans; none works out Indonesian take-home pay (BPJS, PPh 21, THR, tunjangan tetap vs tidak tetap) or checks offers against Indonesian labour rules, so the skill is aimed there. The theme week ends with five interview simulators out of five nights. Tax is the annual method spread evenly (TER months differ, the year total is the same); BPJS caps are flags; scoring is word-pattern based and says so.
+
 ## 2026-12-19
 
 | Skill | Catches | Agensi |

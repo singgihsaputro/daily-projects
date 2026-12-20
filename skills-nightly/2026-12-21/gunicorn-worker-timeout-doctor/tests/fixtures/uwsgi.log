@@ -1,0 +1,14 @@
+*** Starting uWSGI 2.0.26 (64bit) on [Mon Nov 10 06:00:00 2026] ***
+[pid: 4112|app: 0|req: 1520/9001] 10.0.1.5 () {40 vars in 812 bytes} [Mon Nov 10 09:12:01 2026] GET /dashboard => generated 18211 bytes in 141 msecs (HTTP/1.1 200) 4 headers in 140 bytes (1 switches on core 0)
+Mon Nov 10 09:15:44 2026 - *** HARAKIRI ON WORKER 3 (pid: 4113, try: 1) ***
+Mon Nov 10 09:15:44 2026 - HARAKIRI !!! worker 3 status !!!
+Mon Nov 10 09:15:44 2026 - HARAKIRI [core 0] 10.0.1.8 - GET /laporan/stok?gudang=2 since 1762766084
+Mon Nov 10 09:15:44 2026 - HARAKIRI !!! end of worker 3 status !!!
+DAMN ! worker 3 (pid: 4113) died, killed by signal 9 :( trying respawn ...
+Respawned uWSGI worker 3 (new pid: 4180)
+Mon Nov 10 09:16:30 2026 - *** HARAKIRI ON WORKER 1 (pid: 4111, try: 1) ***
+Mon Nov 10 09:16:30 2026 - HARAKIRI !!! worker 1 status !!!
+Mon Nov 10 09:16:30 2026 - HARAKIRI [core 0] 10.0.1.9 - GET /laporan/stok?gudang=1 since 1762766160
+Mon Nov 10 09:16:30 2026 - HARAKIRI !!! end of worker 1 status !!!
+Mon Nov 10 09:16:31 2026 - *** uWSGI listen queue of socket "127.0.0.1:3031" (fd: 3) full !!! (101/100) ***
+Mon Nov 10 09:16:40 2026 - SIGPIPE: writing to a closed pipe/socket/fd (probably the client disconnected) on request /laporan/stok (ip 10.0.1.9) !!!

@@ -1,0 +1,2 @@
+[Wed Nov  5 14:20:13 2026] Out of memory: Killed process 901 (gunicorn) total-vm:2894112kB, anon-rss:1803344kB, file-rss:0kB, shmem-rss:0kB, UID:1000 pgtables:3720kB oom_score_adj:0
+[Wed Nov  5 15:02:48 2026] Out of memory: Killed process 902 (gunicorn) total-vm:2901220kB, anon-rss:1811020kB, file-rss:0kB, shmem-rss:0kB, UID:1000 pgtables:3736kB oom_score_adj:0

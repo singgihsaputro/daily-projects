@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-21
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [gunicorn-worker-timeout-doctor](2026-12-21/gunicorn-worker-timeout-doctor/) | Why a Django, Flask or FastAPI app on Gunicorn or uWSGI returns 502/504 or its workers keep restarting, from the Gunicorn error log (plain, .gz, journalctl, docker compose, kubectl), uWSGI log, dmesg OOM lines, nginx error log and the settings (gunicorn.conf.py, Dockerfile CMD, Procfile, --cmd, nginx proxy_read_timeout): timed-out requests grouped by URL and by what the worker waited on (outbound HTTP without a timeout, database query, Redis, cloud SDK, SMTP, subprocess, lock, time.sleep, CPU in app code) with the app file, line and code from the 20.1+ abort traceback, SIGKILL after a timeout (stuck in C code) told apart from OOM kills (confirmed by kernel lines with the worker's RSS), the import error behind "Worker failed to boot", port in use, "no URI read" idle connections, uWSGI HARAKIRI, full listen queue and SIGPIPE, nginx 502/504 per endpoint, and settings: Gunicorn timeout longer than nginx's, too few sync workers, gevent/eventlet timeouts, timeout 0 or 300+, max_requests without jitter, workers above 2 x CPUs + 1 | Gunicorn Worker Timeout Doctor: Fix 502s, OOM, HARAKIRI ($1, pending review) |
+
+Rejected ideas: a Coretax e-Faktur XML validator (no listing exists, but the import schema still could not be verified offline), a pip ResolutionImpossible doctor (Python dependency doctors already listed, one free), a systemd failure doctor (systemd listings exist, though for hardening), an Ansible failure doctor (four Ansible listings, all audits; kept for later) and the TLA+ and zero-cost growth requests (too broad, not deterministic). The Gunicorn idea was kept from 2026-12-15; a search for Gunicorn, uWSGI and worker timeouts found nothing on Agensi. First night after the interview-simulator week, so a backend skill. Fixture apps (kopiloka, sawitku) are made up.
+
 ## 2026-12-20
 
 | Skill | Catches | Agensi |

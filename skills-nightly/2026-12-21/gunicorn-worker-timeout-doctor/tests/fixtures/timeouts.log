@@ -1,0 +1,63 @@
+[2026-11-03 09:14:02 +0000] [7] [INFO] Starting gunicorn 22.0.0
+[2026-11-03 09:14:02 +0000] [7] [INFO] Listening at: http://0.0.0.0:8000 (7)
+[2026-11-03 09:14:02 +0000] [7] [INFO] Using worker: sync
+[2026-11-03 09:14:02 +0000] [12] [INFO] Booting worker with pid: 12
+[2026-11-03 09:14:02 +0000] [13] [INFO] Booting worker with pid: 13
+[2026-11-03 10:02:41 +0000] [7] [CRITICAL] WORKER TIMEOUT (pid:12)
+[2026-11-03 10:02:41 +0000] [12] [ERROR] Error handling request /api/invoices/export
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 134, in handle
+    self.handle_request(listener, req, client, addr)
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+  File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 1498, in __call__
+    return self.wsgi_app(environ, start_response)
+  File "/app/kopiloka/billing/views.py", line 88, in export_invoices
+    rates = requests.get(PARTNER_URL + "/rates").json()
+  File "/usr/local/lib/python3.11/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/usr/local/lib/python3.11/site-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+  File "/usr/local/lib/python3.11/socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-11-03 10:02:41 +0000] [12] [INFO] Worker exiting (pid: 12)
+[2026-11-03 10:02:42 +0000] [7] [ERROR] Worker (pid:12) was sent SIGABRT!
+[2026-11-03 10:02:42 +0000] [21] [INFO] Booting worker with pid: 21
+[2026-11-03 10:05:10 +0000] [7] [CRITICAL] WORKER TIMEOUT (pid:13)
+[2026-11-03 10:05:10 +0000] [13] [ERROR] Error handling request /api/invoices/export
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+  File "/app/kopiloka/billing/views.py", line 88, in export_invoices
+    rates = requests.get(PARTNER_URL + "/rates").json()
+  File "/usr/local/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/local/lib/python3.11/ssl.py", line 1134, in read
+    return self._sslobj.read(len, buffer)
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-11-03 10:05:10 +0000] [13] [INFO] Worker exiting (pid: 13)
+[2026-11-03 10:05:11 +0000] [7] [ERROR] Worker (pid:13) was sent SIGABRT!
+[2026-11-03 10:05:11 +0000] [22] [INFO] Booting worker with pid: 22
+[2026-11-03 11:30:55 +0000] [7] [CRITICAL] WORKER TIMEOUT (pid:21)
+[2026-11-03 11:30:55 +0000] [21] [ERROR] Error handling request /reports/monthly?month=2026-10
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+  File "/app/kopiloka/reports/queries.py", line 41, in monthly_sales
+    cur.execute(MONTHLY_SQL, (month,))
+  File "/usr/local/lib/python3.11/site-packages/psycopg2/extras.py", line 146, in execute
+    return super().execute(query, vars)
+  File "/usr/local/lib/python3.11/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2026-11-03 11:30:55 +0000] [21] [INFO] Worker exiting (pid: 21)
+[2026-11-03 11:30:56 +0000] [7] [ERROR] Worker (pid:21) was sent SIGABRT!
+[2026-11-03 11:30:56 +0000] [23] [INFO] Booting worker with pid: 23
+[2026-11-03 12:10:00 +0000] [7] [CRITICAL] WORKER TIMEOUT (pid:22)
+[2026-11-03 12:10:31 +0000] [7] [ERROR] Worker (pid:22) was sent SIGKILL! Perhaps out of memory?
+[2026-11-03 12:10:31 +0000] [24] [INFO] Booting worker with pid: 24

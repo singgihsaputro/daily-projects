@@ -1,0 +1,8 @@
+Nov 05 02:11:00 web-02 gunicorn[880]: [2026-11-05 02:11:00 +0700] [880] [INFO] Starting gunicorn 21.2.0
+Nov 05 02:11:00 web-02 gunicorn[880]: [2026-11-05 02:11:00 +0700] [880] [INFO] Using worker: gthread
+Nov 05 02:11:00 web-02 gunicorn[901]: [2026-11-05 02:11:00 +0700] [901] [INFO] Booting worker with pid: 901
+Nov 05 02:11:00 web-02 gunicorn[902]: [2026-11-05 02:11:00 +0700] [902] [INFO] Booting worker with pid: 902
+Nov 05 14:20:13 web-02 gunicorn[880]: [2026-11-05 14:20:13 +0700] [880] [ERROR] Worker (pid:901) was sent SIGKILL! Perhaps out of memory?
+Nov 05 14:20:13 web-02 gunicorn[950]: [2026-11-05 14:20:13 +0700] [950] [INFO] Booting worker with pid: 950
+Nov 05 15:02:48 web-02 gunicorn[880]: [2026-11-05 15:02:48 +0700] [880] [ERROR] Worker (pid:902) was sent SIGKILL! Perhaps out of memory?
+Nov 05 15:02:48 web-02 gunicorn[961]: [2026-11-05 15:02:48 +0700] [961] [INFO] Booting worker with pid: 961

@@ -1,0 +1,17 @@
+web-1  | [2026-11-07 08:00:01 +0000] [1] [INFO] Starting gunicorn 23.0.0
+web-1  | [2026-11-07 08:00:01 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+web-1  | [2026-11-07 08:00:01 +0000] [1] [INFO] Using worker: sync
+web-1  | [2026-11-07 08:00:01 +0000] [7] [INFO] Booting worker with pid: 7
+web-1  | [2026-11-07 08:00:02 +0000] [7] [ERROR] Exception in worker process
+web-1  | Traceback (most recent call last):
+web-1  |   File "/usr/local/lib/python3.12/site-packages/gunicorn/arbiter.py", line 608, in spawn_worker
+web-1  |     worker.init_process()
+web-1  |   File "/usr/local/lib/python3.12/site-packages/gunicorn/util.py", line 370, in import_app
+web-1  |     mod = importlib.import_module(module)
+web-1  |   File "/app/sawitku/settings.py", line 5, in <module>
+web-1  |     import environ
+web-1  | ModuleNotFoundError: No module named 'environ'
+web-1  | [2026-11-07 08:00:02 +0000] [7] [INFO] Worker exiting (pid: 7)
+web-1  | [2026-11-07 08:00:02 +0000] [1] [ERROR] Worker (pid:7) exited with code 3
+web-1  | [2026-11-07 08:00:02 +0000] [1] [ERROR] Shutting down: Master
+web-1  | [2026-11-07 08:00:02 +0000] [1] [ERROR] Reason: Worker failed to boot.

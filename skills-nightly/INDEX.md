@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-22
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [upah-lembur-calculator](2026-12-22/upah-lembur-calculator/) | Indonesian overtime pay (upah lembur) under PP 35/2021 from an attendance export and a staff list: overtime minutes per day for 5-day and 6-day weeks (7 hours, 5 on the shortest day), 1.5x for the first workday hour and 2x after, the 2x/3x/4x tables for weekly rest days and public holidays (and the separate one for a holiday on the shortest day), 1/173 of the monthly wage with the 75% rule for large non-fixed allowances and the 25/21 factor for daily workers, overnight and split shifts; flags more than 4 hours of workday overtime a day, more than 18 hours a week, hours past the holiday table, overtime without a written order, missing clock-outs, duplicate rows, staff missing from the wage list, the 1,400 kcal meal duty, wages under UMK and overtime paid below what is due (exit code 1) | Upah Lembur Calculator: Indonesian Overtime Pay PP 35/2021 ($1, pending review) |
+
+Rejected ideas: an Indonesian bank-statement (mutasi rekening) reconciliation (ten bank reconciliation listings, $5-$29), a zakat calculator (a free Zakat & Hawl Calculator exists), a MySQL slow-query log analyzer (two listings), an Expo/EAS build doctor (two listings plus ours for Gradle), an R8 stack-trace retrace tool (one $6.99 listing), marketplace payout reconciliation (TikTok Shop and generic payout listings exist) and the open TLA+ and zero-cost growth requests (too broad). A search for Indonesian overtime or upah lembur found nothing; the one generic overtime calculator uses US-style daily/weekly OT. Small-business HR in Indonesia after a backend night. Fixture people are made up; public holidays come from the user, since the SKB list for 2027 could not be checked offline.
+
 ## 2026-12-21
 
 | Skill | Catches | Agensi |

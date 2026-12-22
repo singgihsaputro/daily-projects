@@ -1,0 +1,8 @@
+restartable skippable fun CupRow(
+  stable cup: CupUi
+  unused stable onClick: Function0<Unit>
+  stable modifier: Modifier? = @static Companion
+)
+restartable skippable fun CupTitle(
+  stable text: String
+)

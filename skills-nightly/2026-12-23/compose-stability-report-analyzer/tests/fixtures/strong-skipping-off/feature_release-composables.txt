@@ -1,0 +1,74 @@
+restartable scheme("[androidx.compose.ui.UiComposable]") fun HomeScreen(
+  unstable state: CartUiState
+  stable query: String
+)
+restartable skippable scheme("[androidx.compose.ui.UiComposable]") fun HomePreview()
+restartable skippable scheme("[androidx.compose.ui.UiComposable]") fun MenuScreen(
+  viewModel: MenuViewModel
+  stable actions: CartActions
+  stable modifier: Modifier? = @static Companion
+)
+restartable fun CartHeader(
+  unstable state: CartUiState
+  stable modifier: Modifier? = @static Companion
+)
+restartable scheme("[androidx.compose.ui.UiComposable]") fun MenuList(
+  unstable items: List<MenuItem>
+  stable onAdd: Function1<Long, Unit>
+  stable modifier: Modifier? = @static Companion
+  stable state: LazyListState? = @dynamic rememberLazyListState(0, 0, $composer, 0, 0b0011)
+)
+restartable fun MenuRow(
+  unstable item: MenuItem
+  stable onAdd: Function1<Long, Unit>
+)
+restartable fun FilterBar(
+  unstable filter: FilterUiState
+  stable onEvent: Function1<MenuEvent, Unit>
+)
+restartable fun CourierCard(
+  unstable courier: Courier
+  stable onCall: Function0<Unit>
+)
+restartable fun DeliveryDate(
+  unstable date: LocalDate
+)
+restartable skippable fun BadgeChip(
+  stable badge: Badge
+  stable tags: ImmutableList<String>
+  stable promo: Promo
+)
+restartable skippable scheme("[0, [0]]") fun PagedBox(
+  paged: Paged<T>
+  stable content: Function3<T, Composer, Int, Unit>
+)
+restartable fun OrderFooter(
+  unstable summary: OrderSummary
+  unused unstable unusedList: List<String>
+)
+restartable fun Spacer2(
+  unused stable <this>: ColumnScope
+  unstable weights: Map<String, Int>
+)
+fun rememberTotal(
+  unstable items: List<MenuItem>
+): Long
+fun Thin(
+  unstable items: List<String>
+)
+restartable fun Clock(
+  stable label: String
+)
+readonly fun currentLabel()
+inline scheme("[0, [0]]") fun Wrap(
+  stable content: Function2<Composer, Int, Unit>
+)
+restartable fun MenuEventList(
+  unstable events: Collection<MenuEvent>
+  repo: MenuRepository
+  stable defaultQty: Int = @dynamic events.size
+)
+restartable fun Body(
+  stable text: String
+  unstable <this>: Host
+)

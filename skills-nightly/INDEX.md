@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-23
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [compose-stability-report-analyzer](2026-12-23/compose-stability-report-analyzer/) | Why Jetpack Compose composables cannot skip recomposition, from the Compose compiler's reports (composables.txt, classes.txt, module.json, one or many modules): each unstable parameter traced through nested classes and element types to its cause (List/Set/Map, var properties, mutable types, java.time and BigDecimal, classes from modules without the Compose compiler, ViewModels or Flows passed down), causes ranked by composables affected with the fix, stability config entries; objects changed in place that show stale UI under strong skipping, @Immutable/@Stable classes with mutable properties, call sites that build a new list or copy() on every recomposition (with the Kotlin sources), and a baseline comparison for CI (exit code 1) | Jetpack Compose Recomposition & Stability Report Analyzer ($1, pending review) |
+
+Rejected ideas: an Android 16 KB page-size check (covered by a $3 target-SDK-36 listing), an iOS privacy manifest audit (three listings, $5-$7), a Kafka consumer lag doctor (four listings), an APK install failure triage (one $5 listing), an Ansible failure doctor (still only audit and writer listings; kept for later), a RabbitMQ backlog doctor (little competition; kept for later) and the open TLA+ request (four listings now answer it) and zero-cost growth request (not deterministic). Searches for Compose stability and for LeakCanary or heap dumps found nothing on Agensi; the second is kept for later. Mobile after a backend and a small-business night. The fixtures are real output of the Kotlin 2.1.21 Compose compiler for a made-up food app (warungrasa, kopihalaman), and the `fixed` fixture is the same app compiled again after following the report's advice. With strong skipping on, the fix for List is to keep the same instance, not to switch to ImmutableList, as Google's current guidance says.
+
 ## 2026-12-22
 
 | Skill | Catches | Agensi |

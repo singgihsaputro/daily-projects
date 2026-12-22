@@ -1,0 +1,59 @@
+unstable class MenuItem {
+  stable val id: Long
+  stable val name: String
+  unstable val price: Money
+  unstable val tags: List<String>
+  <runtime stability> = Unstable
+}
+unstable class CartUiState {
+  unstable val items: List<MenuItem>
+  unstable val total: BigDecimal
+  unstable val updated: LocalDate
+  stable val note: String?
+  <runtime stability> = Unstable
+}
+unstable class FilterUiState {
+  stable var query: String
+  stable var onlyOpen: Boolean
+  stable val max: Int
+  <runtime stability> = Unstable
+}
+unstable class OrderSummary {
+  stable val header: String
+  unstable val cart: CartUiState
+  <runtime stability> = Unstable
+}
+stable class Badge {
+  stable val label: String
+  stable val color: Long
+  <runtime stability> = Stable
+}
+stable class TagsUi {
+  stable val tags: ImmutableList<String>
+  <runtime stability> = 
+}
+runtime class Paged {
+  runtime val value: T
+  stable val page: Int
+  <runtime stability> = Parameter(T)
+}
+stable class Promo {
+  unstable val lines: List<String>
+  stable val percent: Int
+}
+runtime class MenuViewModel {
+  runtime val repo: MenuRepository
+  stable var state$delegate: MutableState<CartUiState?>
+  <runtime stability> = Uncertain(MenuRepository)
+}
+stable class Tap {
+  stable val id: Long
+  <runtime stability> = Stable
+}
+stable class Refresh {
+  <runtime stability> = Stable
+}
+unstable class Host {
+  unstable val names: MutableList<String>
+  <runtime stability> = Unstable
+}

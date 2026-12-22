@@ -1,0 +1,6 @@
+stable class CupUi {
+  stable val name: String
+  stable val ml: Int
+  stable val notes: ImmutableList<String>
+  <runtime stability> = 
+}

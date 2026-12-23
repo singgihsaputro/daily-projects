@@ -1,0 +1,19 @@
+2026-12-20T03:11:09.1234567Z 
+2026-12-20T03:11:09.1234567Z PLAY [Prepare servers] *********************************************************
+2026-12-20T03:11:09.1234567Z 
+2026-12-20T03:11:09.1234567Z TASK [Ping] ********************************************************************
+2026-12-20T03:11:09.1234567Z [1;31mfatal: [web03]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: ssh: connect to host 127.0.0.1 port 2299: Connection refused", "unreachable": true}[0m
+2026-12-20T03:11:09.1234567Z [1;31mfatal: [db01]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: nobodyhere@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}[0m
+2026-12-20T03:11:09.1234567Z [0;32mok: [web01][0m
+2026-12-20T03:11:09.1234567Z [0;32mok: [web02][0m
+2026-12-20T03:11:09.1234567Z 
+2026-12-20T03:11:09.1234567Z TASK [Install nginx] ***********************************************************
+2026-12-20T03:11:09.1234567Z [0;31mfatal: [web01]: FAILED! => {"msg": "Missing sudo password"}[0m
+2026-12-20T03:11:09.1234567Z [0;31mfatal: [web02]: FAILED! => {"msg": "Missing sudo password"}[0m
+2026-12-20T03:11:09.1234567Z 
+2026-12-20T03:11:09.1234567Z PLAY RECAP *********************************************************************
+2026-12-20T03:11:09.1234567Z [0;31mdb01[0m                       : ok=0    changed=0    [1;31munreachable=1   [0m failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-20T03:11:09.1234567Z [0;31mweb01[0m                      : [0;32mok=1   [0m changed=0    unreachable=0    [0;31mfailed=1   [0m skipped=0    rescued=0    ignored=0   
+2026-12-20T03:11:09.1234567Z [0;31mweb02[0m                      : [0;32mok=1   [0m changed=0    unreachable=0    [0;31mfailed=1   [0m skipped=0    rescued=0    ignored=0   
+2026-12-20T03:11:09.1234567Z [0;31mweb03[0m                      : ok=0    changed=0    [1;31munreachable=1   [0m failed=0    skipped=0    rescued=0    ignored=0   
+2026-12-20T03:11:09.1234567Z 

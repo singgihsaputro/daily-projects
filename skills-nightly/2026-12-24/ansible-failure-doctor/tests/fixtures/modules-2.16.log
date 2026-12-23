@@ -1,0 +1,143 @@
+
+PLAY [Configure app] ***********************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app1]
+
+TASK [undefined template] ******************************************************
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: ansible.errors.AnsibleUndefinedVariable: 'app_prt' is undefined. 'app_prt' is undefined
+fatal: [app1]: FAILED! => {"changed": false, "msg": "AnsibleUndefinedVariable: 'app_prt' is undefined. 'app_prt' is undefined"}
+...ignoring
+
+TASK [template syntax] *********************************************************
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: . unexpected end of template, expected 'end of print statement'.
+fatal: [app1]: FAILED! => {"changed": false, "msg": "AnsibleError: template error while templating string: unexpected end of template, expected 'end of print statement'.. String: a: {{ x \n. unexpected end of template, expected 'end of print statement'."}
+...ignoring
+
+TASK [undefined attr] **********************************************************
+fatal: [app1]: FAILED! => {"msg": "The task includes an option with an undefined variable. The error was: 'dict object' has no attribute 'email'. 'dict object' has no attribute 'email'\n\nThe error appears to be in '/home/ci/lab/mods2.yml': line 8, column 7, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n    - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}\n    - {name: undefined attr, ansible.builtin.debug: {msg: \"{{ users.email }}\"}, ignore_errors: true}\n      ^ here\nWe could be wrong, but this one looks like it might be an issue with\nmissing quotes. Always quote template expression brackets when they\nstart a value. For instance:\n\n    with_items:\n      - {{ foo }}\n\nShould be written as:\n\n    with_items:\n      - \"{{ foo }}\"\n"}
+...ignoring
+
+TASK [when undefined] **********************************************************
+fatal: [app1]: FAILED! => {"msg": "The conditional check 'enable_ssl' failed. The error was: error while evaluating conditional (enable_ssl): 'enable_ssl' is undefined. 'enable_ssl' is undefined\n\nThe error appears to be in '/home/ci/lab/mods2.yml': line 9, column 70, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n    - {name: undefined attr, ansible.builtin.debug: {msg: \"{{ users.email }}\"}, ignore_errors: true}\n    - {name: when undefined, ansible.builtin.debug: {msg: hi}, when: enable_ssl, ignore_errors: true}\n                                                                     ^ here\n"}
+...ignoring
+
+TASK [apt missing package] *****************************************************
+[WARNING]: Updating cache and auto-installing missing dependency: python3-apt
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "apt-get update", "msg": "E: Could not get lock /var/lib/apt/lists/lock. It is held by process 6407 (apt-get)\nE: Unable to lock directory /var/lib/apt/lists/", "rc": 100, "stderr": "E: Could not get lock /var/lib/apt/lists/lock. It is held by process 6407 (apt-get)\nE: Unable to lock directory /var/lib/apt/lists/\n", "stderr_lines": ["E: Could not get lock /var/lib/apt/lists/lock. It is held by process 6407 (apt-get)", "E: Unable to lock directory /var/lib/apt/lists/"], "stdout": "Reading package lists...\n", "stdout_lines": ["Reading package lists..."]}
+...ignoring
+
+TASK [service missing] *********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Could not find the requested service kopiloka: host"}
+...ignoring
+
+TASK [systemd missing] *********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "/usr/bin/systemctl", "msg": "System has not been booted with systemd as init system (PID 1). Can't operate.\nFailed to connect to bus: Host is down", "rc": 1, "stderr": "System has not been booted with systemd as init system (PID 1). Can't operate.\nFailed to connect to bus: Host is down\n", "stderr_lines": ["System has not been booted with systemd as init system (PID 1). Can't operate.", "Failed to connect to bus: Host is down"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [command missing] *********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "pm2 list", "msg": "[Errno 2] No such file or directory: b'pm2'", "rc": 2, "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [command rc] **************************************************************
+fatal: [app1]: FAILED! => {"changed": true, "cmd": "echo migrating; echo 'relation users does not exist' >&2; exit 3", "delta": "0:00:00.004960", "end": "2026-12-23 19:26:48.892252", "msg": "non-zero return code", "rc": 3, "start": "2026-12-23 19:26:48.887292", "stderr": "relation users does not exist", "stderr_lines": ["relation users does not exist"], "stdout": "migrating", "stdout_lines": ["migrating"]}
+...ignoring
+
+TASK [copy missing src] ********************************************************
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: If you are using a module and expect the file to exist on the remote, see the remote_src option
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Could not find or access 'nofile.txt'\nSearched in:\n\t/home/ci/lab/files/nofile.txt\n\t/home/ci/lab/nofile.txt\n\t/home/ci/lab/files/nofile.txt\n\t/home/ci/lab/nofile.txt on the Ansible Controller.\nIf you are using a module and expect the file to exist on the remote, see the remote_src option"}
+...ignoring
+
+TASK [copy missing dir] ********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "checksum": "86f7e437faa5a7fce15d1ddcb9eaeaea377667b8", "msg": "Destination directory /tmp/nodir/x does not exist"}
+...ignoring
+
+TASK [owner missing] ***********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "gid": 0, "group": "root", "mode": "0755", "msg": "chown failed: failed to look up user kopiloka", "owner": "root", "path": "/tmp/lab.d", "size": 4096, "state": "directory", "uid": 0}
+...ignoring
+
+TASK [git fail] ****************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "/usr/bin/git ls-remote file:///nonexistent/repo.git -h refs/heads/HEAD", "msg": "fatal: '/nonexistent/repo.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "rc": 128, "stderr": "fatal: '/nonexistent/repo.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n", "stderr_lines": ["fatal: '/nonexistent/repo.git' does not appear to be a git repository", "fatal: Could not read from remote repository.", "", "Please make sure you have the correct access rights", "and the repository exists."], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [get_url] *****************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "dest": "/tmp/x", "elapsed": 0, "msg": "Request failed: <urlopen error [Errno 111] Connection refused>", "url": "http://127.0.0.1:9/x"}
+...ignoring
+
+TASK [bad param] ***************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Unsupported parameters for (ansible.builtin.file) module: stat. Supported parameters include: _diff_peek, _original_basename, access_time, access_time_format, attributes, follow, force, group, mode, modification_time, modification_time_format, owner, path, recurse, selevel, serole, setype, seuser, src, state, unsafe_writes (attr, dest, name)."}
+...ignoring
+
+TASK [missing param] ***********************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "dest is required"}
+...ignoring
+
+TASK [bad choice] **************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "value of state must be one of: started, stopped, reloaded, restarted, got: running"}
+...ignoring
+
+TASK [wait for] ****************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "elapsed": 1, "msg": "Timeout when waiting for 127.0.0.1:9"}
+...ignoring
+
+TASK [uri] *********************************************************************
+FAILED - RETRYING: [app1]: uri (2 retries left).
+FAILED - RETRYING: [app1]: uri (1 retries left).
+fatal: [app1]: FAILED! => {"attempts": 2, "changed": false, "elapsed": 0, "msg": "Status code was -1 and not [200]: Request failed: <urlopen error [Errno 111] Connection refused>", "redirected": false, "status": -1, "url": "http://127.0.0.1:9/health"}
+...ignoring
+
+TASK [assert it] ***************************************************************
+fatal: [app1]: FAILED! => {
+    "assertion": "app_port == 80",
+    "changed": false,
+    "evaluated_to": false,
+    "msg": "Assertion failed"
+}
+...ignoring
+
+TASK [fail it] *****************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Set the release version"}
+...ignoring
+
+TASK [secret] ******************************************************************
+fatal: [app1]: FAILED! => {"censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result", "changed": true}
+...ignoring
+
+TASK [loop] ********************************************************************
+changed: [app1] => (item=a)
+failed: [app1] (item=b) => {"ansible_loop_var": "item", "changed": true, "cmd": ["test", "b", "=", "a"], "delta": "0:00:00.003324", "end": "2026-12-23 19:26:53.926605", "item": "b", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:26:53.923281", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+failed: [app1] (item=c) => {"ansible_loop_var": "item", "changed": true, "cmd": ["test", "c", "=", "a"], "delta": "0:00:00.002834", "end": "2026-12-23 19:26:54.071261", "item": "c", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:26:54.068427", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [async] *******************************************************************
+ASYNC POLL on app1: jid=j958269072899.7888 started=1 finished=0
+ASYNC FAILED on app1: jid=j958269072899.7888
+fatal: [app1]: FAILED! => {"async_result": {"ansible_job_id": "j958269072899.7888", "finished": 0, "invocation": {"module_args": {"_async_dir": "/root/.ansible_async", "jid": "j958269072899.7888", "mode": "status"}}, "results_file": "/root/.ansible_async/j958269072899.7888", "started": 1, "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}, "changed": false, "msg": "async task did not complete within the requested time - 1s"}
+...ignoring
+
+TASK [filter missing] **********************************************************
+fatal: [app1]: FAILED! => {"msg": "template error while templating string: Could not load \"nofilter\": 'nofilter'. String: {{ app_port | nofilter }}. Could not load \"nofilter\": 'nofilter'"}
+...ignoring
+
+TASK [lookup file] *************************************************************
+fatal: [app1]: FAILED! => {"msg": "The 'file' lookup had an issue accessing the file 'none.txt'. file not found, use -vvvvv to see paths searched"}
+...ignoring
+
+TASK [lineinfile] **************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Destination /tmp/none.cfg does not exist !", "rc": 257}
+...ignoring
+
+TASK [unarchive] ***************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Source '/tmp/no.tgz' does not exist"}
+...ignoring
+
+TASK [pip] *********************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "cmd": ["/usr/bin/python3", "-m", "pip.__main__", "install", "flask-notexist-zzz"], "msg": "\n:stderr: ERROR: Could not find a version that satisfies the requirement flask-notexist-zzz (from versions: none)\nERROR: No matching distribution found for flask-notexist-zzz\n"}
+...ignoring
+
+TASK [last] ********************************************************************
+fatal: [app1]: FAILED! => {"changed": true, "cmd": ["/bin/false"], "delta": "0:00:00.002817", "end": "2026-12-23 19:26:57.975439", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:26:57.972622", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+
+PLAY RECAP *********************************************************************
+app1                       : ok=30   changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=29  
+

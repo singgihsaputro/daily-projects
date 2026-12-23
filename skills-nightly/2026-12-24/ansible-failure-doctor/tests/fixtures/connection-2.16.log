@@ -1,0 +1,29 @@
+
+PLAY [Prepare servers] *********************************************************
+
+TASK [Ping] ********************************************************************
+fatal: [web03]: UNREACHABLE! => 
+    changed: false
+    msg: 'Failed to connect to the host via ssh: ssh: connect to host 127.0.0.1 port 2299:
+        Connection refused'
+    unreachable: true
+fatal: [db01]: UNREACHABLE! => 
+    changed: false
+    msg: 'Failed to connect to the host via ssh: nobodyhere@127.0.0.1: Permission denied
+        (publickey,password).'
+    unreachable: true
+ok: [web02]
+ok: [web01]
+
+TASK [Install nginx] ***********************************************************
+fatal: [web02]: FAILED! => 
+    msg: Missing sudo password
+fatal: [web01]: FAILED! => 
+    msg: Missing sudo password
+
+PLAY RECAP *********************************************************************
+db01                       : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+web01                      : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+web02                      : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+web03                      : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+

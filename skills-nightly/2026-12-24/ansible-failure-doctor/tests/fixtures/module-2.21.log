@@ -1,0 +1,8 @@
+[ERROR]: couldn't resolve module/action 'community.docker.docker_compose_v2'. This often indicates a misspelling, missing collection, or incorrect module path.
+Origin: /home/ci/kopiloka-infra/stack.yml:4:7
+
+2   hosts: web
+3   tasks:
+4     - name: Start containers
+        ^ column 7
+

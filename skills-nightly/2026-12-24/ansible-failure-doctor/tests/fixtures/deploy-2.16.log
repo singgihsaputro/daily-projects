@@ -1,0 +1,37 @@
+
+PLAY [Deploy kopiloka] *********************************************************
+
+TASK [Read current release] ****************************************************
+fatal: [web03]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: ssh: connect to host 10.20.0.13 port 22: Connection refused", "unreachable": true}
+fatal: [web01]: FAILED! => {"changed": true, "cmd": ["cat", "/opt/kopiloka/CURRENT"], "delta": "0:00:00.002956", "end": "2026-12-23 19:32:17.993965", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:32:17.991009", "stderr": "cat: /opt/kopiloka/CURRENT: No such file or directory", "stderr_lines": ["cat: /opt/kopiloka/CURRENT: No such file or directory"], "stdout": "", "stdout_lines": []}
+fatal: [web02]: FAILED! => {"changed": true, "cmd": ["cat", "/opt/kopiloka/CURRENT"], "delta": "0:00:00.003210", "end": "2026-12-23 19:32:17.993993", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:32:17.990783", "stderr": "cat: /opt/kopiloka/CURRENT: No such file or directory", "stderr_lines": ["cat: /opt/kopiloka/CURRENT: No such file or directory"], "stdout": "", "stdout_lines": []}
+
+TASK [First deploy] ************************************************************
+ok: [web01] => {
+    "msg": "no release yet"
+}
+ok: [web02] => {
+    "msg": "no release yet"
+}
+
+TASK [Clean old cache] *********************************************************
+fatal: [web01]: FAILED! => {"changed": true, "cmd": ["rm", "/opt/kopiloka/cache.db"], "delta": "0:00:00.004530", "end": "2026-12-23 19:32:18.158896", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:32:18.154366", "stderr": "rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory", "stderr_lines": ["rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory"], "stdout": "", "stdout_lines": []}
+...ignoring
+fatal: [web02]: FAILED! => {"changed": true, "cmd": ["rm", "/opt/kopiloka/cache.db"], "delta": "0:00:00.004159", "end": "2026-12-23 19:32:18.161738", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:32:18.157579", "stderr": "rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory", "stderr_lines": ["rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [Write app config] ********************************************************
+changed: [web01]
+changed: [web02]
+
+TASK [Write database config] ***************************************************
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: ansible.errors.AnsibleUndefinedVariable: 'db_host' is undefined. 'db_host' is undefined
+fatal: [web01]: FAILED! => {"changed": false, "msg": "AnsibleUndefinedVariable: 'db_host' is undefined. 'db_host' is undefined"}
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: ansible.errors.AnsibleUndefinedVariable: 'db_host' is undefined. 'db_host' is undefined
+fatal: [web02]: FAILED! => {"changed": false, "msg": "AnsibleUndefinedVariable: 'db_host' is undefined. 'db_host' is undefined"}
+
+PLAY RECAP *********************************************************************
+web01                      : ok=3    changed=2    unreachable=0    failed=1    skipped=0    rescued=1    ignored=1   
+web02                      : ok=3    changed=2    unreachable=0    failed=1    skipped=0    rescued=1    ignored=1   
+web03                      : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+

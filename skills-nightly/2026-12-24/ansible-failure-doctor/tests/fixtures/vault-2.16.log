@@ -1,0 +1,1 @@
+ERROR! Invalid vars_file '/home/ci/lab/syn/v.yml'.. Attempting to decrypt but no vault secrets found

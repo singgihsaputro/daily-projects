@@ -1,0 +1,63 @@
+
+PLAY [Deploy kopiloka] *********************************************************
+
+TASK [Validate sudoers] ********************************************************
+fatal: [web1]: FAILED! => {"ansible_facts": {"discovered_interpreter_python": "/usr/bin/python3"}, "changed": true, "cmd": ["false"], "delta": "0:00:00.003234", "end": "2026-12-23 19:26:45.580254", "msg": "non-zero return code", "rc": 1, "start": "2026-12-23 19:26:45.577020", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+
+TASK [Recover] *****************************************************************
+ok: [web1] => {
+    "msg": "recovered"
+}
+
+TASK [Write to etc without become] *********************************************
+fatal: [web1]: FAILED! => {"ansible_facts": {"discovered_interpreter_python": "/usr/bin/python3"}, "changed": false, "checksum": "86f7e437faa5a7fce15d1ddcb9eaeaea377667b8", "msg": "Destination /etc not writable"}
+...ignoring
+
+TASK [Wrong sudo password] *****************************************************
+fatal: [web1]: FAILED! => {"msg": "Incorrect sudo password"}
+...ignoring
+
+TASK [Become unprivileged user] ************************************************
+fatal: [web1]: FAILED! => {"msg": "Failed to set permissions on the temporary files Ansible needs to create when becoming an unprivileged user (rc: 1, err: chmod: invalid mode: ‘A+user:limited:rx:allow’\nTry 'chmod --help' for more information.\n}). For information on working around this, see https://docs.ansible.com/ansible-core/2.16/playbook_guide/playbooks_privilege_escalation.html#risks-of-becoming-an-unprivileged-user"}
+...ignoring
+
+PLAY [Local packages] **********************************************************
+
+TASK [Install bad package] *****************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "No package matching 'nginxx-extra' is available"}
+...ignoring
+
+TASK [Install bad version] *****************************************************
+fatal: [app1]: FAILED! => {"cache_update_time": 1798053875, "cache_updated": false, "changed": false, "msg": "no available installation candidate for curl=1.2.3"}
+...ignoring
+
+TASK [hostvars missing] ********************************************************
+fatal: [app1]: FAILED! => {"msg": "The task includes an option with an undefined variable. The error was: \"hostvars['nohost']\" is undefined. \"hostvars['nohost']\" is undefined\n\nThe error appears to be in '/home/ci/lab/more.yml': line 32, column 68, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n    - {name: Install bad version, ansible.builtin.apt: {name: \"curl=1.2.3\"}, ignore_errors: true}\n                                                                   ^ here\n\nThere appears to be both 'k=v' shorthand syntax and YAML in this task. Only one syntax may be used.\nWe could be wrong, but this one looks like it might be an issue with\nmissing quotes. Always quote template expression brackets when they\nstart a value. For instance:\n\n    with_items:\n      - {{ foo }}\n\nShould be written as:\n\n    with_items:\n      - \"{{ foo }}\"\n"}
+...ignoring
+
+TASK [facts missing] ***********************************************************
+fatal: [app1]: FAILED! => {"msg": "The task includes an option with an undefined variable. The error was: 'ansible_default_ipv4' is undefined. 'ansible_default_ipv4' is undefined\n\nThe error appears to be in '/home/ci/lab/more.yml': line 34, column 7, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n    - {name: hostvars missing, ansible.builtin.debug: {msg: \"{{ hostvars['nohost'].ip }}\"}, ignore_errors: true}\n    - {name: facts missing, ansible.builtin.debug: {msg: \"{{ ansible_default_ipv4.address }}\"}, ignore_errors: true}\n      ^ here\nWe could be wrong, but this one looks like it might be an issue with\nmissing quotes. Always quote template expression brackets when they\nstart a value. For instance:\n\n    with_items:\n      - {{ foo }}\n\nShould be written as:\n\n    with_items:\n      - \"{{ foo }}\"\n"}
+...ignoring
+
+TASK [register skipped] ********************************************************
+skipping: [app1]
+
+TASK [use skipped] *************************************************************
+fatal: [app1]: FAILED! => {"msg": "The task includes an option with an undefined variable. The error was: 'dict object' has no attribute 'stdout'. 'dict object' has no attribute 'stdout'\n\nThe error appears to be in '/home/ci/lab/more.yml': line 36, column 7, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n    - {name: register skipped, ansible.builtin.command: id, when: false, register: idout}\n    - {name: use skipped, ansible.builtin.debug: {msg: \"{{ idout.stdout }}\"}, ignore_errors: true}\n      ^ here\nWe could be wrong, but this one looks like it might be an issue with\nmissing quotes. Always quote template expression brackets when they\nstart a value. For instance:\n\n    with_items:\n      - {{ foo }}\n\nShould be written as:\n\n    with_items:\n      - \"{{ foo }}\"\n"}
+...ignoring
+
+TASK [user group] **************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Group nogrpx does not exist"}
+...ignoring
+
+TASK [str bool] ****************************************************************
+ok: [app1] => {
+    "msg": "a"
+}
+
+TASK [validate] ****************************************************************
+fatal: [app1]: FAILED! => {"changed": false, "checksum": "40fa37ec00c761c7dbb6ebdee6d4a260b922f5f4", "exit_status": 1, "msg": "failed to validate", "stderr": "/root/.ansible/tmp/ansible-tmp-1798054014.3312552-7918-162428452770457/source:1:4: syntax error\nzzz\n   ^\n", "stderr_lines": ["/root/.ansible/tmp/ansible-tmp-1798054014.3312552-7918-162428452770457/source:1:4: syntax error", "zzz", "   ^"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [Notify] ******************************************************************
+ERROR! The requested handler 'restart missing' was not found in either the main handlers list nor in the listening handlers list

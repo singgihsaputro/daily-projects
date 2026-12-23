@@ -1,0 +1,8 @@
+[ERROR]: conflicting action statements: debug, wen
+Origin: /home/ci/lab/syn/attr.yml:3:7
+
+1 - hosts: app1
+2   tasks:
+3     - name: Say
+        ^ column 7
+

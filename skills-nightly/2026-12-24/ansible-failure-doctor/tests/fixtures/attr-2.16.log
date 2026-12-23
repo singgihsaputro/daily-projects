@@ -1,0 +1,10 @@
+ERROR! conflicting action statements: debug, wen
+
+The error appears to be in '/home/ci/lab/syn/attr.yml': line 3, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Say
+      ^ here

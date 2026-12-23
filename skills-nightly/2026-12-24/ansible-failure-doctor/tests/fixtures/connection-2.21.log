@@ -1,0 +1,55 @@
+
+PLAY [Prepare servers] *********************************************************
+
+TASK [Ping] ********************************************************************
+[ERROR]: Task failed: Failed to connect to the host via ssh: ssh: connect to host 127.0.0.1 port 2299: Connection refused
+Origin: /home/ci/kopiloka-infra/conn.yml:5:7
+
+3   gather_facts: false
+4   tasks:
+5     - {name: Ping, ansible.builtin.ping: }
+        ^ column 7
+
+fatal: [web03]: UNREACHABLE! => 
+    changed: false
+    msg: 'Task failed: Failed to connect to the host via ssh: ssh: connect to host 127.0.0.1
+        port 2299: Connection refused'
+    unreachable: true
+[ERROR]: Task failed: Failed to connect to the host via ssh: nobodyhere@127.0.0.1: Permission denied (publickey,password).
+Origin: /home/ci/kopiloka-infra/conn.yml:5:7
+
+3   gather_facts: false
+4   tasks:
+5     - {name: Ping, ansible.builtin.ping: }
+        ^ column 7
+
+fatal: [db01]: UNREACHABLE! => 
+    changed: false
+    msg: 'Task failed: Failed to connect to the host via ssh: nobodyhere@127.0.0.1: Permission
+        denied (publickey,password).'
+    unreachable: true
+ok: [web02]
+ok: [web01]
+
+TASK [Install nginx] ***********************************************************
+[ERROR]: Task failed: Missing sudo password
+Origin: /home/ci/kopiloka-infra/conn.yml:6:7
+
+4   tasks:
+5     - {name: Ping, ansible.builtin.ping: }
+6     - name: Install nginx
+        ^ column 7
+
+fatal: [web02]: FAILED! => 
+    changed: false
+    msg: 'Task failed: Missing sudo password'
+fatal: [web01]: FAILED! => 
+    changed: false
+    msg: 'Task failed: Missing sudo password'
+
+PLAY RECAP *********************************************************************
+db01                       : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+web01                      : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+web02                      : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+web03                      : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+

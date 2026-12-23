@@ -1,0 +1,7 @@
+[ERROR]: The role 'geerlingguy.nginx' was not found in: /home/ci/lab/syn/roles:/root/.ansible/roles:/usr/share/ansible/roles:/etc/ansible/roles:/home/ci/lab/syn
+Origin: /home/ci/lab/syn/role.yml:2:11
+
+1 - hosts: app1
+2   roles: [geerlingguy.nginx]
+            ^ column 11
+

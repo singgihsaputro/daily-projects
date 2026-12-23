@@ -1,0 +1,9 @@
+[ERROR]: Invalid vars_files file '/home/ci/lab/syn/v.yml': Attempting to decrypt but no vault secrets found.
+
+Invalid vars_files file '/home/ci/lab/syn/v.yml'.
+
+<<< caused by >>>
+
+Attempting to decrypt but no vault secrets found.
+Origin: /home/ci/lab/syn/v.yml
+

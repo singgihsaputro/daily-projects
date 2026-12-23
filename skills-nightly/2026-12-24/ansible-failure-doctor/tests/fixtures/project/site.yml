@@ -1,0 +1,36 @@
+- name: Deploy kopiloka
+  hosts: web
+  gather_facts: false
+  tasks:
+    - name: Check old release
+      block:
+        - name: Read current release
+          ansible.builtin.command: cat /opt/kopiloka/CURRENT
+      rescue:
+        - name: First deploy
+          ansible.builtin.debug:
+            msg: no release yet
+    - name: Clean old cache
+      ansible.builtin.command: rm /opt/kopiloka/cache.db
+      ignore_errors: true
+    - name: Write app config
+      ansible.builtin.copy:
+        content: "port={{ app_port }}\n"
+        dest: "/tmp/kopiloka-{{ inventory_hostname }}.conf"
+      notify: Restart kopiloka
+    - name: Write database config
+      ansible.builtin.template:
+        src: db.conf.j2
+        dest: "/tmp/kopiloka-db-{{ inventory_hostname }}.conf"
+  handlers:
+    - name: Restart kopiloka
+      ansible.builtin.debug: {msg: restarted}
+
+- name: Configure database
+  hosts: database
+  gather_facts: false
+  tasks:
+    - name: Create the app database
+      ansible.builtin.shell: mysql -u root -pRahasia123 -e 'create database kopiloka'
+    - name: Finish
+      ansible.builtin.debug: {msg: done}

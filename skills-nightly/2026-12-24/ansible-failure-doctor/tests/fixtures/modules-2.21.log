@@ -1,0 +1,493 @@
+
+PLAY [Configure app] ***********************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [app1]
+
+TASK [undefined template] ******************************************************
+[ERROR]: Task failed: 'app_prt' is undefined
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:6:7
+
+4   vars: {app_port: 8080, users: {name: a}}
+5   tasks:
+6     - {name: undefined template, ansible.builtin.template: {src: app.conf.j2, dest: /tmp/lab.conf}, ignore_errors: ...
+        ^ column 7
+
+<<< caused by >>>
+
+'app_prt' is undefined
+Origin: /home/ci/lab/app.conf.j2
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Task failed: 'app_prt' is undefined"}
+...ignoring
+
+TASK [template syntax] *********************************************************
+[ERROR]: Task failed: Syntax error in template: unexpected end of template, expected 'end of print statement'.
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:7:7
+
+5   tasks:
+6     - {name: undefined template, ansible.builtin.template: {src: app.conf.j2, dest: /tmp/lab.conf}, ignore_errors: ...
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+        ^ column 7
+
+<<< caused by >>>
+
+Syntax error in template: unexpected end of template, expected 'end of print statement'.
+Origin: /home/ci/lab/bad.j2:1
+
+1 a: {{ x 
+  ^^^^^^^^
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Task failed: Syntax error in template: unexpected end of template, expected 'end of print statement'."}
+...ignoring
+
+TASK [undefined attr] **********************************************************
+[ERROR]: Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': object of type 'dict' has no attribute 'email'
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:8:7
+
+6     - {name: undefined template, ansible.builtin.template: {src: app.conf.j2, dest: /tmp/lab.conf}, ignore_errors: ...
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+        ^ column 7
+
+<<< caused by >>>
+
+Finalization of task args for 'ansible.builtin.debug' failed.
+Origin: /home/ci/lab/mods2.yml:8:30
+
+6     - {name: undefined template, ansible.builtin.template: {src: app.conf.j2, dest: /tmp/lab.conf}, ignore_errors: ...
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+                               ^ column 30
+
+<<< caused by >>>
+
+Error while resolving value for 'msg': object of type 'dict' has no attribute 'email'
+Origin: /home/ci/lab/mods2.yml:8:59
+
+6     - {name: undefined template, ansible.builtin.template: {src: app.conf.j2, dest: /tmp/lab.conf}, ignore_errors: ...
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+                                                            ^ column 59
+
+fatal: [app1]: FAILED! => {"msg": "Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': object of type 'dict' has no attribute 'email'"}
+...ignoring
+
+TASK [when undefined] **********************************************************
+[ERROR]: Task failed: A 'when' expression failed: Error while evaluating conditional: 'enable_ssl' is undefined
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:9:7
+
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+9     - {name: when undefined, ansible.builtin.debug: {msg: hi}, when: enable_ssl, ignore_errors: true}
+        ^ column 7
+
+<<< caused by >>>
+
+A 'when' expression failed: Error while evaluating conditional: 'enable_ssl' is undefined
+Origin: /home/ci/lab/mods2.yml:9:70
+
+7     - {name: template syntax, ansible.builtin.template: {src: bad.j2, dest: /tmp/lab.conf}, ignore_errors: true}
+8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+9     - {name: when undefined, ansible.builtin.debug: {msg: hi}, when: enable_ssl, ignore_errors: true}
+                                                                       ^ column 70
+
+fatal: [app1]: FAILED! => {"msg": "Task failed: A 'when' expression failed: Error while evaluating conditional: 'enable_ssl' is undefined"}
+...ignoring
+
+TASK [apt missing package] *****************************************************
+[WARNING]: Updating cache and auto-installing missing dependency: python3-apt
+[ERROR]: Task failed: Module failed: Could not import the python3-apt module using /usr/bin/python3 (3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]). Ensure python3-apt package is installed (either manually or via the auto_install_module_deps option) or that you have specified the correct ansible_python_interpreter. (attempted ['/usr/bin/python3', '/usr/bin/python']).
+Origin: /home/ci/lab/mods2.yml:10:7
+
+ 8     - {name: undefined attr, ansible.builtin.debug: {msg: "{{ users.email }}"}, ignore_errors: true}
+ 9     - {name: when undefined, ansible.builtin.debug: {msg: hi}, when: enable_ssl, ignore_errors: true}
+10     - {name: apt missing package, ansible.builtin.apt: {name: nginxx-extra}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Could not import the python3-apt module using /usr/bin/python3 (3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]). Ensure python3-apt package is installed (either manually or via the auto_install_module_deps option) or that you have specified the correct ansible_python_interpreter. (attempted ['/usr/bin/python3', '/usr/bin/python'])."}
+...ignoring
+
+TASK [service missing] *********************************************************
+[ERROR]: Task failed: Module failed: Could not find the requested service kopiloka: host
+Origin: /home/ci/lab/mods2.yml:11:7
+
+ 9     - {name: when undefined, ansible.builtin.debug: {msg: hi}, when: enable_ssl, ignore_errors: true}
+10     - {name: apt missing package, ansible.builtin.apt: {name: nginxx-extra}, ignore_errors: true}
+11     - {name: service missing, ansible.builtin.service: {name: kopiloka, state: started}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Could not find the requested service kopiloka: host"}
+...ignoring
+
+TASK [systemd missing] *********************************************************
+[ERROR]: Task failed: Module failed: System has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
+Origin: /home/ci/lab/mods2.yml:12:7
+
+10     - {name: apt missing package, ansible.builtin.apt: {name: nginxx-extra}, ignore_errors: true}
+11     - {name: service missing, ansible.builtin.service: {name: kopiloka, state: started}, ignore_errors: true}
+12     - {name: systemd missing, ansible.builtin.systemd: {name: kopiloka, state: started}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "/usr/bin/systemctl", "msg": "System has not been booted with systemd as init system (PID 1). Can't operate.\nFailed to connect to bus: Host is down", "rc": 1, "stderr": "System has not been booted with systemd as init system (PID 1). Can't operate.\nFailed to connect to bus: Host is down\n", "stderr_lines": ["System has not been booted with systemd as init system (PID 1). Can't operate.", "Failed to connect to bus: Host is down"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [command missing] *********************************************************
+[ERROR]: Task failed: Module failed: Error executing command: [Errno 2] No such file or directory: b'pm2'
+Origin: /home/ci/lab/mods2.yml:13:7
+
+11     - {name: service missing, ansible.builtin.service: {name: kopiloka, state: started}, ignore_errors: true}
+12     - {name: systemd missing, ansible.builtin.systemd: {name: kopiloka, state: started}, ignore_errors: true}
+13     - {name: command missing, ansible.builtin.command: pm2 list, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "pm2 list", "msg": "Error executing command.", "rc": 2, "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [command rc] **************************************************************
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/lab/mods2.yml:14:7
+
+12     - {name: systemd missing, ansible.builtin.systemd: {name: kopiloka, state: started}, ignore_errors: true}
+13     - {name: command missing, ansible.builtin.command: pm2 list, ignore_errors: true}
+14     - {name: command rc, ansible.builtin.shell: "echo migrating; echo 'relation users does not exist' >&2; exit 3"...
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": true, "cmd": "echo migrating; echo 'relation users does not exist' >&2; exit 3", "delta": "0:00:00.003104", "end": "2026-12-23 19:26:51.277272", "msg": "The command exited with a non-zero return code.", "rc": 3, "start": "2026-12-23 19:26:51.274168", "stderr": "relation users does not exist", "stderr_lines": ["relation users does not exist"], "stdout": "migrating", "stdout_lines": ["migrating"]}
+...ignoring
+
+TASK [copy missing src] ********************************************************
+[ERROR]: Task failed: Unexpected AnsibleActionFail error: Could not find or access 'nofile.txt'
+Searched in:
+	/home/ci/lab/files/nofile.txt
+	/home/ci/lab/nofile.txt
+	/home/ci/lab/files/nofile.txt
+	/home/ci/lab/nofile.txt on the Ansible Controller.
+
+Task failed: Unexpected AnsibleActionFail error.
+Origin: /home/ci/lab/mods2.yml:15:7
+
+13     - {name: command missing, ansible.builtin.command: pm2 list, ignore_errors: true}
+14     - {name: command rc, ansible.builtin.shell: "echo migrating; echo 'relation users does not exist' >&2; exit 3"...
+15     - {name: copy missing src, ansible.builtin.copy: {src: nofile.txt, dest: /tmp/x}, ignore_errors: true}
+         ^ column 7
+
+<<< caused by >>>
+
+Could not find or access 'nofile.txt'
+Searched in:
+	/home/ci/lab/files/nofile.txt
+	/home/ci/lab/nofile.txt
+	/home/ci/lab/files/nofile.txt
+	/home/ci/lab/nofile.txt on the Ansible Controller.
+
+If you are using a module and expect the file to exist on the remote, see the remote_src option.
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Unexpected AnsibleActionFail error: Could not find or access 'nofile.txt'\nSearched in:\n\t/home/ci/lab/files/nofile.txt\n\t/home/ci/lab/nofile.txt\n\t/home/ci/lab/files/nofile.txt\n\t/home/ci/lab/nofile.txt on the Ansible Controller."}
+...ignoring
+
+TASK [copy missing dir] ********************************************************
+[ERROR]: Task failed: Module failed: Destination directory /tmp/nodir/x does not exist
+Origin: /home/ci/lab/mods2.yml:16:7
+
+14     - {name: command rc, ansible.builtin.shell: "echo migrating; echo 'relation users does not exist' >&2; exit 3"...
+15     - {name: copy missing src, ansible.builtin.copy: {src: nofile.txt, dest: /tmp/x}, ignore_errors: true}
+16     - {name: copy missing dir, ansible.builtin.copy: {content: a, dest: /tmp/nodir/x/y}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "checksum": "86f7e437faa5a7fce15d1ddcb9eaeaea377667b8", "msg": "Destination directory /tmp/nodir/x does not exist"}
+...ignoring
+
+TASK [owner missing] ***********************************************************
+[ERROR]: Task failed: Module failed: chown failed: failed to look up user kopiloka
+Origin: /home/ci/lab/mods2.yml:17:7
+
+15     - {name: copy missing src, ansible.builtin.copy: {src: nofile.txt, dest: /tmp/x}, ignore_errors: true}
+16     - {name: copy missing dir, ansible.builtin.copy: {content: a, dest: /tmp/nodir/x/y}, ignore_errors: true}
+17     - {name: owner missing, ansible.builtin.file: {path: /tmp/lab.d, state: directory, owner: kopiloka}, ignore_er...
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "gid": 0, "group": "root", "mode": "0755", "msg": "chown failed: failed to look up user kopiloka", "owner": "root", "path": "/tmp/lab.d", "size": 4096, "state": "directory", "uid": 0}
+...ignoring
+
+TASK [git fail] ****************************************************************
+[ERROR]: Task failed: Module failed: fatal: '/nonexistent/repo.git' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Origin: /home/ci/lab/mods2.yml:18:7
+
+16     - {name: copy missing dir, ansible.builtin.copy: {content: a, dest: /tmp/nodir/x/y}, ignore_errors: true}
+17     - {name: owner missing, ansible.builtin.file: {path: /tmp/lab.d, state: directory, owner: kopiloka}, ignore_er...
+18     - {name: git fail, ansible.builtin.git: {repo: "file:///nonexistent/repo.git", dest: /tmp/labrepo}, ignore_err...
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "cmd": "/usr/bin/git ls-remote file:///nonexistent/repo.git -h refs/heads/HEAD", "msg": "fatal: '/nonexistent/repo.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.", "rc": 128, "stderr": "fatal: '/nonexistent/repo.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.\n", "stderr_lines": ["fatal: '/nonexistent/repo.git' does not appear to be a git repository", "fatal: Could not read from remote repository.", "", "Please make sure you have the correct access rights", "and the repository exists."], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [get_url] *****************************************************************
+[ERROR]: Task failed: Module failed: Request failed: <urlopen error [Errno 111] Connection refused>
+Origin: /home/ci/lab/mods2.yml:19:7
+
+17     - {name: owner missing, ansible.builtin.file: {path: /tmp/lab.d, state: directory, owner: kopiloka}, ignore_er...
+18     - {name: git fail, ansible.builtin.git: {repo: "file:///nonexistent/repo.git", dest: /tmp/labrepo}, ignore_err...
+19     - {name: get_url, ansible.builtin.get_url: {url: "http://127.0.0.1:9/x", dest: /tmp/x}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "dest": "/tmp/x", "elapsed": 0, "msg": "Request failed: <urlopen error [Errno 111] Connection refused>", "url": "http://127.0.0.1:9/x"}
+...ignoring
+
+TASK [bad param] ***************************************************************
+[ERROR]: Task failed: Module failed: Unsupported parameters for (ansible.builtin.file) module: stat. Supported parameters include: _diff_peek, _original_basename, access_time, access_time_format, attributes, follow, force, group, mode, modification_time, modification_time_format, owner, path, recurse, selevel, serole, setype, seuser, src, state, unsafe_writes (attr, dest, name).
+Origin: /home/ci/lab/mods2.yml:20:7
+
+18     - {name: git fail, ansible.builtin.git: {repo: "file:///nonexistent/repo.git", dest: /tmp/labrepo}, ignore_err...
+19     - {name: get_url, ansible.builtin.get_url: {url: "http://127.0.0.1:9/x", dest: /tmp/x}, ignore_errors: true}
+20     - {name: bad param, ansible.builtin.file: {path: /tmp/x, stat: directory}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Unsupported parameters for (ansible.builtin.file) module: stat. Supported parameters include: _diff_peek, _original_basename, access_time, access_time_format, attributes, follow, force, group, mode, modification_time, modification_time_format, owner, path, recurse, selevel, serole, setype, seuser, src, state, unsafe_writes (attr, dest, name)."}
+...ignoring
+
+TASK [missing param] ***********************************************************
+[ERROR]: Task failed: Action failed: dest is required
+Origin: /home/ci/lab/mods2.yml:21:7
+
+19     - {name: get_url, ansible.builtin.get_url: {url: "http://127.0.0.1:9/x", dest: /tmp/x}, ignore_errors: true}
+20     - {name: bad param, ansible.builtin.file: {path: /tmp/x, stat: directory}, ignore_errors: true}
+21     - {name: missing param, ansible.builtin.copy: {content: a}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "dest is required"}
+...ignoring
+
+TASK [bad choice] **************************************************************
+[ERROR]: Task failed: Module failed: value of state must be one of: started, stopped, reloaded, restarted, got: running
+Origin: /home/ci/lab/mods2.yml:22:7
+
+20     - {name: bad param, ansible.builtin.file: {path: /tmp/x, stat: directory}, ignore_errors: true}
+21     - {name: missing param, ansible.builtin.copy: {content: a}, ignore_errors: true}
+22     - {name: bad choice, ansible.builtin.service: {name: ssh, state: running}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "value of state must be one of: started, stopped, reloaded, restarted, got: running"}
+...ignoring
+
+TASK [wait for] ****************************************************************
+[ERROR]: Task failed: Module failed: Timeout when waiting for 127.0.0.1:9
+Origin: /home/ci/lab/mods2.yml:23:7
+
+21     - {name: missing param, ansible.builtin.copy: {content: a}, ignore_errors: true}
+22     - {name: bad choice, ansible.builtin.service: {name: ssh, state: running}, ignore_errors: true}
+23     - {name: wait for, ansible.builtin.wait_for: {port: 9, timeout: 1}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "elapsed": 1, "msg": "Timeout when waiting for 127.0.0.1:9"}
+...ignoring
+
+TASK [uri] *********************************************************************
+FAILED - RETRYING: [app1]: uri (1 retries left).
+FAILED - RETRYING: [app1]: uri (0 retries left).
+[ERROR]: Task failed: Module failed: Status code was -1 and not [200]: Request failed: <urlopen error [Errno 111] Connection refused>
+Origin: /home/ci/lab/mods2.yml:24:7
+
+22     - {name: bad choice, ansible.builtin.service: {name: ssh, state: running}, ignore_errors: true}
+23     - {name: wait for, ansible.builtin.wait_for: {port: 9, timeout: 1}, ignore_errors: true}
+24     - {name: uri, ansible.builtin.uri: {url: "http://127.0.0.1:9/health"}, retries: 2, delay: 0, register: r, unti...
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"attempts": 2, "changed": false, "elapsed": 0, "msg": "Status code was -1 and not [200]: Request failed: <urlopen error [Errno 111] Connection refused>", "redirected": false, "status": -1, "url": "http://127.0.0.1:9/health"}
+...ignoring
+
+TASK [assert it] ***************************************************************
+[ERROR]: Task failed: Action failed: Assertion failed
+Origin: /home/ci/lab/mods2.yml:25:7
+
+23     - {name: wait for, ansible.builtin.wait_for: {port: 9, timeout: 1}, ignore_errors: true}
+24     - {name: uri, ansible.builtin.uri: {url: "http://127.0.0.1:9/health"}, retries: 2, delay: 0, register: r, unti...
+25     - {name: assert it, ansible.builtin.assert: {that: "app_port == 80"}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {
+    "assertion": "app_port == 80",
+    "changed": false,
+    "evaluated_to": false,
+    "msg": "Assertion failed"
+}
+...ignoring
+
+TASK [fail it] *****************************************************************
+[ERROR]: Task failed: Action failed: Set the release version
+Origin: /home/ci/lab/mods2.yml:26:7
+
+24     - {name: uri, ansible.builtin.uri: {url: "http://127.0.0.1:9/health"}, retries: 2, delay: 0, register: r, unti...
+25     - {name: assert it, ansible.builtin.assert: {that: "app_port == 80"}, ignore_errors: true}
+26     - {name: fail it, ansible.builtin.fail: {msg: "Set the release version"}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Set the release version"}
+...ignoring
+
+TASK [secret] ******************************************************************
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/lab/mods2.yml:27:7
+
+25     - {name: assert it, ansible.builtin.assert: {that: "app_port == 80"}, ignore_errors: true}
+26     - {name: fail it, ansible.builtin.fail: {msg: "Set the release version"}, ignore_errors: true}
+27     - {name: secret, ansible.builtin.command: "false", no_log: true, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result", "changed": true}
+...ignoring
+
+TASK [loop] ********************************************************************
+changed: [app1] => (item=a)
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/lab/mods2.yml:28:7
+
+26     - {name: fail it, ansible.builtin.fail: {msg: "Set the release version"}, ignore_errors: true}
+27     - {name: secret, ansible.builtin.command: "false", no_log: true, ignore_errors: true}
+28     - {name: loop, ansible.builtin.command: "test {{ item }} = a", loop: [a, b, c], ignore_errors: true}
+         ^ column 7
+
+failed: [app1] (item=b) => {"ansible_loop_var": "item", "changed": true, "cmd": ["test", "b", "=", "a"], "delta": "0:00:00.002944", "end": "2026-12-23 19:26:56.490947", "item": "b", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:26:56.488003", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+failed: [app1] (item=c) => {"ansible_loop_var": "item", "changed": true, "cmd": ["test", "c", "=", "a"], "delta": "0:00:00.003163", "end": "2026-12-23 19:26:56.688493", "item": "c", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:26:56.685330", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [async] *******************************************************************
+ASYNC POLL on app1: jid=j479457693010.8270 started=True finished=False
+ASYNC FAILED on app1: jid=j479457693010.8270
+fatal: [app1]: FAILED! => {"async_result": {"ansible_job_id": "j479457693010.8270", "changed": false, "deprecations": [], "failed": false, "finished": false, "results_file": "/root/.ansible_async/j479457693010.8270", "started": true, "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": [], "warnings": []}, "changed": false, "msg": "async task produced unparsable results"}
+...ignoring
+
+TASK [filter missing] **********************************************************
+[ERROR]: Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': Syntax error in template: No filter named 'nofilter'.
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:30:7
+
+28     - {name: loop, ansible.builtin.command: "test {{ item }} = a", loop: [a, b, c], ignore_errors: true}
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+         ^ column 7
+
+<<< caused by >>>
+
+Finalization of task args for 'ansible.builtin.debug' failed.
+Origin: /home/ci/lab/mods2.yml:30:30
+
+28     - {name: loop, ansible.builtin.command: "test {{ item }} = a", loop: [a, b, c], ignore_errors: true}
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+                                ^ column 30
+
+<<< caused by >>>
+
+Error while resolving value for 'msg': Syntax error in template: No filter named 'nofilter'.
+Origin: /home/ci/lab/mods2.yml:30:59
+
+28     - {name: loop, ansible.builtin.command: "test {{ item }} = a", loop: [a, b, c], ignore_errors: true}
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+                                                             ^ column 59
+
+fatal: [app1]: FAILED! => {"msg": "Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': Syntax error in template: No filter named 'nofilter'."}
+...ignoring
+
+TASK [lookup file] *************************************************************
+[ERROR]: Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': The lookup plugin 'file' failed: Unable to access the file 'none.txt': File not found. Use -vvvvv to see paths searched.
+
+Task failed.
+Origin: /home/ci/lab/mods2.yml:31:7
+
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+31     - {name: lookup file, ansible.builtin.debug: {msg: "{{ lookup('file','none.txt') }}"}, ignore_errors: true}
+         ^ column 7
+
+<<< caused by >>>
+
+Finalization of task args for 'ansible.builtin.debug' failed.
+Origin: /home/ci/lab/mods2.yml:31:27
+
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+31     - {name: lookup file, ansible.builtin.debug: {msg: "{{ lookup('file','none.txt') }}"}, ignore_errors: true}
+                             ^ column 27
+
+<<< caused by >>>
+
+Error while resolving value for 'msg': The lookup plugin 'file' failed: Unable to access the file 'none.txt': File not found. Use -vvvvv to see paths searched.
+Origin: /home/ci/lab/mods2.yml:31:56
+
+29     - {name: async, ansible.builtin.command: sleep 5, async: 1, poll: 1, ignore_errors: true}
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+31     - {name: lookup file, ansible.builtin.debug: {msg: "{{ lookup('file','none.txt') }}"}, ignore_errors: true}
+                                                          ^ column 56
+
+fatal: [app1]: FAILED! => {"msg": "Task failed: Finalization of task args for 'ansible.builtin.debug' failed: Error while resolving value for 'msg': The lookup plugin 'file' failed: Unable to access the file 'none.txt': File not found. Use -vvvvv to see paths searched."}
+...ignoring
+
+TASK [lineinfile] **************************************************************
+[ERROR]: Task failed: Module failed: Destination /tmp/none.cfg does not exist !
+Origin: /home/ci/lab/mods2.yml:32:7
+
+30     - {name: filter missing, ansible.builtin.debug: {msg: "{{ app_port | nofilter }}"}, ignore_errors: true}
+31     - {name: lookup file, ansible.builtin.debug: {msg: "{{ lookup('file','none.txt') }}"}, ignore_errors: true}
+32     - {name: lineinfile, ansible.builtin.lineinfile: {path: /tmp/none.cfg, line: a}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Destination /tmp/none.cfg does not exist !", "rc": 257}
+...ignoring
+
+TASK [unarchive] ***************************************************************
+[ERROR]: Task failed: Module failed: Source '/tmp/no.tgz' does not exist
+Origin: /home/ci/lab/mods2.yml:33:7
+
+31     - {name: lookup file, ansible.builtin.debug: {msg: "{{ lookup('file','none.txt') }}"}, ignore_errors: true}
+32     - {name: lineinfile, ansible.builtin.lineinfile: {path: /tmp/none.cfg, line: a}, ignore_errors: true}
+33     - {name: unarchive, ansible.builtin.unarchive: {src: /tmp/no.tgz, dest: /tmp, remote_src: true}, ignore_errors...
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "msg": "Source '/tmp/no.tgz' does not exist"}
+...ignoring
+
+TASK [pip] *********************************************************************
+[ERROR]: Task failed: Module failed: 
+:stderr: ERROR: Could not find a version that satisfies the requirement flask-notexist-zzz (from versions: none)
+ERROR: No matching distribution found for flask-notexist-zzz
+
+Origin: /home/ci/lab/mods2.yml:34:7
+
+32     - {name: lineinfile, ansible.builtin.lineinfile: {path: /tmp/none.cfg, line: a}, ignore_errors: true}
+33     - {name: unarchive, ansible.builtin.unarchive: {src: /tmp/no.tgz, dest: /tmp, remote_src: true}, ignore_errors...
+34     - {name: pip, ansible.builtin.pip: {name: flask-notexist-zzz}, ignore_errors: true}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": false, "cmd": ["/usr/bin/python3", "-m", "pip", "install", "flask-notexist-zzz"], "msg": "\n:stderr: ERROR: Could not find a version that satisfies the requirement flask-notexist-zzz (from versions: none)\nERROR: No matching distribution found for flask-notexist-zzz\n"}
+...ignoring
+
+TASK [last] ********************************************************************
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/lab/mods2.yml:35:7
+
+33     - {name: unarchive, ansible.builtin.unarchive: {src: /tmp/no.tgz, dest: /tmp, remote_src: true}, ignore_errors...
+34     - {name: pip, ansible.builtin.pip: {name: flask-notexist-zzz}, ignore_errors: true}
+35     - {name: last, ansible.builtin.command: /bin/false}
+         ^ column 7
+
+fatal: [app1]: FAILED! => {"changed": true, "cmd": ["/bin/false"], "delta": "0:00:00.002987", "end": "2026-12-23 19:27:00.133983", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:27:00.130996", "stderr": "", "stderr_lines": [], "stdout": "", "stdout_lines": []}
+
+PLAY RECAP *********************************************************************
+app1                       : ok=30   changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=29  
+

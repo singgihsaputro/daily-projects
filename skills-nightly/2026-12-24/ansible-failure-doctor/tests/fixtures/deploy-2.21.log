@@ -1,0 +1,74 @@
+
+PLAY [Deploy kopiloka] *********************************************************
+
+TASK [Read current release] ****************************************************
+[ERROR]: Task failed: Failed to connect to the host via ssh: ssh: connect to host 10.20.0.13 port 22: Connection refused
+Origin: /home/ci/kopiloka-infra/site.yml:7:11
+
+5     - name: Check old release
+6       block:
+7         - name: Read current release
+            ^ column 11
+
+fatal: [web03]: UNREACHABLE! => {"changed": false, "msg": "Task failed: Failed to connect to the host via ssh: ssh: connect to host 10.20.0.13 port 22: Connection refused", "unreachable": true}
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/kopiloka-infra/site.yml:7:11
+
+5     - name: Check old release
+6       block:
+7         - name: Read current release
+            ^ column 11
+
+fatal: [web01]: FAILED! => {"changed": true, "cmd": ["cat", "/opt/kopiloka/CURRENT"], "delta": "0:00:00.004177", "end": "2026-12-23 19:32:20.708975", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:32:20.704798", "stderr": "cat: /opt/kopiloka/CURRENT: No such file or directory", "stderr_lines": ["cat: /opt/kopiloka/CURRENT: No such file or directory"], "stdout": "", "stdout_lines": []}
+fatal: [web02]: FAILED! => {"changed": true, "cmd": ["cat", "/opt/kopiloka/CURRENT"], "delta": "0:00:00.003770", "end": "2026-12-23 19:32:20.708568", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:32:20.704798", "stderr": "cat: /opt/kopiloka/CURRENT: No such file or directory", "stderr_lines": ["cat: /opt/kopiloka/CURRENT: No such file or directory"], "stdout": "", "stdout_lines": []}
+
+TASK [First deploy] ************************************************************
+ok: [web01] => {
+    "msg": "no release yet"
+}
+ok: [web02] => {
+    "msg": "no release yet"
+}
+
+TASK [Clean old cache] *********************************************************
+[ERROR]: Task failed: Module failed: The command exited with a non-zero return code.
+Origin: /home/ci/kopiloka-infra/site.yml:13:7
+
+11           ansible.builtin.debug:
+12             msg: no release yet
+13     - name: Clean old cache
+         ^ column 7
+
+fatal: [web01]: FAILED! => {"changed": true, "cmd": ["rm", "/opt/kopiloka/cache.db"], "delta": "0:00:00.005497", "end": "2026-12-23 19:32:20.999730", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:32:20.994233", "stderr": "rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory", "stderr_lines": ["rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory"], "stdout": "", "stdout_lines": []}
+...ignoring
+fatal: [web02]: FAILED! => {"changed": true, "cmd": ["rm", "/opt/kopiloka/cache.db"], "delta": "0:00:00.004293", "end": "2026-12-23 19:32:21.004509", "msg": "The command exited with a non-zero return code.", "rc": 1, "start": "2026-12-23 19:32:21.000216", "stderr": "rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory", "stderr_lines": ["rm: cannot remove '/opt/kopiloka/cache.db': No such file or directory"], "stdout": "", "stdout_lines": []}
+...ignoring
+
+TASK [Write app config] ********************************************************
+changed: [web01]
+changed: [web02]
+
+TASK [Write database config] ***************************************************
+[ERROR]: Task failed: 'db_host' is undefined
+
+Task failed.
+Origin: /home/ci/kopiloka-infra/site.yml:21:7
+
+19         dest: "/tmp/kopiloka-{{ inventory_hostname }}.conf"
+20       notify: Restart kopiloka
+21     - name: Write database config
+         ^ column 7
+
+<<< caused by >>>
+
+'db_host' is undefined
+Origin: /home/ci/kopiloka-infra/templates/db.conf.j2
+
+fatal: [web01]: FAILED! => {"changed": false, "msg": "Task failed: 'db_host' is undefined"}
+fatal: [web02]: FAILED! => {"changed": false, "msg": "Task failed: 'db_host' is undefined"}
+
+PLAY RECAP *********************************************************************
+web01                      : ok=3    changed=2    unreachable=0    failed=1    skipped=0    rescued=1    ignored=1   
+web02                      : ok=3    changed=2    unreachable=0    failed=1    skipped=0    rescued=1    ignored=1   
+web03                      : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+

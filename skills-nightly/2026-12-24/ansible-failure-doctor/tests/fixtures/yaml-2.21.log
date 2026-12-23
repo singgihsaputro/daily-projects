@@ -1,0 +1,17 @@
+[ERROR]: YAML parsing failed: This may be an issue with missing quotes around a template block.
+Origin: /home/ci/lab/syn/yaml.yml:5:14
+
+3     - name: Say
+4       debug:
+5         msg: {{ foo }}
+               ^ column 14
+
+
+For example:
+
+    raw: {{ some_var }}
+
+Should be:
+
+    raw: "{{ some_var }}"
+

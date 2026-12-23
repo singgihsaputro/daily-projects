@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-24
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [ansible-failure-doctor](2026-12-24/ansible-failure-doctor/) | Why an ansible-playbook run failed, from its saved output (terminal, CI log with timestamps and colours, ansible.log; JSON or YAML results; any -v level): hosts grouped by cause, the failure that stopped each host told apart from ignored and rescued ones by the recap counts, file and line; UNREACHABLE by reason (refused, timeout, DNS, host key, key or password refused), become and sudo errors, Python missing, too old or too new on the target, undefined variables and attributes, templates, vault, YAML, misspelled keywords, missing modules, roles and handlers, wrong options, apt locks, packages, services, git, TLS, HTTP and command return codes, and plays that match no hosts but exit 0; with `--project`, variables set only for another group, typos, and collections listed in requirements.yml but not installed; warns about handlers lost and later plays skipped before a rerun with --limit; masks passwords; exit code 1 for problems | Ansible Failure Doctor: Fix FAILED and UNREACHABLE Hosts ($1, pending review) |
+
+Rejected ideas: a RabbitMQ backlog doctor (one $1 listing on prefetch and unacked messages now; kept for later), an Airflow task failure triage (one $7 listing already ranks failures) and the open TLA+ (answered by four listings) and zero-cost growth (not deterministic) requests. The Ansible idea was kept from 2026-12-15: Agensi has four playbook audits or writers and one runner, and a search for failed-run diagnosis found nothing. DevOps after a mobile night. The fixtures are real output of ansible-core 2.16 and 2.21, run against a local SSH server and a made-up project (kopiloka); a few messages that need a special host (changed host key, sudoers, WinRM, disk full) are matched from their known wording, and only some of those have a test. The json callback is not read.
+
 ## 2026-12-23
 
 | Skill | Catches | Agensi |

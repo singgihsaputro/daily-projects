@@ -1,0 +1,8 @@
+[ERROR]: YAML parsing failed: While parsing a block mapping did not find expected key.
+Origin: /home/ci/lab/syn/indent.yml:6:8
+
+4       debug:
+5         msg: a
+6        when: true
+         ^ column 8
+

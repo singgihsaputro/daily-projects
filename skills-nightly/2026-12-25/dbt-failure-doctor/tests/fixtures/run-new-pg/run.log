@@ -1,0 +1,35 @@
+[0m19:25:59  Running with dbt=1.12.8
+[0m19:25:59  Registered adapter: postgres=1.11.0
+[0m19:25:59  Found 7 models, 2 seeds, 6 data tests, 1 exposure, 480 macros
+[0m19:25:59  
+[0m19:25:59  Concurrency: 4 threads (target='pg')
+[0m19:25:59  
+[0m19:25:59  1 of 7 START sql view model analytics.stg_customers ............................ [RUN]
+[0m19:25:59  2 of 7 START sql view model analytics.stg_orders ............................... [RUN]
+[0m19:25:59  1 of 7 OK created sql view model analytics.stg_customers ....................... [[32mCREATE VIEW[0m in 0.11s]
+[0m19:25:59  2 of 7 OK created sql view model analytics.stg_orders .......................... [[32mCREATE VIEW[0m in 0.11s]
+[0m19:25:59  3 of 7 START sql table model analytics.dim_customers ........................... [RUN]
+[0m19:25:59  4 of 7 START sql table model analytics.fct_sales ............................... [RUN]
+[0m19:26:00  3 of 7 ERROR creating sql table model analytics.dim_customers .................. [[31mERROR[0m in 0.06s]
+[0m19:26:00  4 of 7 OK created sql table model analytics.fct_sales .......................... [[32mSELECT 3[0m in 0.06s]
+[0m19:26:00  5 of 7 SKIP relation analytics.rpt_loyal ....................................... [[33mSKIP[0m]
+[0m19:26:00  6 of 7 START sql table model analytics.rpt_outlet_daily ........................ [RUN]
+[0m19:26:00  6 of 7 OK created sql table model analytics.rpt_outlet_daily ................... [[32mSELECT 3[0m in 0.03s]
+[0m19:26:00  7 of 7 START sql table model analytics.rpt_monthly ............................. [RUN]
+[0m19:26:00  7 of 7 OK created sql table model analytics.rpt_monthly ........................ [[32mSELECT 1[0m in 0.03s]
+[0m19:26:00  
+[0m19:26:00  Finished running 5 table models, 2 view models in 0 hours 0 minutes and 0.33 seconds (0.33s).
+[0m19:26:00  
+[0m19:26:00  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m19:26:00  
+[0m19:26:00  [[31mERROR[0m]: in model dim_customers (models/marts/dim_customers.sql)
+[0m19:26:00    Database Error in model dim_customers (models/marts/dim_customers.sql)
+  column o.ordered_date does not exist
+  LINE 16:     min(o.ordered_date) as first_order_date
+                   ^
+  HINT:  Perhaps you meant to reference the column "o.order_date".
+  compiled code at target/run/rotimanis/models/marts/dim_customers.sql
+[0m19:26:00  
+[0m19:26:00    compiled code at target/compiled/rotimanis/models/marts/dim_customers.sql
+[0m19:26:00  
+[0m19:26:00  Done. PASS=5 WARN=0 ERROR=1 SKIP=1 NO-OP=0 REUSED=0 TOTAL=7

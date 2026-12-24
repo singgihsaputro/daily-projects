@@ -1,0 +1,152 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:26:49.251986Z",
+  "invocation_id": "9a50a3d6-2086-4125-a449-183de6c357f6",
+  "invocation_started_at": "2026-12-24T19:26:47.280546Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:49.114240Z",
+     "completed_at": "2026-12-24T19:26:49.119406Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:49.119831Z",
+     "completed_at": "2026-12-24T19:26:49.190515Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.07786369323730469,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect\n    order_id,\n    outlet_code,\n    customer_id,\n    cast(ordered_at as date) as order_date,\n    status,\n    total as total_text\nfrom \"postgres\".\"analytics\".\"raw_orders\"",
+   "relation_name": "\"postgres\".\"analytics\".\"stg_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:49.196252Z",
+     "completed_at": "2026-12-24T19:26:49.200646Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:49.201066Z",
+     "completed_at": "2026-12-24T19:26:49.234983Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.04304623603820801,
+   "adapter_response": {},
+   "message": "Database Error in model inc_orders (models/marts/inc_orders.sql)\n  aggregate functions are not allowed in WHERE\n  LINE 16:  where order_date >= (select max(order_date) from \"postgres\"...\n                                        ^",
+   "failures": null,
+   "unique_id": "model.rotimanis.inc_orders",
+   "compiled": true,
+   "compiled_code": "\nselect order_id, status, outlet_code , order_date\nfrom \"postgres\".\"analytics\".\"stg_orders\"\n where order_date >= (select max(order_date) from \"postgres\".\"analytics\".\"inc_orders\")",
+   "relation_name": "\"postgres\".\"analytics\".\"inc_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.2158207893371582,
+ "args": {
+  "which": "run",
+  "cache_selected_only": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "snowflake_projects_otel": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "require_sql_header_in_test_configs": false,
+  "allow_jinja_file_extensions": false,
+  "use_v2_parser": false,
+  "introspect": true,
+  "quiet": false,
+  "source_freshness_run_project_hooks": true,
+  "state_modified_compare_vars": false,
+  "show_resource_report": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "indirect_selection": "eager",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "require_generic_test_arguments_property": true,
+  "favor_state": false,
+  "support_custom_ref_kwargs": false,
+  "use_catalogs_v2": false,
+  "partial_parse": true,
+  "require_all_warnings_handled_by_warn_error": true,
+  "require_corrected_analysis_fqns": false,
+  "skip_nodes_if_on_run_start_fails": true,
+  "use_colors": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "print": true,
+  "require_resource_names_without_spaces": true,
+  "select": [
+   "stg_orders",
+   "inc_orders"
+  ],
+  "upload_to_artifacts_ingest_api": false,
+  "require_ref_searches_node_package_before_root": false,
+  "strict_mode": false,
+  "validate_macro_args": true,
+  "send_anonymous_usage_stats": false,
+  "empty": false,
+  "populate_cache": true,
+  "write_json": true,
+  "log_format": "default",
+  "defer": false,
+  "use_fast_test_edges": false,
+  "builtin_macros_prefer_overrides": false,
+  "hints_enabled": true,
+  "profiles_dir": ".",
+  "require_nested_cumulative_type_params": true,
+  "target": "pg",
+  "printer_width": 80,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "enable_grouped_warn_error_parser_logs": false,
+  "exclude": [],
+  "log_path": "/home/dev/rotimanis/logs",
+  "static_parser": true,
+  "version_check": true,
+  "partial_parse_file_diff": true,
+  "log_level_file": "debug",
+  "log_format_file": "debug",
+  "latest_version_pointer_enabled_by_default": false,
+  "require_unique_project_resource_names": false,
+  "macro_debugging": false,
+  "invocation_command": "dbt run -s stg_orders inc_orders --vars {extra: true} --profiles-dir . --target pg",
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "maximum_seed_size_mib": 1,
+  "project_dir": "/home/dev/rotimanis",
+  "use_colors_file": true,
+  "log_file_max_bytes": 10485760,
+  "state_modified_compare_more_unrendered_values": true,
+  "log_level": "info",
+  "vars": {
+   "extra": true
+  },
+  "show_all_deprecations": false
+ }
+}

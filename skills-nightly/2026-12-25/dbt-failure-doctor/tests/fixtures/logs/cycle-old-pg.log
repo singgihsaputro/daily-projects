@@ -1,0 +1,35 @@
+[0m19:27:38  Running with dbt=1.5.12
+[0m19:27:38  This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m19:27:38  Registered adapter: postgres=1.5.12
+[0m19:27:38  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:27:41  Encountered an error:
+Found a cycle: model.rotimanis.dim_customers --> model.rotimanis.rpt_loyal --> model.rotimanis.stg_customers
+[0m19:27:41  Traceback (most recent call last):
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 91, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 76, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 147, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 173, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 220, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/requires.py", line 255, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/cli/main.py", line 215, in build
+    results = task.run()
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/task/runnable.py", line 428, in run
+    self._runtime_initialize()
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/task/compile.py", line 159, in _runtime_initialize
+    super()._runtime_initialize()
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/task/runnable.py", line 133, in _runtime_initialize
+    self.compile_manifest()
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/task/build.py", line 72, in compile_manifest
+    self.graph = compiler.compile(self.manifest, add_test_edges=True)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/compilation.py", line 483, in compile
+    self.link_graph(linker, manifest, add_test_edges)
+  File "/home/dev/rotimanis/lib/python3.10/site-packages/dbt/compilation.py", line 421, in link_graph
+    raise RuntimeError("Found a cycle: {}".format(cycle))
+RuntimeError: Found a cycle: model.rotimanis.dim_customers --> model.rotimanis.rpt_loyal --> model.rotimanis.stg_customers
+

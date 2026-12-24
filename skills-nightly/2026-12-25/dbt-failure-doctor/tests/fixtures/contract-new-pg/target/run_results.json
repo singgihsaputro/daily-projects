@@ -1,0 +1,119 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:27:53.181624Z",
+  "invocation_id": "27a002dd-0752-47db-82fc-66534092060e",
+  "invocation_started_at": "2026-12-24T19:27:47.214183Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:27:52.955505Z",
+     "completed_at": "2026-12-24T19:27:52.970356Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:27:52.971191Z",
+     "completed_at": "2026-12-24T19:27:53.150670Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.2071514129638672,
+   "adapter_response": {},
+   "message": "Compilation Error in model stg_customers (models/staging/stg_customers.sql)\n  This model has an enforced contract that failed.\n  Please ensure the name, data_type, and number of columns in your contract match the columns in your model's definition.\n  \n  | column_name | definition_type | contract_type | mismatch_reason       |\n  | ----------- | --------------- | ------------- | --------------------- |\n  | city        | TEXT            |               | missing in contract   |\n  | customer_id | INTEGER         | TEXT          | data type mismatch    |\n  | town        |                 | TEXT          | missing in definition |\n  \n  \n  > in macro assert_columns_equivalent (macros/relations/column/columns_spec_ddl.sql)\n  > called by macro default__get_assert_columns_equivalent (macros/relations/column/columns_spec_ddl.sql)\n  > called by macro get_assert_columns_equivalent (macros/relations/column/columns_spec_ddl.sql)\n  > called by macro default__create_view_as (macros/relations/view/create.sql)\n  > called by macro create_view_as (macros/relations/view/create.sql)\n  > called by macro default__get_create_view_as_sql (macros/relations/view/create.sql)\n  > called by macro get_create_view_as_sql (macros/relations/view/create.sql)\n  > called by macro statement (macros/etc/statement.sql)\n  > called by macro materialization_view_default (macros/materializations/models/view.sql)\n  > called by model stg_customers (models/staging/stg_customers.sql)",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers",
+   "compiled": true,
+   "compiled_code": "select customer_id, full_name as customer_name, city\nfrom \"postgres\".\"analytics\".\"raw_customers\"",
+   "relation_name": "\"postgres\".\"analytics\".\"stg_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.4407193660736084,
+ "args": {
+  "builtin_macros_prefer_overrides": false,
+  "project_dir": "/home/dev/rotimanis",
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "show_resource_report": false,
+  "require_corrected_analysis_fqns": false,
+  "require_nested_cumulative_type_params": true,
+  "latest_version_pointer_enabled_by_default": false,
+  "require_ref_searches_node_package_before_root": false,
+  "use_catalogs_v2": false,
+  "vars": {},
+  "state_modified_compare_more_unrendered_values": true,
+  "which": "run",
+  "enable_grouped_warn_error_parser_logs": false,
+  "write_json": true,
+  "require_sql_header_in_test_configs": false,
+  "empty": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "log_format": "default",
+  "state_modified_compare_vars": false,
+  "allow_jinja_file_extensions": false,
+  "log_level": "info",
+  "strict_mode": false,
+  "use_colors_file": true,
+  "show_all_deprecations": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "upload_to_artifacts_ingest_api": false,
+  "partial_parse_file_diff": true,
+  "require_resource_names_without_spaces": true,
+  "support_custom_ref_kwargs": false,
+  "invocation_command": "dbt run -s +stg_customers --profiles-dir . --target pg",
+  "send_anonymous_usage_stats": false,
+  "maximum_seed_size_mib": 1,
+  "cache_selected_only": false,
+  "exclude": [],
+  "log_file_max_bytes": 10485760,
+  "indirect_selection": "eager",
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "target": "pg",
+  "select": [
+   "+stg_customers"
+  ],
+  "populate_cache": true,
+  "hints_enabled": true,
+  "quiet": false,
+  "snowflake_projects_otel": false,
+  "require_all_warnings_handled_by_warn_error": true,
+  "print": true,
+  "profiles_dir": ".",
+  "macro_debugging": false,
+  "version_check": true,
+  "use_colors": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "static_parser": true,
+  "require_generic_test_arguments_property": true,
+  "introspect": true,
+  "printer_width": 80,
+  "partial_parse": true,
+  "defer": false,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "use_v2_parser": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "log_path": "/home/dev/rotimanis/logs",
+  "require_unique_project_resource_names": false,
+  "source_freshness_run_project_hooks": true,
+  "skip_nodes_if_on_run_start_fails": true,
+  "validate_macro_args": true,
+  "log_level_file": "debug",
+  "log_format_file": "debug",
+  "use_fast_test_edges": false,
+  "favor_state": false
+ }
+}

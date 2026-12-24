@@ -1,0 +1,119 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:30:00.312710Z",
+  "invocation_id": "9cfb6985-6613-4117-9052-5eea8d6c01d2",
+  "invocation_started_at": "2026-12-24T19:29:59.210141Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:30:00.141728Z",
+     "completed_at": "2026-12-24T19:30:00.147317Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:30:00.147780Z",
+     "completed_at": "2026-12-24T19:30:00.285624Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.1519160270690918,
+   "adapter_response": {},
+   "message": "Database Error in model inc_orders (models/marts/inc_orders.sql)\n  MERGE command cannot affect row a second time\n  HINT:  Ensure that not more than one source row matches any one target row.\n  compiled code at target/run/rotimanis/models/marts/inc_orders.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.inc_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect order_id, status, outlet_code\nfrom \"postgres\".\"merge_new\".\"stg_orders\"",
+   "relation_name": "\"postgres\".\"merge_new\".\"inc_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.30272841453552246,
+ "args": {
+  "require_sql_header_in_test_configs": false,
+  "partial_parse_file_diff": true,
+  "support_custom_ref_kwargs": false,
+  "macro_debugging": false,
+  "require_ref_searches_node_package_before_root": false,
+  "log_format_file": "debug",
+  "require_resource_names_without_spaces": true,
+  "vars": {},
+  "latest_version_pointer_enabled_by_default": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "defer": false,
+  "write_json": true,
+  "hints_enabled": true,
+  "validate_macro_args": true,
+  "use_colors": true,
+  "allow_jinja_file_extensions": false,
+  "exclude": [],
+  "upload_to_artifacts_ingest_api": false,
+  "require_all_warnings_handled_by_warn_error": true,
+  "show_resource_report": false,
+  "static_parser": true,
+  "profiles_dir": ".",
+  "print": true,
+  "select": [
+   "inc_orders"
+  ],
+  "log_file_max_bytes": 10485760,
+  "show_all_deprecations": false,
+  "use_fast_test_edges": false,
+  "skip_nodes_if_on_run_start_fails": true,
+  "populate_cache": true,
+  "require_corrected_analysis_fqns": false,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "snowflake_projects_otel": false,
+  "builtin_macros_prefer_overrides": false,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "require_generic_test_arguments_property": true,
+  "cache_selected_only": false,
+  "send_anonymous_usage_stats": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "source_freshness_run_project_hooks": true,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "use_colors_file": true,
+  "log_path": "/home/dev/rotimanis/logs",
+  "introspect": true,
+  "target": "pg",
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "use_catalogs_v2": false,
+  "which": "run",
+  "state_modified_compare_more_unrendered_values": true,
+  "log_level": "info",
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "state_modified_compare_vars": false,
+  "project_dir": "/home/dev/rotimanis",
+  "quiet": false,
+  "strict_mode": false,
+  "require_nested_cumulative_type_params": true,
+  "maximum_seed_size_mib": 1,
+  "printer_width": 80,
+  "version_check": true,
+  "indirect_selection": "eager",
+  "invocation_command": "dbt run -s inc_orders --profiles-dir . --target pg",
+  "favor_state": false,
+  "partial_parse": true,
+  "use_v2_parser": false,
+  "require_unique_project_resource_names": false,
+  "empty": false,
+  "log_level_file": "debug",
+  "log_format": "default",
+  "enable_grouped_warn_error_parser_logs": false
+ }
+}

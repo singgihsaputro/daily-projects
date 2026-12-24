@@ -1,0 +1,169 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:36:33.067681Z",
+  "invocation_id": "eb2f76a3-6f86-4705-ae5a-abcbfea80bd7",
+  "invocation_started_at": "2026-12-24T19:36:31.439660Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:32.853190Z",
+     "completed_at": "2026-12-24T19:36:33.009747Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:33.011192Z",
+     "completed_at": "2026-12-24T19:36:33.035901Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.19988608360290527,
+   "adapter_response": {},
+   "message": "Database Error in model stock_sum (models/marts/stock_sum.sql)\n  permission denied for table stok\n  compiled code at target/run/rotimanis/models/marts/stock_sum.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.stock_sum",
+   "compiled": true,
+   "compiled_code": "select a, sum(b) as b from \"postgres\".\"gudang\".\"stok\" group by a",
+   "relation_name": "\"postgres\".\"grant_new\".\"stock_sum\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:32.845415Z",
+     "completed_at": "2026-12-24T19:36:32.855412Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:32.856706Z",
+     "completed_at": "2026-12-24T19:36:33.031874Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.20400714874267578,
+   "adapter_response": {},
+   "message": "Database Error in model moves (models/marts/moves.sql)\n  permission denied for table mutasi\n  compiled code at target/run/rotimanis/models/marts/moves.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.moves",
+   "compiled": true,
+   "compiled_code": "select a from \"postgres\".\"gudang\".\"mutasi\"",
+   "relation_name": "\"postgres\".\"grant_new\".\"moves\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:32.850916Z",
+     "completed_at": "2026-12-24T19:36:32.855952Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:32.872480Z",
+     "completed_at": "2026-12-24T19:36:33.032531Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.20829057693481445,
+   "adapter_response": {},
+   "message": "Database Error in model stock_now (models/marts/stock_now.sql)\n  permission denied for table stok\n  compiled code at target/run/rotimanis/models/marts/stock_now.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.stock_now",
+   "compiled": true,
+   "compiled_code": "select a, b from \"postgres\".\"gudang\".\"stok\"",
+   "relation_name": "\"postgres\".\"grant_new\".\"stock_now\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.3147869110107422,
+ "args": {
+  "indirect_selection": "eager",
+  "use_colors_file": true,
+  "target": "pg",
+  "source_freshness_run_project_hooks": true,
+  "use_v2_parser": false,
+  "latest_version_pointer_enabled_by_default": false,
+  "snowflake_projects_otel": false,
+  "log_format_file": "debug",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "state_modified_compare_vars": false,
+  "allow_jinja_file_extensions": false,
+  "quiet": false,
+  "partial_parse_file_diff": true,
+  "skip_nodes_if_on_run_start_fails": true,
+  "version_check": true,
+  "favor_state": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "require_generic_test_arguments_property": true,
+  "use_catalogs_v2": false,
+  "which": "run",
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "log_level": "info",
+  "strict_mode": false,
+  "log_level_file": "debug",
+  "show_resource_report": false,
+  "require_sql_header_in_test_configs": false,
+  "macro_debugging": false,
+  "upload_to_artifacts_ingest_api": false,
+  "use_colors": true,
+  "send_anonymous_usage_stats": false,
+  "maximum_seed_size_mib": 1,
+  "require_corrected_analysis_fqns": false,
+  "log_format": "default",
+  "populate_cache": true,
+  "profiles_dir": ".",
+  "enable_grouped_warn_error_parser_logs": false,
+  "cache_selected_only": false,
+  "hints_enabled": true,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "partial_parse": true,
+  "project_dir": "/home/dev/rotimanis",
+  "require_resource_names_without_spaces": true,
+  "use_fast_test_edges": false,
+  "show_all_deprecations": false,
+  "log_file_max_bytes": 10485760,
+  "printer_width": 80,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "introspect": true,
+  "require_all_warnings_handled_by_warn_error": true,
+  "select": [],
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "require_nested_cumulative_type_params": true,
+  "require_valid_schema_from_generate_schema_name": false,
+  "builtin_macros_prefer_overrides": false,
+  "write_json": true,
+  "require_unique_project_resource_names": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "validate_macro_args": true,
+  "require_ref_searches_node_package_before_root": false,
+  "vars": {},
+  "state_modified_compare_more_unrendered_values": true,
+  "exclude": [],
+  "defer": false,
+  "print": true,
+  "static_parser": true,
+  "invocation_command": "dbt run --profiles-dir . --target pg",
+  "empty": false,
+  "support_custom_ref_kwargs": false
+ }
+}

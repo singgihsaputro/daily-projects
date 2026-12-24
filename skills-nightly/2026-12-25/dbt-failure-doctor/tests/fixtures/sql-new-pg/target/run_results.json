@@ -1,0 +1,310 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:26:19.621161Z",
+  "invocation_id": "6d572a06-1845-4cab-867a-635827eb03b1",
+  "invocation_started_at": "2026-12-24T19:26:18.782001Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.378699Z",
+     "completed_at": "2026-12-24T19:26:19.393914Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.405005Z",
+     "completed_at": "2026-12-24T19:26:19.461169Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.11238908767700195,
+   "adapter_response": {},
+   "message": "Database Error in model bad_table (models/marts/bad_table.sql)\n  relation \"analytics_old.legacy_orders\" does not exist\n  LINE 12:     select * from analytics_old.legacy_orders\n                             ^\n  compiled code at target/run/rotimanis/models/marts/bad_table.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_table",
+   "compiled": true,
+   "compiled_code": "select * from analytics_old.legacy_orders",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_table\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.385509Z",
+     "completed_at": "2026-12-24T19:26:19.430385Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.431582Z",
+     "completed_at": "2026-12-24T19:26:19.504577Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.1317896842956543,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect\n    order_id,\n    outlet_code,\n    customer_id,\n    cast(ordered_at as date) as order_date,\n    status,\n    total as total_text\nfrom \"postgres\".\"analytics\".\"raw_orders\"",
+   "relation_name": "\"postgres\".\"analytics\".\"stg_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.383437Z",
+     "completed_at": "2026-12-24T19:26:19.388134Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.388722Z",
+     "completed_at": "2026-12-24T19:26:19.512359Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.13667917251586914,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers",
+   "compiled": true,
+   "compiled_code": "select customer_id, full_name as customer_name, city\nfrom \"postgres\".\"analytics\".\"raw_customers\"",
+   "relation_name": "\"postgres\".\"analytics\".\"stg_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.524958Z",
+     "completed_at": "2026-12-24T19:26:19.536327Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.538442Z",
+     "completed_at": "2026-12-24T19:26:19.565743Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.05728960037231445,
+   "adapter_response": {},
+   "message": "Database Error in model bad_func (models/marts/bad_func.sql)\n  function datediff_days(date, date) does not exist\n  LINE 12:     select order_id/0 as x, datediff_days(order_date, curren...\n                                       ^\n  HINT:  No function matches the given name and argument types. You might need to add explicit type casts.\n  compiled code at target/run/rotimanis/models/marts/bad_func.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_func",
+   "compiled": true,
+   "compiled_code": "select order_id/0 as x, datediff_days(order_date, current_date) as d from \"postgres\".\"analytics\".\"stg_orders\"",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_func\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.527868Z",
+     "completed_at": "2026-12-24T19:26:19.537220Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.542121Z",
+     "completed_at": "2026-12-24T19:26:19.567777Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.0567166805267334,
+   "adapter_response": {},
+   "message": "Database Error in model bad_group (models/marts/bad_group.sql)\n  column \"stg_orders.outlet_code\" must appear in the GROUP BY clause or be used in an aggregate function\n  LINE 12:     select outlet_code, count(*) as n from \"postgres\".\"analy...\n                      ^\n  compiled code at target/run/rotimanis/models/marts/bad_group.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_group",
+   "compiled": true,
+   "compiled_code": "select outlet_code, count(*) as n from \"postgres\".\"analytics\".\"stg_orders\"",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_group\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.521889Z",
+     "completed_at": "2026-12-24T19:26:19.527275Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.531714Z",
+     "completed_at": "2026-12-24T19:26:19.568931Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.06107044219970703,
+   "adapter_response": {},
+   "message": "Database Error in model bad_div (models/marts/bad_div.sql)\n  division by zero\n  compiled code at target/run/rotimanis/models/marts/bad_div.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_div",
+   "compiled": true,
+   "compiled_code": " select order_id, 100/(order_id-1001) as x from \"postgres\".\"analytics\".\"stg_orders\"",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_div\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.529938Z",
+     "completed_at": "2026-12-24T19:26:19.537633Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.545139Z",
+     "completed_at": "2026-12-24T19:26:19.580241Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.06299948692321777,
+   "adapter_response": {},
+   "message": "Database Error in model bad_syntax (models/marts/bad_syntax.sql)\n  syntax error at or near \")\"\n  LINE 17:   );\n             ^\n  compiled code at target/run/rotimanis/models/marts/bad_syntax.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_syntax",
+   "compiled": true,
+   "compiled_code": "select order_id\n     , status\nfrom \"postgres\".\"analytics\".\"stg_orders\"\nwhere status = 'paid'\ngroup by order_id,",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_syntax\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:19.591094Z",
+     "completed_at": "2026-12-24T19:26:19.593465Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:19.593855Z",
+     "completed_at": "2026-12-24T19:26:19.605241Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.019792556762695312,
+   "adapter_response": {},
+   "message": "Database Error in model bad_ambig (models/marts/bad_ambig.sql)\n  column reference \"customer_id\" is ambiguous\n  LINE 12:     select o.order_id, customer_id from \"postgres\".\"analytic...\n                                  ^\n  compiled code at target/run/rotimanis/models/marts/bad_ambig.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_ambig",
+   "compiled": true,
+   "compiled_code": "select o.order_id, customer_id from \"postgres\".\"analytics\".\"stg_orders\" o join \"postgres\".\"analytics\".\"stg_customers\" c on o.customer_id=c.customer_id",
+   "relation_name": "\"postgres\".\"analytics\".\"bad_ambig\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.3207738399505615,
+ "args": {
+  "introspect": true,
+  "require_corrected_analysis_fqns": false,
+  "send_anonymous_usage_stats": false,
+  "require_resource_names_without_spaces": true,
+  "project_dir": "/home/dev/rotimanis",
+  "require_all_warnings_handled_by_warn_error": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "use_fast_test_edges": false,
+  "macro_debugging": false,
+  "printer_width": 80,
+  "require_valid_schema_from_generate_schema_name": false,
+  "use_colors": true,
+  "cache_selected_only": false,
+  "partial_parse_file_diff": true,
+  "upload_to_artifacts_ingest_api": false,
+  "which": "run",
+  "source_freshness_run_project_hooks": true,
+  "enable_grouped_warn_error_parser_logs": false,
+  "log_file_max_bytes": 10485760,
+  "strict_mode": false,
+  "select": [],
+  "state_modified_compare_more_unrendered_values": true,
+  "support_custom_ref_kwargs": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "partial_parse": true,
+  "require_nested_cumulative_type_params": true,
+  "empty": false,
+  "use_v2_parser": false,
+  "show_resource_report": false,
+  "quiet": false,
+  "log_format_file": "debug",
+  "hints_enabled": true,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "log_level": "info",
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "builtin_macros_prefer_overrides": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "invocation_command": "dbt run --exclude fct_sales+ dim_customers+ --profiles-dir . --target pg",
+  "validate_macro_args": true,
+  "log_format": "default",
+  "vars": {},
+  "show_all_deprecations": false,
+  "require_sql_header_in_test_configs": false,
+  "state_modified_compare_vars": false,
+  "defer": false,
+  "version_check": true,
+  "use_colors_file": true,
+  "require_unique_project_resource_names": false,
+  "populate_cache": true,
+  "snowflake_projects_otel": false,
+  "require_ref_searches_node_package_before_root": false,
+  "print": true,
+  "write_json": true,
+  "log_level_file": "debug",
+  "use_catalogs_v2": false,
+  "static_parser": true,
+  "latest_version_pointer_enabled_by_default": false,
+  "allow_jinja_file_extensions": false,
+  "indirect_selection": "eager",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "profiles_dir": ".",
+  "exclude": [
+   "fct_sales+",
+   "dim_customers+"
+  ],
+  "skip_nodes_if_on_run_start_fails": true,
+  "target": "pg",
+  "favor_state": false,
+  "maximum_seed_size_mib": 1,
+  "require_generic_test_arguments_property": true
+ }
+}

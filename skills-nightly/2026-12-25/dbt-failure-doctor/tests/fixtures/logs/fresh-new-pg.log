@@ -1,0 +1,21 @@
+[0m19:30:23  Running with dbt=1.12.8
+[0m19:30:23  Registered adapter: postgres=1.11.0
+[0m19:30:23  Found 7 models, 2 seeds, 6 data tests, 2 sources, 1 exposure, 480 macros
+[0m19:30:23  
+[0m19:30:23  Concurrency: 4 threads (target='pg')
+[0m19:30:23  
+[0m19:30:23  1 of 2 START freshness of pos.raw_orders ....................................... [RUN]
+[0m19:30:23  2 of 2 START freshness of pos.raw_shifts ....................................... [RUN]
+[0m19:30:24  1 of 2 ERROR STALE freshness of pos.raw_orders ................................. [[31mERROR STALE[0m in 0.06s]
+[0m19:30:24  2 of 2 ERROR freshness of pos.raw_shifts ....................................... [[31mERROR[0m in 0.05s]
+[0m19:30:24  
+[0m19:30:24  Finished running 2 sources in 0 hours 0 minutes and 0.25 seconds (0.25s).
+[0m19:30:24  
+[0m19:30:24  [[31mERROR[0m]: in source raw_orders (models/staging/src.yml)
+[0m19:30:24    Status: error
+[0m19:30:24  
+[0m19:30:24    Database Error in source raw_shifts (models/staging/src.yml)
+  relation "fresh_new.raw_shifts" does not exist
+  LINE 5:     from "postgres"."fresh_new"."raw_shifts"
+                   ^
+[0m19:30:24  Done.

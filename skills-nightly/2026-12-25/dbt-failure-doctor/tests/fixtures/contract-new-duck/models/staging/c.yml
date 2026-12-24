@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: stg_customers
+    config: {contract: {enforced: true}}
+    columns:
+      - {name: customer_id, data_type: text}
+      - {name: customer_name, data_type: text}
+      - {name: town, data_type: text}

@@ -1,0 +1,119 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:30:29.793473Z",
+  "invocation_id": "5dbe1ea5-9fe9-43de-8829-fb54d99ad58f",
+  "invocation_started_at": "2026-12-24T19:30:27.548691Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:30:29.646286Z",
+     "completed_at": "2026-12-24T19:30:29.650638Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:30:29.651002Z",
+     "completed_at": "2026-12-24T19:30:29.774732Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.13325190544128418,
+   "adapter_response": {},
+   "message": "Database Error in model x (models/marts/x.sql)\n  canceling statement due to statement timeout\n  compiled code at target/run/rotimanis/models/marts/x.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.x",
+   "compiled": true,
+   "compiled_code": "select count(*) as n from generate_series(1, 200000000)",
+   "relation_name": "\"postgres\".\"slow_new\".\"x\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.24936914443969727,
+ "args": {
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "introspect": true,
+  "defer": false,
+  "builtin_macros_prefer_overrides": false,
+  "snowflake_projects_otel": false,
+  "favor_state": false,
+  "show_resource_report": false,
+  "require_ref_searches_node_package_before_root": false,
+  "profiles_dir": ".",
+  "static_parser": true,
+  "strict_mode": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "log_format": "default",
+  "use_colors": true,
+  "partial_parse": true,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "macro_debugging": false,
+  "log_level": "info",
+  "support_custom_ref_kwargs": false,
+  "require_generic_test_arguments_property": true,
+  "exclude": [],
+  "empty": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "enable_grouped_warn_error_parser_logs": false,
+  "hints_enabled": true,
+  "quiet": false,
+  "show_all_deprecations": false,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "which": "run",
+  "indirect_selection": "eager",
+  "log_level_file": "debug",
+  "use_fast_test_edges": false,
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "write_json": true,
+  "latest_version_pointer_enabled_by_default": false,
+  "skip_nodes_if_on_run_start_fails": true,
+  "populate_cache": true,
+  "cache_selected_only": false,
+  "state_modified_compare_more_unrendered_values": true,
+  "print": true,
+  "use_v2_parser": false,
+  "target": "pg",
+  "allow_jinja_file_extensions": false,
+  "version_check": true,
+  "require_corrected_analysis_fqns": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "log_file_max_bytes": 10485760,
+  "project_dir": "/home/dev/rotimanis",
+  "select": [
+   "x"
+  ],
+  "send_anonymous_usage_stats": false,
+  "vars": {},
+  "require_nested_cumulative_type_params": true,
+  "log_format_file": "debug",
+  "source_freshness_run_project_hooks": true,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "require_all_warnings_handled_by_warn_error": true,
+  "invocation_command": "dbt run -s x --profiles-dir . --target pg",
+  "state_modified_compare_vars": false,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "require_unique_project_resource_names": false,
+  "use_colors_file": true,
+  "printer_width": 80,
+  "validate_macro_args": true,
+  "use_catalogs_v2": false,
+  "require_sql_header_in_test_configs": false,
+  "require_resource_names_without_spaces": true,
+  "upload_to_artifacts_ingest_api": false,
+  "maximum_seed_size_mib": 1,
+  "partial_parse_file_diff": true
+ }
+}

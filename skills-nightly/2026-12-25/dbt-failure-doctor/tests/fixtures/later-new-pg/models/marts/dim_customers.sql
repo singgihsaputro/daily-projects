@@ -1,0 +1,8 @@
+select
+    c.customer_id,
+    c.customer_name,
+    c.city,
+    min(o.ordered_date) as first_order_date
+from {{ ref('stg_customer') }} as c
+left join {{ ref('stg_orders') }} as o on o.customer_id = c.customer_id
+group by 1, 2, 3

@@ -1,0 +1,119 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:30:19.552677Z",
+  "invocation_id": "e2b8fbdf-fda5-4b57-a80a-45e3aa1928df",
+  "invocation_started_at": "2026-12-24T19:30:18.419829Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:30:19.486991Z",
+     "completed_at": "2026-12-24T19:30:19.494260Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:30:19.494848Z",
+     "completed_at": "2026-12-24T19:30:19.534850Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.05221700668334961,
+   "adapter_response": {},
+   "message": "Database Error in model dim_customers (models/marts/dim_customers.sql)\n  column c.city_code does not exist\n  LINE 15:     c.city_code,\n               ^\n  compiled code at target/run/rotimanis/models/marts/dim_customers.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.dim_customers",
+   "compiled": true,
+   "compiled_code": "select\n    c.customer_id,\n    c.customer_name,\n    c.city_code,\n    min(o.order_date) as first_order_date\nfrom \"postgres\".\"stale_new\".\"stg_customers\" as c\nleft join \"postgres\".\"stale_new\".\"stg_orders\" as o on o.customer_id = c.customer_id\ngroup by 1, 2, 3",
+   "relation_name": "\"postgres\".\"stale_new\".\"dim_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.14817214012145996,
+ "args": {
+  "latest_version_pointer_enabled_by_default": false,
+  "invocation_command": "dbt run -s dim_customers --profiles-dir . --target pg",
+  "introspect": true,
+  "require_all_warnings_handled_by_warn_error": true,
+  "populate_cache": true,
+  "snowflake_projects_otel": false,
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "support_custom_ref_kwargs": false,
+  "skip_nodes_if_on_run_start_fails": true,
+  "state_modified_compare_vars": false,
+  "require_unique_project_resource_names": false,
+  "select": [
+   "dim_customers"
+  ],
+  "defer": false,
+  "upload_to_artifacts_ingest_api": false,
+  "send_anonymous_usage_stats": false,
+  "strict_mode": false,
+  "show_resource_report": false,
+  "write_json": true,
+  "use_v2_parser": false,
+  "enable_grouped_warn_error_parser_logs": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "empty": false,
+  "log_level_file": "debug",
+  "vars": {},
+  "favor_state": false,
+  "static_parser": true,
+  "builtin_macros_prefer_overrides": false,
+  "indirect_selection": "eager",
+  "partial_parse_file_diff": true,
+  "log_file_max_bytes": 10485760,
+  "require_generic_test_arguments_property": true,
+  "hints_enabled": true,
+  "maximum_seed_size_mib": 1,
+  "require_corrected_analysis_fqns": false,
+  "allow_jinja_file_extensions": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "show_all_deprecations": false,
+  "use_catalogs_v2": false,
+  "printer_width": 80,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "require_resource_names_without_spaces": true,
+  "quiet": false,
+  "require_nested_cumulative_type_params": true,
+  "project_dir": "/home/dev/rotimanis",
+  "exclude": [],
+  "log_path": "/home/dev/rotimanis/logs",
+  "source_freshness_run_project_hooks": true,
+  "log_level": "info",
+  "profiles_dir": ".",
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "require_ref_searches_node_package_before_root": false,
+  "target": "pg",
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "use_colors": true,
+  "version_check": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "log_format": "default",
+  "validate_macro_args": true,
+  "macro_debugging": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "cache_selected_only": false,
+  "use_fast_test_edges": false,
+  "which": "run",
+  "partial_parse": true,
+  "use_colors_file": true,
+  "log_format_file": "debug",
+  "print": true,
+  "require_sql_header_in_test_configs": false,
+  "state_modified_compare_more_unrendered_values": true
+ }
+}

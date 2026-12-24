@@ -1,0 +1,309 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:26:22.303395Z",
+  "invocation_id": "ce9a5499-366d-4672-84d3-035b0aa442ab",
+  "invocation_started_at": "2026-12-24T19:26:21.291738Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.018230Z",
+     "completed_at": "2026-12-24T19:26:22.027144Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.027711Z",
+     "completed_at": "2026-12-24T19:26:22.168690Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.15990924835205078,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": "OK",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers",
+   "compiled": true,
+   "compiled_code": "select customer_id, full_name as customer_name, city\nfrom \"warung\".\"main\".\"raw_customers\"",
+   "relation_name": "\"warung\".\"main\".\"stg_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.020466Z",
+     "completed_at": "2026-12-24T19:26:22.025564Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.026212Z",
+     "completed_at": "2026-12-24T19:26:22.170737Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.15639996528625488,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": "OK",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect\n    order_id,\n    outlet_code,\n    customer_id,\n    cast(ordered_at as date) as order_date,\n    status,\n    total as total_text\nfrom \"warung\".\"main\".\"raw_orders\"",
+   "relation_name": "\"warung\".\"main\".\"stg_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.012151Z",
+     "completed_at": "2026-12-24T19:26:22.022544Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.023348Z",
+     "completed_at": "2026-12-24T19:26:22.137319Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.17055630683898926,
+   "adapter_response": {},
+   "message": "Runtime Error in model bad_table (models/marts/bad_table.sql)\n  Catalog Error: Table with name \"analytics_old.legacy_orders\" does not exist because schema \"analytics_old\" does not exist.\n  \n  LINE 10:       select * from analytics_old.legacy_orders\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_table",
+   "compiled": true,
+   "compiled_code": "select * from analytics_old.legacy_orders",
+   "relation_name": "\"warung\".\"main\".\"bad_table\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.188680Z",
+     "completed_at": "2026-12-24T19:26:22.196715Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.202112Z",
+     "completed_at": "2026-12-24T19:26:22.240192Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.06934905052185059,
+   "adapter_response": {},
+   "message": "Runtime Error in model bad_ambig (models/marts/bad_ambig.sql)\n  Binder Error: Ambiguous reference to column name \"customer_id\" (use: 'o.customer_id' or 'c.customer_id')\n  \n  LINE 10:       select o.order_id, customer_id from \"warung\".\"main\".\"stg_orders\" o join \"warung...\n                                    ^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_ambig",
+   "compiled": true,
+   "compiled_code": "select o.order_id, customer_id from \"warung\".\"main\".\"stg_orders\" o join \"warung\".\"main\".\"stg_customers\" c on o.customer_id=c.customer_id",
+   "relation_name": "\"warung\".\"main\".\"bad_ambig\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.205577Z",
+     "completed_at": "2026-12-24T19:26:22.212588Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.214685Z",
+     "completed_at": "2026-12-24T19:26:22.252405Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.06792783737182617,
+   "adapter_response": {},
+   "message": "Runtime Error in model bad_group (models/marts/bad_group.sql)\n  Binder Error: column \"outlet_code\" must appear in the GROUP BY clause or must be part of an aggregate function.\n  Either add it to the GROUP BY list, or use ANY_VALUE(\"outlet_code\") if the exact value of \"outlet_code\" is not important.\n  \n  LINE 10:       select outlet_code, count(*) as n from \"warung\".\"main\".\"stg_orders...\n                        ^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_group",
+   "compiled": true,
+   "compiled_code": "select outlet_code, count(*) as n from \"warung\".\"main\".\"stg_orders\"",
+   "relation_name": "\"warung\".\"main\".\"bad_group\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.194001Z",
+     "completed_at": "2026-12-24T19:26:22.201503Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.207377Z",
+     "completed_at": "2026-12-24T19:26:22.257228Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.08298373222351074,
+   "adapter_response": {},
+   "message": "Runtime Error in model bad_func (models/marts/bad_func.sql)\n  Catalog Error: Scalar Function with name datediff_days does not exist!\n  Did you mean \"datediff\"?\n  \n  LINE 10:       select order_id/0 as x, datediff_days(order_date, current_date) as d from \"warung...\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_func",
+   "compiled": true,
+   "compiled_code": "select order_id/0 as x, datediff_days(order_date, current_date) as d from \"warung\".\"main\".\"stg_orders\"",
+   "relation_name": "\"warung\".\"main\".\"bad_func\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.191543Z",
+     "completed_at": "2026-12-24T19:26:22.196256Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.197909Z",
+     "completed_at": "2026-12-24T19:26:22.281773Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.09810233116149902,
+   "adapter_response": {
+    "_message": "OK 5",
+    "rows_affected": 5
+   },
+   "message": "OK 5",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_div",
+   "compiled": true,
+   "compiled_code": " select order_id, 100/(order_id-1001) as x from \"warung\".\"main\".\"stg_orders\"",
+   "relation_name": "\"warung\".\"main\".\"bad_div\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:22.271827Z",
+     "completed_at": "2026-12-24T19:26:22.274796Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:22.275361Z",
+     "completed_at": "2026-12-24T19:26:22.287764Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.022482872009277344,
+   "adapter_response": {},
+   "message": "Runtime Error in model bad_syntax (models/marts/bad_syntax.sql)\n  Binder Error: column \"status\" must appear in the GROUP BY clause or must be part of an aggregate function.\n  Either add it to the GROUP BY list, or use ANY_VALUE(\"status\") if the exact value of \"status\" is not important.\n  \n  LINE 11:      , status\n                  ^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.bad_syntax",
+   "compiled": true,
+   "compiled_code": "select order_id\n     , status\nfrom \"warung\".\"main\".\"stg_orders\"\nwhere status = 'paid'\ngroup by order_id,",
+   "relation_name": "\"warung\".\"main\".\"bad_syntax\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.39264369010925293,
+ "args": {
+  "log_file_max_bytes": 10485760,
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "snowflake_projects_otel": false,
+  "show_all_deprecations": false,
+  "source_freshness_run_project_hooks": true,
+  "cache_selected_only": false,
+  "which": "run",
+  "log_format_file": "debug",
+  "profiles_dir": ".",
+  "skip_nodes_if_on_run_start_fails": true,
+  "require_resource_names_without_spaces": true,
+  "select": [],
+  "allow_jinja_file_extensions": false,
+  "favor_state": false,
+  "write_json": true,
+  "version_check": true,
+  "enable_grouped_warn_error_parser_logs": false,
+  "builtin_macros_prefer_overrides": false,
+  "printer_width": 80,
+  "defer": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "require_generic_test_arguments_property": true,
+  "send_anonymous_usage_stats": false,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "partial_parse": true,
+  "populate_cache": true,
+  "upload_to_artifacts_ingest_api": false,
+  "require_nested_cumulative_type_params": true,
+  "project_dir": "/home/dev/rotimanis",
+  "log_format": "default",
+  "show_resource_report": false,
+  "hints_enabled": true,
+  "support_custom_ref_kwargs": false,
+  "print": true,
+  "maximum_seed_size_mib": 1,
+  "invocation_command": "dbt run --exclude fct_sales+ dim_customers+ --profiles-dir . --target duck",
+  "quiet": false,
+  "indirect_selection": "eager",
+  "partial_parse_file_diff": true,
+  "target": "duck",
+  "log_level_file": "debug",
+  "introspect": true,
+  "use_catalogs_v2": false,
+  "log_level": "info",
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "macro_debugging": false,
+  "require_corrected_analysis_fqns": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "require_all_warnings_handled_by_warn_error": true,
+  "use_colors_file": true,
+  "require_sql_header_in_test_configs": false,
+  "strict_mode": false,
+  "state_modified_compare_vars": false,
+  "validate_macro_args": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "require_unique_project_resource_names": false,
+  "static_parser": true,
+  "log_path": "/home/dev/rotimanis/logs",
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "require_ref_searches_node_package_before_root": false,
+  "state_modified_compare_more_unrendered_values": true,
+  "empty": false,
+  "use_fast_test_edges": false,
+  "exclude": [
+   "fct_sales+",
+   "dim_customers+"
+  ],
+  "vars": {},
+  "use_v2_parser": false,
+  "use_colors": true,
+  "latest_version_pointer_enabled_by_default": false
+ }
+}

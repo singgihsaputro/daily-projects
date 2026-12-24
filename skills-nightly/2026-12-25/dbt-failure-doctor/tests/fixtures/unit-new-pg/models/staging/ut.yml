@@ -1,0 +1,10 @@
+unit_tests:
+  - name: refunded_is_not_paid
+    model: stg_orders
+    given:
+      - input: ref("raw_orders")
+        rows:
+          - {order_id: 1, status: refunded}
+    expect:
+      rows:
+        - {order_id: 1, is_paid: true}

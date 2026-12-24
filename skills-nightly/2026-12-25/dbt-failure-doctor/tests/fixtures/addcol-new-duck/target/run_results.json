@@ -1,0 +1,121 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:30:03.243161Z",
+  "invocation_id": "9ea541e3-7053-4107-a451-876a979f4379",
+  "invocation_started_at": "2026-12-24T19:30:00.683384Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:30:03.125679Z",
+     "completed_at": "2026-12-24T19:30:03.136262Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:30:03.136884Z",
+     "completed_at": "2026-12-24T19:30:03.225007Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.10518503189086914,
+   "adapter_response": {},
+   "message": "Runtime Error in model inc_orders (models/marts/inc_orders.sql)\n  Binder Error: Referenced table \"t\" not found!\n  Candidate tables: \"stg_orders\"\n  \n  LINE 16: where order_date > (select max(t.order_date) from \"warung\".\"main\".\"inc_orders\" as t)\n                                          ^^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.inc_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect order_id, status, outlet_code, order_date\n\nfrom \"warung\".\"main\".\"stg_orders\"\n\nwhere order_date > (select max(t.order_date) from \"warung\".\"main\".\"inc_orders\" as t)\n",
+   "relation_name": "\"warung\".\"main\".\"inc_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.21428251266479492,
+ "args": {
+  "print": true,
+  "state_modified_compare_more_unrendered_values": true,
+  "log_level_file": "debug",
+  "use_colors_file": true,
+  "which": "run",
+  "require_generic_test_arguments_property": true,
+  "log_format": "default",
+  "source_freshness_run_project_hooks": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "log_format_file": "debug",
+  "macro_debugging": false,
+  "profiles_dir": ".",
+  "static_parser": true,
+  "use_v2_parser": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "vars": {
+   "extra": true
+  },
+  "require_ref_searches_node_package_before_root": false,
+  "use_catalogs_v2": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "hints_enabled": true,
+  "support_custom_ref_kwargs": false,
+  "printer_width": 80,
+  "require_unique_project_resource_names": false,
+  "maximum_seed_size_mib": 1,
+  "partial_parse": true,
+  "write_json": true,
+  "skip_nodes_if_on_run_start_fails": true,
+  "show_all_deprecations": false,
+  "require_sql_header_in_test_configs": false,
+  "exclude": [],
+  "populate_cache": true,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "require_resource_names_without_spaces": true,
+  "log_file_max_bytes": 10485760,
+  "version_check": true,
+  "enable_grouped_warn_error_parser_logs": false,
+  "favor_state": false,
+  "strict_mode": false,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "latest_version_pointer_enabled_by_default": false,
+  "allow_jinja_file_extensions": false,
+  "send_anonymous_usage_stats": false,
+  "use_colors": true,
+  "require_nested_cumulative_type_params": true,
+  "require_all_warnings_handled_by_warn_error": true,
+  "state_modified_compare_vars": false,
+  "select": [
+   "inc_orders"
+  ],
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "indirect_selection": "eager",
+  "invocation_command": "dbt run -s inc_orders --vars {extra: true} --profiles-dir . --target duck",
+  "introspect": true,
+  "require_corrected_analysis_fqns": false,
+  "log_level": "info",
+  "project_dir": "/home/dev/rotimanis",
+  "require_valid_schema_from_generate_schema_name": false,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "log_path": "/home/dev/rotimanis/logs",
+  "defer": false,
+  "snowflake_projects_otel": false,
+  "cache_selected_only": false,
+  "show_resource_report": false,
+  "target": "duck",
+  "empty": false,
+  "quiet": false,
+  "validate_macro_args": true,
+  "use_fast_test_edges": false,
+  "builtin_macros_prefer_overrides": false,
+  "partial_parse_file_diff": true,
+  "upload_to_artifacts_ingest_api": false
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:27:53.376872Z",
+  "invocation_id": "f46d907d-0265-4f01-a5a1-77a35da0faee",
+  "invocation_started_at": "2026-12-24T19:27:47.090707Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:27:53.126986Z",
+     "completed_at": "2026-12-24T19:27:53.163544Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:27:53.164585Z",
+     "completed_at": "2026-12-24T19:27:53.313607Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.20662593841552734,
+   "adapter_response": {},
+   "message": "Runtime Error in model stg_customers (models/staging/stg_customers.sql)\n  Catalog Error: Table with name raw_customers does not exist!\n  Did you mean \"information_schema.character_sets\"?\n  \n  LINE 4: from \"warung\".\"main\".\"raw_customers\"\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers",
+   "compiled": true,
+   "compiled_code": "select customer_id, full_name as customer_name, city\nfrom \"warung\".\"main\".\"raw_customers\"",
+   "relation_name": "\"warung\".\"main\".\"stg_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.6121742725372314,
+ "args": {
+  "use_catalogs_v2": false,
+  "log_format": "default",
+  "show_all_deprecations": false,
+  "require_all_warnings_handled_by_warn_error": true,
+  "printer_width": 80,
+  "write_json": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "log_file_max_bytes": 10485760,
+  "empty": false,
+  "log_level_file": "debug",
+  "state_modified_compare_vars": false,
+  "version_check": true,
+  "send_anonymous_usage_stats": false,
+  "macro_debugging": false,
+  "show_resource_report": false,
+  "strict_mode": false,
+  "allow_jinja_file_extensions": false,
+  "enable_grouped_warn_error_parser_logs": false,
+  "use_colors_file": true,
+  "print": true,
+  "invocation_command": "dbt run -s +stg_customers --profiles-dir . --target duck",
+  "log_path": "/home/dev/rotimanis/logs",
+  "log_level": "info",
+  "require_corrected_analysis_fqns": false,
+  "introspect": true,
+  "require_ref_searches_node_package_before_root": false,
+  "use_colors": true,
+  "latest_version_pointer_enabled_by_default": false,
+  "quiet": false,
+  "source_freshness_run_project_hooks": true,
+  "which": "run",
+  "populate_cache": true,
+  "snowflake_projects_otel": false,
+  "target": "duck",
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "use_v2_parser": false,
+  "validate_macro_args": true,
+  "require_sql_header_in_test_configs": false,
+  "defer": false,
+  "require_resource_names_without_spaces": true,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "require_nested_cumulative_type_params": true,
+  "exclude": [],
+  "upload_to_artifacts_ingest_api": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "builtin_macros_prefer_overrides": false,
+  "maximum_seed_size_mib": 1,
+  "state_modified_compare_more_unrendered_values": true,
+  "cache_selected_only": false,
+  "project_dir": "/home/dev/rotimanis",
+  "hints_enabled": true,
+  "select": [
+   "+stg_customers"
+  ],
+  "support_custom_ref_kwargs": false,
+  "profiles_dir": ".",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "skip_nodes_if_on_run_start_fails": true,
+  "require_valid_schema_from_generate_schema_name": false,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "partial_parse": true,
+  "favor_state": false,
+  "vars": {},
+  "require_generic_test_arguments_property": true,
+  "log_format_file": "debug",
+  "static_parser": true,
+  "indirect_selection": "eager",
+  "partial_parse_file_diff": true,
+  "require_unique_project_resource_names": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "use_fast_test_edges": false
+ }
+}

@@ -1,0 +1,6 @@
+[0m19:27:58  Running with dbt=1.12.8
+[0m19:27:59  Registered adapter: postgres=1.11.0
+[0m19:27:59  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:28:01  [[31mERROR[0m]: Encountered an error:
+Compilation Error in model x (models/marts/x.sql)
+  'None' has no attribute 'table'. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".

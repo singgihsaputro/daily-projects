@@ -1,0 +1,121 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:30:02.266606Z",
+  "invocation_id": "afae1469-9950-48a4-8080-e15977db3534",
+  "invocation_started_at": "2026-12-24T19:29:59.778285Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:30:02.172525Z",
+     "completed_at": "2026-12-24T19:30:02.183433Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:30:02.184068Z",
+     "completed_at": "2026-12-24T19:30:02.248167Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.08146929740905762,
+   "adapter_response": {},
+   "message": "Database Error in model inc_orders (models/marts/inc_orders.sql)\n  column t.order_date does not exist\n  LINE 19: where order_date > (select max(t.order_date) from \"postgres\"...\n                                          ^",
+   "failures": null,
+   "unique_id": "model.rotimanis.inc_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect order_id, status, outlet_code, order_date\n\nfrom \"postgres\".\"addcol_new\".\"stg_orders\"\n\nwhere order_date > (select max(t.order_date) from \"postgres\".\"addcol_new\".\"inc_orders\" as t)\n",
+   "relation_name": "\"postgres\".\"addcol_new\".\"inc_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.17418718338012695,
+ "args": {
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "require_all_warnings_handled_by_warn_error": true,
+  "log_level": "info",
+  "skip_nodes_if_on_run_start_fails": true,
+  "builtin_macros_prefer_overrides": false,
+  "require_valid_schema_from_generate_schema_name": false,
+  "require_ref_searches_node_package_before_root": false,
+  "use_colors_file": true,
+  "require_unique_project_resource_names": false,
+  "require_generic_test_arguments_property": true,
+  "cache_selected_only": false,
+  "allow_jinja_file_extensions": false,
+  "use_colors": true,
+  "favor_state": false,
+  "strict_mode": false,
+  "select": [
+   "inc_orders"
+  ],
+  "require_nested_cumulative_type_params": true,
+  "static_parser": true,
+  "introspect": true,
+  "use_fast_test_edges": false,
+  "log_format_file": "debug",
+  "use_v2_parser": false,
+  "support_custom_ref_kwargs": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "source_freshness_run_project_hooks": true,
+  "write_json": true,
+  "defer": false,
+  "state_modified_compare_more_unrendered_values": true,
+  "log_level_file": "debug",
+  "indirect_selection": "eager",
+  "empty": false,
+  "maximum_seed_size_mib": 1,
+  "exclude": [],
+  "latest_version_pointer_enabled_by_default": false,
+  "send_anonymous_usage_stats": false,
+  "require_corrected_analysis_fqns": false,
+  "require_sql_header_in_test_configs": false,
+  "hints_enabled": true,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "partial_parse_file_diff": true,
+  "state_modified_compare_vars": false,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "project_dir": "/home/dev/rotimanis",
+  "show_resource_report": false,
+  "invocation_command": "dbt run -s inc_orders --vars {extra: true} --profiles-dir . --target pg",
+  "printer_width": 80,
+  "partial_parse": true,
+  "macro_debugging": false,
+  "upload_to_artifacts_ingest_api": false,
+  "populate_cache": true,
+  "profiles_dir": ".",
+  "vars": {
+   "extra": true
+  },
+  "require_resource_names_without_spaces": true,
+  "print": true,
+  "log_format": "default",
+  "use_catalogs_v2": false,
+  "version_check": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "show_all_deprecations": false,
+  "log_file_max_bytes": 10485760,
+  "quiet": false,
+  "enable_grouped_warn_error_parser_logs": false,
+  "validate_macro_args": true,
+  "snowflake_projects_otel": false,
+  "which": "run",
+  "target": "pg"
+ }
+}

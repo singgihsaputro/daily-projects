@@ -1,0 +1,61 @@
+
+
+============================== 19:36:25.529576 | 4e281e15-08b5-4124-bc01-b5d86507a942 ==============================
+[0m19:36:25.529576 [info ] [MainThread]: Running with dbt=1.12.8
+[0m19:36:25.694499 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m19:36:25.741415 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:36:26.834993 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'stg_orders' in
+package 'rotimanis' (models/staging/schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+[0m19:36:27.136379 [info ] [MainThread]: Found 7 models, 2 seeds, 6 data tests, 1 exposure, 480 macros
+[0m19:36:27.138276 [info ] [MainThread]: 
+[0m19:36:27.138707 [info ] [MainThread]: Concurrency: 4 threads (target='pg')
+[0m19:36:27.139010 [info ] [MainThread]: 
+[0m19:36:27.242652 [info ] [Thread-1 (]: 1 of 7 START sql view model later_new.stg_customers ............................ [RUN]
+[0m19:36:27.243415 [info ] [Thread-2 (]: 2 of 7 START sql view model later_new.stg_orders ............................... [RUN]
+[0m19:36:27.327716 [error] [Thread-1 (]: 1 of 7 ERROR creating sql view model later_new.stg_customers ................... [[31mERROR[0m in 0.08s]
+[0m19:36:27.330434 [error] [Thread-2 (]: 2 of 7 ERROR creating sql view model later_new.stg_orders ...................... [[31mERROR[0m in 0.09s]
+[0m19:36:27.336088 [info ] [Thread-4 (]: 3 of 7 SKIP relation later_new.dim_customers ................................... [[33mSKIP[0m]
+[0m19:36:27.336620 [info ] [Thread-3 (]: 4 of 7 SKIP relation later_new.fct_sales ....................................... [[33mSKIP[0m]
+[0m19:36:27.339392 [info ] [Thread-2 (]: 5 of 7 SKIP relation later_new.rpt_loyal ....................................... [[33mSKIP[0m]
+[0m19:36:27.340969 [info ] [Thread-1 (]: 6 of 7 SKIP relation later_new.rpt_outlet_daily ................................ [[33mSKIP[0m]
+[0m19:36:27.343038 [info ] [Thread-3 (]: 7 of 7 SKIP relation later_new.rpt_monthly ..................................... [[33mSKIP[0m]
+[0m19:36:27.354669 [info ] [MainThread]: 
+[0m19:36:27.354997 [info ] [MainThread]: Finished running 5 table models, 2 view models in 0 hours 0 minutes and 0.22 seconds (0.22s).
+[0m19:36:27.390252 [info ] [MainThread]: 
+[0m19:36:27.390634 [info ] [MainThread]: [31mCompleted with 2 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:36:27.390950 [info ] [MainThread]: 
+[0m19:36:27.391425 [error] [MainThread]: [[31mERROR[0m]: in model stg_customers (models/staging/stg_customers.sql)
+[0m19:36:27.391797 [error] [MainThread]:   Database Error in model stg_customers (models/staging/stg_customers.sql)
+  relation "later_new.raw_customers" does not exist
+  LINE 8: from "postgres"."later_new"."raw_customers"
+               ^
+  compiled code at target/run/rotimanis/models/staging/stg_customers.sql
+[0m19:36:27.392092 [info ] [MainThread]: 
+[0m19:36:27.392460 [info ] [MainThread]:   compiled code at target/compiled/rotimanis/models/staging/stg_customers.sql
+[0m19:36:27.392781 [info ] [MainThread]: 
+[0m19:36:27.393097 [error] [MainThread]: [[31mERROR[0m]: in model stg_orders (models/staging/stg_orders.sql)
+[0m19:36:27.393482 [error] [MainThread]:   Database Error in model stg_orders (models/staging/stg_orders.sql)
+  relation "later_new.raw_orders" does not exist
+  LINE 16: from "postgres"."later_new"."raw_orders"
+                ^
+  compiled code at target/run/rotimanis/models/staging/stg_orders.sql
+[0m19:36:27.393851 [info ] [MainThread]: 
+[0m19:36:27.394418 [info ] [MainThread]:   compiled code at target/compiled/rotimanis/models/staging/stg_orders.sql
+[0m19:36:27.394847 [info ] [MainThread]: 
+[0m19:36:27.395439 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=2 SKIP=5 NO-OP=0 REUSED=0 TOTAL=7
+[0m19:36:27.396052 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+============================== 19:36:28.875061 | 0b5cb0ee-176b-4f82-9dad-2a507f67ca82 ==============================
+[0m19:36:28.875061 [info ] [MainThread]: Running with dbt=1.12.8
+[0m19:36:29.040253 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m19:36:29.439599 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.rotimanis.dim_customers' (models/marts/dim_customers.sql) depends on a node named 'stg_customer' which was not found

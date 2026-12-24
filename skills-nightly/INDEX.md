@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-25
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [dbt-failure-doctor](2026-12-25/dbt-failure-doctor/) | Why a dbt run, build, test, seed or source freshness check failed, from the target folder, logs/dbt.log or a CI log: errors, failed tests and skips grouped by cause, the line in the model instead of the compiled SQL, and the models and exposures that wait for each fix; missing columns with the closest name, parents not rebuilt or never built, a new column in an incremental filter behind "aggregate functions are not allowed in WHERE", duplicate merge keys, casts, contracts, unit tests, generic tests with what the count means, ref and source not found, YAML, Jinja, env vars, vars, packages, profiles, logins, grants, timeouts, and selections that match nothing but exit 0; notices a run_results.json left from an earlier run; gives the rerun command and says when `dbt retry` will fail again; exit code 1 for problems | dbt Failure Doctor: Fix Failed Runs, Tests and Skips ($1, pending review) |
+
+Rejected ideas: a subtitle timing fixer (eight or more listings, two free), a stock count reconciliation (eight listings), a PostgreSQL restore error helper (three listings, $5-$19), a check for CSV files damaged by Excel (one search timed out and a narrower one found nothing; kept for later), a LeakCanary or heap dump analyzer (still nothing on Agensi; kept for later) and the open TLA+ and zero-cost growth requests. Agensi has about ten dbt listings, all for auditing, modelling or test design ($1-$19); none explains a failed run. Data after a DevOps night. The fixtures are real output of dbt 1.5 and 1.12 on Postgres 16 and DuckDB for a made-up bakery (rotimanis), with manifest.json cut down to the fields the script reads. The `dbt retry` and `on_schema_change` warnings were confirmed on real runs. Snowflake, BigQuery, Databricks and Redshift messages are matched from their known wording. dbt v2 could not be installed here (its download host is blocked), so its console log is refused with a clear message.
+
 ## 2026-12-24
 
 | Skill | Catches | Agensi |

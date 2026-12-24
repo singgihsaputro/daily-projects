@@ -1,0 +1,509 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:29:54.304394Z",
+  "invocation_id": "a5caea25-02a7-4748-8213-d4d9f172a3ce",
+  "invocation_started_at": "2026-12-24T19:29:48.913061Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.405846Z",
+     "completed_at": "2026-12-24T19:29:53.405850Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.406217Z",
+     "completed_at": "2026-12-24T19:29:53.600585Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.19608402252197266,
+   "adapter_response": {
+    "_message": "INSERT 3",
+    "code": "INSERT",
+    "rows_affected": 3
+   },
+   "message": "INSERT 3",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_customers",
+   "compiled": null,
+   "compiled_code": null,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.409535Z",
+     "completed_at": "2026-12-24T19:29:53.409539Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.409829Z",
+     "completed_at": "2026-12-24T19:29:53.597806Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.18979740142822266,
+   "adapter_response": {
+    "_message": "INSERT 4",
+    "code": "INSERT",
+    "rows_affected": 4
+   },
+   "message": "INSERT 4",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_orders",
+   "compiled": null,
+   "compiled_code": null,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.617645Z",
+     "completed_at": "2026-12-24T19:29:53.631052Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.639386Z",
+     "completed_at": "2026-12-24T19:29:53.797911Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.1909010410308838,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": "OK",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers",
+   "compiled": true,
+   "compiled_code": "select customer_id, full_name as customer_name, city\nfrom \"warung\".\"main\".\"raw_customers\"",
+   "relation_name": "\"warung\".\"main\".\"stg_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.625586Z",
+     "completed_at": "2026-12-24T19:29:53.712408Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.713182Z",
+     "completed_at": "2026-12-24T19:29:53.851208Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.24694418907165527,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": "OK",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders",
+   "compiled": true,
+   "compiled_code": "\n\nselect\n    order_id,\n    outlet_code,\n    customer_id,\n    cast(ordered_at as date) as order_date,\n    status,\n    total as total_text\nfrom \"warung\".\"main\".\"raw_orders\"",
+   "relation_name": "\"warung\".\"main\".\"stg_orders\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.811119Z",
+     "completed_at": "2026-12-24T19:29:53.825636Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.826057Z",
+     "completed_at": "2026-12-24T19:29:53.892128Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.09730291366577148,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.not_null_stg_customers_customer_id.e2cfb1f9aa",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\n\n\nselect customer_id\nfrom \"warung\".\"main\".\"stg_customers\"\nwhere customer_id is null\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.851710Z",
+     "completed_at": "2026-12-24T19:29:53.876388Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.876759Z",
+     "completed_at": "2026-12-24T19:29:53.966385Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.13163495063781738,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.unique_stg_customers_customer_id.c7614daada",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\nselect\n    customer_id as unique_field,\n    count(*) as n_records\n\nfrom \"warung\".\"main\".\"stg_customers\"\nwhere customer_id is not null\ngroup by customer_id\nhaving count(*) > 1\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.940815Z",
+     "completed_at": "2026-12-24T19:29:53.967581Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.971986Z",
+     "completed_at": "2026-12-24T19:29:53.999880Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.10394763946533203,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.not_null_stg_orders_order_id.81cfe2fe64",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\n\n\nselect order_id\nfrom \"warung\".\"main\".\"stg_orders\"\nwhere order_id is null\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.893219Z",
+     "completed_at": "2026-12-24T19:29:53.940252Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.955514Z",
+     "completed_at": "2026-12-24T19:29:54.003798Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.12058115005493164,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.accepted_values_stg_orders_status__paid__refunded__cancelled.9171e0795a",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\nwith all_values as (\n\n    select\n        status as value_field,\n        count(*) as n_records\n\n    from \"warung\".\"main\".\"stg_orders\"\n    group by status\n\n)\n\nselect *\nfrom all_values\nwhere value_field not in (\n    'paid','refunded','cancelled'\n)\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.910060Z",
+     "completed_at": "2026-12-24T19:29:53.951689Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:53.952500Z",
+     "completed_at": "2026-12-24T19:29:54.008546Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.10924839973449707,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.relationships_stg_orders_customer_id__customer_id__ref_stg_customers_.430bf21500",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\nwith child as (\n    select customer_id as from_field\n    from \"warung\".\"main\".\"stg_orders\"\n    where customer_id is not null\n),\n\nparent as (\n    select customer_id as to_field\n    from \"warung\".\"main\".\"stg_customers\"\n)\n\nselect\n    from_field\n\nfrom child\nleft join parent\n    on child.from_field = parent.to_field\n\nwhere parent.to_field is null\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:53.983682Z",
+     "completed_at": "2026-12-24T19:29:54.007389Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:54.011510Z",
+     "completed_at": "2026-12-24T19:29:54.028329Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.04694771766662598,
+   "adapter_response": {
+    "_message": "OK"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.unique_stg_orders_order_id.e3b841c71a",
+   "compiled": true,
+   "compiled_code": "\n    \n    \n\nselect\n    order_id as unique_field,\n    count(*) as n_records\n\nfrom \"warung\".\"main\".\"stg_orders\"\nwhere order_id is not null\ngroup by order_id\nhaving count(*) > 1\n\n\n",
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:54.054421Z",
+     "completed_at": "2026-12-24T19:29:54.071487Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:54.071981Z",
+     "completed_at": "2026-12-24T19:29:54.183132Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.1329805850982666,
+   "adapter_response": {},
+   "message": "Runtime Error in model fct_sales (models/marts/fct_sales.sql)\n  Conversion Error: Could not convert string \"n/a\" to DECIMAL(18,3) when casting from source column total_text\n  \n  LINE 22:     sum(case when status = 'paid' then cast(total_text as numeric) end) as paid_total,\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "failures": null,
+   "unique_id": "model.rotimanis.fct_sales",
+   "compiled": true,
+   "compiled_code": "\n\nwith orders as (\n\n    select * from \"warung\".\"main\".\"stg_orders\"\n\n)\n\nselect\n    order_date,\n    outlet_code,\n    \n    sum(case when status = 'paid' then cast(total_text as numeric) end) as paid_total,\n    \n    sum(case when status = 'refunded' then cast(total_text as numeric) end) as refunded_total,\n    \n    count(*) as order_count\nfrom orders\ngroup by 1, 2",
+   "relation_name": "\"warung\".\"main\".\"fct_sales\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "skipped",
+   "timing": [],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0,
+   "adapter_response": {},
+   "message": null,
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_outlet_daily",
+   "compiled": false,
+   "compiled_code": null,
+   "relation_name": "\"warung\".\"main\".\"rpt_outlet_daily\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "skipped",
+   "timing": [],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0,
+   "adapter_response": {},
+   "message": null,
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_monthly",
+   "compiled": false,
+   "compiled_code": null,
+   "relation_name": "\"warung\".\"main\".\"rpt_monthly\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:54.037916Z",
+     "completed_at": "2026-12-24T19:29:54.044331Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:54.044836Z",
+     "completed_at": "2026-12-24T19:29:54.232904Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.19654107093811035,
+   "adapter_response": {
+    "_message": "OK 3",
+    "rows_affected": 3
+   },
+   "message": "OK 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.dim_customers",
+   "compiled": true,
+   "compiled_code": "select\n    c.customer_id,\n    c.customer_name,\n    c.city,\n    min(o.order_date) as first_order_date\nfrom \"warung\".\"main\".\"stg_customers\" as c\nleft join \"warung\".\"main\".\"stg_orders\" as o on o.customer_id = c.customer_id\ngroup by 1, 2, 3",
+   "relation_name": "\"warung\".\"main\".\"dim_customers\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:29:54.241458Z",
+     "completed_at": "2026-12-24T19:29:54.247487Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:29:54.247901Z",
+     "completed_at": "2026-12-24T19:29:54.284629Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.04458951950073242,
+   "adapter_response": {
+    "_message": "OK 3",
+    "rows_affected": 3
+   },
+   "message": "OK 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_loyal",
+   "compiled": true,
+   "compiled_code": "select customer_id, customer_name from \"warung\".\"main\".\"dim_customers\" where first_order_date < current_date",
+   "relation_name": "\"warung\".\"main\".\"rpt_loyal\"",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "skipped",
+   "timing": [],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0,
+   "adapter_response": {},
+   "message": null,
+   "failures": null,
+   "unique_id": "exposure.rotimanis.owner_dashboard",
+   "compiled": null,
+   "compiled_code": null,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 1.091961145401001,
+ "args": {
+  "static_parser": true,
+  "vars": {},
+  "maximum_seed_size_mib": 1,
+  "quiet": false,
+  "strict_mode": false,
+  "include_saved_query": false,
+  "invocation_command": "dbt build --profiles-dir . --target duck",
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "export_saved_queries": false,
+  "use_colors": true,
+  "snowflake_projects_otel": false,
+  "require_resource_names_without_spaces": true,
+  "log_format": "default",
+  "use_colors_file": true,
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "partial_parse_file_diff": true,
+  "require_valid_schema_from_generate_schema_name": false,
+  "defer": false,
+  "require_generic_test_arguments_property": true,
+  "indirect_selection": "eager",
+  "use_v2_parser": false,
+  "support_custom_ref_kwargs": false,
+  "validate_macro_args": true,
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "require_all_warnings_handled_by_warn_error": true,
+  "require_ref_searches_node_package_before_root": false,
+  "require_unique_project_resource_names": false,
+  "partial_parse": true,
+  "show": false,
+  "require_sql_header_in_test_configs": false,
+  "use_fast_test_edges": false,
+  "source_freshness_run_project_hooks": true,
+  "latest_version_pointer_enabled_by_default": false,
+  "log_level_file": "debug",
+  "builtin_macros_prefer_overrides": false,
+  "log_level": "info",
+  "require_corrected_analysis_fqns": false,
+  "skip_nodes_if_on_run_start_fails": true,
+  "require_nested_cumulative_type_params": true,
+  "which": "build",
+  "cache_selected_only": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "v2_parser": "dbt-core-experimental-parser parse",
+  "show_resource_report": false,
+  "introspect": true,
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "macro_debugging": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "favor_state": false,
+  "hints_enabled": true,
+  "printer_width": 80,
+  "send_anonymous_usage_stats": false,
+  "enable_grouped_warn_error_parser_logs": false,
+  "exclude_resource_types": [],
+  "profiles_dir": ".",
+  "resource_types": [],
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "use_catalogs_v2": false,
+  "state_modified_compare_more_unrendered_values": true,
+  "populate_cache": true,
+  "project_dir": "/home/dev/rotimanis",
+  "select": [],
+  "show_all_deprecations": false,
+  "version_check": true,
+  "allow_jinja_file_extensions": false,
+  "exclude": [],
+  "write_json": true,
+  "log_format_file": "debug",
+  "upload_to_artifacts_ingest_api": false,
+  "print": true,
+  "log_file_max_bytes": 10485760,
+  "target": "duck",
+  "state_modified_compare_vars": false,
+  "empty": false
+ }
+}

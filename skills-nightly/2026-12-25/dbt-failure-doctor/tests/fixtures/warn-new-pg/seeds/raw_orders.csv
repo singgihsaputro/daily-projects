@@ -1,0 +1,6 @@
+order_id,outlet_code,customer_id,ordered_at,status,total
+1001,BDG,1,2026-12-01,paid,85000
+1002,BDG,2,2026-12-01,paid,42000
+1003,JKT,3,2026-12-02,refunded,56000
+1003,JKT,3,2026-12-02,refunded,56000
+1004,SBY,9,2026-12-03,menunggu,10

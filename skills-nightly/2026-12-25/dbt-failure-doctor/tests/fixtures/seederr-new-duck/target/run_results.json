@@ -1,0 +1,148 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.8",
+  "generated_at": "2026-12-24T19:27:54.122420Z",
+  "invocation_id": "408c0ca8-b531-4d07-9ec0-3ea60e73fca1",
+  "invocation_started_at": "2026-12-24T19:27:47.149180Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "error",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:27:53.673877Z",
+     "completed_at": "2026-12-24T19:27:53.673883Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:27:53.674501Z",
+     "completed_at": "2026-12-24T19:27:54.043848Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.3899106979370117,
+   "adapter_response": {},
+   "message": "Runtime Error in seed raw_orders (seeds/raw_orders.csv)\n  Conversion Error: CSV Error on Line: 6\n  Original Line: 1004,SBY,9,2026-12-03,menunggu,n/a\n  Error when converting column \"total\". Could not convert string \"n/a\" to 'INTEGER'\n  \n  Column total is being converted as type INTEGER\n  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.\n  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')\n  \n    file = /home/dev/rotimanis/seeds/raw_orders.csv\n    delimiter = , (Set By User)\n    quote = (empty) (Auto-Detected)\n    escape = (empty) (Auto-Detected)\n    new_line = \\n (Auto-Detected)\n    header = true (Set By User)\n    skip_rows = 0 (Auto-Detected)\n    comment = (empty) (Auto-Detected)\n    strict_mode = true (Auto-Detected)\n    date_format =  (Auto-Detected)\n    timestamp_format =  (Auto-Detected)\n    null_padding = 0\n    sample_size = 20480\n    ignore_errors = false\n    all_varchar = 0\n  The Column types set by the user do not match the ones found by the sniffer. \n  Column at position: 0 Set type: INTEGER Sniffed type: BIGINT\n  Column at position: 2 Set type: INTEGER Sniffed type: BIGINT\n  Column at position: 5 Set type: INTEGER Sniffed type: VARCHAR\n  \n  ",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_orders",
+   "compiled": null,
+   "compiled_code": null,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:27:53.684012Z",
+     "completed_at": "2026-12-24T19:27:53.684019Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:27:53.684680Z",
+     "completed_at": "2026-12-24T19:27:54.091221Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.4348282814025879,
+   "adapter_response": {
+    "_message": "INSERT 3",
+    "code": "INSERT",
+    "rows_affected": 3
+   },
+   "message": "INSERT 3",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_customers",
+   "compiled": null,
+   "compiled_code": null,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 0.7805771827697754,
+ "args": {
+  "require_yaml_configuration_for_mf_time_spines": true,
+  "populate_cache": true,
+  "upload_to_artifacts_ingest_api": false,
+  "static_parser": true,
+  "target": "duck",
+  "which": "seed",
+  "defer": false,
+  "favor_state": false,
+  "require_batched_execution_for_custom_microbatch_strategy": true,
+  "log_level_file": "debug",
+  "require_nested_cumulative_type_params": true,
+  "require_resource_names_without_spaces": true,
+  "vars": {},
+  "introspect": true,
+  "require_source_and_semantic_model_names_without_spaces": false,
+  "support_custom_ref_kwargs": false,
+  "macro_debugging": false,
+  "quiet": false,
+  "allow_jinja_file_extensions": false,
+  "log_level": "info",
+  "require_generic_test_arguments_property": true,
+  "write_json": true,
+  "state_modified_compare_vars": false,
+  "invocation_command": "dbt seed --profiles-dir . --target duck",
+  "sqlparse": {
+   "MAX_GROUPING_DEPTH": null,
+   "MAX_GROUPING_TOKENS": null
+  },
+  "use_fast_test_edges": false,
+  "strict_mode": false,
+  "indirect_selection": "eager",
+  "require_valid_schema_from_generate_schema_name": false,
+  "require_explicit_package_overrides_for_builtin_materializations": true,
+  "use_v2_parser": false,
+  "exclude": [],
+  "log_file_max_bytes": 10485760,
+  "require_ref_searches_node_package_before_root": false,
+  "cache_selected_only": false,
+  "require_all_warnings_handled_by_warn_error": true,
+  "show_resource_report": false,
+  "profiles_dir": ".",
+  "builtin_macros_prefer_overrides": false,
+  "use_colors": true,
+  "log_format": "default",
+  "validate_macro_args": true,
+  "partial_parse_file_diff": true,
+  "log_path": "/home/dev/rotimanis/logs",
+  "warn_error_options": {
+   "error": [],
+   "warn": [],
+   "silence": []
+  },
+  "empty": false,
+  "use_catalogs_v2": false,
+  "latest_version_pointer_enabled_by_default": false,
+  "use_colors_file": true,
+  "send_anonymous_usage_stats": false,
+  "require_unique_project_resource_names": false,
+  "require_corrected_analysis_fqns": false,
+  "source_freshness_run_project_hooks": true,
+  "log_format_file": "debug",
+  "print": true,
+  "snowflake_projects_otel": false,
+  "show": false,
+  "state_modified_compare_more_unrendered_values": true,
+  "partial_parse": true,
+  "require_sql_header_in_test_configs": false,
+  "printer_width": 80,
+  "hints_enabled": true,
+  "version_check": true,
+  "enable_grouped_warn_error_parser_logs": false,
+  "project_dir": "/home/dev/rotimanis",
+  "select": [],
+  "skip_nodes_if_on_run_start_fails": true,
+  "maximum_seed_size_mib": 1,
+  "show_all_deprecations": false,
+  "v2_parser": "dbt-core-experimental-parser parse"
+ }
+}

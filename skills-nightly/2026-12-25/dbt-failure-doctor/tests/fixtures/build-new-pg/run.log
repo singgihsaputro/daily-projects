@@ -1,0 +1,66 @@
+[0m19:25:19  Running with dbt=1.12.8
+[0m19:25:19  Registered adapter: postgres=1.11.0
+[0m19:25:19  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:25:21  [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'stg_orders' in
+package 'rotimanis' (models/staging/schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+[0m19:25:21  Found 7 models, 2 seeds, 6 data tests, 1 exposure, 480 macros
+[0m19:25:21  
+[0m19:25:21  Concurrency: 4 threads (target='pg')
+[0m19:25:21  
+[0m19:25:21  1 of 16 START seed file analytics.raw_customers ................................ [RUN]
+[0m19:25:21  2 of 16 START seed file analytics.raw_orders ................................... [RUN]
+[0m19:25:21  2 of 16 OK loaded seed file analytics.raw_orders ............................... [[32mINSERT 5[0m in 0.11s]
+[0m19:25:21  1 of 16 OK loaded seed file analytics.raw_customers ............................ [[32mINSERT 3[0m in 0.12s]
+[0m19:25:21  3 of 16 START sql view model analytics.stg_customers ........................... [RUN]
+[0m19:25:21  4 of 16 START sql view model analytics.stg_orders .............................. [RUN]
+[0m19:25:21  3 of 16 OK created sql view model analytics.stg_customers ...................... [[32mCREATE VIEW[0m in 0.12s]
+[0m19:25:21  4 of 16 OK created sql view model analytics.stg_orders ......................... [[32mCREATE VIEW[0m in 0.12s]
+[0m19:25:21  5 of 16 START test not_null_stg_customers_customer_id .......................... [RUN]
+[0m19:25:21  6 of 16 START test unique_stg_customers_customer_id ............................ [RUN]
+[0m19:25:21  7 of 16 START test accepted_values_stg_orders_status__paid__refunded__cancelled  [RUN]
+[0m19:25:21  8 of 16 START test not_null_stg_orders_order_id ................................ [RUN]
+[0m19:25:22  5 of 16 PASS not_null_stg_customers_customer_id ................................ [[32mPASS[0m in 0.09s]
+[0m19:25:22  6 of 16 PASS unique_stg_customers_customer_id .................................. [[32mPASS[0m in 0.09s]
+[0m19:25:22  9 of 16 START test relationships_stg_orders_customer_id__customer_id__ref_stg_customers_  [RUN]
+[0m19:25:22  8 of 16 PASS not_null_stg_orders_order_id ...................................... [[32mPASS[0m in 0.07s]
+[0m19:25:22  7 of 16 FAIL 1 accepted_values_stg_orders_status__paid__refunded__cancelled .... [[31mFAIL 1[0m in 0.08s]
+[0m19:25:22  10 of 16 START test unique_stg_orders_order_id ................................. [RUN]
+[0m19:25:22  9 of 16 FAIL 1 relationships_stg_orders_customer_id__customer_id__ref_stg_customers_  [[31mFAIL 1[0m in 0.05s]
+[0m19:25:22  10 of 16 FAIL 1 unique_stg_orders_order_id ..................................... [[31mFAIL 1[0m in 0.03s]
+[0m19:25:22  11 of 16 SKIP relation analytics.dim_customers ................................. [[33mSKIP[0m]
+[0m19:25:22  12 of 16 SKIP relation analytics.fct_sales ..................................... [[33mSKIP[0m]
+[0m19:25:22  13 of 16 SKIP relation analytics.rpt_loyal ..................................... [[33mSKIP[0m]
+[0m19:25:22  14 of 16 SKIP relation analytics.rpt_outlet_daily .............................. [[33mSKIP[0m]
+[0m19:25:22  15 of 16 SKIP relation analytics.rpt_monthly ................................... [[33mSKIP[0m]
+[0m19:25:22  16 of 16 SKIP exposure owner_dashboard ......................................... [[33mSKIP[0m]
+[0m19:25:22  
+[0m19:25:22  Finished running 1 exposure, 2 seeds, 5 table models, 6 data tests, 2 view models in 0 hours 0 minutes and 0.55 seconds (0.55s).
+[0m19:25:22  
+[0m19:25:22  [31mCompleted with 3 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:25:22  
+[0m19:25:22  [[31mERROR[0m]: in test accepted_values_stg_orders_status__paid__refunded__cancelled (models/staging/schema.yml)
+[0m19:25:22    Got 1 result, configured to fail if != 0
+[0m19:25:22  
+[0m19:25:22    compiled code at target/compiled/rotimanis/models/staging/schema.yml/accepted_values_stg_orders_status__paid__refunded__cancelled.sql
+[0m19:25:22  
+[0m19:25:22  [[31mERROR[0m]: in test relationships_stg_orders_customer_id__customer_id__ref_stg_customers_ (models/staging/schema.yml)
+[0m19:25:22    Got 1 result, configured to fail if != 0
+[0m19:25:22  
+[0m19:25:22    compiled code at target/compiled/rotimanis/models/staging/schema.yml/relationships_stg_orders_96411fe0c89b49c3f4da955dfd358ba0.sql
+[0m19:25:22  
+[0m19:25:22  [[31mERROR[0m]: in test unique_stg_orders_order_id (models/staging/schema.yml)
+[0m19:25:22    Got 1 result, configured to fail if != 0
+[0m19:25:22  
+[0m19:25:22    compiled code at target/compiled/rotimanis/models/staging/schema.yml/unique_stg_orders_order_id.sql
+[0m19:25:22  
+[0m19:25:22  Done. PASS=7 WARN=0 ERROR=3 SKIP=6 NO-OP=0 REUSED=0 TOTAL=16
+[0m19:25:22  [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.

@@ -1,0 +1,26 @@
+[0m19:30:22  Running with dbt=1.12.8
+[0m19:30:22  Registered adapter: postgres=1.11.0
+[0m19:30:22  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:30:24  [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'stg_orders' in
+package 'rotimanis' (models/staging/schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+[0m19:30:25  Found 7 models, 2 seeds, 6 data tests, 1 exposure, 480 macros
+[0m19:30:25  
+[0m19:30:25  Concurrency: 4 threads (target='pg')
+[0m19:30:25  
+[0m19:30:25  
+[0m19:30:25  Finished running  in 0 hours 0 minutes and 0.03 seconds (0.03s).
+[0m19:30:25  [[31mERROR[0m]: Encountered an error:
+Database Error
+  connection to server at "127.0.0.1", port 5999 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+[0m19:30:25  [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.

@@ -1,0 +1,8 @@
+[0m19:27:37  Running with dbt=1.12.8
+[0m19:27:37  Registered adapter: postgres=1.11.0
+[0m19:27:38  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:27:41  [[31mERROR[0m]: Encountered an error:
+Compilation Error in model x (models/marts/x.sql)
+  Unexpected end of template. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+    line 1
+      select 1 {% if true %} as a

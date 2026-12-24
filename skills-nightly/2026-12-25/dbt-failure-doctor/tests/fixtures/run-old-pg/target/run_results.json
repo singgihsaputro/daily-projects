@@ -1,0 +1,195 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v4.json",
+  "dbt_version": "1.5.12",
+  "generated_at": "2026-12-24T19:26:04.597411Z",
+  "invocation_id": "6a775c52-32db-48ab-8123-03d0c30edf00",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:04.277544Z",
+     "completed_at": "2026-12-24T19:26:04.286578Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:04.303147Z",
+     "completed_at": "2026-12-24T19:26:04.405818Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.13140296936035156,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:04.269584Z",
+     "completed_at": "2026-12-24T19:26:04.280432Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:04.281407Z",
+     "completed_at": "2026-12-24T19:26:04.409428Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.144195556640625,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers"
+  },
+  {
+   "status": "error",
+   "timing": [],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.06133270263671875,
+   "adapter_response": {},
+   "message": "Database Error in model dim_customers (models/marts/dim_customers.sql)\n  column o.ordered_date does not exist\n  LINE 16:     min(o.ordered_date) as first_order_date\n                   ^\n  HINT:  Perhaps you meant to reference the column \"o.order_date\".\n  compiled Code at target/run/rotimanis/models/marts/dim_customers.sql",
+   "failures": null,
+   "unique_id": "model.rotimanis.dim_customers"
+  },
+  {
+   "status": "skipped",
+   "timing": [],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.0,
+   "adapter_response": {},
+   "message": null,
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_loyal"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:04.419398Z",
+     "completed_at": "2026-12-24T19:26:04.436936Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:04.448619Z",
+     "completed_at": "2026-12-24T19:26:04.495573Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.07981252670288086,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.fct_sales"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:04.500876Z",
+     "completed_at": "2026-12-24T19:26:04.503460Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:04.504166Z",
+     "completed_at": "2026-12-24T19:26:04.536721Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.03784990310668945,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_outlet_daily"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:26:04.543220Z",
+     "completed_at": "2026-12-24T19:26:04.546505Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:26:04.547666Z",
+     "completed_at": "2026-12-24T19:26:04.581604Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.04092264175415039,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": "SELECT 1",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_monthly"
+  }
+ ],
+ "elapsed_time": 0.39289164543151855,
+ "args": {
+  "log_format_file": "debug",
+  "macro_debugging": false,
+  "log_level": "info",
+  "introspect": true,
+  "send_anonymous_usage_stats": false,
+  "enable_legacy_logger": false,
+  "log_path": "/home/dev/rotimanis/logs",
+  "log_format": "default",
+  "static_parser": true,
+  "defer": false,
+  "vars": {},
+  "target": "pg",
+  "which": "run",
+  "use_colors_file": true,
+  "select": [],
+  "project_dir": "/home/dev/rotimanis",
+  "partial_parse": true,
+  "cache_selected_only": false,
+  "indirect_selection": "eager",
+  "warn_error_options": {
+   "include": [],
+   "exclude": []
+  },
+  "profiles_dir": ".",
+  "exclude": [],
+  "print": true,
+  "write_json": true,
+  "log_level_file": "debug",
+  "strict_mode": false,
+  "quiet": false,
+  "use_colors": true,
+  "version_check": true,
+  "populate_cache": true,
+  "log_file_max_bytes": 10485760,
+  "favor_state": false,
+  "printer_width": 80
+ }
+}

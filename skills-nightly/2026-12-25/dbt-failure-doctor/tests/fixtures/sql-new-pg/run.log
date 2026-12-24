@@ -1,0 +1,81 @@
+[0m19:26:18  Running with dbt=1.12.8
+[0m19:26:18  Registered adapter: postgres=1.11.0
+[0m19:26:19  Found 13 models, 2 seeds, 6 data tests, 1 exposure, 480 macros
+[0m19:26:19  
+[0m19:26:19  Concurrency: 4 threads (target='pg')
+[0m19:26:19  
+[0m19:26:19  1 of 8 START sql table model analytics.bad_table ............................... [RUN]
+[0m19:26:19  2 of 8 START sql view model analytics.stg_customers ............................ [RUN]
+[0m19:26:19  3 of 8 START sql view model analytics.stg_orders ............................... [RUN]
+[0m19:26:19  1 of 8 ERROR creating sql table model analytics.bad_table ...................... [[31mERROR[0m in 0.11s]
+[0m19:26:19  3 of 8 OK created sql view model analytics.stg_orders .......................... [[32mCREATE VIEW[0m in 0.13s]
+[0m19:26:19  2 of 8 OK created sql view model analytics.stg_customers ....................... [[32mCREATE VIEW[0m in 0.14s]
+[0m19:26:19  4 of 8 START sql table model analytics.bad_div ................................. [RUN]
+[0m19:26:19  5 of 8 START sql table model analytics.bad_func ................................ [RUN]
+[0m19:26:19  6 of 8 START sql table model analytics.bad_group ............................... [RUN]
+[0m19:26:19  7 of 8 START sql table model analytics.bad_syntax .............................. [RUN]
+[0m19:26:19  5 of 8 ERROR creating sql table model analytics.bad_func ....................... [[31mERROR[0m in 0.06s]
+[0m19:26:19  6 of 8 ERROR creating sql table model analytics.bad_group ...................... [[31mERROR[0m in 0.06s]
+[0m19:26:19  4 of 8 ERROR creating sql table model analytics.bad_div ........................ [[31mERROR[0m in 0.06s]
+[0m19:26:19  8 of 8 START sql table model analytics.bad_ambig ............................... [RUN]
+[0m19:26:19  7 of 8 ERROR creating sql table model analytics.bad_syntax ..................... [[31mERROR[0m in 0.06s]
+[0m19:26:19  8 of 8 ERROR creating sql table model analytics.bad_ambig ...................... [[31mERROR[0m in 0.02s]
+[0m19:26:19  
+[0m19:26:19  Finished running 6 table models, 2 view models in 0 hours 0 minutes and 0.32 seconds (0.32s).
+[0m19:26:19  
+[0m19:26:19  [31mCompleted with 6 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_table (models/marts/bad_table.sql)
+[0m19:26:19    Database Error in model bad_table (models/marts/bad_table.sql)
+  relation "analytics_old.legacy_orders" does not exist
+  LINE 12:     select * from analytics_old.legacy_orders
+                             ^
+  compiled code at target/run/rotimanis/models/marts/bad_table.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_table.sql
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_func (models/marts/bad_func.sql)
+[0m19:26:19    Database Error in model bad_func (models/marts/bad_func.sql)
+  function datediff_days(date, date) does not exist
+  LINE 12:     select order_id/0 as x, datediff_days(order_date, curren...
+                                       ^
+  HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+  compiled code at target/run/rotimanis/models/marts/bad_func.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_func.sql
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_group (models/marts/bad_group.sql)
+[0m19:26:19    Database Error in model bad_group (models/marts/bad_group.sql)
+  column "stg_orders.outlet_code" must appear in the GROUP BY clause or be used in an aggregate function
+  LINE 12:     select outlet_code, count(*) as n from "postgres"."analy...
+                      ^
+  compiled code at target/run/rotimanis/models/marts/bad_group.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_group.sql
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_div (models/marts/bad_div.sql)
+[0m19:26:19    Database Error in model bad_div (models/marts/bad_div.sql)
+  division by zero
+  compiled code at target/run/rotimanis/models/marts/bad_div.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_div.sql
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_syntax (models/marts/bad_syntax.sql)
+[0m19:26:19    Database Error in model bad_syntax (models/marts/bad_syntax.sql)
+  syntax error at or near ")"
+  LINE 17:   );
+             ^
+  compiled code at target/run/rotimanis/models/marts/bad_syntax.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_syntax.sql
+[0m19:26:19  
+[0m19:26:19  [[31mERROR[0m]: in model bad_ambig (models/marts/bad_ambig.sql)
+[0m19:26:19    Database Error in model bad_ambig (models/marts/bad_ambig.sql)
+  column reference "customer_id" is ambiguous
+  LINE 12:     select o.order_id, customer_id from "postgres"."analytic...
+                                  ^
+  compiled code at target/run/rotimanis/models/marts/bad_ambig.sql
+[0m19:26:19  
+[0m19:26:19    compiled code at target/compiled/rotimanis/models/marts/bad_ambig.sql
+[0m19:26:19  
+[0m19:26:19  Done. PASS=2 WARN=0 ERROR=6 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8

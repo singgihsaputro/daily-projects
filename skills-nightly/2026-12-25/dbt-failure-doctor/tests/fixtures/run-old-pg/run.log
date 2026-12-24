@@ -1,0 +1,33 @@
+[0m19:26:04  Running with dbt=1.5.12
+[0m19:26:04  This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m19:26:04  Registered adapter: postgres=1.5.12
+[0m19:26:04  Found 7 models, 6 tests, 0 snapshots, 0 analyses, 310 macros, 0 operations, 2 seed files, 0 sources, 1 exposure, 0 metrics, 0 groups
+[0m19:26:04  
+[0m19:26:04  Concurrency: 4 threads (target='pg')
+[0m19:26:04  
+[0m19:26:04  1 of 7 START sql view model analytics.stg_customers ............................ [RUN]
+[0m19:26:04  2 of 7 START sql view model analytics.stg_orders ............................... [RUN]
+[0m19:26:04  2 of 7 OK created sql view model analytics.stg_orders .......................... [[32mCREATE VIEW[0m in 0.13s]
+[0m19:26:04  1 of 7 OK created sql view model analytics.stg_customers ....................... [[32mCREATE VIEW[0m in 0.14s]
+[0m19:26:04  3 of 7 START sql table model analytics.fct_sales ............................... [RUN]
+[0m19:26:04  4 of 7 START sql table model analytics.dim_customers ........................... [RUN]
+[0m19:26:04  4 of 7 ERROR creating sql table model analytics.dim_customers .................. [[31mERROR[0m in 0.06s]
+[0m19:26:04  5 of 7 SKIP relation analytics.rpt_loyal ....................................... [[33mSKIP[0m]
+[0m19:26:04  3 of 7 OK created sql table model analytics.fct_sales .......................... [[32mSELECT 3[0m in 0.08s]
+[0m19:26:04  6 of 7 START sql table model analytics.rpt_outlet_daily ........................ [RUN]
+[0m19:26:04  6 of 7 OK created sql table model analytics.rpt_outlet_daily ................... [[32mSELECT 3[0m in 0.04s]
+[0m19:26:04  7 of 7 START sql table model analytics.rpt_monthly ............................. [RUN]
+[0m19:26:04  7 of 7 OK created sql table model analytics.rpt_monthly ........................ [[32mSELECT 1[0m in 0.04s]
+[0m19:26:04  
+[0m19:26:04  Finished running 2 view models, 5 table models in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m19:26:04  
+[0m19:26:04  [31mCompleted with 1 error and 0 warnings:[0m
+[0m19:26:04  
+[0m19:26:04  [33mDatabase Error in model dim_customers (models/marts/dim_customers.sql)[0m
+[0m19:26:04    column o.ordered_date does not exist
+[0m19:26:04    LINE 16:     min(o.ordered_date) as first_order_date
+[0m19:26:04                     ^
+[0m19:26:04    HINT:  Perhaps you meant to reference the column "o.order_date".
+[0m19:26:04    compiled Code at target/run/rotimanis/models/marts/dim_customers.sql
+[0m19:26:04  
+[0m19:26:04  Done. PASS=5 WARN=0 ERROR=1 SKIP=1 TOTAL=7

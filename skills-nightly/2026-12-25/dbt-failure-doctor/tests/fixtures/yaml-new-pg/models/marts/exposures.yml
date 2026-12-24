@@ -1,0 +1,6 @@
+version: 2
+exposures:
+  - name: owner_dashboard
+    type: dashboard
+    owner: {name: Tim Data, email: data@example.com}
+    depends_on: [ref('rpt_monthly'), ref('rpt_loyal')]

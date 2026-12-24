@@ -1,0 +1,22 @@
+[0m19:27:36  Running with dbt=1.12.8
+[0m19:27:37  Registered adapter: postgres=1.11.0
+[0m19:27:38  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:27:38  [[31mERROR[0m]: Encountered an error:
+Parsing Error
+  Error reading rotimanis: staging/schema.yml - Runtime Error
+    Syntax error near line 7
+    ------------------------------
+    4  |     columns:
+    5  |       - name: order_id
+    6  |         tests: [unique, not_null]
+    7  |      - name: status
+    8  |         tests:
+    9  |           - accepted_values: {values: ['paid', 'refunded', 'cancelled']}
+    10 |       - name: customer_id
+    
+    Raw Error:
+    ------------------------------
+    while parsing a block mapping
+      in "<unicode string>", line 3, column 5
+    did not find expected key
+      in "<unicode string>", line 7, column 6

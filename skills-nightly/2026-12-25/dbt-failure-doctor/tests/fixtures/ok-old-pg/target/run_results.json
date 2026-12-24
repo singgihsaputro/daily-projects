@@ -1,0 +1,427 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v4.json",
+  "dbt_version": "1.5.12",
+  "generated_at": "2026-12-24T19:36:21.702924Z",
+  "invocation_id": "81bc4b75-b954-40fb-be66-f7fa5ccf0454",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.646358Z",
+     "completed_at": "2026-12-24T19:36:20.646362Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:20.659415Z",
+     "completed_at": "2026-12-24T19:36:20.835162Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.19116544723510742,
+   "adapter_response": {
+    "_message": "INSERT 4",
+    "code": "INSERT",
+    "rows_affected": 4
+   },
+   "message": "INSERT 4",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_orders"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.643090Z",
+     "completed_at": "2026-12-24T19:36:20.643095Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:20.647897Z",
+     "completed_at": "2026-12-24T19:36:20.834475Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.19774675369262695,
+   "adapter_response": {
+    "_message": "INSERT 3",
+    "code": "INSERT",
+    "rows_affected": 3
+   },
+   "message": "INSERT 3",
+   "failures": null,
+   "unique_id": "seed.rotimanis.raw_customers"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.844157Z",
+     "completed_at": "2026-12-24T19:36:20.861457Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:20.862234Z",
+     "completed_at": "2026-12-24T19:36:20.954984Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.12119555473327637,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_orders"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.850576Z",
+     "completed_at": "2026-12-24T19:36:20.852929Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:20.853652Z",
+     "completed_at": "2026-12-24T19:36:21.014836Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.1735537052154541,
+   "adapter_response": {
+    "_message": "CREATE VIEW",
+    "code": "CREATE VIEW",
+    "rows_affected": -1
+   },
+   "message": "CREATE VIEW",
+   "failures": null,
+   "unique_id": "model.rotimanis.stg_customers"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.980181Z",
+     "completed_at": "2026-12-24T19:36:21.025020Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.027707Z",
+     "completed_at": "2026-12-24T19:36:21.269109Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.3095672130584717,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.accepted_values_stg_orders_status__paid__refunded__cancelled.9171e0795a"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.043966Z",
+     "completed_at": "2026-12-24T19:36:21.074519Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.078847Z",
+     "completed_at": "2026-12-24T19:36:21.281417Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.2891972064971924,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.unique_stg_orders_order_id.e3b841c71a"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:20.988016Z",
+     "completed_at": "2026-12-24T19:36:21.036557Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.075809Z",
+     "completed_at": "2026-12-24T19:36:21.283674Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.355602502822876,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.not_null_stg_orders_order_id.81cfe2fe64"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.064443Z",
+     "completed_at": "2026-12-24T19:36:21.087566Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.088586Z",
+     "completed_at": "2026-12-24T19:36:21.334302Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.3222935199737549,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.not_null_stg_customers_customer_id.e2cfb1f9aa"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.290507Z",
+     "completed_at": "2026-12-24T19:36:21.311761Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.324239Z",
+     "completed_at": "2026-12-24T19:36:21.373017Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.09976959228515625,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.relationships_stg_orders_customer_id__customer_id__ref_stg_customers_.430bf21500"
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.315160Z",
+     "completed_at": "2026-12-24T19:36:21.335577Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.336434Z",
+     "completed_at": "2026-12-24T19:36:21.404885Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.10319924354553223,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.rotimanis.unique_stg_customers_customer_id.c7614daada"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.361806Z",
+     "completed_at": "2026-12-24T19:36:21.374104Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.374791Z",
+     "completed_at": "2026-12-24T19:36:21.504541Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.15267133712768555,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.fct_sales"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.434051Z",
+     "completed_at": "2026-12-24T19:36:21.443534Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.444641Z",
+     "completed_at": "2026-12-24T19:36:21.560193Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.1300642490386963,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.dim_customers"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.527431Z",
+     "completed_at": "2026-12-24T19:36:21.530836Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.536711Z",
+     "completed_at": "2026-12-24T19:36:21.610046Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.0978093147277832,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_outlet_daily"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.570064Z",
+     "completed_at": "2026-12-24T19:36:21.573524Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.576052Z",
+     "completed_at": "2026-12-24T19:36:21.634491Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.06755661964416504,
+   "adapter_response": {
+    "_message": "SELECT 3",
+    "code": "SELECT",
+    "rows_affected": 3
+   },
+   "message": "SELECT 3",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_loyal"
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-12-24T19:36:21.624587Z",
+     "completed_at": "2026-12-24T19:36:21.638022Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-12-24T19:36:21.638734Z",
+     "completed_at": "2026-12-24T19:36:21.687285Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.06613993644714355,
+   "adapter_response": {
+    "_message": "SELECT 1",
+    "code": "SELECT",
+    "rows_affected": 1
+   },
+   "message": "SELECT 1",
+   "failures": null,
+   "unique_id": "model.rotimanis.rpt_monthly"
+  }
+ ],
+ "elapsed_time": 1.2662014961242676,
+ "args": {
+  "defer": false,
+  "log_level_file": "debug",
+  "select": [],
+  "log_level": "info",
+  "show": false,
+  "use_colors": true,
+  "quiet": false,
+  "partial_parse": true,
+  "log_format": "default",
+  "printer_width": 80,
+  "macro_debugging": false,
+  "version_check": true,
+  "project_dir": "/home/dev/rotimanis",
+  "which": "build",
+  "cache_selected_only": false,
+  "static_parser": true,
+  "vars": {},
+  "indirect_selection": "eager",
+  "strict_mode": false,
+  "use_colors_file": true,
+  "write_json": true,
+  "populate_cache": true,
+  "enable_legacy_logger": false,
+  "profiles_dir": ".",
+  "send_anonymous_usage_stats": false,
+  "favor_state": false,
+  "resource_types": [],
+  "introspect": true,
+  "log_path": "/home/dev/rotimanis/logs",
+  "print": true,
+  "exclude": [],
+  "log_file_max_bytes": 10485760,
+  "target": "pg",
+  "warn_error_options": {
+   "include": [],
+   "exclude": []
+  },
+  "log_format_file": "debug"
+ }
+}

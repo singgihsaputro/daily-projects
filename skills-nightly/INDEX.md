@@ -4,6 +4,14 @@ Newest first. Each night's source is in its date folder; every skill is also
 on Agensi at $1. Written by the nightly session at the end of each night; see
 [PLAYBOOK.md](PLAYBOOK.md).
 
+## 2026-12-26
+
+| Skill | Catches | Agensi |
+|---|---|---|
+| [excel-csv-damage-checker](2026-12-26/excel-csv-damage-checker/) | What Excel silently changed in a CSV (or .xlsx): leading zeros lost from phone numbers, postcodes, barcodes, ISBN-10, routing numbers, NISN/BPJS/NPWP and padded IDs (proven by check digit where there is one), long numbers saved as 8.99E+12 and how many IDs collapsed into one value, digits after the 15th replaced by 0 (told apart from chance), sizes, codes, gene names and decimals turned into dates, 12E5 codes, broken accents, characters lost as ?, ##### and #NAME? cells, .0 added by pandas, files cut at the row limit; with `--original` (export or workbook) it matches rows even when the IDs were damaged, restores only what Excel changed and keeps real edits; `--fix` writes a repaired copy and never a guess; exit code 1 for damage | Excel CSV Damage Checker: Lost Zeros, E+12 and Dates ($1, pending review) |
+
+Rejected ideas: an FFmpeg error doctor (one $5 listing, on slow encodes only; kept for later), a cashier shift or petty cash check (one $12 listing covers it) and the open TLA+ and zero-cost growth requests. The idea was kept from 2026-12-25: Agensi has a dozen CSV cleaners and import validators (free to $24) that look for duplicates, blanks and row widths, and none recognises or undoes what Excel did. Small-business operations after a data and a DevOps night. Excel itself was not available: the damaged fixtures follow its documented behaviour, and the comparison was also tried on a real LibreOffice round trip.
+
 ## 2026-12-25
 
 | Skill | Catches | Agensi |

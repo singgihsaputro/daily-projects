@@ -1,0 +1,74 @@
+$ ffmpeg -y -i clip.mp4 -c:v libx265 -preset ultrafast out.mp4
+ffmpeg version N-130956-g65a7c554fe-20261226 Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.2.0 (crosstool-NG 1.29.0.36_fbb6372)
+  configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-ffbuild-linux-gnu- --arch=x86_64 --target-os=linux --enable-gpl --enable-version3 --disable-debug --enable-iconv --enable-zlib --enable-libxml2 --enable-libsoxr --enable-openssl --enable-libzimg --enable-libvmaf --enable-libxcb --enable-xlib --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-lcms2 --enable-vulkan --enable-libdav1d --enable-libvorbis --enable-librav1e --enable-librsvg --enable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-avisynth --enable-chromaprint --enable-libdavs2 --enable-libdvdread --enable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --enable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribb24 --enable-libaribcaption --enable-libass --enable-libbluray --enable-libcurl --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librubberband --disable-schannel --enable-sdl2 --enable-libsnappy --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --enable-libdrm --enable-vaapi --enable-vapoursynth --enable-libvidstab --enable-libvvenc --disable-whisper --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxvid --disable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs='-lgomp -ldl' --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-ffbuild-linux-gnu-gcc --cxx=x86_64-ffbuild-linux-gnu-g++ --ar=x86_64-ffbuild-linux-gnu-gcc-ar --ranlib=x86_64-ffbuild-linux-gnu-gcc-ranlib --nm=x86_64-ffbuild-linux-gnu-gcc-nm --extra-version=20261226
+  libavutil      61. 22.101 / 61. 22.101
+  libavcodec     63. 37.100 / 63. 37.100
+  libavformat    63. 24.100 / 63. 24.100
+  libavdevice    63.  6.100 / 63.  6.100
+  libavfilter    12. 13.100 / 12. 13.100
+  libswscale     10.  6.100 / 10.  6.100
+  libswresample   7.  7.100 /  7.  7.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'clip.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf60.16.101
+  Duration: 00:00:03.00, start: 0.000000, bitrate: 7491 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 7410 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc60.31.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, mono, fltp, 69 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> hevc (libx265))
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+x265 [info]: HEVC encoder version 4.4+23-39debe9a
+x265 [info]: build info [Linux][GCC 16.2.0][64 bit] 8bit+10bit+12bit
+x265 [info]: using cpu capabilities: MMX2 SSE2Fast LZCNT SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+x265 [info]: Main profile, Level-3.1 (Main tier)
+x265 [info]: Thread pool created using 4 threads
+x265 [info]: frame threads / pool features       : 2 / wpp(23 rows)
+x265 [info]: Slices                              : 1
+x265 [info]: Coding QT: max CU size, min CU size : 32 / 16
+x265 [info]: Residual QT: max TU size, max depth : 32 / 1 inter / 1 intra
+x265 [info]: ME / range / subpel / merge         : dia / 57 / 0 / 2
+x265 [info]: Lookahead / bframes / badapt        : 5 / 3 / 0
+x265 [info]: b-pyramid / weightp / weightb       : 1 / 0 / 0
+x265 [info]: References / ref-limit  cu / depth  : 1 / off / off
+x265 [info]: AQ: mode / str / qg-size / cu-tree  : 1 / 0.0 / 32 / 1
+x265 [info]: Rate Control / qCompress            : CRF-28.0 / 0.60
+x265 [info]: tools: rd=2 psy-rd=2.00 early-skip rskip mode=1 tmvp fast-intra
+x265 [info]: tools: strong-intra-smoothing lslices=4 deblock
+Output #0, mp4, to 'out.mp4':
+  Metadata:
+    encoder         : Lavf63.24.100
+  Stream #0:0(und): Video: hevc (hev1 / 0x31766568), yuv420p(tv, progressive), 1280x720 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc63.37.100 libx265
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, mono, fltp, 69 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.37.100 aac
+      handler_name    : SoundHandler
+frame=    3 fps=0.0 q=34.1 size=       0KiB time=00:00:00.85 bitrate=   0.4kbits/s speed=1.72x elapsed=0:00:00.50    
+frame=   17 fps= 17 q=36.0 size=       0KiB time=00:00:01.32 bitrate=   0.3kbits/s speed=1.32x elapsed=0:00:01.00    
+frame=   31 fps= 21 q=35.0 size=       0KiB time=00:00:01.69 bitrate=   0.2kbits/s speed=1.13x elapsed=0:00:01.50    
+frame=   44 fps= 22 q=36.0 size=     256KiB time=00:00:02.22 bitrate= 941.0kbits/s speed=1.11x elapsed=0:00:02.00    
+frame=   65 fps= 26 q=36.0 size=     256KiB time=00:00:02.83 bitrate= 740.4kbits/s speed=1.13x elapsed=0:00:02.50    
+frame=   77 fps= 26 q=36.0 size=     512KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.00    
+[out#0/mp4 @ 0x559d72db8ac0] video:592KiB audio:25KiB subtitle:0KiB other streams:0KiB global headers:2KiB muxing overhead: 1.149916%
+frame=   90 fps= 27 q=34.0 Lsize=     625KiB time=00:00:03.00 bitrate=1705.8kbits/s speed=0.899x elapsed=0:00:03.33    
+x265 [info]: frame I:      1, Avg QP:32.39  kb/s: 5121.12 
+x265 [info]: frame P:     23, Avg QP:33.16  kb/s: 3007.24 
+x265 [info]: frame B:     66, Avg QP:35.65  kb/s: 1077.97 
+
+encoded 90 frames in 3.32s (27.14 fps), 1615.93 kb/s, Avg QP:34.98
+[aac @ 0x559d72e74040] Qavg: 0.276  Tr: 0.8%  TNS(L): 0.8%  TNS(S): 0.0%  M/S: 0.0%  I/S: 0.0%  PNS: 0.0%
+exit=0
